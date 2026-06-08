@@ -1,0 +1,7460 @@
+{
+  "level": "N3",
+  "topic": "school",
+  "topic_name_vi": "Học tập",
+  "total_vocab": 50,
+  "total_questions": 100,
+  "vocab_list": [
+    {
+      "word": "遅刻",
+      "topic": "school",
+      "reading": "ちこく",
+      "all_readings": [
+        "ちこく"
+      ],
+      "meaning_vi": "đi muộn",
+      "meaning_en": "lateness, tardiness, arriving late",
+      "example": {
+        "jp": "今日学校に遅刻しました。",
+        "vi": "Hôm nay tôi đi học muộn.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "こんにち"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "遅刻",
+            "reading": "ちこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "勉強",
+      "topic": "school",
+      "reading": "べんきょう",
+      "all_readings": [
+        "べんきょう"
+      ],
+      "meaning_vi": "học, ôn tập",
+      "meaning_en": "study",
+      "example": {
+        "jp": "毎日二時間勉強します。",
+        "vi": "Mỗi ngày tôi học 2 tiếng.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "試験",
+      "topic": "school",
+      "reading": "しけん",
+      "all_readings": [
+        "しけん"
+      ],
+      "meaning_vi": "kỳ thi",
+      "meaning_en": "examination, exam, test",
+      "example": {
+        "jp": "明日試験があります。",
+        "vi": "Ngày mai có kỳ thi.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "受験",
+      "topic": "school",
+      "reading": "じゅけん",
+      "all_readings": [
+        "じゅけん"
+      ],
+      "meaning_vi": "dự thi",
+      "meaning_en": "taking an examination (esp. school and university entrance)",
+      "example": {
+        "jp": "息子は来年受験します。",
+        "vi": "Năm sau con trai tôi sẽ dự thi.",
+        "furigana": [
+          {
+            "text": "息子",
+            "reading": "むすこ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "受験",
+            "reading": "じゅけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "合格",
+      "topic": "school",
+      "reading": "ごうかく",
+      "all_readings": [
+        "ごうかく"
+      ],
+      "meaning_vi": "đỗ, đạt",
+      "meaning_en": "success, passing (e.g. exam), eligibility",
+      "example": {
+        "jp": "試験に合格しました。",
+        "vi": "Tôi đã đỗ kỳ thi.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "不合格",
+      "topic": "school",
+      "reading": "ふごうかく",
+      "all_readings": [
+        "ふごうかく"
+      ],
+      "meaning_vi": "trượt, không đạt",
+      "meaning_en": "(examination) failure, rejection, disqualification",
+      "example": {
+        "jp": "残念ながら不合格でした。",
+        "vi": "Tiếc là tôi đã trượt.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "不",
+            "reading": "ふ"
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "成績",
+      "topic": "school",
+      "reading": "せいせき",
+      "all_readings": [
+        "せいせき"
+      ],
+      "meaning_vi": "thành tích",
+      "meaning_en": "results, record, grades",
+      "example": {
+        "jp": "成績が上がりました。",
+        "vi": "Thành tích đã tăng lên.",
+        "furigana": [
+          {
+            "text": "成績",
+            "reading": "せいせき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "点数",
+      "topic": "school",
+      "reading": "てんすう",
+      "all_readings": [
+        "てんすう"
+      ],
+      "meaning_vi": "điểm số",
+      "meaning_en": "marks, points, score",
+      "example": {
+        "jp": "テストの点数が悪いです。",
+        "vi": "Điểm bài kiểm tra tệ quá.",
+        "furigana": [
+          {
+            "text": "テスト",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "点数",
+            "reading": "てんすう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "悪い",
+            "reading": "わるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "学校",
+      "topic": "school",
+      "reading": "がっこう",
+      "all_readings": [
+        "がっこう"
+      ],
+      "meaning_vi": "trường học",
+      "meaning_en": "school",
+      "example": {
+        "jp": "学校は8時に始まります。",
+        "vi": "Trường học bắt đầu lúc 8 giờ.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "大学",
+      "topic": "school",
+      "reading": "だいがく",
+      "all_readings": [
+        "だいがく"
+      ],
+      "meaning_vi": "đại học",
+      "meaning_en": "university, college",
+      "example": {
+        "jp": "彼は東京大学の学生です。",
+        "vi": "Anh ấy là sinh viên đại học Tokyo.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "小学校",
+      "topic": "school",
+      "reading": "しょうがっこう",
+      "all_readings": [
+        "しょうがっこう"
+      ],
+      "meaning_vi": "tiểu học",
+      "meaning_en": "primary school, elementary school, grade school",
+      "example": {
+        "jp": "妹は小学校に通っています。",
+        "vi": "Em gái tôi đang học tiểu học.",
+        "furigana": [
+          {
+            "text": "妹",
+            "reading": "いもうと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "小",
+            "reading": "しょう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "中学校",
+      "topic": "school",
+      "reading": "ちゅうがっこう",
+      "all_readings": [
+        "ちゅうがっこう"
+      ],
+      "meaning_vi": "trung học cơ sở",
+      "meaning_en": "junior high school, middle school, lower secondary school",
+      "example": {
+        "jp": "中学校で英語を習いました。",
+        "vi": "Tôi học tiếng Anh ở cấp 2.",
+        "furigana": [
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "英語",
+            "reading": "えいご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "習い",
+            "reading": "ならい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "高校",
+      "topic": "school",
+      "reading": "こうこう",
+      "all_readings": [
+        "こうこう"
+      ],
+      "meaning_vi": "trung học phổ thông",
+      "meaning_en": "senior high school, high school",
+      "example": {
+        "jp": "高校時代の友達です。",
+        "vi": "Đây là bạn thời cấp 3.",
+        "furigana": [
+          {
+            "text": "高校",
+            "reading": "こうこう"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "教室",
+      "topic": "school",
+      "reading": "きょうしつ",
+      "all_readings": [
+        "きょうしつ"
+      ],
+      "meaning_vi": "phòng học",
+      "meaning_en": "classroom",
+      "example": {
+        "jp": "教室で待っています。",
+        "vi": "Tôi đang đợi ở phòng học.",
+        "furigana": [
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "授業",
+      "topic": "school",
+      "reading": "じゅぎょう",
+      "all_readings": [
+        "じゅぎょう"
+      ],
+      "meaning_vi": "giờ học",
+      "meaning_en": "lesson, class work, teaching",
+      "example": {
+        "jp": "授業は午後3時に終わります。",
+        "vi": "Giờ học kết thúc lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "終わり",
+            "reading": "おわり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "先生",
+      "topic": "school",
+      "reading": "せんせい",
+      "all_readings": [
+        "せんせい"
+      ],
+      "meaning_vi": "giáo viên",
+      "meaning_en": "teacher, instructor, master",
+      "example": {
+        "jp": "田中先生は親切です。",
+        "vi": "Cô Tanaka rất tử tế.",
+        "furigana": [
+          {
+            "text": "田中",
+            "reading": "たなか"
+          },
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "生徒",
+      "topic": "school",
+      "reading": "せいと",
+      "all_readings": [
+        "せいと"
+      ],
+      "meaning_vi": "học sinh",
+      "meaning_en": "pupil, student, schoolchild",
+      "example": {
+        "jp": "この学校には生徒が500人います。",
+        "vi": "Trường này có 500 học sinh.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "生徒",
+            "reading": "せいと"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "500",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "学生",
+      "topic": "school",
+      "reading": "がくせい",
+      "all_readings": [
+        "がくせい"
+      ],
+      "meaning_vi": "sinh viên",
+      "meaning_en": "student (esp. a university student)",
+      "example": {
+        "jp": "私は日本語の学生です。",
+        "vi": "Tôi là sinh viên tiếng Nhật.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "研究",
+      "topic": "school",
+      "reading": "けんきゅう",
+      "all_readings": [
+        "けんきゅう"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "meaning_en": "study, research, investigation",
+      "example": {
+        "jp": "大学で経済を研究しています。",
+        "vi": "Tôi nghiên cứu kinh tế ở đại học.",
+        "furigana": [
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "図書",
+      "topic": "school",
+      "reading": "としょ",
+      "all_readings": [
+        "としょ",
+        "ずしょ"
+      ],
+      "meaning_vi": "sách",
+      "meaning_en": "books",
+      "example": {
+        "jp": "図書を借りました。",
+        "vi": "Tôi đã mượn sách.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "借り",
+            "reading": "かり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "図書館",
+      "topic": "school",
+      "reading": "としょかん",
+      "all_readings": [
+        "としょかん",
+        "ずしょかん"
+      ],
+      "meaning_vi": "thư viện",
+      "meaning_en": "library",
+      "example": {
+        "jp": "図書館で勉強します。",
+        "vi": "Tôi học ở thư viện.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "宿題",
+      "topic": "school",
+      "reading": "しゅくだい",
+      "all_readings": [
+        "しゅくだい"
+      ],
+      "meaning_vi": "bài tập về nhà",
+      "meaning_en": "homework, assignment",
+      "example": {
+        "jp": "宿題がたくさんあります。",
+        "vi": "Tôi có nhiều bài tập về nhà.",
+        "furigana": [
+          {
+            "text": "宿題",
+            "reading": "しゅくだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "たくさん",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "卒業",
+      "topic": "school",
+      "reading": "そつぎょう",
+      "all_readings": [
+        "そつぎょう"
+      ],
+      "meaning_vi": "tốt nghiệp",
+      "meaning_en": "graduation, completion (of a course)",
+      "example": {
+        "jp": "三月に大学を卒業します。",
+        "vi": "Tháng 3 tôi sẽ tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "入学",
+      "topic": "school",
+      "reading": "にゅうがく",
+      "all_readings": [
+        "にゅうがく"
+      ],
+      "meaning_vi": "nhập học",
+      "meaning_en": "entry to school or university, matriculation, enrolment (in university, etc.) (enrollment)",
+      "example": {
+        "jp": "四月に大学に入学します。",
+        "vi": "Tháng 4 tôi sẽ nhập học đại học.",
+        "furigana": [
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入学",
+            "reading": "にゅうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "練習",
+      "topic": "school",
+      "reading": "れんしゅう",
+      "all_readings": [
+        "れんしゅう"
+      ],
+      "meaning_vi": "luyện tập",
+      "meaning_en": "practice, training, drill",
+      "example": {
+        "jp": "毎日ピアノを練習します。",
+        "vi": "Tôi luyện piano mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "ピアノ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "復習",
+      "topic": "school",
+      "reading": "ふくしゅう",
+      "all_readings": [
+        "ふくしゅう"
+      ],
+      "meaning_vi": "ôn lại",
+      "meaning_en": "review (of learned material), revision",
+      "example": {
+        "jp": "今日習った言葉を復習します。",
+        "vi": "Tôi ôn lại từ mới đã học hôm nay.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "習っ",
+            "reading": "ならっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "言葉",
+            "reading": "ことば"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "復習",
+            "reading": "ふくしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予習",
+      "topic": "school",
+      "reading": "よしゅう",
+      "all_readings": [
+        "よしゅう"
+      ],
+      "meaning_vi": "học trước",
+      "meaning_en": "preparation for a lesson",
+      "example": {
+        "jp": "明日の授業を予習します。",
+        "vi": "Tôi học trước bài cho buổi học ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予習",
+            "reading": "よしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "欠席",
+      "topic": "school",
+      "reading": "けっせき",
+      "all_readings": [
+        "けっせき"
+      ],
+      "meaning_vi": "vắng mặt",
+      "meaning_en": "absence, non-attendance",
+      "example": {
+        "jp": "病気で授業を欠席しました。",
+        "vi": "Tôi nghỉ học vì bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "欠席",
+            "reading": "けっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "参考",
+      "topic": "school",
+      "reading": "さんこう",
+      "all_readings": [
+        "さんこう"
+      ],
+      "meaning_vi": "tham khảo",
+      "meaning_en": "reference, consultation",
+      "example": {
+        "jp": "参考になりました。",
+        "vi": "Tôi đã có thêm tham khảo.",
+        "furigana": [
+          {
+            "text": "参考",
+            "reading": "さんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "受講",
+      "topic": "school",
+      "reading": "じゅこう",
+      "all_readings": [
+        "じゅこう"
+      ],
+      "meaning_vi": "tham gia khóa học",
+      "meaning_en": "taking a lecture, attending a class, taking a course",
+      "example": {
+        "jp": "オンライン授業を受講しています。",
+        "vi": "Tôi đang học khóa online.",
+        "furigana": [
+          {
+            "text": "オン",
+            "reading": ""
+          },
+          {
+            "text": "ライン",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受講",
+            "reading": "じゅこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "解答",
+      "topic": "school",
+      "reading": "かいとう",
+      "all_readings": [
+        "かいとう"
+      ],
+      "meaning_vi": "giải đáp",
+      "meaning_en": "answer, solution",
+      "example": {
+        "jp": "解答用紙を提出します。",
+        "vi": "Tôi nộp tờ giấy bài làm.",
+        "furigana": [
+          {
+            "text": "解答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "用",
+            "reading": "よう"
+          },
+          {
+            "text": "紙",
+            "reading": "し"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "提出",
+            "reading": "ていしゅつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "答案",
+      "topic": "school",
+      "reading": "とうあん",
+      "all_readings": [
+        "とうあん"
+      ],
+      "meaning_vi": "bài làm",
+      "meaning_en": "examination paper, examination script, answer sheet",
+      "example": {
+        "jp": "答案を採点します。",
+        "vi": "Tôi chấm bài làm.",
+        "furigana": [
+          {
+            "text": "答案",
+            "reading": "とうあん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "採点",
+            "reading": "さいてん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "正解",
+      "topic": "school",
+      "reading": "せいかい",
+      "all_readings": [
+        "せいかい"
+      ],
+      "meaning_vi": "đáp án đúng",
+      "meaning_en": "correct, right, correct interpretation (answer, solution)",
+      "example": {
+        "jp": "正解は3番です。",
+        "vi": "Đáp án đúng là số 3.",
+        "furigana": [
+          {
+            "text": "正解",
+            "reading": "せいかい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "番",
+            "reading": "ばん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地理",
+      "topic": "school",
+      "reading": "ちり",
+      "all_readings": [
+        "ちり"
+      ],
+      "meaning_vi": "địa lý",
+      "meaning_en": "geography",
+      "example": {
+        "jp": "地理の授業が好きです。",
+        "vi": "Tôi thích môn địa lý.",
+        "furigana": [
+          {
+            "text": "地理",
+            "reading": "ちり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "古典",
+      "topic": "school",
+      "reading": "こてん",
+      "all_readings": [
+        "こてん"
+      ],
+      "meaning_vi": "cổ điển",
+      "meaning_en": "classic (work, esp. book), the classics",
+      "example": {
+        "jp": "古典文学が好きです。",
+        "vi": "Tôi thích văn học cổ điển.",
+        "furigana": [
+          {
+            "text": "古典",
+            "reading": "こてん"
+          },
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発音",
+      "topic": "school",
+      "reading": "はつおん",
+      "all_readings": [
+        "はつおん"
+      ],
+      "meaning_vi": "phát âm",
+      "meaning_en": "pronunciation",
+      "example": {
+        "jp": "発音が難しい。",
+        "vi": "Phát âm khó.",
+        "furigana": [
+          {
+            "text": "発音",
+            "reading": "はつおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発声",
+      "topic": "school",
+      "reading": "はっせい",
+      "all_readings": [
+        "はっせい"
+      ],
+      "meaning_vi": "phát thanh",
+      "meaning_en": "utterance, speaking, vocalization",
+      "example": {
+        "jp": "発声練習をします。",
+        "vi": "Luyện thanh.",
+        "furigana": [
+          {
+            "text": "発声",
+            "reading": "はっせい"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文学",
+      "topic": "school",
+      "reading": "ぶんがく",
+      "all_readings": [
+        "ぶんがく"
+      ],
+      "meaning_vi": "văn học",
+      "meaning_en": "literature",
+      "example": {
+        "jp": "文学部の学生です。",
+        "vi": "Tôi là sinh viên khoa văn.",
+        "furigana": [
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "部",
+            "reading": "ぶ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文章",
+      "topic": "school",
+      "reading": "ぶんしょう",
+      "all_readings": [
+        "ぶんしょう",
+        "もんじょう",
+        "もんぞう"
+      ],
+      "meaning_vi": "văn chương",
+      "meaning_en": "writing, composition, essay",
+      "example": {
+        "jp": "文章を書くのが好きです。",
+        "vi": "Tôi thích viết văn.",
+        "furigana": [
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書く",
+            "reading": "かく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文法",
+      "topic": "school",
+      "reading": "ぶんぽう",
+      "all_readings": [
+        "ぶんぽう"
+      ],
+      "meaning_vi": "ngữ pháp",
+      "meaning_en": "grammar",
+      "example": {
+        "jp": "日本語の文法は難しい。",
+        "vi": "Ngữ pháp tiếng Nhật khó.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文法",
+            "reading": "ぶんぽう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文字",
+      "topic": "school",
+      "reading": "もじ",
+      "all_readings": [
+        "もじ",
+        "もんじ"
+      ],
+      "meaning_vi": "chữ",
+      "meaning_en": "letter (of alphabet), character",
+      "example": {
+        "jp": "文字を綺麗に書きます。",
+        "vi": "Tôi viết chữ đẹp.",
+        "furigana": [
+          {
+            "text": "文字",
+            "reading": "もじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "綺麗",
+            "reading": "きれい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "書き",
+            "reading": "かき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "漢字",
+      "topic": "school",
+      "reading": "かんじ",
+      "all_readings": [
+        "かんじ"
+      ],
+      "meaning_vi": "hán tự",
+      "meaning_en": "kanji, Chinese characters",
+      "example": {
+        "jp": "漢字を覚えます。",
+        "vi": "Tôi học thuộc kanji.",
+        "furigana": [
+          {
+            "text": "漢字",
+            "reading": "かんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "単語",
+      "topic": "school",
+      "reading": "たんご",
+      "all_readings": [
+        "たんご"
+      ],
+      "meaning_vi": "từ vựng",
+      "meaning_en": "word, vocabulary, (usually) single-character word",
+      "example": {
+        "jp": "新しい単語を覚えました。",
+        "vi": "Tôi đã học từ mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "単語",
+            "reading": "たんご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "会話力",
+      "topic": "school",
+      "reading": "かいわりょく",
+      "all_readings": [
+        "かいわりょく"
+      ],
+      "meaning_vi": "năng lực hội thoại",
+      "meaning_en": "conversational ability, speaking ability",
+      "example": {
+        "jp": "会話力を上げたい。",
+        "vi": "Tôi muốn nâng năng lực hội thoại.",
+        "furigana": [
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "力",
+            "reading": "りょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "読解",
+      "topic": "school",
+      "reading": "どっかい",
+      "all_readings": [
+        "どっかい"
+      ],
+      "meaning_vi": "đọc hiểu",
+      "meaning_en": "reading comprehension",
+      "example": {
+        "jp": "読解問題が苦手です。",
+        "vi": "Tôi yếu phần đọc hiểu.",
+        "furigana": [
+          {
+            "text": "読解",
+            "reading": "どっかい"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "苦手",
+            "reading": "にがて"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "研究者",
+      "topic": "school",
+      "reading": "けんきゅうしゃ",
+      "all_readings": [
+        "けんきゅうしゃ"
+      ],
+      "meaning_vi": "nhà nghiên cứu",
+      "meaning_en": "researcher",
+      "example": {
+        "jp": "彼は研究者です。",
+        "vi": "Anh ấy là nhà nghiên cứu.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "学者",
+      "topic": "school",
+      "reading": "がくしゃ",
+      "all_readings": [
+        "がくしゃ"
+      ],
+      "meaning_vi": "học giả",
+      "meaning_en": "scholar",
+      "example": {
+        "jp": "有名な学者です。",
+        "vi": "Đây là học giả nổi tiếng.",
+        "furigana": [
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "学者",
+            "reading": "がくしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "博士",
+      "topic": "school",
+      "reading": "はかせ",
+      "all_readings": [
+        "はかせ"
+      ],
+      "meaning_vi": "tiến sĩ",
+      "meaning_en": "expert, learned person",
+      "example": {
+        "jp": "彼は博士号を持っています。",
+        "vi": "Anh ấy có bằng tiến sĩ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "博士",
+            "reading": "はかせ"
+          },
+          {
+            "text": "号",
+            "reading": "ごう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "持っ",
+            "reading": "もっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "論文",
+      "topic": "school",
+      "reading": "ろんぶん",
+      "all_readings": [
+        "ろんぶん"
+      ],
+      "meaning_vi": "luận văn",
+      "meaning_en": "thesis, essay, treatise",
+      "example": {
+        "jp": "論文を書いています。",
+        "vi": "Tôi đang viết luận văn.",
+        "furigana": [
+          {
+            "text": "論文",
+            "reading": "ろんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "講義",
+      "topic": "school",
+      "reading": "こうぎ",
+      "all_readings": [
+        "こうぎ"
+      ],
+      "meaning_vi": "bài giảng",
+      "meaning_en": "lecture",
+      "example": {
+        "jp": "講義に出席します。",
+        "vi": "Tôi tham dự bài giảng.",
+        "furigana": [
+          {
+            "text": "講義",
+            "reading": "こうぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 945,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「遅刻」đọc là gì?",
+      "prompt": "遅刻",
+      "options": [
+        "じんこう",
+        "いけん",
+        "ぶんるい",
+        "ちこく"
+      ],
+      "answer": "ちこく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: đi muộn",
+      "example": {
+        "jp": "今日学校に遅刻しました。",
+        "vi": "Hôm nay tôi đi học muộn.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "こんにち"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "遅刻",
+            "reading": "ちこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 946,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「遅刻」có nghĩa là gì?",
+      "prompt": "遅刻",
+      "options": [
+        "trung học phổ thông",
+        "đi muộn",
+        "đại học",
+        "kỳ thi"
+      ],
+      "answer": "đi muộn",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ちこく",
+      "example": {
+        "jp": "今日学校に遅刻しました。",
+        "vi": "Hôm nay tôi đi học muộn.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "こんにち"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "遅刻",
+            "reading": "ちこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 953,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「勉強」đọc là gì?",
+      "prompt": "勉強",
+      "options": [
+        "やっきょく",
+        "えんりょ",
+        "どっかい",
+        "べんきょう"
+      ],
+      "answer": "べんきょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: học, ôn tập",
+      "example": {
+        "jp": "毎日二時間勉強します。",
+        "vi": "Mỗi ngày tôi học 2 tiếng.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 954,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「勉強」có nghĩa là gì?",
+      "prompt": "勉強",
+      "options": [
+        "phát âm",
+        "học, ôn tập",
+        "nhập học",
+        "bài làm"
+      ],
+      "answer": "học, ôn tập",
+      "answer_index": 1,
+      "explanation": "Cách đọc: べんきょう",
+      "example": {
+        "jp": "毎日二時間勉強します。",
+        "vi": "Mỗi ngày tôi học 2 tiếng.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 955,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「試験」đọc là gì?",
+      "prompt": "試験",
+      "options": [
+        "しけん",
+        "じょせい",
+        "あんぜん",
+        "よなか"
+      ],
+      "answer": "しけん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: kỳ thi",
+      "example": {
+        "jp": "明日試験があります。",
+        "vi": "Ngày mai có kỳ thi.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 956,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「試験」có nghĩa là gì?",
+      "prompt": "試験",
+      "options": [
+        "đi muộn",
+        "bài giảng",
+        "kỳ thi",
+        "cổ điển"
+      ],
+      "answer": "kỳ thi",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しけん",
+      "example": {
+        "jp": "明日試験があります。",
+        "vi": "Ngày mai có kỳ thi.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 957,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「受験」đọc là gì?",
+      "prompt": "受験",
+      "options": [
+        "はかせ",
+        "しょるい",
+        "かいしゃ",
+        "じゅけん"
+      ],
+      "answer": "じゅけん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: dự thi",
+      "example": {
+        "jp": "息子は来年受験します。",
+        "vi": "Năm sau con trai tôi sẽ dự thi.",
+        "furigana": [
+          {
+            "text": "息子",
+            "reading": "むすこ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "受験",
+            "reading": "じゅけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 958,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「受験」có nghĩa là gì?",
+      "prompt": "受験",
+      "options": [
+        "ngữ pháp",
+        "dự thi",
+        "tham khảo",
+        "sách"
+      ],
+      "answer": "dự thi",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じゅけん",
+      "example": {
+        "jp": "息子は来年受験します。",
+        "vi": "Năm sau con trai tôi sẽ dự thi.",
+        "furigana": [
+          {
+            "text": "息子",
+            "reading": "むすこ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "受験",
+            "reading": "じゅけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 959,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「合格」đọc là gì?",
+      "prompt": "合格",
+      "options": [
+        "つうろ",
+        "じゆう",
+        "かんせい",
+        "ごうかく"
+      ],
+      "answer": "ごうかく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: đỗ, đạt",
+      "example": {
+        "jp": "試験に合格しました。",
+        "vi": "Tôi đã đỗ kỳ thi.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 960,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「合格」có nghĩa là gì?",
+      "prompt": "合格",
+      "options": [
+        "từ vựng",
+        "học giả",
+        "luận văn",
+        "đỗ, đạt"
+      ],
+      "answer": "đỗ, đạt",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ごうかく",
+      "example": {
+        "jp": "試験に合格しました。",
+        "vi": "Tôi đã đỗ kỳ thi.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 961,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「不合格」đọc là gì?",
+      "prompt": "不合格",
+      "options": [
+        "しょうらい",
+        "ふごうかく",
+        "せんげつ",
+        "そふ"
+      ],
+      "answer": "ふごうかく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: trượt, không đạt",
+      "example": {
+        "jp": "残念ながら不合格でした。",
+        "vi": "Tiếc là tôi đã trượt.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "不",
+            "reading": "ふ"
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 962,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「不合格」có nghĩa là gì?",
+      "prompt": "不合格",
+      "options": [
+        "trượt, không đạt",
+        "sách",
+        "từ vựng",
+        "luận văn"
+      ],
+      "answer": "trượt, không đạt",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ふごうかく",
+      "example": {
+        "jp": "残念ながら不合格でした。",
+        "vi": "Tiếc là tôi đã trượt.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "不",
+            "reading": "ふ"
+          },
+          {
+            "text": "合格",
+            "reading": "ごうかく"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 963,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「成績」đọc là gì?",
+      "prompt": "成績",
+      "options": [
+        "せいせき",
+        "よてい",
+        "そつぎょう",
+        "けんこう"
+      ],
+      "answer": "せいせき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thành tích",
+      "example": {
+        "jp": "成績が上がりました。",
+        "vi": "Thành tích đã tăng lên.",
+        "furigana": [
+          {
+            "text": "成績",
+            "reading": "せいせき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 964,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「成績」có nghĩa là gì?",
+      "prompt": "成績",
+      "options": [
+        "nghiên cứu",
+        "tham gia khóa học",
+        "chữ",
+        "thành tích"
+      ],
+      "answer": "thành tích",
+      "answer_index": 3,
+      "explanation": "Cách đọc: せいせき",
+      "example": {
+        "jp": "成績が上がりました。",
+        "vi": "Thành tích đã tăng lên.",
+        "furigana": [
+          {
+            "text": "成績",
+            "reading": "せいせき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 965,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「点数」đọc là gì?",
+      "prompt": "点数",
+      "options": [
+        "さいがい",
+        "べんきょう",
+        "てんすう",
+        "とうじつ"
+      ],
+      "answer": "てんすう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: điểm số",
+      "example": {
+        "jp": "テストの点数が悪いです。",
+        "vi": "Điểm bài kiểm tra tệ quá.",
+        "furigana": [
+          {
+            "text": "テスト",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "点数",
+            "reading": "てんすう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "悪い",
+            "reading": "わるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 966,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「点数」có nghĩa là gì?",
+      "prompt": "点数",
+      "options": [
+        "nghiên cứu",
+        "sách",
+        "đại học",
+        "điểm số"
+      ],
+      "answer": "điểm số",
+      "answer_index": 3,
+      "explanation": "Cách đọc: てんすう",
+      "example": {
+        "jp": "テストの点数が悪いです。",
+        "vi": "Điểm bài kiểm tra tệ quá.",
+        "furigana": [
+          {
+            "text": "テスト",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "点数",
+            "reading": "てんすう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "悪い",
+            "reading": "わるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 967,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「学校」đọc là gì?",
+      "prompt": "学校",
+      "options": [
+        "じしん",
+        "がっこう",
+        "あかちゃん",
+        "さっか"
+      ],
+      "answer": "がっこう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: trường học",
+      "example": {
+        "jp": "学校は8時に始まります。",
+        "vi": "Trường học bắt đầu lúc 8 giờ.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 968,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「学校」có nghĩa là gì?",
+      "prompt": "学校",
+      "options": [
+        "tốt nghiệp",
+        "thư viện",
+        "vắng mặt",
+        "trường học"
+      ],
+      "answer": "trường học",
+      "answer_index": 3,
+      "explanation": "Cách đọc: がっこう",
+      "example": {
+        "jp": "学校は8時に始まります。",
+        "vi": "Trường học bắt đầu lúc 8 giờ.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 969,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「大学」đọc là gì?",
+      "prompt": "大学",
+      "options": [
+        "そぼ",
+        "だいがく",
+        "じどうしゃ",
+        "きゅうけい"
+      ],
+      "answer": "だいがく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đại học",
+      "example": {
+        "jp": "彼は東京大学の学生です。",
+        "vi": "Anh ấy là sinh viên đại học Tokyo.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 970,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「大学」có nghĩa là gì?",
+      "prompt": "大学",
+      "options": [
+        "đỗ, đạt",
+        "phát âm",
+        "học trước",
+        "đại học"
+      ],
+      "answer": "đại học",
+      "answer_index": 3,
+      "explanation": "Cách đọc: だいがく",
+      "example": {
+        "jp": "彼は東京大学の学生です。",
+        "vi": "Anh ấy là sinh viên đại học Tokyo.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 971,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「小学校」đọc là gì?",
+      "prompt": "小学校",
+      "options": [
+        "ふるほん",
+        "しょうがっこう",
+        "かちょう",
+        "じだい"
+      ],
+      "answer": "しょうがっこう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tiểu học",
+      "example": {
+        "jp": "妹は小学校に通っています。",
+        "vi": "Em gái tôi đang học tiểu học.",
+        "furigana": [
+          {
+            "text": "妹",
+            "reading": "いもうと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "小",
+            "reading": "しょう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 972,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「小学校」có nghĩa là gì?",
+      "prompt": "小学校",
+      "options": [
+        "học sinh",
+        "tham gia khóa học",
+        "tiểu học",
+        "ôn lại"
+      ],
+      "answer": "tiểu học",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しょうがっこう",
+      "example": {
+        "jp": "妹は小学校に通っています。",
+        "vi": "Em gái tôi đang học tiểu học.",
+        "furigana": [
+          {
+            "text": "妹",
+            "reading": "いもうと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "小",
+            "reading": "しょう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 973,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「中学校」đọc là gì?",
+      "prompt": "中学校",
+      "options": [
+        "げんきん",
+        "へんじ",
+        "きんし",
+        "ちゅうがっこう"
+      ],
+      "answer": "ちゅうがっこう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trung học cơ sở",
+      "example": {
+        "jp": "中学校で英語を習いました。",
+        "vi": "Tôi học tiếng Anh ở cấp 2.",
+        "furigana": [
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "英語",
+            "reading": "えいご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "習い",
+            "reading": "ならい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 974,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「中学校」có nghĩa là gì?",
+      "prompt": "中学校",
+      "options": [
+        "tiểu học",
+        "trung học cơ sở",
+        "hán tự",
+        "bài tập về nhà"
+      ],
+      "answer": "trung học cơ sở",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ちゅうがっこう",
+      "example": {
+        "jp": "中学校で英語を習いました。",
+        "vi": "Tôi học tiếng Anh ở cấp 2.",
+        "furigana": [
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "英語",
+            "reading": "えいご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "習い",
+            "reading": "ならい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 975,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「高校」đọc là gì?",
+      "prompt": "高校",
+      "options": [
+        "ひっし",
+        "きげん",
+        "こうこう",
+        "そくど"
+      ],
+      "answer": "こうこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: trung học phổ thông",
+      "example": {
+        "jp": "高校時代の友達です。",
+        "vi": "Đây là bạn thời cấp 3.",
+        "furigana": [
+          {
+            "text": "高校",
+            "reading": "こうこう"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 976,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「高校」có nghĩa là gì?",
+      "prompt": "高校",
+      "options": [
+        "năng lực hội thoại",
+        "trung học phổ thông",
+        "điểm số",
+        "giờ học"
+      ],
+      "answer": "trung học phổ thông",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうこう",
+      "example": {
+        "jp": "高校時代の友達です。",
+        "vi": "Đây là bạn thời cấp 3.",
+        "furigana": [
+          {
+            "text": "高校",
+            "reading": "こうこう"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 977,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「教室」đọc là gì?",
+      "prompt": "教室",
+      "options": [
+        "きゅうじつ",
+        "たいしょく",
+        "きょうしつ",
+        "せいかく"
+      ],
+      "answer": "きょうしつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: phòng học",
+      "example": {
+        "jp": "教室で待っています。",
+        "vi": "Tôi đang đợi ở phòng học.",
+        "furigana": [
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 978,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「教室」có nghĩa là gì?",
+      "prompt": "教室",
+      "options": [
+        "phòng học",
+        "học sinh",
+        "đi muộn",
+        "học trước"
+      ],
+      "answer": "phòng học",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きょうしつ",
+      "example": {
+        "jp": "教室で待っています。",
+        "vi": "Tôi đang đợi ở phòng học.",
+        "furigana": [
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 979,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「授業」đọc là gì?",
+      "prompt": "授業",
+      "options": [
+        "こども",
+        "じゅぎょう",
+        "けしき",
+        "せいじん"
+      ],
+      "answer": "じゅぎょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: giờ học",
+      "example": {
+        "jp": "授業は午後3時に終わります。",
+        "vi": "Giờ học kết thúc lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "終わり",
+            "reading": "おわり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 980,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「授業」có nghĩa là gì?",
+      "prompt": "授業",
+      "options": [
+        "đọc hiểu",
+        "trượt, không đạt",
+        "giờ học",
+        "chữ"
+      ],
+      "answer": "giờ học",
+      "answer_index": 2,
+      "explanation": "Cách đọc: じゅぎょう",
+      "example": {
+        "jp": "授業は午後3時に終わります。",
+        "vi": "Giờ học kết thúc lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "終わり",
+            "reading": "おわり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 981,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「先生」đọc là gì?",
+      "prompt": "先生",
+      "options": [
+        "かんきょう",
+        "かいがい",
+        "せんせい",
+        "こうこう"
+      ],
+      "answer": "せんせい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giáo viên",
+      "example": {
+        "jp": "田中先生は親切です。",
+        "vi": "Cô Tanaka rất tử tế.",
+        "furigana": [
+          {
+            "text": "田中",
+            "reading": "たなか"
+          },
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 982,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「先生」có nghĩa là gì?",
+      "prompt": "先生",
+      "options": [
+        "giáo viên",
+        "giờ học",
+        "bài tập về nhà",
+        "phát thanh"
+      ],
+      "answer": "giáo viên",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せんせい",
+      "example": {
+        "jp": "田中先生は親切です。",
+        "vi": "Cô Tanaka rất tử tế.",
+        "furigana": [
+          {
+            "text": "田中",
+            "reading": "たなか"
+          },
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 983,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「生徒」đọc là gì?",
+      "prompt": "生徒",
+      "options": [
+        "ちきゅう",
+        "きのう",
+        "せいと",
+        "しんじん"
+      ],
+      "answer": "せいと",
+      "answer_index": 2,
+      "explanation": "Nghĩa: học sinh",
+      "example": {
+        "jp": "この学校には生徒が500人います。",
+        "vi": "Trường này có 500 học sinh.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "生徒",
+            "reading": "せいと"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "500",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 984,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「生徒」có nghĩa là gì?",
+      "prompt": "生徒",
+      "options": [
+        "đáp án đúng",
+        "học giả",
+        "học sinh",
+        "tham gia khóa học"
+      ],
+      "answer": "học sinh",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せいと",
+      "example": {
+        "jp": "この学校には生徒が500人います。",
+        "vi": "Trường này có 500 học sinh.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "生徒",
+            "reading": "せいと"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "500",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 985,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「学生」đọc là gì?",
+      "prompt": "学生",
+      "options": [
+        "かんりょう",
+        "じゅんび",
+        "がくせい",
+        "ぶひん"
+      ],
+      "answer": "がくせい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: sinh viên",
+      "example": {
+        "jp": "私は日本語の学生です。",
+        "vi": "Tôi là sinh viên tiếng Nhật.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 986,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「学生」có nghĩa là gì?",
+      "prompt": "学生",
+      "options": [
+        "sinh viên",
+        "phát thanh",
+        "nghiên cứu",
+        "ngữ pháp"
+      ],
+      "answer": "sinh viên",
+      "answer_index": 0,
+      "explanation": "Cách đọc: がくせい",
+      "example": {
+        "jp": "私は日本語の学生です。",
+        "vi": "Tôi là sinh viên tiếng Nhật.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 987,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「研究」đọc là gì?",
+      "prompt": "研究",
+      "options": [
+        "けんきゅう",
+        "ぶんがく",
+        "うちがわ",
+        "しょうらい"
+      ],
+      "answer": "けんきゅう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: nghiên cứu",
+      "example": {
+        "jp": "大学で経済を研究しています。",
+        "vi": "Tôi nghiên cứu kinh tế ở đại học.",
+        "furigana": [
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 988,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「研究」có nghĩa là gì?",
+      "prompt": "研究",
+      "options": [
+        "ôn lại",
+        "nghiên cứu",
+        "hán tự",
+        "địa lý"
+      ],
+      "answer": "nghiên cứu",
+      "answer_index": 1,
+      "explanation": "Cách đọc: けんきゅう",
+      "example": {
+        "jp": "大学で経済を研究しています。",
+        "vi": "Tôi nghiên cứu kinh tế ở đại học.",
+        "furigana": [
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 989,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「図書」đọc là gì?",
+      "prompt": "図書",
+      "options": [
+        "せんせい",
+        "じぎょう",
+        "きろく",
+        "としょ"
+      ],
+      "answer": "としょ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: sách",
+      "example": {
+        "jp": "図書を借りました。",
+        "vi": "Tôi đã mượn sách.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "借り",
+            "reading": "かり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 990,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「図書」có nghĩa là gì?",
+      "prompt": "図書",
+      "options": [
+        "phát thanh",
+        "sách",
+        "đại học",
+        "chữ"
+      ],
+      "answer": "sách",
+      "answer_index": 1,
+      "explanation": "Cách đọc: としょ",
+      "example": {
+        "jp": "図書を借りました。",
+        "vi": "Tôi đã mượn sách.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "借り",
+            "reading": "かり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 991,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「図書館」đọc là gì?",
+      "prompt": "図書館",
+      "options": [
+        "ちゅうこ",
+        "よきん",
+        "としょかん",
+        "きぎょう"
+      ],
+      "answer": "としょかん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thư viện",
+      "example": {
+        "jp": "図書館で勉強します。",
+        "vi": "Tôi học ở thư viện.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 992,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「図書館」có nghĩa là gì?",
+      "prompt": "図書館",
+      "options": [
+        "trung học phổ thông",
+        "thư viện",
+        "kỳ thi",
+        "trung học cơ sở"
+      ],
+      "answer": "thư viện",
+      "answer_index": 1,
+      "explanation": "Cách đọc: としょかん",
+      "example": {
+        "jp": "図書館で勉強します。",
+        "vi": "Tôi học ở thư viện.",
+        "furigana": [
+          {
+            "text": "図書",
+            "reading": "としょ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 993,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「宿題」đọc là gì?",
+      "prompt": "宿題",
+      "options": [
+        "ひよう",
+        "じどうしゃ",
+        "うんどう",
+        "しゅくだい"
+      ],
+      "answer": "しゅくだい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bài tập về nhà",
+      "example": {
+        "jp": "宿題がたくさんあります。",
+        "vi": "Tôi có nhiều bài tập về nhà.",
+        "furigana": [
+          {
+            "text": "宿題",
+            "reading": "しゅくだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "たくさん",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 994,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「宿題」có nghĩa là gì?",
+      "prompt": "宿題",
+      "options": [
+        "luyện tập",
+        "giờ học",
+        "bài tập về nhà",
+        "dự thi"
+      ],
+      "answer": "bài tập về nhà",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しゅくだい",
+      "example": {
+        "jp": "宿題がたくさんあります。",
+        "vi": "Tôi có nhiều bài tập về nhà.",
+        "furigana": [
+          {
+            "text": "宿題",
+            "reading": "しゅくだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "たくさん",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 995,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「卒業」đọc là gì?",
+      "prompt": "卒業",
+      "options": [
+        "そつぎょう",
+        "しりょう",
+        "そふ",
+        "はかせ"
+      ],
+      "answer": "そつぎょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tốt nghiệp",
+      "example": {
+        "jp": "三月に大学を卒業します。",
+        "vi": "Tháng 3 tôi sẽ tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 996,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「卒業」có nghĩa là gì?",
+      "prompt": "卒業",
+      "options": [
+        "học giả",
+        "luyện tập",
+        "tốt nghiệp",
+        "dự thi"
+      ],
+      "answer": "tốt nghiệp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: そつぎょう",
+      "example": {
+        "jp": "三月に大学を卒業します。",
+        "vi": "Tháng 3 tôi sẽ tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 997,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「入学」đọc là gì?",
+      "prompt": "入学",
+      "options": [
+        "にゅうがく",
+        "れんしゅう",
+        "きょうだい",
+        "ふべん"
+      ],
+      "answer": "にゅうがく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: nhập học",
+      "example": {
+        "jp": "四月に大学に入学します。",
+        "vi": "Tháng 4 tôi sẽ nhập học đại học.",
+        "furigana": [
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入学",
+            "reading": "にゅうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 998,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「入学」có nghĩa là gì?",
+      "prompt": "入学",
+      "options": [
+        "tiến sĩ",
+        "giờ học",
+        "thành tích",
+        "nhập học"
+      ],
+      "answer": "nhập học",
+      "answer_index": 3,
+      "explanation": "Cách đọc: にゅうがく",
+      "example": {
+        "jp": "四月に大学に入学します。",
+        "vi": "Tháng 4 tôi sẽ nhập học đại học.",
+        "furigana": [
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "月",
+            "reading": "がつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入学",
+            "reading": "にゅうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 999,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「練習」đọc là gì?",
+      "prompt": "練習",
+      "options": [
+        "れんしゅう",
+        "ちゅうい",
+        "しょうご",
+        "じかん"
+      ],
+      "answer": "れんしゅう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: luyện tập",
+      "example": {
+        "jp": "毎日ピアノを練習します。",
+        "vi": "Tôi luyện piano mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "ピアノ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1000,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「練習」có nghĩa là gì?",
+      "prompt": "練習",
+      "options": [
+        "giải đáp",
+        "nhà nghiên cứu",
+        "đọc hiểu",
+        "luyện tập"
+      ],
+      "answer": "luyện tập",
+      "answer_index": 3,
+      "explanation": "Cách đọc: れんしゅう",
+      "example": {
+        "jp": "毎日ピアノを練習します。",
+        "vi": "Tôi luyện piano mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "ピアノ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1001,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「復習」đọc là gì?",
+      "prompt": "復習",
+      "options": [
+        "せんしゅ",
+        "ちゅうもく",
+        "ふくしゅう",
+        "きそ"
+      ],
+      "answer": "ふくしゅう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: ôn lại",
+      "example": {
+        "jp": "今日習った言葉を復習します。",
+        "vi": "Tôi ôn lại từ mới đã học hôm nay.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "習っ",
+            "reading": "ならっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "言葉",
+            "reading": "ことば"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "復習",
+            "reading": "ふくしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1002,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「復習」có nghĩa là gì?",
+      "prompt": "復習",
+      "options": [
+        "phát âm",
+        "ôn lại",
+        "ngữ pháp",
+        "tham gia khóa học"
+      ],
+      "answer": "ôn lại",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ふくしゅう",
+      "example": {
+        "jp": "今日習った言葉を復習します。",
+        "vi": "Tôi ôn lại từ mới đã học hôm nay.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "習っ",
+            "reading": "ならっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "言葉",
+            "reading": "ことば"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "復習",
+            "reading": "ふくしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1003,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「予習」đọc là gì?",
+      "prompt": "予習",
+      "options": [
+        "よなか",
+        "せいじん",
+        "よしゅう",
+        "のうりょく"
+      ],
+      "answer": "よしゅう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: học trước",
+      "example": {
+        "jp": "明日の授業を予習します。",
+        "vi": "Tôi học trước bài cho buổi học ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予習",
+            "reading": "よしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1004,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「予習」có nghĩa là gì?",
+      "prompt": "予習",
+      "options": [
+        "văn học",
+        "phát âm",
+        "phòng học",
+        "học trước"
+      ],
+      "answer": "học trước",
+      "answer_index": 3,
+      "explanation": "Cách đọc: よしゅう",
+      "example": {
+        "jp": "明日の授業を予習します。",
+        "vi": "Tôi học trước bài cho buổi học ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予習",
+            "reading": "よしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1259,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「欠席」đọc là gì?",
+      "prompt": "欠席",
+      "options": [
+        "けっせき",
+        "のうぎょう",
+        "さいこう",
+        "がっこう"
+      ],
+      "answer": "けっせき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: vắng mặt",
+      "example": {
+        "jp": "病気で授業を欠席しました。",
+        "vi": "Tôi nghỉ học vì bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "欠席",
+            "reading": "けっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1260,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「欠席」có nghĩa là gì?",
+      "prompt": "欠席",
+      "options": [
+        "nhập học",
+        "học giả",
+        "tham khảo",
+        "vắng mặt"
+      ],
+      "answer": "vắng mặt",
+      "answer_index": 3,
+      "explanation": "Cách đọc: けっせき",
+      "example": {
+        "jp": "病気で授業を欠席しました。",
+        "vi": "Tôi nghỉ học vì bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "欠席",
+            "reading": "けっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1263,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「参考」đọc là gì?",
+      "prompt": "参考",
+      "options": [
+        "くべつ",
+        "ばしょ",
+        "あんしん",
+        "さんこう"
+      ],
+      "answer": "さんこう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tham khảo",
+      "example": {
+        "jp": "参考になりました。",
+        "vi": "Tôi đã có thêm tham khảo.",
+        "furigana": [
+          {
+            "text": "参考",
+            "reading": "さんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1264,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「参考」có nghĩa là gì?",
+      "prompt": "参考",
+      "options": [
+        "văn chương",
+        "ngữ pháp",
+        "tham khảo",
+        "trường học"
+      ],
+      "answer": "tham khảo",
+      "answer_index": 2,
+      "explanation": "Cách đọc: さんこう",
+      "example": {
+        "jp": "参考になりました。",
+        "vi": "Tôi đã có thêm tham khảo.",
+        "furigana": [
+          {
+            "text": "参考",
+            "reading": "さんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1291,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「受講」đọc là gì?",
+      "prompt": "受講",
+      "options": [
+        "きょねん",
+        "こっか",
+        "じゅこう",
+        "よほう"
+      ],
+      "answer": "じゅこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tham gia khóa học",
+      "example": {
+        "jp": "オンライン授業を受講しています。",
+        "vi": "Tôi đang học khóa online.",
+        "furigana": [
+          {
+            "text": "オン",
+            "reading": ""
+          },
+          {
+            "text": "ライン",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受講",
+            "reading": "じゅこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1292,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「受講」có nghĩa là gì?",
+      "prompt": "受講",
+      "options": [
+        "tham gia khóa học",
+        "văn chương",
+        "tiểu học",
+        "tốt nghiệp"
+      ],
+      "answer": "tham gia khóa học",
+      "answer_index": 0,
+      "explanation": "Cách đọc: じゅこう",
+      "example": {
+        "jp": "オンライン授業を受講しています。",
+        "vi": "Tôi đang học khóa online.",
+        "furigana": [
+          {
+            "text": "オン",
+            "reading": ""
+          },
+          {
+            "text": "ライン",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受講",
+            "reading": "じゅこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1431,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「解答」đọc là gì?",
+      "prompt": "解答",
+      "options": [
+        "きのう",
+        "ばしょ",
+        "かいとう",
+        "きもち"
+      ],
+      "answer": "かいとう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giải đáp",
+      "example": {
+        "jp": "解答用紙を提出します。",
+        "vi": "Tôi nộp tờ giấy bài làm.",
+        "furigana": [
+          {
+            "text": "解答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "用",
+            "reading": "よう"
+          },
+          {
+            "text": "紙",
+            "reading": "し"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "提出",
+            "reading": "ていしゅつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1432,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「解答」có nghĩa là gì?",
+      "prompt": "解答",
+      "options": [
+        "tham khảo",
+        "giải đáp",
+        "địa lý",
+        "giờ học"
+      ],
+      "answer": "giải đáp",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かいとう",
+      "example": {
+        "jp": "解答用紙を提出します。",
+        "vi": "Tôi nộp tờ giấy bài làm.",
+        "furigana": [
+          {
+            "text": "解答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "用",
+            "reading": "よう"
+          },
+          {
+            "text": "紙",
+            "reading": "し"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "提出",
+            "reading": "ていしゅつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1433,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「答案」đọc là gì?",
+      "prompt": "答案",
+      "options": [
+        "しりょう",
+        "かんれん",
+        "びょうき",
+        "とうあん"
+      ],
+      "answer": "とうあん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bài làm",
+      "example": {
+        "jp": "答案を採点します。",
+        "vi": "Tôi chấm bài làm.",
+        "furigana": [
+          {
+            "text": "答案",
+            "reading": "とうあん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "採点",
+            "reading": "さいてん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1434,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「答案」có nghĩa là gì?",
+      "prompt": "答案",
+      "options": [
+        "chữ",
+        "giải đáp",
+        "bài làm",
+        "tiểu học"
+      ],
+      "answer": "bài làm",
+      "answer_index": 2,
+      "explanation": "Cách đọc: とうあん",
+      "example": {
+        "jp": "答案を採点します。",
+        "vi": "Tôi chấm bài làm.",
+        "furigana": [
+          {
+            "text": "答案",
+            "reading": "とうあん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "採点",
+            "reading": "さいてん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1435,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「正解」đọc là gì?",
+      "prompt": "正解",
+      "options": [
+        "へいき",
+        "せいかい",
+        "ほうこう",
+        "まんぷく"
+      ],
+      "answer": "せいかい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đáp án đúng",
+      "example": {
+        "jp": "正解は3番です。",
+        "vi": "Đáp án đúng là số 3.",
+        "furigana": [
+          {
+            "text": "正解",
+            "reading": "せいかい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "番",
+            "reading": "ばん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1436,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「正解」có nghĩa là gì?",
+      "prompt": "正解",
+      "options": [
+        "học trước",
+        "đáp án đúng",
+        "thành tích",
+        "bài làm"
+      ],
+      "answer": "đáp án đúng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: せいかい",
+      "example": {
+        "jp": "正解は3番です。",
+        "vi": "Đáp án đúng là số 3.",
+        "furigana": [
+          {
+            "text": "正解",
+            "reading": "せいかい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "3",
+            "reading": ""
+          },
+          {
+            "text": "番",
+            "reading": "ばん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1593,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「地理」đọc là gì?",
+      "prompt": "地理",
+      "options": [
+        "よやく",
+        "しゅるい",
+        "あかちゃん",
+        "ちり"
+      ],
+      "answer": "ちり",
+      "answer_index": 3,
+      "explanation": "Nghĩa: địa lý",
+      "example": {
+        "jp": "地理の授業が好きです。",
+        "vi": "Tôi thích môn địa lý.",
+        "furigana": [
+          {
+            "text": "地理",
+            "reading": "ちり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1594,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「地理」có nghĩa là gì?",
+      "prompt": "地理",
+      "options": [
+        "chữ",
+        "trung học cơ sở",
+        "ôn lại",
+        "địa lý"
+      ],
+      "answer": "địa lý",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちり",
+      "example": {
+        "jp": "地理の授業が好きです。",
+        "vi": "Tôi thích môn địa lý.",
+        "furigana": [
+          {
+            "text": "地理",
+            "reading": "ちり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "授業",
+            "reading": "じゅぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1633,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「古典」đọc là gì?",
+      "prompt": "古典",
+      "options": [
+        "こてん",
+        "そくど",
+        "いけん",
+        "きょうりょく"
+      ],
+      "answer": "こてん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: cổ điển",
+      "example": {
+        "jp": "古典文学が好きです。",
+        "vi": "Tôi thích văn học cổ điển.",
+        "furigana": [
+          {
+            "text": "古典",
+            "reading": "こてん"
+          },
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1634,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「古典」có nghĩa là gì?",
+      "prompt": "古典",
+      "options": [
+        "luyện tập",
+        "giải đáp",
+        "tiểu học",
+        "cổ điển"
+      ],
+      "answer": "cổ điển",
+      "answer_index": 3,
+      "explanation": "Cách đọc: こてん",
+      "example": {
+        "jp": "古典文学が好きです。",
+        "vi": "Tôi thích văn học cổ điển.",
+        "furigana": [
+          {
+            "text": "古典",
+            "reading": "こてん"
+          },
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1767,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「発音」đọc là gì?",
+      "prompt": "発音",
+      "options": [
+        "のうりつ",
+        "かんどう",
+        "きょうしつ",
+        "はつおん"
+      ],
+      "answer": "はつおん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phát âm",
+      "example": {
+        "jp": "発音が難しい。",
+        "vi": "Phát âm khó.",
+        "furigana": [
+          {
+            "text": "発音",
+            "reading": "はつおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1768,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「発音」có nghĩa là gì?",
+      "prompt": "発音",
+      "options": [
+        "sách",
+        "phát âm",
+        "điểm số",
+        "sinh viên"
+      ],
+      "answer": "phát âm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: はつおん",
+      "example": {
+        "jp": "発音が難しい。",
+        "vi": "Phát âm khó.",
+        "furigana": [
+          {
+            "text": "発音",
+            "reading": "はつおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1769,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「発声」đọc là gì?",
+      "prompt": "発声",
+      "options": [
+        "かんこう",
+        "ぎょぎょう",
+        "はっせい",
+        "ごご"
+      ],
+      "answer": "はっせい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: phát thanh",
+      "example": {
+        "jp": "発声練習をします。",
+        "vi": "Luyện thanh.",
+        "furigana": [
+          {
+            "text": "発声",
+            "reading": "はっせい"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1770,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「発声」có nghĩa là gì?",
+      "prompt": "発声",
+      "options": [
+        "phát thanh",
+        "dự thi",
+        "đi muộn",
+        "năng lực hội thoại"
+      ],
+      "answer": "phát thanh",
+      "answer_index": 0,
+      "explanation": "Cách đọc: はっせい",
+      "example": {
+        "jp": "発声練習をします。",
+        "vi": "Luyện thanh.",
+        "furigana": [
+          {
+            "text": "発声",
+            "reading": "はっせい"
+          },
+          {
+            "text": "練習",
+            "reading": "れんしゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1775,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「文学」đọc là gì?",
+      "prompt": "文学",
+      "options": [
+        "こうにゅう",
+        "くうふく",
+        "ぶんがく",
+        "しんこん"
+      ],
+      "answer": "ぶんがく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: văn học",
+      "example": {
+        "jp": "文学部の学生です。",
+        "vi": "Tôi là sinh viên khoa văn.",
+        "furigana": [
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "部",
+            "reading": "ぶ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1776,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「文学」có nghĩa là gì?",
+      "prompt": "文学",
+      "options": [
+        "tham khảo",
+        "học giả",
+        "văn học",
+        "trung học phổ thông"
+      ],
+      "answer": "văn học",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ぶんがく",
+      "example": {
+        "jp": "文学部の学生です。",
+        "vi": "Tôi là sinh viên khoa văn.",
+        "furigana": [
+          {
+            "text": "文学",
+            "reading": "ぶんがく"
+          },
+          {
+            "text": "部",
+            "reading": "ぶ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1777,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「文章」đọc là gì?",
+      "prompt": "文章",
+      "options": [
+        "ぶんしょう",
+        "きょうりょく",
+        "じゅうだい",
+        "うんちん"
+      ],
+      "answer": "ぶんしょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: văn chương",
+      "example": {
+        "jp": "文章を書くのが好きです。",
+        "vi": "Tôi thích viết văn.",
+        "furigana": [
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書く",
+            "reading": "かく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1778,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「文章」có nghĩa là gì?",
+      "prompt": "文章",
+      "options": [
+        "trung học phổ thông",
+        "học trước",
+        "văn chương",
+        "phát âm"
+      ],
+      "answer": "văn chương",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ぶんしょう",
+      "example": {
+        "jp": "文章を書くのが好きです。",
+        "vi": "Tôi thích viết văn.",
+        "furigana": [
+          {
+            "text": "文章",
+            "reading": "ぶんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書く",
+            "reading": "かく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1779,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「文法」đọc là gì?",
+      "prompt": "文法",
+      "options": [
+        "ちょうしょく",
+        "ぶんか",
+        "だんせい",
+        "ぶんぽう"
+      ],
+      "answer": "ぶんぽう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngữ pháp",
+      "example": {
+        "jp": "日本語の文法は難しい。",
+        "vi": "Ngữ pháp tiếng Nhật khó.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文法",
+            "reading": "ぶんぽう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1780,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「文法」có nghĩa là gì?",
+      "prompt": "文法",
+      "options": [
+        "đáp án đúng",
+        "địa lý",
+        "ngữ pháp",
+        "học trước"
+      ],
+      "answer": "ngữ pháp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ぶんぽう",
+      "example": {
+        "jp": "日本語の文法は難しい。",
+        "vi": "Ngữ pháp tiếng Nhật khó.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文法",
+            "reading": "ぶんぽう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1781,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「文字」đọc là gì?",
+      "prompt": "文字",
+      "options": [
+        "ばしょ",
+        "もじ",
+        "ちこく",
+        "まんぷく"
+      ],
+      "answer": "もじ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: chữ",
+      "example": {
+        "jp": "文字を綺麗に書きます。",
+        "vi": "Tôi viết chữ đẹp.",
+        "furigana": [
+          {
+            "text": "文字",
+            "reading": "もじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "綺麗",
+            "reading": "きれい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "書き",
+            "reading": "かき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1782,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「文字」có nghĩa là gì?",
+      "prompt": "文字",
+      "options": [
+        "bài làm",
+        "ôn lại",
+        "chữ",
+        "luận văn"
+      ],
+      "answer": "chữ",
+      "answer_index": 2,
+      "explanation": "Cách đọc: もじ",
+      "example": {
+        "jp": "文字を綺麗に書きます。",
+        "vi": "Tôi viết chữ đẹp.",
+        "furigana": [
+          {
+            "text": "文字",
+            "reading": "もじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "綺麗",
+            "reading": "きれい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "書き",
+            "reading": "かき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1783,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「漢字」đọc là gì?",
+      "prompt": "漢字",
+      "options": [
+        "げんど",
+        "げんじつ",
+        "かつどう",
+        "かんじ"
+      ],
+      "answer": "かんじ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: hán tự",
+      "example": {
+        "jp": "漢字を覚えます。",
+        "vi": "Tôi học thuộc kanji.",
+        "furigana": [
+          {
+            "text": "漢字",
+            "reading": "かんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1784,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「漢字」có nghĩa là gì?",
+      "prompt": "漢字",
+      "options": [
+        "hán tự",
+        "phòng học",
+        "đi muộn",
+        "trung học cơ sở"
+      ],
+      "answer": "hán tự",
+      "answer_index": 0,
+      "explanation": "Cách đọc: かんじ",
+      "example": {
+        "jp": "漢字を覚えます。",
+        "vi": "Tôi học thuộc kanji.",
+        "furigana": [
+          {
+            "text": "漢字",
+            "reading": "かんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1785,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「単語」đọc là gì?",
+      "prompt": "単語",
+      "options": [
+        "たんご",
+        "しゃいん",
+        "かいわりょく",
+        "きほん"
+      ],
+      "answer": "たんご",
+      "answer_index": 0,
+      "explanation": "Nghĩa: từ vựng",
+      "example": {
+        "jp": "新しい単語を覚えました。",
+        "vi": "Tôi đã học từ mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "単語",
+            "reading": "たんご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1786,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「単語」có nghĩa là gì?",
+      "prompt": "単語",
+      "options": [
+        "học giả",
+        "sinh viên",
+        "từ vựng",
+        "nghiên cứu"
+      ],
+      "answer": "từ vựng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: たんご",
+      "example": {
+        "jp": "新しい単語を覚えました。",
+        "vi": "Tôi đã học từ mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "単語",
+            "reading": "たんご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "覚え",
+            "reading": "おぼえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1787,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「会話力」đọc là gì?",
+      "prompt": "会話力",
+      "options": [
+        "ざっし",
+        "かいわりょく",
+        "じょうきょう",
+        "ちこく"
+      ],
+      "answer": "かいわりょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: năng lực hội thoại",
+      "example": {
+        "jp": "会話力を上げたい。",
+        "vi": "Tôi muốn nâng năng lực hội thoại.",
+        "furigana": [
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "力",
+            "reading": "りょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1788,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「会話力」có nghĩa là gì?",
+      "prompt": "会話力",
+      "options": [
+        "năng lực hội thoại",
+        "dự thi",
+        "sinh viên",
+        "trường học"
+      ],
+      "answer": "năng lực hội thoại",
+      "answer_index": 0,
+      "explanation": "Cách đọc: かいわりょく",
+      "example": {
+        "jp": "会話力を上げたい。",
+        "vi": "Tôi muốn nâng năng lực hội thoại.",
+        "furigana": [
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "力",
+            "reading": "りょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1789,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「読解」đọc là gì?",
+      "prompt": "読解",
+      "options": [
+        "どっかい",
+        "ざいりょう",
+        "むきゅう",
+        "しょうねん"
+      ],
+      "answer": "どっかい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đọc hiểu",
+      "example": {
+        "jp": "読解問題が苦手です。",
+        "vi": "Tôi yếu phần đọc hiểu.",
+        "furigana": [
+          {
+            "text": "読解",
+            "reading": "どっかい"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "苦手",
+            "reading": "にがて"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1790,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「読解」có nghĩa là gì?",
+      "prompt": "読解",
+      "options": [
+        "đọc hiểu",
+        "tiến sĩ",
+        "trường học",
+        "học trước"
+      ],
+      "answer": "đọc hiểu",
+      "answer_index": 0,
+      "explanation": "Cách đọc: どっかい",
+      "example": {
+        "jp": "読解問題が苦手です。",
+        "vi": "Tôi yếu phần đọc hiểu.",
+        "furigana": [
+          {
+            "text": "読解",
+            "reading": "どっかい"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "苦手",
+            "reading": "にがて"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1857,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「研究者」đọc là gì?",
+      "prompt": "研究者",
+      "options": [
+        "りかい",
+        "おうだん",
+        "けんきゅうしゃ",
+        "しゃしんか"
+      ],
+      "answer": "けんきゅうしゃ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhà nghiên cứu",
+      "example": {
+        "jp": "彼は研究者です。",
+        "vi": "Anh ấy là nhà nghiên cứu.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1858,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「研究者」có nghĩa là gì?",
+      "prompt": "研究者",
+      "options": [
+        "nhà nghiên cứu",
+        "ngữ pháp",
+        "đáp án đúng",
+        "thư viện"
+      ],
+      "answer": "nhà nghiên cứu",
+      "answer_index": 0,
+      "explanation": "Cách đọc: けんきゅうしゃ",
+      "example": {
+        "jp": "彼は研究者です。",
+        "vi": "Anh ấy là nhà nghiên cứu.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1859,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「学者」đọc là gì?",
+      "prompt": "学者",
+      "options": [
+        "ぶんめい",
+        "がくしゃ",
+        "みらい",
+        "ひょうじゅん"
+      ],
+      "answer": "がくしゃ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: học giả",
+      "example": {
+        "jp": "有名な学者です。",
+        "vi": "Đây là học giả nổi tiếng.",
+        "furigana": [
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "学者",
+            "reading": "がくしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1860,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「学者」có nghĩa là gì?",
+      "prompt": "学者",
+      "options": [
+        "giáo viên",
+        "đọc hiểu",
+        "học giả",
+        "luận văn"
+      ],
+      "answer": "học giả",
+      "answer_index": 2,
+      "explanation": "Cách đọc: がくしゃ",
+      "example": {
+        "jp": "有名な学者です。",
+        "vi": "Đây là học giả nổi tiếng.",
+        "furigana": [
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "学者",
+            "reading": "がくしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1861,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「博士」đọc là gì?",
+      "prompt": "博士",
+      "options": [
+        "びみ",
+        "かせん",
+        "じょうたい",
+        "はかせ"
+      ],
+      "answer": "はかせ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tiến sĩ",
+      "example": {
+        "jp": "彼は博士号を持っています。",
+        "vi": "Anh ấy có bằng tiến sĩ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "博士",
+            "reading": "はかせ"
+          },
+          {
+            "text": "号",
+            "reading": "ごう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "持っ",
+            "reading": "もっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1862,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「博士」có nghĩa là gì?",
+      "prompt": "博士",
+      "options": [
+        "tiến sĩ",
+        "từ vựng",
+        "tham gia khóa học",
+        "luyện tập"
+      ],
+      "answer": "tiến sĩ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: はかせ",
+      "example": {
+        "jp": "彼は博士号を持っています。",
+        "vi": "Anh ấy có bằng tiến sĩ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "博士",
+            "reading": "はかせ"
+          },
+          {
+            "text": "号",
+            "reading": "ごう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "持っ",
+            "reading": "もっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1863,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「論文」đọc là gì?",
+      "prompt": "論文",
+      "options": [
+        "はいたつ",
+        "しょくひん",
+        "ろんぶん",
+        "じょうほう"
+      ],
+      "answer": "ろんぶん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: luận văn",
+      "example": {
+        "jp": "論文を書いています。",
+        "vi": "Tôi đang viết luận văn.",
+        "furigana": [
+          {
+            "text": "論文",
+            "reading": "ろんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1864,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「論文」có nghĩa là gì?",
+      "prompt": "論文",
+      "options": [
+        "trung học phổ thông",
+        "ôn lại",
+        "vắng mặt",
+        "luận văn"
+      ],
+      "answer": "luận văn",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ろんぶん",
+      "example": {
+        "jp": "論文を書いています。",
+        "vi": "Tôi đang viết luận văn.",
+        "furigana": [
+          {
+            "text": "論文",
+            "reading": "ろんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1865,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "school",
+      "question": "「講義」đọc là gì?",
+      "prompt": "講義",
+      "options": [
+        "さんぎょう",
+        "こうぎ",
+        "ほうめん",
+        "たてもの"
+      ],
+      "answer": "こうぎ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bài giảng",
+      "example": {
+        "jp": "講義に出席します。",
+        "vi": "Tôi tham dự bài giảng.",
+        "furigana": [
+          {
+            "text": "講義",
+            "reading": "こうぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1866,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "school",
+      "question": "「講義」có nghĩa là gì?",
+      "prompt": "講義",
+      "options": [
+        "sinh viên",
+        "bài giảng",
+        "tham gia khóa học",
+        "điểm số"
+      ],
+      "answer": "bài giảng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうぎ",
+      "example": {
+        "jp": "講義に出席します。",
+        "vi": "Tôi tham dự bài giảng.",
+        "furigana": [
+          {
+            "text": "講義",
+            "reading": "こうぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

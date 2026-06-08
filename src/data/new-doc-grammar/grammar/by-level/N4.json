@@ -1,0 +1,5164 @@
+{
+  "level": "N4",
+  "name_vi": "Sơ trung cấp N4",
+  "stats": {
+    "grammar": 35,
+    "quiz": 105
+  },
+  "grammar": [
+    {
+      "id": "n4-001",
+      "title": "〜たことがある",
+      "romaji": "~ta koto ga aru",
+      "meaning_vi": "Đã từng làm gì (kinh nghiệm)",
+      "structure": "[Động từ thể た] + ことがある/あります",
+      "explanation_vi": "Mẫu「〜たことがある」diễn tả kinh nghiệm đã từng làm gì đó trong quá khứ ('đã từng ...').",
+      "examples": [
+        {
+          "jp": "日本へ行ったことがあります。",
+          "romaji": "Nihon e itta koto ga arimasu.",
+          "vi": "Tôi đã từng đi Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行っ",
+              "reading": "いっ"
+            },
+            {
+              "text": "たことがあります。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "寿司を食べたことがありますか。",
+          "romaji": "Sushi wo tabeta koto ga arimasu ka.",
+          "vi": "Bạn đã từng ăn sushi chưa?",
+          "furigana": [
+            {
+              "text": "寿司",
+              "reading": "すし"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "たことがありますか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "一度も会ったことがありません。",
+          "romaji": "Ichido mo atta koto ga arimasen.",
+          "vi": "Tôi chưa từng gặp lần nào.",
+          "furigana": [
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "度",
+              "reading": "ど"
+            },
+            {
+              "text": "も",
+              "reading": ""
+            },
+            {
+              "text": "会っ",
+              "reading": "あっ"
+            },
+            {
+              "text": "たことがありません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Dùng thể た (quá khứ) của động từ. Khác với quá khứ thường (chỉ kể việc đã xảy ra).",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-002",
+      "title": "〜ことにする",
+      "romaji": "~koto ni suru",
+      "meaning_vi": "Quyết định làm gì (do bản thân quyết định)",
+      "structure": "[Động từ thể từ điển/ない] + ことにする",
+      "explanation_vi": "Mẫu「〜ことにする」diễn tả quyết định mang tính chủ quan của người nói ('tôi quyết định ...').",
+      "examples": [
+        {
+          "jp": "明日から運動することにします。",
+          "romaji": "Ashita kara undou suru koto ni shimasu.",
+          "vi": "Tôi quyết định tập thể dục từ ngày mai.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "から",
+              "reading": ""
+            },
+            {
+              "text": "運動",
+              "reading": "うんどう"
+            },
+            {
+              "text": "することにします。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "タバコをやめることにしました。",
+          "romaji": "Tabako wo yameru koto ni shimashita.",
+          "vi": "Tôi đã quyết định bỏ thuốc.",
+          "furigana": [
+            {
+              "text": "タバコをやめることにしました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "今日は出かけないことにします。",
+          "romaji": "Kyou wa dekakenai koto ni shimasu.",
+          "vi": "Tôi quyết định hôm nay không ra ngoài.",
+          "furigana": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "出かけ",
+              "reading": "でかけ"
+            },
+            {
+              "text": "ないことにします。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khác với ことになる (quyết định do hoàn cảnh/người khác, không phải bản thân).",
+      "related": [
+        "n4-003"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-003",
+      "title": "〜ことになる",
+      "romaji": "~koto ni naru",
+      "meaning_vi": "(Trở nên) được quyết định là (khách quan)",
+      "structure": "[Động từ thể từ điển/ない] + ことになる",
+      "explanation_vi": "Mẫu「〜ことになる」diễn tả kết quả của một quyết định mang tính khách quan, do hoàn cảnh hoặc người khác quyết định (không phải bản thân chủ động).",
+      "examples": [
+        {
+          "jp": "来月、大阪に転勤することになりました。",
+          "romaji": "Raigetsu, Oosaka ni tenkin suru koto ni narimashita.",
+          "vi": "Tháng sau tôi (được điều) chuyển công tác đến Osaka.",
+          "furigana": [
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "、",
+              "reading": ""
+            },
+            {
+              "text": "大阪",
+              "reading": "おおさか"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "転勤",
+              "reading": "てんきん"
+            },
+            {
+              "text": "することになりました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "会議は来週に延期することになった。",
+          "romaji": "Kaigi wa raishuu ni enki suru koto ni natta.",
+          "vi": "Cuộc họp được quyết định hoãn sang tuần sau.",
+          "furigana": [
+            {
+              "text": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "来週",
+              "reading": "らいしゅう"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "延期",
+              "reading": "えんき"
+            },
+            {
+              "text": "することになった。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "結婚することになりました。",
+          "romaji": "Kekkon suru koto ni narimashita.",
+          "vi": "Chúng tôi sẽ kết hôn (đã được định đoạt).",
+          "furigana": [
+            {
+              "text": "結婚",
+              "reading": "けっこん"
+            },
+            {
+              "text": "することになりました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Ngay cả khi tự quyết định, người Nhật vẫn hay dùng ことになる để nói khiêm tốn, tránh tỏ ra tự quyết.",
+      "related": [
+        "n4-002"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-004",
+      "title": "Thể khả năng (可能形)",
+      "romaji": "potential form",
+      "meaning_vi": "Có thể làm gì (dạng động từ khả năng)",
+      "structure": "Nhóm 1: う→える; Nhóm 2: る→られる; する→できる; くる→こられる",
+      "explanation_vi": "Thể khả năng diễn tả khả năng làm được việc gì. Đây là cách nói gọn hơn ことができる đã học ở N5. Tân ngữ thường dùng が thay cho を.",
+      "examples": [
+        {
+          "jp": "日本語が話せます。",
+          "romaji": "Nihongo ga hanasemasu.",
+          "vi": "Tôi nói được tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "話せ",
+              "reading": "はなせ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "刺身が食べられますか。",
+          "romaji": "Sashimi ga taberaremasu ka.",
+          "vi": "Bạn ăn được sashimi không?",
+          "furigana": [
+            {
+              "text": "刺身",
+              "reading": "さしみ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "られますか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "明日は来られません。",
+          "romaji": "Ashita wa koraremasen.",
+          "vi": "Ngày mai tôi không đến được.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "られません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khẩu ngữ trẻ hay bỏ ら ở nhóm 2: 食べれる thay vì 食べられる (ら抜き言葉).",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-005",
+      "title": "〜すぎる",
+      "romaji": "~sugiru",
+      "meaning_vi": "Quá ... (mức độ vượt ngưỡng)",
+      "structure": "[V-ます bỏ ます / Tính từ bỏ い/な] + すぎる",
+      "explanation_vi": "Mẫu「〜すぎる」diễn tả mức độ quá đà, vượt quá mức bình thường, thường mang nghĩa tiêu cực ('quá ...').",
+      "examples": [
+        {
+          "jp": "食べすぎました。",
+          "romaji": "Tabesugimashita.",
+          "vi": "Tôi đã ăn quá nhiều.",
+          "furigana": [
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "すぎました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この服は高すぎます。",
+          "romaji": "Kono fuku wa takasugimasu.",
+          "vi": "Bộ quần áo này quá đắt.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "すぎます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この問題は簡単すぎる。",
+          "romaji": "Kono mondai wa kantan sugiru.",
+          "vi": "Bài này quá dễ.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "問題",
+              "reading": "もんだい"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "簡単",
+              "reading": "かんたん"
+            },
+            {
+              "text": "すぎる。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "いい → よすぎる, ない → なさすぎる (bất quy tắc).",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-006",
+      "title": "〜やすい / 〜にくい",
+      "romaji": "~yasui / ~nikui",
+      "meaning_vi": "Dễ ... / Khó ... (làm gì)",
+      "structure": "[Động từ thể ます bỏ ます] + やすい / にくい",
+      "explanation_vi": "「〜やすい」nghĩa là dễ làm gì đó; 「〜にくい」nghĩa là khó làm gì đó. Chia như tính từ đuôi い.",
+      "examples": [
+        {
+          "jp": "このペンは書きやすいです。",
+          "romaji": "Kono pen wa kakiyasui desu.",
+          "vi": "Cây bút này dễ viết.",
+          "furigana": [
+            {
+              "text": "このペンは",
+              "reading": ""
+            },
+            {
+              "text": "書き",
+              "reading": "かき"
+            },
+            {
+              "text": "やすいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この薬は飲みにくいです。",
+          "romaji": "Kono kusuri wa nominikui desu.",
+          "vi": "Thuốc này khó uống.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "薬",
+              "reading": "くすり"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "にくいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼の字は読みにくい。",
+          "romaji": "Kare no ji wa yominikui.",
+          "vi": "Chữ của anh ấy khó đọc.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "字",
+              "reading": "じ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "読み",
+              "reading": "よみ"
+            },
+            {
+              "text": "にくい。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "やすい cũng có thể mang nghĩa 'dễ xảy ra' (壊れやすい - dễ hỏng).",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-007",
+      "title": "〜ながら",
+      "romaji": "~nagara",
+      "meaning_vi": "Vừa ... vừa ... (hai hành động đồng thời)",
+      "structure": "[Động từ thể ます bỏ ます] + ながら",
+      "explanation_vi": "Mẫu「〜ながら」diễn tả hai hành động xảy ra đồng thời do cùng một người thực hiện ('vừa ... vừa ...'). Hành động chính nằm ở vế sau.",
+      "examples": [
+        {
+          "jp": "音楽を聞きながら勉強します。",
+          "romaji": "Ongaku wo kikinagara benkyou shimasu.",
+          "vi": "Tôi vừa nghe nhạc vừa học.",
+          "furigana": [
+            {
+              "text": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "聞き",
+              "reading": "きき"
+            },
+            {
+              "text": "ながら",
+              "reading": ""
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "します。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "歩きながら話しましょう。",
+          "romaji": "Arukinagara hanashimashou.",
+          "vi": "Chúng ta vừa đi vừa nói nhé.",
+          "furigana": [
+            {
+              "text": "歩き",
+              "reading": "あるき"
+            },
+            {
+              "text": "ながら",
+              "reading": ""
+            },
+            {
+              "text": "話し",
+              "reading": "はなし"
+            },
+            {
+              "text": "ましょう。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "テレビを見ながら食べないで。",
+          "romaji": "Terebi wo minagara tabenaide.",
+          "vi": "Đừng vừa xem tivi vừa ăn.",
+          "furigana": [
+            {
+              "text": "テレビを",
+              "reading": ""
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ながら",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ないで。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Cả hai hành động phải do CÙNG một chủ thể. Hành động chính ở vế sau.",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-008",
+      "title": "〜たり〜たりする",
+      "romaji": "~tari ~tari suru",
+      "meaning_vi": "Nào là ... nào là ... (liệt kê hành động tiêu biểu)",
+      "structure": "[Động từ thể た]り + [Động từ thể た]り + する",
+      "explanation_vi": "Mẫu「〜たり〜たりする」liệt kê một vài hành động tiêu biểu trong số nhiều hành động (không liệt kê hết, không theo thứ tự).",
+      "examples": [
+        {
+          "jp": "週末は掃除したり買い物したりします。",
+          "romaji": "Shuumatsu wa souji shitari kaimono shitari shimasu.",
+          "vi": "Cuối tuần tôi nào là dọn dẹp, nào là mua sắm.",
+          "furigana": [
+            {
+              "text": "週末",
+              "reading": "しゅうまつ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "掃除",
+              "reading": "そうじ"
+            },
+            {
+              "text": "したり",
+              "reading": ""
+            },
+            {
+              "text": "買い物",
+              "reading": "かいもの"
+            },
+            {
+              "text": "したりします。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "休みに本を読んだり映画を見たりしました。",
+          "romaji": "Yasumi ni hon wo yondari eiga wo mitari shimashita.",
+          "vi": "Ngày nghỉ tôi đọc sách rồi xem phim,...",
+          "furigana": [
+            {
+              "text": "休み",
+              "reading": "やすみ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "読ん",
+              "reading": "よん"
+            },
+            {
+              "text": "だり",
+              "reading": ""
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "たりしました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "泣いたり笑ったりしています。",
+          "romaji": "Naitari warattari shite imasu.",
+          "vi": "Lúc khóc lúc cười.",
+          "furigana": [
+            {
+              "text": "泣い",
+              "reading": "ない"
+            },
+            {
+              "text": "たり",
+              "reading": ""
+            },
+            {
+              "text": "笑っ",
+              "reading": "わらっ"
+            },
+            {
+              "text": "たりしています。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khác với 〜て〜て (liệt kê theo thứ tự thời gian). たり nhấn mạnh tính ví dụ, không theo trình tự.",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-009",
+      "title": "〜と思う",
+      "romaji": "~to omou",
+      "meaning_vi": "Tôi nghĩ rằng ... (ý kiến, suy đoán)",
+      "structure": "[Câu thể thường] + と思う/思います",
+      "explanation_vi": "Mẫu「〜と思う」diễn tả ý kiến, suy nghĩ hoặc phán đoán của người nói. Mệnh đề trước と để ở thể thường (suồng sã).",
+      "examples": [
+        {
+          "jp": "明日は雨が降ると思います。",
+          "romaji": "Ashita wa ame ga furu to omoimasu.",
+          "vi": "Tôi nghĩ ngày mai trời sẽ mưa.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降る",
+              "reading": "ふる"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "思い",
+              "reading": "おもい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は来ないと思う。",
+          "romaji": "Kare wa konai to omou.",
+          "vi": "Tôi nghĩ anh ấy sẽ không đến.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "ないと",
+              "reading": ""
+            },
+            {
+              "text": "思う",
+              "reading": "おもう"
+            },
+            {
+              "text": "。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この映画は面白いと思います。",
+          "romaji": "Kono eiga wa omoshiroi to omoimasu.",
+          "vi": "Tôi nghĩ bộ phim này hay.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "面白い",
+              "reading": "おもしろい"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "思い",
+              "reading": "おもい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Mệnh đề trước と luôn ở thể thường, dù vế sau lịch sự.",
+      "related": [
+        "n4-010"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-010",
+      "title": "〜と言う",
+      "romaji": "~to iu",
+      "meaning_vi": "Nói rằng ... / Gọi là ... (trích dẫn)",
+      "structure": "[Câu thể thường] + と言う/言います",
+      "explanation_vi": "Mẫu「〜と言う」dùng để trích dẫn lời nói (nói rằng ...) hoặc giới thiệu tên gọi (được gọi là ...).",
+      "examples": [
+        {
+          "jp": "彼は行くと言いました。",
+          "romaji": "Kare wa iku to iimashita.",
+          "vi": "Anh ấy nói rằng sẽ đi.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "行く",
+              "reading": "いく"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "言い",
+              "reading": "いい"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これは日本語で何と言いますか。",
+          "romaji": "Kore wa nihongo de nan to iimasu ka.",
+          "vi": "Cái này tiếng Nhật gọi là gì?",
+          "furigana": [
+            {
+              "text": "これは",
+              "reading": ""
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "で",
+              "reading": ""
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "言い",
+              "reading": "いい"
+            },
+            {
+              "text": "ますか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "田中さんという人を知っていますか。",
+          "romaji": "Tanaka-san to iu hito wo shitte imasu ka.",
+          "vi": "Bạn có biết người tên Tanaka không?",
+          "furigana": [
+            {
+              "text": "田中",
+              "reading": "たなか"
+            },
+            {
+              "text": "さんという",
+              "reading": ""
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "知っ",
+              "reading": "しっ"
+            },
+            {
+              "text": "ていますか。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "〜という + danh từ để giới thiệu tên gọi của vật/người.",
+      "related": [
+        "n4-009"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-011",
+      "title": "〜なければならない",
+      "romaji": "~nakereba naranai",
+      "meaning_vi": "Phải làm gì (bắt buộc)",
+      "structure": "[Động từ thể ない bỏ い] + ければならない",
+      "explanation_vi": "Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ.",
+      "examples": [
+        {
+          "jp": "薬を飲まなければなりません。",
+          "romaji": "Kusuri wo nomanakereba narimasen.",
+          "vi": "Tôi phải uống thuốc.",
+          "furigana": [
+            {
+              "text": "薬",
+              "reading": "くすり"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "飲ま",
+              "reading": "のま"
+            },
+            {
+              "text": "なければなりません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "明日早く起きなければならない。",
+          "romaji": "Ashita hayaku okinakereba naranai.",
+          "vi": "Ngày mai tôi phải dậy sớm.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "早く",
+              "reading": "はやく"
+            },
+            {
+              "text": "起き",
+              "reading": "おき"
+            },
+            {
+              "text": "なければならない。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "宿題をしなければなりません。",
+          "romaji": "Shukudai wo shinakereba narimasen.",
+          "vi": "Tôi phải làm bài tập.",
+          "furigana": [
+            {
+              "text": "宿題",
+              "reading": "しゅくだい"
+            },
+            {
+              "text": "をしなければなりません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Các biến thể đồng nghĩa: なければいけない, ないといけない. Khẩu ngữ: なきゃ(いけない), なくちゃ.",
+      "related": [
+        "n4-012"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-012",
+      "title": "〜なくてもいい",
+      "romaji": "~nakute mo ii",
+      "meaning_vi": "Không cần phải làm gì cũng được",
+      "structure": "[Động từ thể ない bỏ い] + くてもいい",
+      "explanation_vi": "Mẫu「〜なくてもいい」diễn tả việc không cần thiết phải làm gì ('không ... cũng được', 'không cần ...').",
+      "examples": [
+        {
+          "jp": "明日は来なくてもいいです。",
+          "romaji": "Ashita wa konakute mo ii desu.",
+          "vi": "Ngày mai không cần đến cũng được.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "なくてもいいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "全部食べなくてもいいよ。",
+          "romaji": "Zenbu tabenakute mo ii yo.",
+          "vi": "Không cần ăn hết đâu.",
+          "furigana": [
+            {
+              "text": "全部",
+              "reading": "ぜんぶ"
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "なくてもいいよ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "急がなくてもいいです。",
+          "romaji": "Isoganakute mo ii desu.",
+          "vi": "Không cần vội.",
+          "furigana": [
+            {
+              "text": "急が",
+              "reading": "いそが"
+            },
+            {
+              "text": "なくてもいいです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Là dạng phủ định của 〜てもいい (làm gì cũng được / được phép làm).",
+      "related": [
+        "n4-011",
+        "n4-013"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-013",
+      "title": "〜てもいい",
+      "romaji": "~te mo ii",
+      "meaning_vi": "Được phép làm gì / Làm gì cũng được",
+      "structure": "[Động từ thể て] + もいい(です)",
+      "explanation_vi": "Mẫu「〜てもいい」diễn tả sự cho phép hoặc chấp nhận ('được phép ...', 'có thể ...'). Dùng để xin phép hoặc cho phép.",
+      "examples": [
+        {
+          "jp": "ここに座ってもいいですか。",
+          "romaji": "Koko ni suwatte mo ii desu ka.",
+          "vi": "Tôi ngồi đây được không?",
+          "furigana": [
+            {
+              "text": "ここに",
+              "reading": ""
+            },
+            {
+              "text": "座っ",
+              "reading": "すわっ"
+            },
+            {
+              "text": "てもいいですか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "写真を撮ってもいいです。",
+          "romaji": "Shashin wo totte mo ii desu.",
+          "vi": "Bạn được phép chụp ảnh.",
+          "furigana": [
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "撮っ",
+              "reading": "とっ"
+            },
+            {
+              "text": "てもいいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "もう帰ってもいいですよ。",
+          "romaji": "Mou kaette mo ii desu yo.",
+          "vi": "Bạn về được rồi đấy.",
+          "furigana": [
+            {
+              "text": "もう",
+              "reading": ""
+            },
+            {
+              "text": "帰っ",
+              "reading": "かえっ"
+            },
+            {
+              "text": "てもいいですよ。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Trái nghĩa: 〜てはいけない (không được phép).",
+      "related": [
+        "n4-012",
+        "n4-014"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-014",
+      "title": "〜てはいけない",
+      "romaji": "~te wa ikenai",
+      "meaning_vi": "Không được phép làm gì (cấm)",
+      "structure": "[Động từ thể て] + はいけない/はいけません",
+      "explanation_vi": "Mẫu「〜てはいけない」diễn tả sự cấm đoán ('không được ...'). Khẩu ngữ rút gọn thành ちゃいけない / じゃいけない.",
+      "examples": [
+        {
+          "jp": "ここでタバコを吸ってはいけません。",
+          "romaji": "Koko de tabako wo sutte wa ikemasen.",
+          "vi": "Không được hút thuốc ở đây.",
+          "furigana": [
+            {
+              "text": "ここでタバコを",
+              "reading": ""
+            },
+            {
+              "text": "吸っ",
+              "reading": "すっ"
+            },
+            {
+              "text": "てはいけません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "授業中に話してはいけない。",
+          "romaji": "Jugyou chuu ni hanashite wa ikenai.",
+          "vi": "Không được nói chuyện trong giờ học.",
+          "furigana": [
+            {
+              "text": "授業",
+              "reading": "じゅぎょう"
+            },
+            {
+              "text": "中",
+              "reading": "ちゅう"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "話し",
+              "reading": "はなし"
+            },
+            {
+              "text": "てはいけない。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "嘘をついてはいけません。",
+          "romaji": "Uso wo tsuite wa ikemasen.",
+          "vi": "Không được nói dối.",
+          "furigana": [
+            {
+              "text": "嘘",
+              "reading": "うそ"
+            },
+            {
+              "text": "をついてはいけません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khẩu ngữ: 〜ちゃだめ / 〜ちゃいけない (suồng sã).",
+      "related": [
+        "n4-013"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-015",
+      "title": "〜つもり",
+      "romaji": "~tsumori",
+      "meaning_vi": "Dự định / Có ý định làm gì",
+      "structure": "[Động từ thể từ điển/ない] + つもり(だ/です)",
+      "explanation_vi": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước.",
+      "examples": [
+        {
+          "jp": "来年日本に留学するつもりです。",
+          "romaji": "Rainen nihon ni ryuugaku suru tsumori desu.",
+          "vi": "Năm sau tôi dự định đi du học Nhật.",
+          "furigana": [
+            {
+              "text": "来年",
+              "reading": "らいねん"
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "留学",
+              "reading": "りゅうがく"
+            },
+            {
+              "text": "するつもりです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "今日は何もしないつもりだ。",
+          "romaji": "Kyou wa nani mo shinai tsumori da.",
+          "vi": "Hôm nay tôi định không làm gì cả.",
+          "furigana": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "もしないつもりだ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "車を買うつもりです。",
+          "romaji": "Kuruma wo kau tsumori desu.",
+          "vi": "Tôi dự định mua xe hơi.",
+          "furigana": [
+            {
+              "text": "車",
+              "reading": "くるま"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "買う",
+              "reading": "かう"
+            },
+            {
+              "text": "つもりです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Phủ định ý định: 〜ないつもり (định không làm) hoặc 〜つもりはない (không có ý định).",
+      "related": [
+        "n4-016"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-016",
+      "title": "〜予定",
+      "romaji": "~yotei",
+      "meaning_vi": "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+      "structure": "[Động từ thể từ điển / Danh từ + の] + 予定",
+      "explanation_vi": "「予定」diễn tả lịch trình, kế hoạch đã được sắp xếp khách quan ('dự kiến ...', 'theo kế hoạch ...'). Khách quan hơn つもり.",
+      "examples": [
+        {
+          "jp": "来週東京へ出張する予定です。",
+          "romaji": "Raishuu Toukyou e shucchou suru yotei desu.",
+          "vi": "Tuần sau tôi dự kiến đi công tác Tokyo.",
+          "furigana": [
+            {
+              "text": "来週",
+              "reading": "らいしゅう"
+            },
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "出張",
+              "reading": "しゅっちょう"
+            },
+            {
+              "text": "する",
+              "reading": ""
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "会議は3時からの予定です。",
+          "romaji": "Kaigi wa sanji kara no yotei desu.",
+          "vi": "Cuộc họp dự kiến từ 3 giờ.",
+          "furigana": [
+            {
+              "text": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "text": "は3",
+              "reading": ""
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "からの",
+              "reading": ""
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "飛行機は10時に着く予定です。",
+          "romaji": "Hikouki wa juuji ni tsuku yotei desu.",
+          "vi": "Máy bay dự kiến đến lúc 10 giờ.",
+          "furigana": [
+            {
+              "text": "飛行",
+              "reading": "ひこう"
+            },
+            {
+              "text": "機",
+              "reading": "き"
+            },
+            {
+              "text": "は10",
+              "reading": ""
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "着く",
+              "reading": "つく"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "予定 mang tính lịch trình khách quan; つもり mang tính ý định chủ quan.",
+      "related": [
+        "n4-015"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-017",
+      "title": "〜たら",
+      "romaji": "~tara",
+      "meaning_vi": "Nếu/Khi ... thì ... (điều kiện, giả định)",
+      "structure": "[Động từ/Tính từ/Danh từ thể た] + ら",
+      "explanation_vi": "Mẫu「〜たら」diễn tả điều kiện hoặc thời điểm ('nếu ... thì', 'khi ... thì'). Vế sau xảy ra sau khi vế trước hoàn thành. Đây là cách diễn đạt điều kiện linh hoạt nhất.",
+      "examples": [
+        {
+          "jp": "雨が降ったら、行きません。",
+          "romaji": "Ame ga futtara, ikimasen.",
+          "vi": "Nếu trời mưa thì tôi không đi.",
+          "furigana": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降っ",
+              "reading": "ふっ"
+            },
+            {
+              "text": "たら、",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "家に帰ったら、電話します。",
+          "romaji": "Ie ni kaettara, denwa shimasu.",
+          "vi": "Khi về đến nhà tôi sẽ gọi điện.",
+          "furigana": [
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "帰っ",
+              "reading": "かえっ"
+            },
+            {
+              "text": "たら、",
+              "reading": ""
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "します。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "お金があったら、旅行したいです。",
+          "romaji": "Okane ga attara, ryokou shitai desu.",
+          "vi": "Nếu có tiền tôi muốn đi du lịch.",
+          "furigana": [
+            {
+              "text": "お",
+              "reading": ""
+            },
+            {
+              "text": "金",
+              "reading": "かね"
+            },
+            {
+              "text": "があったら、",
+              "reading": ""
+            },
+            {
+              "text": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "text": "したいです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "たら dùng được cho cả điều kiện giả định lẫn thời điểm tương lai. Linh hoạt nhất trong 4 mẫu điều kiện.",
+      "related": [
+        "n4-018",
+        "n4-019",
+        "n4-020"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-018",
+      "title": "〜ば",
+      "romaji": "~ba",
+      "meaning_vi": "Nếu ... thì ... (điều kiện chung)",
+      "structure": "Nhóm 1: う→えば; Nhóm 2: る→れば; Tính từ い→ければ",
+      "explanation_vi": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định.",
+      "examples": [
+        {
+          "jp": "押せば、開きます。",
+          "romaji": "Oseba, akimasu.",
+          "vi": "Nếu ấn vào thì sẽ mở.",
+          "furigana": [
+            {
+              "text": "押せ",
+              "reading": "おせ"
+            },
+            {
+              "text": "ば、",
+              "reading": ""
+            },
+            {
+              "text": "開き",
+              "reading": "ひらき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "安ければ、買います。",
+          "romaji": "Yasukereba, kaimasu.",
+          "vi": "Nếu rẻ thì tôi sẽ mua.",
+          "furigana": [
+            {
+              "text": "安けれ",
+              "reading": "やすけれ"
+            },
+            {
+              "text": "ば、",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "練習すれば、上手になります。",
+          "romaji": "Renshuu sureba, jouzu ni narimasu.",
+          "vi": "Nếu luyện tập thì sẽ giỏi lên.",
+          "furigana": [
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "すれば、",
+              "reading": ""
+            },
+            {
+              "text": "上手",
+              "reading": "じょうず"
+            },
+            {
+              "text": "になります。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ば thường dùng cho điều kiện chung/quy luật. Không dùng ば nếu vế sau là mệnh lệnh/ý chí và vế trước là động từ hành động.",
+      "related": [
+        "n4-017",
+        "n4-019"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-019",
+      "title": "〜と (điều kiện)",
+      "romaji": "~to",
+      "meaning_vi": "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+      "structure": "[Động từ/Tính từ thể từ điển] + と",
+      "explanation_vi": "Mẫu「〜と」diễn tả quan hệ nhân quả tất yếu, tự nhiên ('cứ ... là ...', 'hễ ... thì ...'). Vế sau là kết quả luôn xảy ra, không thể tránh.",
+      "examples": [
+        {
+          "jp": "春になると、桜が咲きます。",
+          "romaji": "Haru ni naru to, sakura ga sakimasu.",
+          "vi": "Cứ đến mùa xuân là hoa anh đào nở.",
+          "furigana": [
+            {
+              "text": "春",
+              "reading": "はる"
+            },
+            {
+              "text": "になると、",
+              "reading": ""
+            },
+            {
+              "text": "桜",
+              "reading": "さくら"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "咲き",
+              "reading": "さき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "このボタンを押すと、お湯が出ます。",
+          "romaji": "Kono botan wo osu to, oyu ga demasu.",
+          "vi": "Cứ ấn nút này là nước nóng chảy ra.",
+          "furigana": [
+            {
+              "text": "このボタンを",
+              "reading": ""
+            },
+            {
+              "text": "押す",
+              "reading": "おす"
+            },
+            {
+              "text": "と、お",
+              "reading": ""
+            },
+            {
+              "text": "湯",
+              "reading": "ゆ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "右に曲がると、駅があります。",
+          "romaji": "Migi ni magaru to, eki ga arimasu.",
+          "vi": "Rẽ phải là thấy nhà ga.",
+          "furigana": [
+            {
+              "text": "右",
+              "reading": "みぎ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "曲がる",
+              "reading": "まがる"
+            },
+            {
+              "text": "と、",
+              "reading": ""
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "があります。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Vế sau của と KHÔNG được dùng ý chí, mệnh lệnh, đề nghị. Diễn tả kết quả tự nhiên/tất yếu.",
+      "related": [
+        "n4-017",
+        "n4-018",
+        "n4-020"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-020",
+      "title": "〜なら",
+      "romaji": "~nara",
+      "meaning_vi": "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+      "structure": "[Danh từ / Động từ / Tính từ thể thường] + なら",
+      "explanation_vi": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất.",
+      "examples": [
+        {
+          "jp": "日本へ行くなら、京都がおすすめです。",
+          "romaji": "Nihon e iku nara, Kyouto ga osusume desu.",
+          "vi": "Nếu đi Nhật thì tôi gợi ý Kyoto.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行く",
+              "reading": "いく"
+            },
+            {
+              "text": "なら、",
+              "reading": ""
+            },
+            {
+              "text": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "text": "がおすすめです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "テレビを買うなら、あの店がいいですよ。",
+          "romaji": "Terebi wo kau nara, ano mise ga ii desu yo.",
+          "vi": "Nếu mua tivi thì cửa hàng kia tốt đấy.",
+          "furigana": [
+            {
+              "text": "テレビを",
+              "reading": ""
+            },
+            {
+              "text": "買う",
+              "reading": "かう"
+            },
+            {
+              "text": "なら、あの",
+              "reading": ""
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "がいいですよ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "暇なら、手伝ってください。",
+          "romaji": "Hima nara, tetsudatte kudasai.",
+          "vi": "Nếu rảnh thì giúp tôi nhé.",
+          "furigana": [
+            {
+              "text": "暇",
+              "reading": "ひま"
+            },
+            {
+              "text": "なら、",
+              "reading": ""
+            },
+            {
+              "text": "手伝っ",
+              "reading": "てつだっ"
+            },
+            {
+              "text": "てください。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "なら nhấn mạnh 'nếu (giả sử) đúng là vậy thì'. Thường phản hồi lại thông tin người khác đưa ra.",
+      "related": [
+        "n4-017",
+        "n4-018",
+        "n4-019"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-021",
+      "title": "〜てあげる / 〜てくれる / 〜てもらう",
+      "romaji": "~te ageru / ~te kureru / ~te morau",
+      "meaning_vi": "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho",
+      "structure": "[Động từ thể て] + あげる/くれる/もらう",
+      "explanation_vi": "Bộ ba động từ cho-nhận với hành động: 「てあげる」mình làm cho người khác; 「てくれる」người khác làm cho mình (ơn huệ hướng về mình); 「てもらう」mình nhận được sự giúp đỡ từ người khác.",
+      "examples": [
+        {
+          "jp": "友達に本を貸してあげました。",
+          "romaji": "Tomodachi ni hon wo kashite agemashita.",
+          "vi": "Tôi đã cho bạn mượn sách.",
+          "furigana": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "貸し",
+              "reading": "かし"
+            },
+            {
+              "text": "てあげました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "母がケーキを作ってくれました。",
+          "romaji": "Haha ga keeki wo tsukutte kuremashita.",
+          "vi": "Mẹ đã làm bánh cho tôi.",
+          "furigana": [
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "がケーキを",
+              "reading": ""
+            },
+            {
+              "text": "作っ",
+              "reading": "つくっ"
+            },
+            {
+              "text": "てくれました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "先生に日本語を教えてもらいました。",
+          "romaji": "Sensei ni nihongo wo oshiete moraimashita.",
+          "vi": "Tôi được thầy dạy tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "教え",
+              "reading": "おしえ"
+            },
+            {
+              "text": "てもらいました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "くれる: ơn hướng về người nói/phía người nói. もらう: chủ ngữ là người nhận ơn. あげる: chủ ngữ là người cho.",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-022",
+      "title": "Thể bị động (受身形)",
+      "romaji": "passive form",
+      "meaning_vi": "Bị/Được ... (thể bị động)",
+      "structure": "Nhóm 1: う→われる; Nhóm 2: る→られる; する→される; くる→こられる",
+      "explanation_vi": "Thể bị động diễn tả chủ ngữ chịu tác động của hành động ('bị ...', 'được ...'). Tác nhân gây hành động đi với trợ từ に.",
+      "examples": [
+        {
+          "jp": "先生に褒められました。",
+          "romaji": "Sensei ni homeraremashita.",
+          "vi": "Tôi được thầy khen.",
+          "furigana": [
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "褒め",
+              "reading": "ほめ"
+            },
+            {
+              "text": "られました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "弟にケーキを食べられた。",
+          "romaji": "Otouto ni keeki wo taberareta.",
+          "vi": "Tôi bị em trai ăn mất bánh.",
+          "furigana": [
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "にケーキを",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "られた。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "このビルは10年前に建てられました。",
+          "romaji": "Kono biru wa juunen mae ni tateraremashita.",
+          "vi": "Tòa nhà này được xây 10 năm trước.",
+          "furigana": [
+            {
+              "text": "このビルは10",
+              "reading": ""
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "建て",
+              "reading": "たて"
+            },
+            {
+              "text": "られました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Bị động chịu thiệt (迷惑の受身) diễn tả sự phiền toái: 雨に降られた (bị mưa).",
+      "related": [
+        "n4-023"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-023",
+      "title": "Thể sai khiến (使役形)",
+      "romaji": "causative form",
+      "meaning_vi": "Bắt/Để cho ai làm gì (thể sai khiến)",
+      "structure": "Nhóm 1: う→わせる; Nhóm 2: る→させる; する→させる; くる→こさせる",
+      "explanation_vi": "Thể sai khiến diễn tả việc bắt buộc hoặc cho phép ai đó làm gì ('bắt ... làm', 'để cho ... làm'). Người bị sai khiến đi với に hoặc を.",
+      "examples": [
+        {
+          "jp": "先生は学生に本を読ませました。",
+          "romaji": "Sensei wa gakusei ni hon wo yomasemashita.",
+          "vi": "Thầy giáo bắt học sinh đọc sách.",
+          "furigana": [
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "読ま",
+              "reading": "よま"
+            },
+            {
+              "text": "せました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "母は子供に野菜を食べさせる。",
+          "romaji": "Haha wa kodomo ni yasai wo tabesaseru.",
+          "vi": "Mẹ bắt con ăn rau.",
+          "furigana": [
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "子供",
+              "reading": "こども"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "野菜",
+              "reading": "やさい"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "させる。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "子供を公園で遊ばせます。",
+          "romaji": "Kodomo wo kouen de asobasemasu.",
+          "vi": "Tôi để cho con chơi ở công viên.",
+          "furigana": [
+            {
+              "text": "子供",
+              "reading": "こども"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "で",
+              "reading": ""
+            },
+            {
+              "text": "遊ば",
+              "reading": "あそば"
+            },
+            {
+              "text": "せます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Có thể mang nghĩa 'bắt buộc' hoặc 'cho phép' tùy ngữ cảnh.",
+      "related": [
+        "n4-022",
+        "n4-024"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-024",
+      "title": "〜させてください",
+      "romaji": "~sasete kudasai",
+      "meaning_vi": "Hãy cho phép tôi ... (xin phép làm gì)",
+      "structure": "[Động từ thể sai khiến て] + ください",
+      "explanation_vi": "Mẫu「〜させてください」dùng để xin phép được làm gì đó một cách lịch sự ('xin hãy cho phép tôi ...').",
+      "examples": [
+        {
+          "jp": "ちょっと考えさせてください。",
+          "romaji": "Chotto kangaesasete kudasai.",
+          "vi": "Hãy cho tôi suy nghĩ một chút.",
+          "furigana": [
+            {
+              "text": "ちょっと",
+              "reading": ""
+            },
+            {
+              "text": "考え",
+              "reading": "かんがえ"
+            },
+            {
+              "text": "させてください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "私にやらせてください。",
+          "romaji": "Watashi ni yarasete kudasai.",
+          "vi": "Hãy để tôi làm.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "にやらせてください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "明日は休ませてください。",
+          "romaji": "Ashita wa yasumasete kudasai.",
+          "vi": "Xin cho phép tôi nghỉ ngày mai.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "休ま",
+              "reading": "やすま"
+            },
+            {
+              "text": "せてください。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Là sự kết hợp thể sai khiến + てください. Rất lịch sự khi đề nghị bản thân được làm gì.",
+      "related": [
+        "n4-023"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-025",
+      "title": "〜ようだ / 〜みたい",
+      "romaji": "~you da / ~mitai",
+      "meaning_vi": "Có vẻ như / Giống như (suy đoán dựa trên quan sát)",
+      "structure": "[Thể thường] + ようだ  /  [Thể thường] + みたい",
+      "explanation_vi": "Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...').",
+      "examples": [
+        {
+          "jp": "誰かいるようだ。",
+          "romaji": "Dareka iru you da.",
+          "vi": "Hình như có ai đó.",
+          "furigana": [
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "かいるようだ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は疲れているみたいだ。",
+          "romaji": "Kare wa tsukarete iru mitai da.",
+          "vi": "Anh ấy có vẻ mệt.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "疲れ",
+              "reading": "つかれ"
+            },
+            {
+              "text": "ているみたいだ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "風邪を引いたようです。",
+          "romaji": "Kaze wo hiita you desu.",
+          "vi": "Hình như tôi bị cảm rồi.",
+          "furigana": [
+            {
+              "text": "風邪",
+              "reading": "かぜ"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "引い",
+              "reading": "ひい"
+            },
+            {
+              "text": "たようです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ようだ trang trọng hơn みたい. Cũng dùng để so sánh ví von ('giống như').",
+      "related": [
+        "n4-026",
+        "n4-027"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-026",
+      "title": "〜そうだ (truyền đạt)",
+      "romaji": "~sou da (hearsay)",
+      "meaning_vi": "Nghe nói rằng ... (truyền đạt thông tin)",
+      "structure": "[Thể thường] + そうだ",
+      "explanation_vi": "Mẫu「〜そうだ」(theo sau thể thường) diễn tả thông tin nghe được từ nguồn khác ('nghe nói ...', 'theo như ...').",
+      "examples": [
+        {
+          "jp": "明日は雨が降るそうです。",
+          "romaji": "Ashita wa ame ga furu sou desu.",
+          "vi": "Nghe nói ngày mai trời mưa.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降る",
+              "reading": "ふる"
+            },
+            {
+              "text": "そうです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は結婚するそうだ。",
+          "romaji": "Kare wa kekkon suru sou da.",
+          "vi": "Nghe nói anh ấy sắp cưới.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "結婚",
+              "reading": "けっこん"
+            },
+            {
+              "text": "するそうだ。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "あの店のラーメンはおいしいそうです。",
+          "romaji": "Ano mise no raamen wa oishii sou desu.",
+          "vi": "Nghe nói mì ramen ở quán đó ngon.",
+          "furigana": [
+            {
+              "text": "あの",
+              "reading": ""
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "のラーメンはおいしいそうです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Phân biệt với そうだ (dáng vẻ) đi sau thể ます bỏ ます/tính từ: おいしそう (trông ngon).",
+      "related": [
+        "n4-027"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-027",
+      "title": "〜そうだ (dáng vẻ)",
+      "romaji": "~sou da (appearance)",
+      "meaning_vi": "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+      "structure": "[V-ます bỏ ます / Tính từ bỏ い/な] + そうだ",
+      "explanation_vi": "Mẫu「〜そうだ」(theo sau gốc động từ/tính từ) diễn tả phán đoán dựa trên vẻ bề ngoài ('trông có vẻ ...', 'sắp ...').",
+      "examples": [
+        {
+          "jp": "このケーキはおいしそうです。",
+          "romaji": "Kono keeki wa oishisou desu.",
+          "vi": "Cái bánh này trông ngon.",
+          "furigana": [
+            {
+              "text": "このケーキはおいしそうです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "雨が降りそうです。",
+          "romaji": "Ame ga furisou desu.",
+          "vi": "Trời có vẻ sắp mưa.",
+          "furigana": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降り",
+              "reading": "ふり"
+            },
+            {
+              "text": "そうです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は元気そうだ。",
+          "romaji": "Kare wa genkisou da.",
+          "vi": "Anh ấy trông khỏe.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "元気",
+              "reading": "げんき"
+            },
+            {
+              "text": "そうだ。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "いい → よさそう, ない → なさそう (bất quy tắc). Khác với そうだ truyền đạt (đi sau thể thường).",
+      "related": [
+        "n4-026"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-028",
+      "title": "〜らしい",
+      "romaji": "~rashii",
+      "meaning_vi": "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+      "structure": "[Thể thường (bỏ だ với DT/tính từ な)] + らしい",
+      "explanation_vi": "Mẫu「〜らしい」diễn tả suy đoán dựa trên thông tin nghe/đọc được ('hình như', 'nghe nói'). Cũng diễn tả tính điển hình, đặc trưng ('đúng chất ...').",
+      "examples": [
+        {
+          "jp": "彼はもう帰ったらしい。",
+          "romaji": "Kare wa mou kaetta rashii.",
+          "vi": "Hình như anh ấy về rồi.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "はもう",
+              "reading": ""
+            },
+            {
+              "text": "帰っ",
+              "reading": "かえっ"
+            },
+            {
+              "text": "たらしい。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "今年の冬は寒いらしいです。",
+          "romaji": "Kotoshi no fuyu wa samui rashii desu.",
+          "vi": "Nghe nói mùa đông năm nay lạnh.",
+          "furigana": [
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "冬",
+              "reading": "ふゆ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "寒い",
+              "reading": "さむい"
+            },
+            {
+              "text": "らしいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は男らしい。",
+          "romaji": "Kare wa otoko rashii.",
+          "vi": "Anh ấy rất nam tính (đúng chất đàn ông).",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "男",
+              "reading": "おとこ"
+            },
+            {
+              "text": "らしい。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "らしい dựa trên thông tin khách quan từ bên ngoài; ようだ dựa trên quan sát trực tiếp của bản thân.",
+      "related": [
+        "n4-025",
+        "n4-026"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-029",
+      "title": "〜ても",
+      "romaji": "~te mo",
+      "meaning_vi": "Dù ... cũng / Cho dù ... vẫn",
+      "structure": "[Động từ/Tính từ thể て] + も",
+      "explanation_vi": "Mẫu「〜ても」diễn tả điều kiện nghịch ('dù ... cũng', 'cho dù ... vẫn'). Kết quả vế sau không thay đổi bất kể điều kiện vế trước.",
+      "examples": [
+        {
+          "jp": "雨が降っても、行きます。",
+          "romaji": "Ame ga futte mo, ikimasu.",
+          "vi": "Dù trời mưa tôi vẫn đi.",
+          "furigana": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降っ",
+              "reading": "ふっ"
+            },
+            {
+              "text": "ても、",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "高くても、買います。",
+          "romaji": "Takakute mo, kaimasu.",
+          "vi": "Dù đắt tôi vẫn mua.",
+          "furigana": [
+            {
+              "text": "高く",
+              "reading": "たかく"
+            },
+            {
+              "text": "ても、",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "いくら食べても太りません。",
+          "romaji": "Ikura tabete mo futorimasen.",
+          "vi": "Dù ăn bao nhiêu tôi cũng không béo.",
+          "furigana": [
+            {
+              "text": "いくら",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ても",
+              "reading": ""
+            },
+            {
+              "text": "太り",
+              "reading": "ふとり"
+            },
+            {
+              "text": "ません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Kết hợp với từ để hỏi: いくら〜ても (dù bao nhiêu), どんなに〜ても (dù thế nào).",
+      "related": [
+        "n4-013"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-030",
+      "title": "〜のに",
+      "romaji": "~noni",
+      "meaning_vi": "Mặc dù ... nhưng (lại) (trái với mong đợi)",
+      "structure": "[Thể thường (DT/tính từ な + な)] + のに",
+      "explanation_vi": "Mẫu「〜のに」diễn tả sự trái ngược với mong đợi, thường kèm cảm xúc ngạc nhiên, bất mãn ('mặc dù ... nhưng lại ...').",
+      "examples": [
+        {
+          "jp": "薬を飲んだのに、治らない。",
+          "romaji": "Kusuri wo nonda noni, naoranai.",
+          "vi": "Mặc dù đã uống thuốc nhưng không khỏi.",
+          "furigana": [
+            {
+              "text": "薬",
+              "reading": "くすり"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "飲ん",
+              "reading": "のん"
+            },
+            {
+              "text": "だのに、",
+              "reading": ""
+            },
+            {
+              "text": "治ら",
+              "reading": "なおら"
+            },
+            {
+              "text": "ない。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "日曜日なのに、仕事です。",
+          "romaji": "Nichiyoubi na noni, shigoto desu.",
+          "vi": "Mặc dù là Chủ nhật nhưng vẫn phải làm việc.",
+          "furigana": [
+            {
+              "text": "日曜",
+              "reading": "にちよう"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "なのに、",
+              "reading": ""
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "一生懸命勉強したのに、不合格だった。",
+          "romaji": "Isshoukenmei benkyou shita noni, fugoukaku datta.",
+          "vi": "Dù đã học chăm chỉ nhưng vẫn trượt.",
+          "furigana": [
+            {
+              "text": "一生",
+              "reading": "いっしょう"
+            },
+            {
+              "text": "懸命",
+              "reading": "けんめい"
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "したのに、",
+              "reading": ""
+            },
+            {
+              "text": "不",
+              "reading": "ふ"
+            },
+            {
+              "text": "合格",
+              "reading": "ごうかく"
+            },
+            {
+              "text": "だった。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "のに mạnh hơn が/けど, kèm cảm xúc tiếc nuối/bất mãn. Danh từ và tính từ な + な trước のに.",
+      "related": [
+        "n4-029"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-031",
+      "title": "〜ように / 〜ようにする",
+      "romaji": "~you ni / ~you ni suru",
+      "meaning_vi": "Để (mục đích) / Cố gắng để ...",
+      "structure": "[Động từ thể từ điển/ない] + ように(する)",
+      "explanation_vi": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+      "examples": [
+        {
+          "jp": "よく見えるように、前に座りました。",
+          "romaji": "Yoku mieru you ni, mae ni suwarimashita.",
+          "vi": "Để nhìn rõ hơn, tôi đã ngồi phía trước.",
+          "furigana": [
+            {
+              "text": "よく",
+              "reading": ""
+            },
+            {
+              "text": "見える",
+              "reading": "みえる"
+            },
+            {
+              "text": "ように、",
+              "reading": ""
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "座り",
+              "reading": "すわり"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "毎日運動するようにしています。",
+          "romaji": "Mainichi undou suru you ni shite imasu.",
+          "vi": "Tôi cố gắng tập thể dục mỗi ngày.",
+          "furigana": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "運動",
+              "reading": "うんどう"
+            },
+            {
+              "text": "するようにしています。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "忘れないように、メモします。",
+          "romaji": "Wasurenai you ni, memo shimasu.",
+          "vi": "Để không quên, tôi ghi chú lại.",
+          "furigana": [
+            {
+              "text": "忘れ",
+              "reading": "わすれ"
+            },
+            {
+              "text": "ないように、メモします。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ように đi với động từ chỉ khả năng/trạng thái (không ý chí). Mục đích chủ động dùng ために.",
+      "related": [
+        "n4-032",
+        "n4-033"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-032",
+      "title": "〜ようになる",
+      "romaji": "~you ni naru",
+      "meaning_vi": "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+      "structure": "[Động từ thể từ điển/khả năng] + ようになる",
+      "explanation_vi": "Mẫu「〜ようになる」diễn tả sự thay đổi dần dần về khả năng hoặc thói quen ('trở nên ... được', 'dần dần ...').",
+      "examples": [
+        {
+          "jp": "日本語が話せるようになりました。",
+          "romaji": "Nihongo ga hanaseru you ni narimashita.",
+          "vi": "Tôi đã nói được tiếng Nhật rồi.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "話せる",
+              "reading": "はなせる"
+            },
+            {
+              "text": "ようになりました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "毎朝早く起きるようになった。",
+          "romaji": "Maiasa hayaku okiru you ni natta.",
+          "vi": "Tôi đã (trở nên) dậy sớm mỗi sáng.",
+          "furigana": [
+            {
+              "text": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "text": "早く",
+              "reading": "はやく"
+            },
+            {
+              "text": "起きる",
+              "reading": "おきる"
+            },
+            {
+              "text": "ようになった。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "野菜を食べるようになりました。",
+          "romaji": "Yasai wo taberu you ni narimashita.",
+          "vi": "Tôi đã bắt đầu ăn rau.",
+          "furigana": [
+            {
+              "text": "野菜",
+              "reading": "やさい"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "食べる",
+              "reading": "たべる"
+            },
+            {
+              "text": "ようになりました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Diễn tả thay đổi từ trạng thái 'không' sang 'có'. Phủ định: なくなる (không còn ... nữa).",
+      "related": [
+        "n4-031"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-033",
+      "title": "〜ために (mục đích)",
+      "romaji": "~tame ni",
+      "meaning_vi": "Để / Vì (mục đích, lợi ích)",
+      "structure": "[Động từ thể từ điển / Danh từ + の] + ために",
+      "explanation_vi": "Mẫu「〜ために」diễn tả mục đích chủ động ('để mà ...') hoặc lợi ích của ai/cái gì ('vì ...'). Chủ thể hai vế thường giống nhau, vế trước dùng động từ ý chí.",
+      "examples": [
+        {
+          "jp": "日本語を勉強するために、日本へ来ました。",
+          "romaji": "Nihongo wo benkyou suru tame ni, nihon e kimashita.",
+          "vi": "Tôi đến Nhật để học tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "するために、",
+              "reading": ""
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "家族のために働きます。",
+          "romaji": "Kazoku no tame ni hatarakimasu.",
+          "vi": "Tôi làm việc vì gia đình.",
+          "furigana": [
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "のために",
+              "reading": ""
+            },
+            {
+              "text": "働き",
+              "reading": "はたらき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "健康のために、毎日歩いています。",
+          "romaji": "Kenkou no tame ni, mainichi aruite imasu.",
+          "vi": "Vì sức khỏe, tôi đi bộ mỗi ngày.",
+          "furigana": [
+            {
+              "text": "健康",
+              "reading": "けんこう"
+            },
+            {
+              "text": "のために、",
+              "reading": ""
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "歩い",
+              "reading": "あるい"
+            },
+            {
+              "text": "ています。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ために (động từ ý chí) khác với ように (động từ khả năng/vô ý chí).",
+      "related": [
+        "n4-031"
+      ],
+      "level": "N4"
+    },
+    {
+      "id": "n4-034",
+      "title": "〜とき",
+      "romaji": "~toki",
+      "meaning_vi": "Khi ... / Lúc ...",
+      "structure": "[Thể thường (DT/tính từ な + な)] + とき",
+      "explanation_vi": "Mẫu「〜とき」diễn tả thời điểm xảy ra hành động ('khi ...', 'lúc ...'). Thì của động từ trước とき quyết định thời điểm trước/sau.",
+      "examples": [
+        {
+          "jp": "日本へ行くとき、カメラを買いました。",
+          "romaji": "Nihon e iku toki, kamera wo kaimashita.",
+          "vi": "Khi đi Nhật (trước khi đi), tôi đã mua máy ảnh.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行く",
+              "reading": "いく"
+            },
+            {
+              "text": "とき、カメラを",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "日本へ行ったとき、カメラを買いました。",
+          "romaji": "Nihon e itta toki, kamera wo kaimashita.",
+          "vi": "Khi đã đến Nhật, tôi đã mua máy ảnh.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行っ",
+              "reading": "いっ"
+            },
+            {
+              "text": "たとき、カメラを",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "暇なとき、本を読みます。",
+          "romaji": "Hima na toki, hon wo yomimasu.",
+          "vi": "Lúc rảnh tôi đọc sách.",
+          "furigana": [
+            {
+              "text": "暇",
+              "reading": "ひま"
+            },
+            {
+              "text": "なとき、",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "読み",
+              "reading": "よみ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "行くとき (trước khi đi - hành động chưa hoàn thành) vs 行ったとき (sau khi đến - đã hoàn thành).",
+      "related": [],
+      "level": "N4"
+    },
+    {
+      "id": "n4-035",
+      "title": "〜まえに / 〜あとで",
+      "romaji": "~mae ni / ~ato de",
+      "meaning_vi": "Trước khi ... / Sau khi ...",
+      "structure": "[V từ điển]まえに / [Danh từ]のまえに  ‖  [V thể た]あとで / [Danh từ]のあとで",
+      "explanation_vi": "「〜まえに」diễn tả 'trước khi làm gì' (động từ ở thể từ điển). 「〜あとで」diễn tả 'sau khi làm gì' (động từ ở thể た).",
+      "examples": [
+        {
+          "jp": "寝る前に、歯を磨きます。",
+          "romaji": "Neru mae ni, ha wo migakimasu.",
+          "vi": "Trước khi ngủ tôi đánh răng.",
+          "furigana": [
+            {
+              "text": "寝る",
+              "reading": "ねる"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に、",
+              "reading": ""
+            },
+            {
+              "text": "歯",
+              "reading": "は"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "磨き",
+              "reading": "みがき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "食事の後で、薬を飲みます。",
+          "romaji": "Shokuji no ato de, kusuri wo nomimasu.",
+          "vi": "Sau bữa ăn tôi uống thuốc.",
+          "furigana": [
+            {
+              "text": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "で、",
+              "reading": ""
+            },
+            {
+              "text": "薬",
+              "reading": "くすり"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "宿題をした後で、遊びます。",
+          "romaji": "Shukudai wo shita ato de, asobimasu.",
+          "vi": "Sau khi làm bài tập xong tôi đi chơi.",
+          "furigana": [
+            {
+              "text": "宿題",
+              "reading": "しゅくだい"
+            },
+            {
+              "text": "をした",
+              "reading": ""
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "で、",
+              "reading": ""
+            },
+            {
+              "text": "遊び",
+              "reading": "あそび"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "まえに luôn dùng động từ thể từ điển (kể cả khi nói quá khứ). あとで dùng thể た.",
+      "related": [
+        "n4-034"
+      ],
+      "level": "N4"
+    }
+  ],
+  "quiz": [
+    {
+      "id": 91,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-001",
+      "question": "Mẫu ngữ pháp 「〜たことがある」 có nghĩa là gì?",
+      "prompt": "〜たことがある",
+      "options": [
+        "Quá ... (mức độ vượt ngưỡng)",
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Đã từng làm gì (kinh nghiệm)",
+        "Vừa ... vừa ... (hai hành động đồng thời)"
+      ],
+      "answer": "Đã từng làm gì (kinh nghiệm)",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜たことがある」diễn tả kinh nghiệm đã từng làm gì đó trong quá khứ ('đã từng ...')."
+    },
+    {
+      "id": 92,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-001",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Đã từng làm gì (kinh nghiệm)\"?",
+      "prompt": "Đã từng làm gì (kinh nghiệm)",
+      "options": [
+        "〜ながら",
+        "〜やすい / 〜にくい",
+        "〜たことがある",
+        "〜ても"
+      ],
+      "answer": "〜たことがある",
+      "answer_index": 2,
+      "explanation": "「〜たことがある」: Mẫu「〜たことがある」diễn tả kinh nghiệm đã từng làm gì đó trong quá khứ ('đã từng ...')."
+    },
+    {
+      "id": 93,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-001",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本へ行ったことがあります。",
+      "sentence_vi": "Tôi đã từng đi Nhật.",
+      "prompt": "Tôi đã từng đi Nhật.",
+      "options": [
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜ても",
+        "〜予定",
+        "〜たことがある"
+      ],
+      "answer": "〜たことがある",
+      "answer_index": 3,
+      "explanation": "「〜たことがある」(~ta koto ga aru): Đã từng làm gì (kinh nghiệm). Cấu trúc: [Động từ thể た] + ことがある/あります"
+    },
+    {
+      "id": 94,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-002",
+      "question": "Mẫu ngữ pháp 「〜ことにする」 có nghĩa là gì?",
+      "prompt": "〜ことにする",
+      "options": [
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Để / Vì (mục đích, lợi ích)",
+        "Nếu ... thì ... (điều kiện chung)",
+        "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)"
+      ],
+      "answer": "Quyết định làm gì (do bản thân quyết định)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜ことにする」diễn tả quyết định mang tính chủ quan của người nói ('tôi quyết định ...')."
+    },
+    {
+      "id": 95,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-002",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Quyết định làm gì (do bản thân quyết định)\"?",
+      "prompt": "Quyết định làm gì (do bản thân quyết định)",
+      "options": [
+        "〜ことにする",
+        "〜と思う",
+        "〜なくてもいい",
+        "〜のに"
+      ],
+      "answer": "〜ことにする",
+      "answer_index": 0,
+      "explanation": "「〜ことにする」: Mẫu「〜ことにする」diễn tả quyết định mang tính chủ quan của người nói ('tôi quyết định ...')."
+    },
+    {
+      "id": 96,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-002",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "明日から運動することにします。",
+      "sentence_vi": "Tôi quyết định tập thể dục từ ngày mai.",
+      "prompt": "Tôi quyết định tập thể dục từ ngày mai.",
+      "options": [
+        "〜まえに / 〜あとで",
+        "〜ことにする",
+        "〜なら",
+        "〜そうだ (dáng vẻ)"
+      ],
+      "answer": "〜ことにする",
+      "answer_index": 1,
+      "explanation": "「〜ことにする」(~koto ni suru): Quyết định làm gì (do bản thân quyết định). Cấu trúc: [Động từ thể từ điển/ない] + ことにする"
+    },
+    {
+      "id": 97,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-003",
+      "question": "Mẫu ngữ pháp 「〜ことになる」 có nghĩa là gì?",
+      "prompt": "〜ことになる",
+      "options": [
+        "(Trở nên) được quyết định là (khách quan)",
+        "Nghe nói rằng ... (truyền đạt thông tin)",
+        "Trước khi ... / Sau khi ...",
+        "Dễ ... / Khó ... (làm gì)"
+      ],
+      "answer": "(Trở nên) được quyết định là (khách quan)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜ことになる」diễn tả kết quả của một quyết định mang tính khách quan, do hoàn cảnh hoặc người khác quyết định (không phải bản thân chủ động)."
+    },
+    {
+      "id": 98,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-003",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"(Trở nên) được quyết định là (khách quan)\"?",
+      "prompt": "(Trở nên) được quyết định là (khách quan)",
+      "options": [
+        "〜ことになる",
+        "Thể bị động (受身形)",
+        "〜すぎる",
+        "〜のに"
+      ],
+      "answer": "〜ことになる",
+      "answer_index": 0,
+      "explanation": "「〜ことになる」: Mẫu「〜ことになる」diễn tả kết quả của một quyết định mang tính khách quan, do hoàn cảnh hoặc người khác quyết định (không phải bản thân chủ động)."
+    },
+    {
+      "id": 99,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-003",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "来月、大阪に転勤することになりました。",
+      "sentence_vi": "Tháng sau tôi (được điều) chuyển công tác đến Osaka.",
+      "prompt": "Tháng sau tôi (được điều) chuyển công tác đến Osaka.",
+      "options": [
+        "〜すぎる",
+        "〜つもり",
+        "〜ことになる",
+        "〜なくてもいい"
+      ],
+      "answer": "〜ことになる",
+      "answer_index": 2,
+      "explanation": "「〜ことになる」(~koto ni naru): (Trở nên) được quyết định là (khách quan). Cấu trúc: [Động từ thể từ điển/ない] + ことになる"
+    },
+    {
+      "id": 100,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-004",
+      "question": "Mẫu ngữ pháp 「Thể khả năng (可能形)」 có nghĩa là gì?",
+      "prompt": "Thể khả năng (可能形)",
+      "options": [
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Bị/Được ... (thể bị động)",
+        "Dễ ... / Khó ... (làm gì)",
+        "Dự định / Có ý định làm gì"
+      ],
+      "answer": "Có thể làm gì (dạng động từ khả năng)",
+      "answer_index": 0,
+      "explanation": "Thể khả năng diễn tả khả năng làm được việc gì. Đây là cách nói gọn hơn ことができる đã học ở N5. Tân ngữ thường dùng が thay cho を."
+    },
+    {
+      "id": 101,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-004",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Có thể làm gì (dạng động từ khả năng)\"?",
+      "prompt": "Có thể làm gì (dạng động từ khả năng)",
+      "options": [
+        "〜たら",
+        "Thể khả năng (可能形)",
+        "〜ことにする",
+        "〜なければならない"
+      ],
+      "answer": "Thể khả năng (可能形)",
+      "answer_index": 1,
+      "explanation": "「Thể khả năng (可能形)」: Thể khả năng diễn tả khả năng làm được việc gì. Đây là cách nói gọn hơn ことができる đã học ở N5. Tân ngữ thường dùng が thay cho を."
+    },
+    {
+      "id": 102,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-004",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本語が話せます。",
+      "sentence_vi": "Tôi nói được tiếng Nhật.",
+      "prompt": "Tôi nói được tiếng Nhật.",
+      "options": [
+        "〜たら",
+        "〜たり〜たりする",
+        "〜たことがある",
+        "Thể khả năng (可能形)"
+      ],
+      "answer": "Thể khả năng (可能形)",
+      "answer_index": 3,
+      "explanation": "「Thể khả năng (可能形)」(potential form): Có thể làm gì (dạng động từ khả năng). Cấu trúc: Nhóm 1: う→える; Nhóm 2: る→られる; する→できる; くる→こられる"
+    },
+    {
+      "id": 103,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-005",
+      "question": "Mẫu ngữ pháp 「〜すぎる」 có nghĩa là gì?",
+      "prompt": "〜すぎる",
+      "options": [
+        "Quá ... (mức độ vượt ngưỡng)",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Không cần phải làm gì cũng được",
+        "Nào là ... nào là ... (liệt kê hành động tiêu biểu)"
+      ],
+      "answer": "Quá ... (mức độ vượt ngưỡng)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜すぎる」diễn tả mức độ quá đà, vượt quá mức bình thường, thường mang nghĩa tiêu cực ('quá ...')."
+    },
+    {
+      "id": 104,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-005",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Quá ... (mức độ vượt ngưỡng)\"?",
+      "prompt": "Quá ... (mức độ vượt ngưỡng)",
+      "options": [
+        "〜たら",
+        "〜すぎる",
+        "〜たことがある",
+        "〜と (điều kiện)"
+      ],
+      "answer": "〜すぎる",
+      "answer_index": 1,
+      "explanation": "「〜すぎる」: Mẫu「〜すぎる」diễn tả mức độ quá đà, vượt quá mức bình thường, thường mang nghĩa tiêu cực ('quá ...')."
+    },
+    {
+      "id": 105,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-005",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "食べすぎました。",
+      "sentence_vi": "Tôi đã ăn quá nhiều.",
+      "prompt": "Tôi đã ăn quá nhiều.",
+      "options": [
+        "〜すぎる",
+        "〜させてください",
+        "〜らしい",
+        "〜たことがある"
+      ],
+      "answer": "〜すぎる",
+      "answer_index": 0,
+      "explanation": "「〜すぎる」(~sugiru): Quá ... (mức độ vượt ngưỡng). Cấu trúc: [V-ます bỏ ます / Tính từ bỏ い/な] + すぎる"
+    },
+    {
+      "id": 106,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-006",
+      "question": "Mẫu ngữ pháp 「〜やすい / 〜にくい」 có nghĩa là gì?",
+      "prompt": "〜やすい / 〜にくい",
+      "options": [
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Nếu ... thì ... (điều kiện chung)",
+        "Dễ ... / Khó ... (làm gì)",
+        "Nói rằng ... / Gọi là ... (trích dẫn)"
+      ],
+      "answer": "Dễ ... / Khó ... (làm gì)",
+      "answer_index": 2,
+      "explanation": "「〜やすい」nghĩa là dễ làm gì đó; 「〜にくい」nghĩa là khó làm gì đó. Chia như tính từ đuôi い."
+    },
+    {
+      "id": 107,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-006",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Dễ ... / Khó ... (làm gì)\"?",
+      "prompt": "Dễ ... / Khó ... (làm gì)",
+      "options": [
+        "〜たら",
+        "〜と (điều kiện)",
+        "〜やすい / 〜にくい",
+        "〜ば"
+      ],
+      "answer": "〜やすい / 〜にくい",
+      "answer_index": 2,
+      "explanation": "「〜やすい / 〜にくい」: 「〜やすい」nghĩa là dễ làm gì đó; 「〜にくい」nghĩa là khó làm gì đó. Chia như tính từ đuôi い."
+    },
+    {
+      "id": 108,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-006",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "このペンは書きやすいです。",
+      "sentence_vi": "Cây bút này dễ viết.",
+      "prompt": "Cây bút này dễ viết.",
+      "options": [
+        "〜たり〜たりする",
+        "〜ながら",
+        "〜やすい / 〜にくい",
+        "〜つもり"
+      ],
+      "answer": "〜やすい / 〜にくい",
+      "answer_index": 2,
+      "explanation": "「〜やすい / 〜にくい」(~yasui / ~nikui): Dễ ... / Khó ... (làm gì). Cấu trúc: [Động từ thể ます bỏ ます] + やすい / にくい"
+    },
+    {
+      "id": 109,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-007",
+      "question": "Mẫu ngữ pháp 「〜ながら」 có nghĩa là gì?",
+      "prompt": "〜ながら",
+      "options": [
+        "Dễ ... / Khó ... (làm gì)",
+        "Để (mục đích) / Cố gắng để ...",
+        "Hãy cho phép tôi ... (xin phép làm gì)",
+        "Vừa ... vừa ... (hai hành động đồng thời)"
+      ],
+      "answer": "Vừa ... vừa ... (hai hành động đồng thời)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜ながら」diễn tả hai hành động xảy ra đồng thời do cùng một người thực hiện ('vừa ... vừa ...'). Hành động chính nằm ở vế sau."
+    },
+    {
+      "id": 110,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-007",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Vừa ... vừa ... (hai hành động đồng thời)\"?",
+      "prompt": "Vừa ... vừa ... (hai hành động đồng thời)",
+      "options": [
+        "Thể bị động (受身形)",
+        "〜と思う",
+        "〜ながら",
+        "〜ようになる"
+      ],
+      "answer": "〜ながら",
+      "answer_index": 2,
+      "explanation": "「〜ながら」: Mẫu「〜ながら」diễn tả hai hành động xảy ra đồng thời do cùng một người thực hiện ('vừa ... vừa ...'). Hành động chính nằm ở vế sau."
+    },
+    {
+      "id": 111,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-007",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "音楽を聞きながら勉強します。",
+      "sentence_vi": "Tôi vừa nghe nhạc vừa học.",
+      "prompt": "Tôi vừa nghe nhạc vừa học.",
+      "options": [
+        "〜たら",
+        "〜なくてもいい",
+        "〜ながら",
+        "〜てはいけない"
+      ],
+      "answer": "〜ながら",
+      "answer_index": 2,
+      "explanation": "「〜ながら」(~nagara): Vừa ... vừa ... (hai hành động đồng thời). Cấu trúc: [Động từ thể ます bỏ ます] + ながら"
+    },
+    {
+      "id": 112,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-008",
+      "question": "Mẫu ngữ pháp 「〜たり〜たりする」 có nghĩa là gì?",
+      "prompt": "〜たり〜たりする",
+      "options": [
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Vừa ... vừa ... (hai hành động đồng thời)",
+        "Không được phép làm gì (cấm)",
+        "Nào là ... nào là ... (liệt kê hành động tiêu biểu)"
+      ],
+      "answer": "Nào là ... nào là ... (liệt kê hành động tiêu biểu)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜たり〜たりする」liệt kê một vài hành động tiêu biểu trong số nhiều hành động (không liệt kê hết, không theo thứ tự)."
+    },
+    {
+      "id": 113,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-008",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nào là ... nào là ... (liệt kê hành động tiêu biểu)\"?",
+      "prompt": "Nào là ... nào là ... (liệt kê hành động tiêu biểu)",
+      "options": [
+        "〜たり〜たりする",
+        "〜てもいい",
+        "〜なら",
+        "〜ながら"
+      ],
+      "answer": "〜たり〜たりする",
+      "answer_index": 0,
+      "explanation": "「〜たり〜たりする」: Mẫu「〜たり〜たりする」liệt kê một vài hành động tiêu biểu trong số nhiều hành động (không liệt kê hết, không theo thứ tự)."
+    },
+    {
+      "id": 114,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-008",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "週末は掃除したり買い物したりします。",
+      "sentence_vi": "Cuối tuần tôi nào là dọn dẹp, nào là mua sắm.",
+      "prompt": "Cuối tuần tôi nào là dọn dẹp, nào là mua sắm.",
+      "options": [
+        "〜たり〜たりする",
+        "〜そうだ (truyền đạt)",
+        "〜つもり",
+        "〜ことにする"
+      ],
+      "answer": "〜たり〜たりする",
+      "answer_index": 0,
+      "explanation": "「〜たり〜たりする」(~tari ~tari suru): Nào là ... nào là ... (liệt kê hành động tiêu biểu). Cấu trúc: [Động từ thể た]り + [Động từ thể た]り + する"
+    },
+    {
+      "id": 115,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-009",
+      "question": "Mẫu ngữ pháp 「〜と思う」 có nghĩa là gì?",
+      "prompt": "〜と思う",
+      "options": [
+        "Bị/Được ... (thể bị động)",
+        "Để (mục đích) / Cố gắng để ...",
+        "Tôi nghĩ rằng ... (ý kiến, suy đoán)",
+        "Mặc dù ... nhưng (lại) (trái với mong đợi)"
+      ],
+      "answer": "Tôi nghĩ rằng ... (ý kiến, suy đoán)",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜と思う」diễn tả ý kiến, suy nghĩ hoặc phán đoán của người nói. Mệnh đề trước と để ở thể thường (suồng sã)."
+    },
+    {
+      "id": 116,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-009",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Tôi nghĩ rằng ... (ý kiến, suy đoán)\"?",
+      "prompt": "Tôi nghĩ rằng ... (ý kiến, suy đoán)",
+      "options": [
+        "〜のに",
+        "〜と思う",
+        "Thể sai khiến (使役形)",
+        "〜たり〜たりする"
+      ],
+      "answer": "〜と思う",
+      "answer_index": 1,
+      "explanation": "「〜と思う」: Mẫu「〜と思う」diễn tả ý kiến, suy nghĩ hoặc phán đoán của người nói. Mệnh đề trước と để ở thể thường (suồng sã)."
+    },
+    {
+      "id": 117,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-009",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "明日は雨が降ると思います。",
+      "sentence_vi": "Tôi nghĩ ngày mai trời sẽ mưa.",
+      "prompt": "Tôi nghĩ ngày mai trời sẽ mưa.",
+      "options": [
+        "〜と言う",
+        "〜ために (mục đích)",
+        "〜と思う",
+        "Thể sai khiến (使役形)"
+      ],
+      "answer": "〜と思う",
+      "answer_index": 2,
+      "explanation": "「〜と思う」(~to omou): Tôi nghĩ rằng ... (ý kiến, suy đoán). Cấu trúc: [Câu thể thường] + と思う/思います"
+    },
+    {
+      "id": 118,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-010",
+      "question": "Mẫu ngữ pháp 「〜と言う」 có nghĩa là gì?",
+      "prompt": "〜と言う",
+      "options": [
+        "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+        "Nói rằng ... / Gọi là ... (trích dẫn)",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Hãy cho phép tôi ... (xin phép làm gì)"
+      ],
+      "answer": "Nói rằng ... / Gọi là ... (trích dẫn)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜と言う」dùng để trích dẫn lời nói (nói rằng ...) hoặc giới thiệu tên gọi (được gọi là ...)."
+    },
+    {
+      "id": 119,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-010",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nói rằng ... / Gọi là ... (trích dẫn)\"?",
+      "prompt": "Nói rằng ... / Gọi là ... (trích dẫn)",
+      "options": [
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜ながら",
+        "〜と言う",
+        "〜ことにする"
+      ],
+      "answer": "〜と言う",
+      "answer_index": 2,
+      "explanation": "「〜と言う」: Mẫu「〜と言う」dùng để trích dẫn lời nói (nói rằng ...) hoặc giới thiệu tên gọi (được gọi là ...)."
+    },
+    {
+      "id": 120,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-010",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "彼は行くと言いました。",
+      "sentence_vi": "Anh ấy nói rằng sẽ đi.",
+      "prompt": "Anh ấy nói rằng sẽ đi.",
+      "options": [
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜つもり",
+        "〜予定",
+        "〜と言う"
+      ],
+      "answer": "〜と言う",
+      "answer_index": 3,
+      "explanation": "「〜と言う」(~to iu): Nói rằng ... / Gọi là ... (trích dẫn). Cấu trúc: [Câu thể thường] + と言う/言います"
+    },
+    {
+      "id": 121,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-011",
+      "question": "Mẫu ngữ pháp 「〜なければならない」 có nghĩa là gì?",
+      "prompt": "〜なければならない",
+      "options": [
+        "Dự định / Có ý định làm gì",
+        "Dù ... cũng / Cho dù ... vẫn",
+        "Phải làm gì (bắt buộc)",
+        "Nào là ... nào là ... (liệt kê hành động tiêu biểu)"
+      ],
+      "answer": "Phải làm gì (bắt buộc)",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ."
+    },
+    {
+      "id": 122,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-011",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Phải làm gì (bắt buộc)\"?",
+      "prompt": "Phải làm gì (bắt buộc)",
+      "options": [
+        "〜らしい",
+        "〜とき",
+        "〜なければならない",
+        "〜つもり"
+      ],
+      "answer": "〜なければならない",
+      "answer_index": 2,
+      "explanation": "「〜なければならない」: Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ."
+    },
+    {
+      "id": 123,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-011",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "薬を飲まなければなりません。",
+      "sentence_vi": "Tôi phải uống thuốc.",
+      "prompt": "Tôi phải uống thuốc.",
+      "options": [
+        "〜ために (mục đích)",
+        "〜ば",
+        "〜させてください",
+        "〜なければならない"
+      ],
+      "answer": "〜なければならない",
+      "answer_index": 3,
+      "explanation": "「〜なければならない」(~nakereba naranai): Phải làm gì (bắt buộc). Cấu trúc: [Động từ thể ない bỏ い] + ければならない"
+    },
+    {
+      "id": 124,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-012",
+      "question": "Mẫu ngữ pháp 「〜なくてもいい」 có nghĩa là gì?",
+      "prompt": "〜なくてもいい",
+      "options": [
+        "Được phép làm gì / Làm gì cũng được",
+        "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+        "Không cần phải làm gì cũng được",
+        "Không được phép làm gì (cấm)"
+      ],
+      "answer": "Không cần phải làm gì cũng được",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜なくてもいい」diễn tả việc không cần thiết phải làm gì ('không ... cũng được', 'không cần ...')."
+    },
+    {
+      "id": 125,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-012",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Không cần phải làm gì cũng được\"?",
+      "prompt": "Không cần phải làm gì cũng được",
+      "options": [
+        "〜させてください",
+        "〜てもいい",
+        "〜と (điều kiện)",
+        "〜なくてもいい"
+      ],
+      "answer": "〜なくてもいい",
+      "answer_index": 3,
+      "explanation": "「〜なくてもいい」: Mẫu「〜なくてもいい」diễn tả việc không cần thiết phải làm gì ('không ... cũng được', 'không cần ...')."
+    },
+    {
+      "id": 126,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-012",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "明日は来なくてもいいです。",
+      "sentence_vi": "Ngày mai không cần đến cũng được.",
+      "prompt": "Ngày mai không cần đến cũng được.",
+      "options": [
+        "〜ようになる",
+        "〜たら",
+        "〜とき",
+        "〜なくてもいい"
+      ],
+      "answer": "〜なくてもいい",
+      "answer_index": 3,
+      "explanation": "「〜なくてもいい」(~nakute mo ii): Không cần phải làm gì cũng được. Cấu trúc: [Động từ thể ない bỏ い] + くてもいい"
+    },
+    {
+      "id": 127,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-013",
+      "question": "Mẫu ngữ pháp 「〜てもいい」 có nghĩa là gì?",
+      "prompt": "〜てもいい",
+      "options": [
+        "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+        "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+        "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+        "Được phép làm gì / Làm gì cũng được"
+      ],
+      "answer": "Được phép làm gì / Làm gì cũng được",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜てもいい」diễn tả sự cho phép hoặc chấp nhận ('được phép ...', 'có thể ...'). Dùng để xin phép hoặc cho phép."
+    },
+    {
+      "id": 128,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-013",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Được phép làm gì / Làm gì cũng được\"?",
+      "prompt": "Được phép làm gì / Làm gì cũng được",
+      "options": [
+        "〜そうだ (truyền đạt)",
+        "〜と (điều kiện)",
+        "〜てもいい",
+        "〜つもり"
+      ],
+      "answer": "〜てもいい",
+      "answer_index": 2,
+      "explanation": "「〜てもいい」: Mẫu「〜てもいい」diễn tả sự cho phép hoặc chấp nhận ('được phép ...', 'có thể ...'). Dùng để xin phép hoặc cho phép."
+    },
+    {
+      "id": 129,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-013",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "ここに座ってもいいですか。",
+      "sentence_vi": "Tôi ngồi đây được không?",
+      "prompt": "Tôi ngồi đây được không?",
+      "options": [
+        "Thể khả năng (可能形)",
+        "〜そうだ (truyền đạt)",
+        "〜たり〜たりする",
+        "〜てもいい"
+      ],
+      "answer": "〜てもいい",
+      "answer_index": 3,
+      "explanation": "「〜てもいい」(~te mo ii): Được phép làm gì / Làm gì cũng được. Cấu trúc: [Động từ thể て] + もいい(です)"
+    },
+    {
+      "id": 130,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-014",
+      "question": "Mẫu ngữ pháp 「〜てはいけない」 có nghĩa là gì?",
+      "prompt": "〜てはいけない",
+      "options": [
+        "Không được phép làm gì (cấm)",
+        "Mặc dù ... nhưng (lại) (trái với mong đợi)",
+        "Nghe nói rằng ... (truyền đạt thông tin)",
+        "Dù ... cũng / Cho dù ... vẫn"
+      ],
+      "answer": "Không được phép làm gì (cấm)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜てはいけない」diễn tả sự cấm đoán ('không được ...'). Khẩu ngữ rút gọn thành ちゃいけない / じゃいけない."
+    },
+    {
+      "id": 131,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-014",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Không được phép làm gì (cấm)\"?",
+      "prompt": "Không được phép làm gì (cấm)",
+      "options": [
+        "〜ても",
+        "〜なら",
+        "〜てはいけない",
+        "〜と (điều kiện)"
+      ],
+      "answer": "〜てはいけない",
+      "answer_index": 2,
+      "explanation": "「〜てはいけない」: Mẫu「〜てはいけない」diễn tả sự cấm đoán ('không được ...'). Khẩu ngữ rút gọn thành ちゃいけない / じゃいけない."
+    },
+    {
+      "id": 132,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-014",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "ここでタバコを吸ってはいけません。",
+      "sentence_vi": "Không được hút thuốc ở đây.",
+      "prompt": "Không được hút thuốc ở đây.",
+      "options": [
+        "〜らしい",
+        "〜ことになる",
+        "〜てはいけない",
+        "〜つもり"
+      ],
+      "answer": "〜てはいけない",
+      "answer_index": 2,
+      "explanation": "「〜てはいけない」(~te wa ikenai): Không được phép làm gì (cấm). Cấu trúc: [Động từ thể て] + はいけない/はいけません"
+    },
+    {
+      "id": 133,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-015",
+      "question": "Mẫu ngữ pháp 「〜つもり」 có nghĩa là gì?",
+      "prompt": "〜つもり",
+      "options": [
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Mặc dù ... nhưng (lại) (trái với mong đợi)",
+        "Dự định / Có ý định làm gì",
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho"
+      ],
+      "answer": "Dự định / Có ý định làm gì",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước."
+    },
+    {
+      "id": 134,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-015",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Dự định / Có ý định làm gì\"?",
+      "prompt": "Dự định / Có ý định làm gì",
+      "options": [
+        "〜つもり",
+        "Thể khả năng (可能形)",
+        "〜と言う",
+        "〜ようだ / 〜みたい"
+      ],
+      "answer": "〜つもり",
+      "answer_index": 0,
+      "explanation": "「〜つもり」: Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước."
+    },
+    {
+      "id": 135,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-015",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "来年日本に留学するつもりです。",
+      "sentence_vi": "Năm sau tôi dự định đi du học Nhật.",
+      "prompt": "Năm sau tôi dự định đi du học Nhật.",
+      "options": [
+        "〜と思う",
+        "〜つもり",
+        "〜ように / 〜ようにする",
+        "〜予定"
+      ],
+      "answer": "〜つもり",
+      "answer_index": 1,
+      "explanation": "「〜つもり」(~tsumori): Dự định / Có ý định làm gì. Cấu trúc: [Động từ thể từ điển/ない] + つもり(だ/です)"
+    },
+    {
+      "id": 136,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-016",
+      "question": "Mẫu ngữ pháp 「〜予定」 có nghĩa là gì?",
+      "prompt": "〜予定",
+      "options": [
+        "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+        "(Trở nên) được quyết định là (khách quan)",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho"
+      ],
+      "answer": "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+      "answer_index": 0,
+      "explanation": "「予定」diễn tả lịch trình, kế hoạch đã được sắp xếp khách quan ('dự kiến ...', 'theo kế hoạch ...'). Khách quan hơn つもり."
+    },
+    {
+      "id": 137,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-016",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Dự kiến / Có lịch làm gì (kế hoạch khách quan)\"?",
+      "prompt": "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+      "options": [
+        "〜予定",
+        "〜やすい / 〜にくい",
+        "〜たら",
+        "〜そうだ (truyền đạt)"
+      ],
+      "answer": "〜予定",
+      "answer_index": 0,
+      "explanation": "「〜予定」: 「予定」diễn tả lịch trình, kế hoạch đã được sắp xếp khách quan ('dự kiến ...', 'theo kế hoạch ...'). Khách quan hơn つもり."
+    },
+    {
+      "id": 138,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-016",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "来週東京へ出張する予定です。",
+      "sentence_vi": "Tuần sau tôi dự kiến đi công tác Tokyo.",
+      "prompt": "Tuần sau tôi dự kiến đi công tác Tokyo.",
+      "options": [
+        "〜と言う",
+        "〜やすい / 〜にくい",
+        "〜そうだ (dáng vẻ)",
+        "〜予定"
+      ],
+      "answer": "〜予定",
+      "answer_index": 3,
+      "explanation": "「〜予定」(~yotei): Dự kiến / Có lịch làm gì (kế hoạch khách quan). Cấu trúc: [Động từ thể từ điển / Danh từ + の] + 予定"
+    },
+    {
+      "id": 139,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-017",
+      "question": "Mẫu ngữ pháp 「〜たら」 có nghĩa là gì?",
+      "prompt": "〜たら",
+      "options": [
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho",
+        "Hãy cho phép tôi ... (xin phép làm gì)",
+        "Nếu/Khi ... thì ... (điều kiện, giả định)",
+        "Nói rằng ... / Gọi là ... (trích dẫn)"
+      ],
+      "answer": "Nếu/Khi ... thì ... (điều kiện, giả định)",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜たら」diễn tả điều kiện hoặc thời điểm ('nếu ... thì', 'khi ... thì'). Vế sau xảy ra sau khi vế trước hoàn thành. Đây là cách diễn đạt điều kiện linh hoạt nhất."
+    },
+    {
+      "id": 140,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-017",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nếu/Khi ... thì ... (điều kiện, giả định)\"?",
+      "prompt": "Nếu/Khi ... thì ... (điều kiện, giả định)",
+      "options": [
+        "〜たら",
+        "〜と言う",
+        "Thể bị động (受身形)",
+        "〜ば"
+      ],
+      "answer": "〜たら",
+      "answer_index": 0,
+      "explanation": "「〜たら」: Mẫu「〜たら」diễn tả điều kiện hoặc thời điểm ('nếu ... thì', 'khi ... thì'). Vế sau xảy ra sau khi vế trước hoàn thành. Đây là cách diễn đạt điều kiện linh hoạt nhất."
+    },
+    {
+      "id": 141,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-017",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "雨が降ったら、行きません。",
+      "sentence_vi": "Nếu trời mưa thì tôi không đi.",
+      "prompt": "Nếu trời mưa thì tôi không đi.",
+      "options": [
+        "〜まえに / 〜あとで",
+        "〜そうだ (truyền đạt)",
+        "〜たら",
+        "〜ようだ / 〜みたい"
+      ],
+      "answer": "〜たら",
+      "answer_index": 2,
+      "explanation": "「〜たら」(~tara): Nếu/Khi ... thì ... (điều kiện, giả định). Cấu trúc: [Động từ/Tính từ/Danh từ thể た] + ら"
+    },
+    {
+      "id": 142,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-018",
+      "question": "Mẫu ngữ pháp 「〜ば」 có nghĩa là gì?",
+      "prompt": "〜ば",
+      "options": [
+        "Để / Vì (mục đích, lợi ích)",
+        "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+        "Để (mục đích) / Cố gắng để ...",
+        "Nếu ... thì ... (điều kiện chung)"
+      ],
+      "answer": "Nếu ... thì ... (điều kiện chung)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định."
+    },
+    {
+      "id": 143,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-018",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nếu ... thì ... (điều kiện chung)\"?",
+      "prompt": "Nếu ... thì ... (điều kiện chung)",
+      "options": [
+        "〜ことになる",
+        "〜ば",
+        "〜と言う",
+        "〜なくてもいい"
+      ],
+      "answer": "〜ば",
+      "answer_index": 1,
+      "explanation": "「〜ば」: Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định."
+    },
+    {
+      "id": 144,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-018",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "押せば、開きます。",
+      "sentence_vi": "Nếu ấn vào thì sẽ mở.",
+      "prompt": "Nếu ấn vào thì sẽ mở.",
+      "options": [
+        "〜たことがある",
+        "〜ば",
+        "〜ことになる",
+        "〜たり〜たりする"
+      ],
+      "answer": "〜ば",
+      "answer_index": 1,
+      "explanation": "「〜ば」(~ba): Nếu ... thì ... (điều kiện chung). Cấu trúc: Nhóm 1: う→えば; Nhóm 2: る→れば; Tính từ い→ければ"
+    },
+    {
+      "id": 145,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-019",
+      "question": "Mẫu ngữ pháp 「〜と (điều kiện)」 có nghĩa là gì?",
+      "prompt": "〜と (điều kiện)",
+      "options": [
+        "Nghe nói rằng ... (truyền đạt thông tin)",
+        "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+        "(Trở nên) được quyết định là (khách quan)",
+        "Có vẻ như / Giống như (suy đoán dựa trên quan sát)"
+      ],
+      "answer": "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜と」diễn tả quan hệ nhân quả tất yếu, tự nhiên ('cứ ... là ...', 'hễ ... thì ...'). Vế sau là kết quả luôn xảy ra, không thể tránh."
+    },
+    {
+      "id": 146,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-019",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Cứ ... là ... (kết quả tất yếu, tự nhiên)\"?",
+      "prompt": "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+      "options": [
+        "〜と (điều kiện)",
+        "〜予定",
+        "〜のに",
+        "〜なければならない"
+      ],
+      "answer": "〜と (điều kiện)",
+      "answer_index": 0,
+      "explanation": "「〜と (điều kiện)」: Mẫu「〜と」diễn tả quan hệ nhân quả tất yếu, tự nhiên ('cứ ... là ...', 'hễ ... thì ...'). Vế sau là kết quả luôn xảy ra, không thể tránh."
+    },
+    {
+      "id": 147,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-019",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "春になると、桜が咲きます。",
+      "sentence_vi": "Cứ đến mùa xuân là hoa anh đào nở.",
+      "prompt": "Cứ đến mùa xuân là hoa anh đào nở.",
+      "options": [
+        "〜のに",
+        "〜なくてもいい",
+        "〜なければならない",
+        "〜と (điều kiện)"
+      ],
+      "answer": "〜と (điều kiện)",
+      "answer_index": 3,
+      "explanation": "「〜と (điều kiện)」(~to): Cứ ... là ... (kết quả tất yếu, tự nhiên). Cấu trúc: [Động từ/Tính từ thể từ điển] + と"
+    },
+    {
+      "id": 148,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-020",
+      "question": "Mẫu ngữ pháp 「〜なら」 có nghĩa là gì?",
+      "prompt": "〜なら",
+      "options": [
+        "Để (mục đích) / Cố gắng để ...",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Đã từng làm gì (kinh nghiệm)",
+        "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)"
+      ],
+      "answer": "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất."
+    },
+    {
+      "id": 149,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-020",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)\"?",
+      "prompt": "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+      "options": [
+        "〜ことになる",
+        "〜なら",
+        "〜まえに / 〜あとで",
+        "Thể bị động (受身形)"
+      ],
+      "answer": "〜なら",
+      "answer_index": 1,
+      "explanation": "「〜なら」: Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất."
+    },
+    {
+      "id": 150,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-020",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本へ行くなら、京都がおすすめです。",
+      "sentence_vi": "Nếu đi Nhật thì tôi gợi ý Kyoto.",
+      "prompt": "Nếu đi Nhật thì tôi gợi ý Kyoto.",
+      "options": [
+        "〜そうだ (dáng vẻ)",
+        "〜と言う",
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜なら"
+      ],
+      "answer": "〜なら",
+      "answer_index": 3,
+      "explanation": "「〜なら」(~nara): Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề). Cấu trúc: [Danh từ / Động từ / Tính từ thể thường] + なら"
+    },
+    {
+      "id": 151,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-021",
+      "question": "Mẫu ngữ pháp 「〜てあげる / 〜てくれる / 〜てもらう」 có nghĩa là gì?",
+      "prompt": "〜てあげる / 〜てくれる / 〜てもらう",
+      "options": [
+        "Có vẻ như / Giống như (suy đoán dựa trên quan sát)",
+        "Để (mục đích) / Cố gắng để ...",
+        "Dự kiến / Có lịch làm gì (kế hoạch khách quan)",
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho"
+      ],
+      "answer": "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho",
+      "answer_index": 3,
+      "explanation": "Bộ ba động từ cho-nhận với hành động: 「てあげる」mình làm cho người khác; 「てくれる」người khác làm cho mình (ơn huệ hướng về mình); 「てもらう」mình nhận được sự giúp đỡ từ người khác."
+    },
+    {
+      "id": 152,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-021",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho\"?",
+      "prompt": "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho",
+      "options": [
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜予定",
+        "〜らしい",
+        "Thể sai khiến (使役形)"
+      ],
+      "answer": "〜てあげる / 〜てくれる / 〜てもらう",
+      "answer_index": 0,
+      "explanation": "「〜てあげる / 〜てくれる / 〜てもらう」: Bộ ba động từ cho-nhận với hành động: 「てあげる」mình làm cho người khác; 「てくれる」người khác làm cho mình (ơn huệ hướng về mình); 「てもらう」mình nhận được sự giúp đỡ từ người khác."
+    },
+    {
+      "id": 153,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-021",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "友達に本を貸してあげました。",
+      "sentence_vi": "Tôi đã cho bạn mượn sách.",
+      "prompt": "Tôi đã cho bạn mượn sách.",
+      "options": [
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "Thể bị động (受身形)",
+        "〜そうだ (dáng vẻ)",
+        "〜まえに / 〜あとで"
+      ],
+      "answer": "〜てあげる / 〜てくれる / 〜てもらう",
+      "answer_index": 0,
+      "explanation": "「〜てあげる / 〜てくれる / 〜てもらう」(~te ageru / ~te kureru / ~te morau): Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho. Cấu trúc: [Động từ thể て] + あげる/くれる/もらう"
+    },
+    {
+      "id": 154,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-022",
+      "question": "Mẫu ngữ pháp 「Thể bị động (受身形)」 có nghĩa là gì?",
+      "prompt": "Thể bị động (受身形)",
+      "options": [
+        "Không được phép làm gì (cấm)",
+        "Khi ... / Lúc ...",
+        "Để / Vì (mục đích, lợi ích)",
+        "Bị/Được ... (thể bị động)"
+      ],
+      "answer": "Bị/Được ... (thể bị động)",
+      "answer_index": 3,
+      "explanation": "Thể bị động diễn tả chủ ngữ chịu tác động của hành động ('bị ...', 'được ...'). Tác nhân gây hành động đi với trợ từ に."
+    },
+    {
+      "id": 155,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-022",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Bị/Được ... (thể bị động)\"?",
+      "prompt": "Bị/Được ... (thể bị động)",
+      "options": [
+        "〜ように / 〜ようにする",
+        "〜なければならない",
+        "Thể bị động (受身形)",
+        "〜と思う"
+      ],
+      "answer": "Thể bị động (受身形)",
+      "answer_index": 2,
+      "explanation": "「Thể bị động (受身形)」: Thể bị động diễn tả chủ ngữ chịu tác động của hành động ('bị ...', 'được ...'). Tác nhân gây hành động đi với trợ từ に."
+    },
+    {
+      "id": 156,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-022",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "先生に褒められました。",
+      "sentence_vi": "Tôi được thầy khen.",
+      "prompt": "Tôi được thầy khen.",
+      "options": [
+        "〜と言う",
+        "〜てはいけない",
+        "Thể bị động (受身形)",
+        "〜なら"
+      ],
+      "answer": "Thể bị động (受身形)",
+      "answer_index": 2,
+      "explanation": "「Thể bị động (受身形)」(passive form): Bị/Được ... (thể bị động). Cấu trúc: Nhóm 1: う→われる; Nhóm 2: る→られる; する→される; くる→こられる"
+    },
+    {
+      "id": 157,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-023",
+      "question": "Mẫu ngữ pháp 「Thể sai khiến (使役形)」 có nghĩa là gì?",
+      "prompt": "Thể sai khiến (使役形)",
+      "options": [
+        "Dự định / Có ý định làm gì",
+        "Được phép làm gì / Làm gì cũng được",
+        "Có vẻ như / Giống như (suy đoán dựa trên quan sát)",
+        "Bắt/Để cho ai làm gì (thể sai khiến)"
+      ],
+      "answer": "Bắt/Để cho ai làm gì (thể sai khiến)",
+      "answer_index": 3,
+      "explanation": "Thể sai khiến diễn tả việc bắt buộc hoặc cho phép ai đó làm gì ('bắt ... làm', 'để cho ... làm'). Người bị sai khiến đi với に hoặc を."
+    },
+    {
+      "id": 158,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-023",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Bắt/Để cho ai làm gì (thể sai khiến)\"?",
+      "prompt": "Bắt/Để cho ai làm gì (thể sai khiến)",
+      "options": [
+        "Thể sai khiến (使役形)",
+        "〜たことがある",
+        "〜なければならない",
+        "〜ために (mục đích)"
+      ],
+      "answer": "Thể sai khiến (使役形)",
+      "answer_index": 0,
+      "explanation": "「Thể sai khiến (使役形)」: Thể sai khiến diễn tả việc bắt buộc hoặc cho phép ai đó làm gì ('bắt ... làm', 'để cho ... làm'). Người bị sai khiến đi với に hoặc を."
+    },
+    {
+      "id": 159,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-023",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "先生は学生に本を読ませました。",
+      "sentence_vi": "Thầy giáo bắt học sinh đọc sách.",
+      "prompt": "Thầy giáo bắt học sinh đọc sách.",
+      "options": [
+        "Thể sai khiến (使役形)",
+        "〜つもり",
+        "〜そうだ (dáng vẻ)",
+        "〜らしい"
+      ],
+      "answer": "Thể sai khiến (使役形)",
+      "answer_index": 0,
+      "explanation": "「Thể sai khiến (使役形)」(causative form): Bắt/Để cho ai làm gì (thể sai khiến). Cấu trúc: Nhóm 1: う→わせる; Nhóm 2: る→させる; する→させる; くる→こさせる"
+    },
+    {
+      "id": 160,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-024",
+      "question": "Mẫu ngữ pháp 「〜させてください」 có nghĩa là gì?",
+      "prompt": "〜させてください",
+      "options": [
+        "Hãy cho phép tôi ... (xin phép làm gì)",
+        "Dự định / Có ý định làm gì",
+        "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+        "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)"
+      ],
+      "answer": "Hãy cho phép tôi ... (xin phép làm gì)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜させてください」dùng để xin phép được làm gì đó một cách lịch sự ('xin hãy cho phép tôi ...')."
+    },
+    {
+      "id": 161,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-024",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Hãy cho phép tôi ... (xin phép làm gì)\"?",
+      "prompt": "Hãy cho phép tôi ... (xin phép làm gì)",
+      "options": [
+        "〜ために (mục đích)",
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "Thể bị động (受身形)",
+        "〜させてください"
+      ],
+      "answer": "〜させてください",
+      "answer_index": 3,
+      "explanation": "「〜させてください」: Mẫu「〜させてください」dùng để xin phép được làm gì đó một cách lịch sự ('xin hãy cho phép tôi ...')."
+    },
+    {
+      "id": 162,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-024",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "ちょっと考えさせてください。",
+      "sentence_vi": "Hãy cho tôi suy nghĩ một chút.",
+      "prompt": "Hãy cho tôi suy nghĩ một chút.",
+      "options": [
+        "〜つもり",
+        "〜らしい",
+        "〜とき",
+        "〜させてください"
+      ],
+      "answer": "〜させてください",
+      "answer_index": 3,
+      "explanation": "「〜させてください」(~sasete kudasai): Hãy cho phép tôi ... (xin phép làm gì). Cấu trúc: [Động từ thể sai khiến て] + ください"
+    },
+    {
+      "id": 163,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-025",
+      "question": "Mẫu ngữ pháp 「〜ようだ / 〜みたい」 có nghĩa là gì?",
+      "prompt": "〜ようだ / 〜みたい",
+      "options": [
+        "Khi ... / Lúc ...",
+        "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+        "Dự định / Có ý định làm gì",
+        "Có vẻ như / Giống như (suy đoán dựa trên quan sát)"
+      ],
+      "answer": "Có vẻ như / Giống như (suy đoán dựa trên quan sát)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...')."
+    },
+    {
+      "id": 164,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-025",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Có vẻ như / Giống như (suy đoán dựa trên quan sát)\"?",
+      "prompt": "Có vẻ như / Giống như (suy đoán dựa trên quan sát)",
+      "options": [
+        "〜なくてもいい",
+        "〜ようだ / 〜みたい",
+        "〜ために (mục đích)",
+        "〜まえに / 〜あとで"
+      ],
+      "answer": "〜ようだ / 〜みたい",
+      "answer_index": 1,
+      "explanation": "「〜ようだ / 〜みたい」: Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...')."
+    },
+    {
+      "id": 165,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-025",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "誰かいるようだ。",
+      "sentence_vi": "Hình như có ai đó.",
+      "prompt": "Hình như có ai đó.",
+      "options": [
+        "〜ようだ / 〜みたい",
+        "〜ために (mục đích)",
+        "〜たら",
+        "〜なら"
+      ],
+      "answer": "〜ようだ / 〜みたい",
+      "answer_index": 0,
+      "explanation": "「〜ようだ / 〜みたい」(~you da / ~mitai): Có vẻ như / Giống như (suy đoán dựa trên quan sát). Cấu trúc: [Thể thường] + ようだ  /  [Thể thường] + みたい"
+    },
+    {
+      "id": 166,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-026",
+      "question": "Mẫu ngữ pháp 「〜そうだ (truyền đạt)」 có nghĩa là gì?",
+      "prompt": "〜そうだ (truyền đạt)",
+      "options": [
+        "Nói rằng ... / Gọi là ... (trích dẫn)",
+        "Nghe nói rằng ... (truyền đạt thông tin)",
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Dự định / Có ý định làm gì"
+      ],
+      "answer": "Nghe nói rằng ... (truyền đạt thông tin)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜そうだ」(theo sau thể thường) diễn tả thông tin nghe được từ nguồn khác ('nghe nói ...', 'theo như ...')."
+    },
+    {
+      "id": 167,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-026",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nghe nói rằng ... (truyền đạt thông tin)\"?",
+      "prompt": "Nghe nói rằng ... (truyền đạt thông tin)",
+      "options": [
+        "Thể bị động (受身形)",
+        "〜まえに / 〜あとで",
+        "〜そうだ (truyền đạt)",
+        "〜てもいい"
+      ],
+      "answer": "〜そうだ (truyền đạt)",
+      "answer_index": 2,
+      "explanation": "「〜そうだ (truyền đạt)」: Mẫu「〜そうだ」(theo sau thể thường) diễn tả thông tin nghe được từ nguồn khác ('nghe nói ...', 'theo như ...')."
+    },
+    {
+      "id": 168,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-026",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "明日は雨が降るそうです。",
+      "sentence_vi": "Nghe nói ngày mai trời mưa.",
+      "prompt": "Nghe nói ngày mai trời mưa.",
+      "options": [
+        "〜なら",
+        "〜そうだ (dáng vẻ)",
+        "〜そうだ (truyền đạt)",
+        "〜つもり"
+      ],
+      "answer": "〜そうだ (truyền đạt)",
+      "answer_index": 2,
+      "explanation": "「〜そうだ (truyền đạt)」(~sou da (hearsay)): Nghe nói rằng ... (truyền đạt thông tin). Cấu trúc: [Thể thường] + そうだ"
+    },
+    {
+      "id": 169,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-027",
+      "question": "Mẫu ngữ pháp 「〜そうだ (dáng vẻ)」 có nghĩa là gì?",
+      "prompt": "〜そうだ (dáng vẻ)",
+      "options": [
+        "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Khi ... / Lúc ...",
+        "Quá ... (mức độ vượt ngưỡng)"
+      ],
+      "answer": "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜そうだ」(theo sau gốc động từ/tính từ) diễn tả phán đoán dựa trên vẻ bề ngoài ('trông có vẻ ...', 'sắp ...')."
+    },
+    {
+      "id": 170,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-027",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trông có vẻ ... (phán đoán qua vẻ ngoài)\"?",
+      "prompt": "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+      "options": [
+        "〜とき",
+        "〜と言う",
+        "〜ために (mục đích)",
+        "〜そうだ (dáng vẻ)"
+      ],
+      "answer": "〜そうだ (dáng vẻ)",
+      "answer_index": 3,
+      "explanation": "「〜そうだ (dáng vẻ)」: Mẫu「〜そうだ」(theo sau gốc động từ/tính từ) diễn tả phán đoán dựa trên vẻ bề ngoài ('trông có vẻ ...', 'sắp ...')."
+    },
+    {
+      "id": 171,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-027",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "このケーキはおいしそうです。",
+      "sentence_vi": "Cái bánh này trông ngon.",
+      "prompt": "Cái bánh này trông ngon.",
+      "options": [
+        "〜らしい",
+        "〜そうだ (dáng vẻ)",
+        "〜なら",
+        "〜と (điều kiện)"
+      ],
+      "answer": "〜そうだ (dáng vẻ)",
+      "answer_index": 1,
+      "explanation": "「〜そうだ (dáng vẻ)」(~sou da (appearance)): Trông có vẻ ... (phán đoán qua vẻ ngoài). Cấu trúc: [V-ます bỏ ます / Tính từ bỏ い/な] + そうだ"
+    },
+    {
+      "id": 172,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-028",
+      "question": "Mẫu ngữ pháp 「〜らしい」 có nghĩa là gì?",
+      "prompt": "〜らしい",
+      "options": [
+        "Nào là ... nào là ... (liệt kê hành động tiêu biểu)",
+        "Bị/Được ... (thể bị động)",
+        "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+        "Trước khi ... / Sau khi ..."
+      ],
+      "answer": "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜らしい」diễn tả suy đoán dựa trên thông tin nghe/đọc được ('hình như', 'nghe nói'). Cũng diễn tả tính điển hình, đặc trưng ('đúng chất ...')."
+    },
+    {
+      "id": 173,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-028",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của\"?",
+      "prompt": "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+      "options": [
+        "〜予定",
+        "〜させてください",
+        "〜たことがある",
+        "〜らしい"
+      ],
+      "answer": "〜らしい",
+      "answer_index": 3,
+      "explanation": "「〜らしい」: Mẫu「〜らしい」diễn tả suy đoán dựa trên thông tin nghe/đọc được ('hình như', 'nghe nói'). Cũng diễn tả tính điển hình, đặc trưng ('đúng chất ...')."
+    },
+    {
+      "id": 174,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-028",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "彼はもう帰ったらしい。",
+      "sentence_vi": "Hình như anh ấy về rồi.",
+      "prompt": "Hình như anh ấy về rồi.",
+      "options": [
+        "Thể khả năng (可能形)",
+        "Thể bị động (受身形)",
+        "〜らしい",
+        "〜ように / 〜ようにする"
+      ],
+      "answer": "〜らしい",
+      "answer_index": 2,
+      "explanation": "「〜らしい」(~rashii): Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của. Cấu trúc: [Thể thường (bỏ だ với DT/tính từ な)] + らしい"
+    },
+    {
+      "id": 175,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-029",
+      "question": "Mẫu ngữ pháp 「〜ても」 có nghĩa là gì?",
+      "prompt": "〜ても",
+      "options": [
+        "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+        "Nói rằng ... / Gọi là ... (trích dẫn)",
+        "Dù ... cũng / Cho dù ... vẫn",
+        "Không được phép làm gì (cấm)"
+      ],
+      "answer": "Dù ... cũng / Cho dù ... vẫn",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜ても」diễn tả điều kiện nghịch ('dù ... cũng', 'cho dù ... vẫn'). Kết quả vế sau không thay đổi bất kể điều kiện vế trước."
+    },
+    {
+      "id": 176,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-029",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Dù ... cũng / Cho dù ... vẫn\"?",
+      "prompt": "Dù ... cũng / Cho dù ... vẫn",
+      "options": [
+        "〜ても",
+        "Thể bị động (受身形)",
+        "〜そうだ (dáng vẻ)",
+        "〜ながら"
+      ],
+      "answer": "〜ても",
+      "answer_index": 0,
+      "explanation": "「〜ても」: Mẫu「〜ても」diễn tả điều kiện nghịch ('dù ... cũng', 'cho dù ... vẫn'). Kết quả vế sau không thay đổi bất kể điều kiện vế trước."
+    },
+    {
+      "id": 177,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-029",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "雨が降っても、行きます。",
+      "sentence_vi": "Dù trời mưa tôi vẫn đi.",
+      "prompt": "Dù trời mưa tôi vẫn đi.",
+      "options": [
+        "〜ように / 〜ようにする",
+        "〜ても",
+        "〜たら",
+        "〜なければならない"
+      ],
+      "answer": "〜ても",
+      "answer_index": 1,
+      "explanation": "「〜ても」(~te mo): Dù ... cũng / Cho dù ... vẫn. Cấu trúc: [Động từ/Tính từ thể て] + も"
+    },
+    {
+      "id": 178,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-030",
+      "question": "Mẫu ngữ pháp 「〜のに」 có nghĩa là gì?",
+      "prompt": "〜のに",
+      "options": [
+        "Hãy cho phép tôi ... (xin phép làm gì)",
+        "Bị/Được ... (thể bị động)",
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Mặc dù ... nhưng (lại) (trái với mong đợi)"
+      ],
+      "answer": "Mặc dù ... nhưng (lại) (trái với mong đợi)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜のに」diễn tả sự trái ngược với mong đợi, thường kèm cảm xúc ngạc nhiên, bất mãn ('mặc dù ... nhưng lại ...')."
+    },
+    {
+      "id": 179,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-030",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Mặc dù ... nhưng (lại) (trái với mong đợi)\"?",
+      "prompt": "Mặc dù ... nhưng (lại) (trái với mong đợi)",
+      "options": [
+        "〜らしい",
+        "〜のに",
+        "〜まえに / 〜あとで",
+        "〜ても"
+      ],
+      "answer": "〜のに",
+      "answer_index": 1,
+      "explanation": "「〜のに」: Mẫu「〜のに」diễn tả sự trái ngược với mong đợi, thường kèm cảm xúc ngạc nhiên, bất mãn ('mặc dù ... nhưng lại ...')."
+    },
+    {
+      "id": 180,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-030",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "薬を飲んだのに、治らない。",
+      "sentence_vi": "Mặc dù đã uống thuốc nhưng không khỏi.",
+      "prompt": "Mặc dù đã uống thuốc nhưng không khỏi.",
+      "options": [
+        "〜のに",
+        "〜ことになる",
+        "〜なくてもいい",
+        "〜たことがある"
+      ],
+      "answer": "〜のに",
+      "answer_index": 0,
+      "explanation": "「〜のに」(~noni): Mặc dù ... nhưng (lại) (trái với mong đợi). Cấu trúc: [Thể thường (DT/tính từ な + な)] + のに"
+    },
+    {
+      "id": 181,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-031",
+      "question": "Mẫu ngữ pháp 「〜ように / 〜ようにする」 có nghĩa là gì?",
+      "prompt": "〜ように / 〜ようにする",
+      "options": [
+        "Dễ ... / Khó ... (làm gì)",
+        "Nói rằng ... / Gọi là ... (trích dẫn)",
+        "Có thể làm gì (dạng động từ khả năng)",
+        "Để (mục đích) / Cố gắng để ..."
+      ],
+      "answer": "Để (mục đích) / Cố gắng để ...",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...')."
+    },
+    {
+      "id": 182,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-031",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Để (mục đích) / Cố gắng để ...\"?",
+      "prompt": "Để (mục đích) / Cố gắng để ...",
+      "options": [
+        "〜ように / 〜ようにする",
+        "〜たら",
+        "〜てあげる / 〜てくれる / 〜てもらう",
+        "〜なければならない"
+      ],
+      "answer": "〜ように / 〜ようにする",
+      "answer_index": 0,
+      "explanation": "「〜ように / 〜ようにする」: Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...')."
+    },
+    {
+      "id": 183,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-031",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "よく見えるように、前に座りました。",
+      "sentence_vi": "Để nhìn rõ hơn, tôi đã ngồi phía trước.",
+      "prompt": "Để nhìn rõ hơn, tôi đã ngồi phía trước.",
+      "options": [
+        "〜予定",
+        "〜ようになる",
+        "〜ように / 〜ようにする",
+        "〜ても"
+      ],
+      "answer": "〜ように / 〜ようにする",
+      "answer_index": 2,
+      "explanation": "「〜ように / 〜ようにする」(~you ni / ~you ni suru): Để (mục đích) / Cố gắng để .... Cấu trúc: [Động từ thể từ điển/ない] + ように(する)"
+    },
+    {
+      "id": 184,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-032",
+      "question": "Mẫu ngữ pháp 「〜ようになる」 có nghĩa là gì?",
+      "prompt": "〜ようになる",
+      "options": [
+        "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+        "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+        "Cứ ... là ... (kết quả tất yếu, tự nhiên)",
+        "Đã từng làm gì (kinh nghiệm)"
+      ],
+      "answer": "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜ようになる」diễn tả sự thay đổi dần dần về khả năng hoặc thói quen ('trở nên ... được', 'dần dần ...')."
+    },
+    {
+      "id": 185,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-032",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)\"?",
+      "prompt": "Trở nên (làm được/có thói quen) ... (thay đổi trạng thái)",
+      "options": [
+        "〜ようになる",
+        "〜と思う",
+        "〜とき",
+        "Thể bị động (受身形)"
+      ],
+      "answer": "〜ようになる",
+      "answer_index": 0,
+      "explanation": "「〜ようになる」: Mẫu「〜ようになる」diễn tả sự thay đổi dần dần về khả năng hoặc thói quen ('trở nên ... được', 'dần dần ...')."
+    },
+    {
+      "id": 186,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-032",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本語が話せるようになりました。",
+      "sentence_vi": "Tôi đã nói được tiếng Nhật rồi.",
+      "prompt": "Tôi đã nói được tiếng Nhật rồi.",
+      "options": [
+        "〜なくてもいい",
+        "〜ようになる",
+        "〜てはいけない",
+        "〜たり〜たりする"
+      ],
+      "answer": "〜ようになる",
+      "answer_index": 1,
+      "explanation": "「〜ようになる」(~you ni naru): Trở nên (làm được/có thói quen) ... (thay đổi trạng thái). Cấu trúc: [Động từ thể từ điển/khả năng] + ようになる"
+    },
+    {
+      "id": 187,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-033",
+      "question": "Mẫu ngữ pháp 「〜ために (mục đích)」 có nghĩa là gì?",
+      "prompt": "〜ために (mục đích)",
+      "options": [
+        "Nếu là ... thì ... (đưa ra ý kiến dựa trên chủ đề)",
+        "Để / Vì (mục đích, lợi ích)",
+        "Trông có vẻ ... (phán đoán qua vẻ ngoài)",
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho"
+      ],
+      "answer": "Để / Vì (mục đích, lợi ích)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜ために」diễn tả mục đích chủ động ('để mà ...') hoặc lợi ích của ai/cái gì ('vì ...'). Chủ thể hai vế thường giống nhau, vế trước dùng động từ ý chí."
+    },
+    {
+      "id": 188,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-033",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Để / Vì (mục đích, lợi ích)\"?",
+      "prompt": "Để / Vì (mục đích, lợi ích)",
+      "options": [
+        "Thể khả năng (可能形)",
+        "〜ために (mục đích)",
+        "〜ことにする",
+        "〜そうだ (truyền đạt)"
+      ],
+      "answer": "〜ために (mục đích)",
+      "answer_index": 1,
+      "explanation": "「〜ために (mục đích)」: Mẫu「〜ために」diễn tả mục đích chủ động ('để mà ...') hoặc lợi ích của ai/cái gì ('vì ...'). Chủ thể hai vế thường giống nhau, vế trước dùng động từ ý chí."
+    },
+    {
+      "id": 189,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-033",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本語を勉強するために、日本へ来ました。",
+      "sentence_vi": "Tôi đến Nhật để học tiếng Nhật.",
+      "prompt": "Tôi đến Nhật để học tiếng Nhật.",
+      "options": [
+        "〜てもいい",
+        "〜らしい",
+        "〜ために (mục đích)",
+        "〜のに"
+      ],
+      "answer": "〜ために (mục đích)",
+      "answer_index": 2,
+      "explanation": "「〜ために (mục đích)」(~tame ni): Để / Vì (mục đích, lợi ích). Cấu trúc: [Động từ thể từ điển / Danh từ + の] + ために"
+    },
+    {
+      "id": 190,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-034",
+      "question": "Mẫu ngữ pháp 「〜とき」 có nghĩa là gì?",
+      "prompt": "〜とき",
+      "options": [
+        "Hình như / Nghe nói (suy đoán có căn cứ) / Đặc trưng của",
+        "Khi ... / Lúc ...",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "Làm gì cho ai / Ai làm gì cho mình / Được ai làm gì cho"
+      ],
+      "answer": "Khi ... / Lúc ...",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜とき」diễn tả thời điểm xảy ra hành động ('khi ...', 'lúc ...'). Thì của động từ trước とき quyết định thời điểm trước/sau."
+    },
+    {
+      "id": 191,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-034",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Khi ... / Lúc ...\"?",
+      "prompt": "Khi ... / Lúc ...",
+      "options": [
+        "〜とき",
+        "〜らしい",
+        "Thể khả năng (可能形)",
+        "〜なければならない"
+      ],
+      "answer": "〜とき",
+      "answer_index": 0,
+      "explanation": "「〜とき」: Mẫu「〜とき」diễn tả thời điểm xảy ra hành động ('khi ...', 'lúc ...'). Thì của động từ trước とき quyết định thời điểm trước/sau."
+    },
+    {
+      "id": 192,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-034",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本へ行くとき、カメラを買いました。",
+      "sentence_vi": "Khi đi Nhật (trước khi đi), tôi đã mua máy ảnh.",
+      "prompt": "Khi đi Nhật (trước khi đi), tôi đã mua máy ảnh.",
+      "options": [
+        "Thể bị động (受身形)",
+        "〜たり〜たりする",
+        "〜とき",
+        "〜らしい"
+      ],
+      "answer": "〜とき",
+      "answer_index": 2,
+      "explanation": "「〜とき」(~toki): Khi ... / Lúc .... Cấu trúc: [Thể thường (DT/tính từ な + な)] + とき"
+    },
+    {
+      "id": 193,
+      "type": "meaning",
+      "level": "N4",
+      "grammar_id": "n4-035",
+      "question": "Mẫu ngữ pháp 「〜まえに / 〜あとで」 có nghĩa là gì?",
+      "prompt": "〜まえに / 〜あとで",
+      "options": [
+        "Không cần phải làm gì cũng được",
+        "Quyết định làm gì (do bản thân quyết định)",
+        "(Trở nên) được quyết định là (khách quan)",
+        "Trước khi ... / Sau khi ..."
+      ],
+      "answer": "Trước khi ... / Sau khi ...",
+      "answer_index": 3,
+      "explanation": "「〜まえに」diễn tả 'trước khi làm gì' (động từ ở thể từ điển). 「〜あとで」diễn tả 'sau khi làm gì' (động từ ở thể た)."
+    },
+    {
+      "id": 194,
+      "type": "pattern",
+      "level": "N4",
+      "grammar_id": "n4-035",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trước khi ... / Sau khi ...\"?",
+      "prompt": "Trước khi ... / Sau khi ...",
+      "options": [
+        "〜まえに / 〜あとで",
+        "〜たことがある",
+        "〜つもり",
+        "〜ようになる"
+      ],
+      "answer": "〜まえに / 〜あとで",
+      "answer_index": 0,
+      "explanation": "「〜まえに / 〜あとで」: 「〜まえに」diễn tả 'trước khi làm gì' (động từ ở thể từ điển). 「〜あとで」diễn tả 'sau khi làm gì' (động từ ở thể た)."
+    },
+    {
+      "id": 195,
+      "type": "fill",
+      "level": "N4",
+      "grammar_id": "n4-035",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "寝る前に、歯を磨きます。",
+      "sentence_vi": "Trước khi ngủ tôi đánh răng.",
+      "prompt": "Trước khi ngủ tôi đánh răng.",
+      "options": [
+        "〜まえに / 〜あとで",
+        "〜と (điều kiện)",
+        "〜なら",
+        "〜たことがある"
+      ],
+      "answer": "〜まえに / 〜あとで",
+      "answer_index": 0,
+      "explanation": "「〜まえに / 〜あとで」(~mae ni / ~ato de): Trước khi ... / Sau khi .... Cấu trúc: [V từ điển]まえに / [Danh từ]のまえに  ‖  [V thể た]あとで / [Danh từ]のあとで"
+    }
+  ]
+}

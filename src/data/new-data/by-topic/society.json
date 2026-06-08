@@ -1,0 +1,4789 @@
+{
+  "level": "N3",
+  "topic": "society",
+  "topic_name_vi": "Xã hội & chính trị",
+  "total_vocab": 33,
+  "total_questions": 66,
+  "vocab_list": [
+    {
+      "word": "平和",
+      "topic": "society",
+      "reading": "へいわ",
+      "all_readings": [
+        "へいわ"
+      ],
+      "meaning_vi": "hòa bình",
+      "meaning_en": "peace, harmony",
+      "example": {
+        "jp": "世界平和を願います。",
+        "vi": "Tôi cầu nguyện cho hòa bình thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "平和",
+            "reading": "へいわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "戦争",
+      "topic": "society",
+      "reading": "せんそう",
+      "all_readings": [
+        "せんそう"
+      ],
+      "meaning_vi": "chiến tranh",
+      "meaning_en": "war",
+      "example": {
+        "jp": "戦争に反対します。",
+        "vi": "Tôi phản đối chiến tranh.",
+        "furigana": [
+          {
+            "text": "戦争",
+            "reading": "せんそう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "政治",
+      "topic": "society",
+      "reading": "せいじ",
+      "all_readings": [
+        "せいじ"
+      ],
+      "meaning_vi": "chính trị",
+      "meaning_en": "politics, government",
+      "example": {
+        "jp": "政治に関心があります。",
+        "vi": "Tôi quan tâm chính trị.",
+        "furigana": [
+          {
+            "text": "政治",
+            "reading": "せいじ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "政府",
+      "topic": "society",
+      "reading": "せいふ",
+      "all_readings": [
+        "せいふ"
+      ],
+      "meaning_vi": "chính phủ",
+      "meaning_en": "government, administration",
+      "example": {
+        "jp": "政府が発表しました。",
+        "vi": "Chính phủ đã công bố.",
+        "furigana": [
+          {
+            "text": "政府",
+            "reading": "せいふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "経済",
+      "topic": "society",
+      "reading": "けいざい",
+      "all_readings": [
+        "けいざい"
+      ],
+      "meaning_vi": "kinh tế",
+      "meaning_en": "economy, economics",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "石油",
+      "topic": "society",
+      "reading": "せきゆ",
+      "all_readings": [
+        "せきゆ"
+      ],
+      "meaning_vi": "dầu mỏ",
+      "meaning_en": "oil, petroleum",
+      "example": {
+        "jp": "石油の価格が上がりました。",
+        "vi": "Giá dầu mỏ đã tăng.",
+        "furigana": [
+          {
+            "text": "石油",
+            "reading": "せきゆ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "市民",
+      "topic": "society",
+      "reading": "しみん",
+      "all_readings": [
+        "しみん"
+      ],
+      "meaning_vi": "thị dân",
+      "meaning_en": "citizen, citizenry, public",
+      "example": {
+        "jp": "市民の意見を聞きます。",
+        "vi": "Lắng nghe ý kiến thị dân.",
+        "furigana": [
+          {
+            "text": "市民",
+            "reading": "しみん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "意見",
+            "reading": "いけん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "国民",
+      "topic": "society",
+      "reading": "こくみん",
+      "all_readings": [
+        "こくみん"
+      ],
+      "meaning_vi": "quốc dân",
+      "meaning_en": "people (of a country), nation, citizen",
+      "example": {
+        "jp": "国民全員の願いです。",
+        "vi": "Đây là nguyện vọng của toàn dân.",
+        "furigana": [
+          {
+            "text": "国民",
+            "reading": "こくみん"
+          },
+          {
+            "text": "全員",
+            "reading": "ぜんいん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "国家",
+      "topic": "society",
+      "reading": "こっか",
+      "all_readings": [
+        "こっか"
+      ],
+      "meaning_vi": "quốc gia",
+      "meaning_en": "state, country, nation",
+      "example": {
+        "jp": "国家のために働きます。",
+        "vi": "Tôi làm việc vì đất nước.",
+        "furigana": [
+          {
+            "text": "国家",
+            "reading": "こっか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "ため",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "国際",
+      "topic": "society",
+      "reading": "こくさい",
+      "all_readings": [
+        "こくさい"
+      ],
+      "meaning_vi": "quốc tế",
+      "meaning_en": "international",
+      "example": {
+        "jp": "国際会議に参加しました。",
+        "vi": "Tôi tham dự hội nghị quốc tế.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "国内",
+      "topic": "society",
+      "reading": "こくない",
+      "all_readings": [
+        "こくない",
+        "こくだい",
+        "くぬち"
+      ],
+      "meaning_vi": "trong nước",
+      "meaning_en": "internal, domestic",
+      "example": {
+        "jp": "国内旅行が好きです。",
+        "vi": "Tôi thích du lịch trong nước.",
+        "furigana": [
+          {
+            "text": "国内",
+            "reading": "こくない"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "国外",
+      "topic": "society",
+      "reading": "こくがい",
+      "all_readings": [
+        "こくがい"
+      ],
+      "meaning_vi": "ngoài nước",
+      "meaning_en": "outside the country, abroad",
+      "example": {
+        "jp": "国外に出張します。",
+        "vi": "Tôi đi công tác nước ngoài.",
+        "furigana": [
+          {
+            "text": "国外",
+            "reading": "こくがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "外国",
+      "topic": "society",
+      "reading": "がいこく",
+      "all_readings": [
+        "がいこく",
+        "そとぐに"
+      ],
+      "meaning_vi": "nước ngoài",
+      "meaning_en": "foreign country",
+      "example": {
+        "jp": "外国に行ったことがあります。",
+        "vi": "Tôi đã từng ra nước ngoài.",
+        "furigana": [
+          {
+            "text": "外国",
+            "reading": "がいこく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "海外",
+      "topic": "society",
+      "reading": "かいがい",
+      "all_readings": [
+        "かいがい"
+      ],
+      "meaning_vi": "hải ngoại",
+      "meaning_en": "foreign, abroad, overseas",
+      "example": {
+        "jp": "海外で働きたい。",
+        "vi": "Tôi muốn làm việc ở hải ngoại.",
+        "furigana": [
+          {
+            "text": "海外",
+            "reading": "かいがい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "世界",
+      "topic": "society",
+      "reading": "せかい",
+      "all_readings": [
+        "せかい"
+      ],
+      "meaning_vi": "thế giới",
+      "meaning_en": "the world, society, the universe",
+      "example": {
+        "jp": "世界中を旅したい。",
+        "vi": "Tôi muốn đi khắp thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "旅",
+            "reading": "たび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "住民",
+      "topic": "society",
+      "reading": "じゅうみん",
+      "all_readings": [
+        "じゅうみん"
+      ],
+      "meaning_vi": "cư dân",
+      "meaning_en": "inhabitant, resident, citizen",
+      "example": {
+        "jp": "住民が反対しています。",
+        "vi": "Cư dân đang phản đối.",
+        "furigana": [
+          {
+            "text": "住民",
+            "reading": "じゅうみん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "人口",
+      "topic": "society",
+      "reading": "じんこう",
+      "all_readings": [
+        "じんこう"
+      ],
+      "meaning_vi": "dân số",
+      "meaning_en": "population",
+      "example": {
+        "jp": "東京の人口は多い。",
+        "vi": "Dân số Tokyo đông.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "人口",
+            "reading": "じんこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "男性",
+      "topic": "society",
+      "reading": "だんせい",
+      "all_readings": [
+        "だんせい"
+      ],
+      "meaning_vi": "nam giới",
+      "meaning_en": "man, male",
+      "example": {
+        "jp": "男性のお客さんです。",
+        "vi": "Khách hàng là nam.",
+        "furigana": [
+          {
+            "text": "男性",
+            "reading": "だんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "客",
+            "reading": "きゃく"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "女性",
+      "topic": "society",
+      "reading": "じょせい",
+      "all_readings": [
+        "じょせい",
+        "にょしょう"
+      ],
+      "meaning_vi": "nữ giới",
+      "meaning_en": "woman, female",
+      "example": {
+        "jp": "女性に人気のお店。",
+        "vi": "Cửa hàng được phụ nữ yêu thích.",
+        "furigana": [
+          {
+            "text": "女性",
+            "reading": "じょせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "人気",
+            "reading": "にんき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "男女",
+      "topic": "society",
+      "reading": "だんじょ",
+      "all_readings": [
+        "だんじょ",
+        "なんにょ"
+      ],
+      "meaning_vi": "nam nữ",
+      "meaning_en": "men and women, man and woman, both sexes",
+      "example": {
+        "jp": "男女平等が大切です。",
+        "vi": "Bình đẳng nam nữ quan trọng.",
+        "furigana": [
+          {
+            "text": "男女",
+            "reading": "だんじょ"
+          },
+          {
+            "text": "平等",
+            "reading": "びょうどう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "少年",
+      "topic": "society",
+      "reading": "しょうねん",
+      "all_readings": [
+        "しょうねん"
+      ],
+      "meaning_vi": "thiếu niên",
+      "meaning_en": "boy, juvenile, young boy",
+      "example": {
+        "jp": "少年の頃の夢。",
+        "vi": "Ước mơ thời thiếu niên.",
+        "furigana": [
+          {
+            "text": "少年",
+            "reading": "しょうねん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "頃",
+            "reading": "ころ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "少女",
+      "topic": "society",
+      "reading": "しょうじょ",
+      "all_readings": [
+        "しょうじょ",
+        "おとめ"
+      ],
+      "meaning_vi": "thiếu nữ",
+      "meaning_en": "little girl, maiden, young lady",
+      "example": {
+        "jp": "少女が泣いています。",
+        "vi": "Cô bé đang khóc.",
+        "furigana": [
+          {
+            "text": "少女",
+            "reading": "しょうじょ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "若者",
+      "topic": "society",
+      "reading": "わかもの",
+      "all_readings": [
+        "わかもの"
+      ],
+      "meaning_vi": "người trẻ",
+      "meaning_en": "young man, young woman, young people",
+      "example": {
+        "jp": "若者文化を研究します。",
+        "vi": "Tôi nghiên cứu văn hóa giới trẻ.",
+        "furigana": [
+          {
+            "text": "若者",
+            "reading": "わかもの"
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "老人",
+      "topic": "society",
+      "reading": "ろうじん",
+      "all_readings": [
+        "ろうじん"
+      ],
+      "meaning_vi": "người già",
+      "meaning_en": "old person, senior citizen, the aged",
+      "example": {
+        "jp": "老人に席を譲りました。",
+        "vi": "Tôi nhường chỗ cho người già.",
+        "furigana": [
+          {
+            "text": "老人",
+            "reading": "ろうじん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "譲り",
+            "reading": "ゆずり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "成人",
+      "topic": "society",
+      "reading": "せいじん",
+      "all_readings": [
+        "せいじん"
+      ],
+      "meaning_vi": "người trưởng thành",
+      "meaning_en": "adult (esp. person 20 years old or over), grownup",
+      "example": {
+        "jp": "成人式に出ました。",
+        "vi": "Tôi đã dự lễ thành nhân.",
+        "furigana": [
+          {
+            "text": "成人",
+            "reading": "せいじん"
+          },
+          {
+            "text": "式",
+            "reading": "しき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "選挙",
+      "topic": "society",
+      "reading": "せんきょ",
+      "all_readings": [
+        "せんきょ"
+      ],
+      "meaning_vi": "bầu cử",
+      "meaning_en": "election",
+      "example": {
+        "jp": "選挙に行きました。",
+        "vi": "Tôi đã đi bầu cử.",
+        "furigana": [
+          {
+            "text": "選挙",
+            "reading": "せんきょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "当選",
+      "topic": "society",
+      "reading": "とうせん",
+      "all_readings": [
+        "とうせん"
+      ],
+      "meaning_vi": "trúng cử",
+      "meaning_en": "being elected",
+      "example": {
+        "jp": "彼は当選しました。",
+        "vi": "Anh ấy đã trúng cử.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "当選",
+            "reading": "とうせん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "投票",
+      "topic": "society",
+      "reading": "とうひょう",
+      "all_readings": [
+        "とうひょう"
+      ],
+      "meaning_vi": "bỏ phiếu",
+      "meaning_en": "voting, poll",
+      "example": {
+        "jp": "投票してきました。",
+        "vi": "Tôi vừa đi bỏ phiếu.",
+        "furigana": [
+          {
+            "text": "投票",
+            "reading": "とうひょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "き",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "権利",
+      "topic": "society",
+      "reading": "けんり",
+      "all_readings": [
+        "けんり"
+      ],
+      "meaning_vi": "quyền lợi",
+      "meaning_en": "right, privilege",
+      "example": {
+        "jp": "自分の権利を守ります。",
+        "vi": "Bảo vệ quyền lợi của mình.",
+        "furigana": [
+          {
+            "text": "自分",
+            "reading": "じぶん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "権利",
+            "reading": "けんり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "守り",
+            "reading": "まもり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "差別",
+      "topic": "society",
+      "reading": "さべつ",
+      "all_readings": [
+        "さべつ",
+        "しゃべつ",
+        "しゃべち"
+      ],
+      "meaning_vi": "phân biệt",
+      "meaning_en": "distinction, differentiation, discrimination",
+      "example": {
+        "jp": "差別は許されません。",
+        "vi": "Phân biệt là không thể tha thứ.",
+        "furigana": [
+          {
+            "text": "差別",
+            "reading": "さべつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "許さ",
+            "reading": "ゆるさ"
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文化",
+      "topic": "society",
+      "reading": "ぶんか",
+      "all_readings": [
+        "ぶんか"
+      ],
+      "meaning_vi": "văn hóa",
+      "meaning_en": "culture, civilization, civilisation",
+      "example": {
+        "jp": "日本の文化を学びたい。",
+        "vi": "Tôi muốn học văn hóa Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "文明",
+      "topic": "society",
+      "reading": "ぶんめい",
+      "all_readings": [
+        "ぶんめい"
+      ],
+      "meaning_vi": "văn minh",
+      "meaning_en": "civilization, civilisation, culture",
+      "example": {
+        "jp": "古代文明を研究します。",
+        "vi": "Nghiên cứu văn minh cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "文明",
+            "reading": "ぶんめい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "規制",
+      "topic": "society",
+      "reading": "きせい",
+      "all_readings": [
+        "きせい"
+      ],
+      "meaning_vi": "quy định, quy chế",
+      "meaning_en": "regulation, (traffic) policing, control",
+      "example": {
+        "jp": "新しい規制ができました。",
+        "vi": "Đã có quy định mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "規制",
+            "reading": "きせい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1487,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「平和」đọc là gì?",
+      "prompt": "平和",
+      "options": [
+        "せつび",
+        "まいにち",
+        "はかせ",
+        "へいわ"
+      ],
+      "answer": "へいわ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: hòa bình",
+      "example": {
+        "jp": "世界平和を願います。",
+        "vi": "Tôi cầu nguyện cho hòa bình thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "平和",
+            "reading": "へいわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1488,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「平和」có nghĩa là gì?",
+      "prompt": "平和",
+      "options": [
+        "thiếu nữ",
+        "hòa bình",
+        "chính trị",
+        "bầu cử"
+      ],
+      "answer": "hòa bình",
+      "answer_index": 1,
+      "explanation": "Cách đọc: へいわ",
+      "example": {
+        "jp": "世界平和を願います。",
+        "vi": "Tôi cầu nguyện cho hòa bình thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "平和",
+            "reading": "へいわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1489,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「戦争」đọc là gì?",
+      "prompt": "戦争",
+      "options": [
+        "ごかい",
+        "せんそう",
+        "きゅうりょう",
+        "せいかく"
+      ],
+      "answer": "せんそう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: chiến tranh",
+      "example": {
+        "jp": "戦争に反対します。",
+        "vi": "Tôi phản đối chiến tranh.",
+        "furigana": [
+          {
+            "text": "戦争",
+            "reading": "せんそう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1490,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「戦争」có nghĩa là gì?",
+      "prompt": "戦争",
+      "options": [
+        "trong nước",
+        "thị dân",
+        "thiếu niên",
+        "chiến tranh"
+      ],
+      "answer": "chiến tranh",
+      "answer_index": 3,
+      "explanation": "Cách đọc: せんそう",
+      "example": {
+        "jp": "戦争に反対します。",
+        "vi": "Tôi phản đối chiến tranh.",
+        "furigana": [
+          {
+            "text": "戦争",
+            "reading": "せんそう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1491,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「政治」đọc là gì?",
+      "prompt": "政治",
+      "options": [
+        "きんむ",
+        "せいじ",
+        "ちゅうもく",
+        "ちゅうがっこう"
+      ],
+      "answer": "せいじ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: chính trị",
+      "example": {
+        "jp": "政治に関心があります。",
+        "vi": "Tôi quan tâm chính trị.",
+        "furigana": [
+          {
+            "text": "政治",
+            "reading": "せいじ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1492,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「政治」có nghĩa là gì?",
+      "prompt": "政治",
+      "options": [
+        "chính trị",
+        "bầu cử",
+        "thiếu niên",
+        "quốc dân"
+      ],
+      "answer": "chính trị",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せいじ",
+      "example": {
+        "jp": "政治に関心があります。",
+        "vi": "Tôi quan tâm chính trị.",
+        "furigana": [
+          {
+            "text": "政治",
+            "reading": "せいじ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1493,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「政府」đọc là gì?",
+      "prompt": "政府",
+      "options": [
+        "さいご",
+        "ろうか",
+        "せいふ",
+        "しつぎょう"
+      ],
+      "answer": "せいふ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: chính phủ",
+      "example": {
+        "jp": "政府が発表しました。",
+        "vi": "Chính phủ đã công bố.",
+        "furigana": [
+          {
+            "text": "政府",
+            "reading": "せいふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1494,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「政府」có nghĩa là gì?",
+      "prompt": "政府",
+      "options": [
+        "bầu cử",
+        "chính phủ",
+        "quy định, quy chế",
+        "dân số"
+      ],
+      "answer": "chính phủ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: せいふ",
+      "example": {
+        "jp": "政府が発表しました。",
+        "vi": "Chính phủ đã công bố.",
+        "furigana": [
+          {
+            "text": "政府",
+            "reading": "せいふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1495,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「経済」đọc là gì?",
+      "prompt": "経済",
+      "options": [
+        "しんごう",
+        "けいざい",
+        "はいたつ",
+        "のうぎょう"
+      ],
+      "answer": "けいざい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: kinh tế",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1496,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「経済」có nghĩa là gì?",
+      "prompt": "経済",
+      "options": [
+        "cư dân",
+        "bỏ phiếu",
+        "kinh tế",
+        "chiến tranh"
+      ],
+      "answer": "kinh tế",
+      "answer_index": 2,
+      "explanation": "Cách đọc: けいざい",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1535,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「石油」đọc là gì?",
+      "prompt": "石油",
+      "options": [
+        "かちょう",
+        "せきゆ",
+        "はっけん",
+        "としょかん"
+      ],
+      "answer": "せきゆ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: dầu mỏ",
+      "example": {
+        "jp": "石油の価格が上がりました。",
+        "vi": "Giá dầu mỏ đã tăng.",
+        "furigana": [
+          {
+            "text": "石油",
+            "reading": "せきゆ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1536,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「石油」có nghĩa là gì?",
+      "prompt": "石油",
+      "options": [
+        "bỏ phiếu",
+        "văn minh",
+        "người già",
+        "dầu mỏ"
+      ],
+      "answer": "dầu mỏ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: せきゆ",
+      "example": {
+        "jp": "石油の価格が上がりました。",
+        "vi": "Giá dầu mỏ đã tăng.",
+        "furigana": [
+          {
+            "text": "石油",
+            "reading": "せきゆ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1569,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「市民」đọc là gì?",
+      "prompt": "市民",
+      "options": [
+        "さべつ",
+        "まいつき",
+        "しみん",
+        "かくにん"
+      ],
+      "answer": "しみん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thị dân",
+      "example": {
+        "jp": "市民の意見を聞きます。",
+        "vi": "Lắng nghe ý kiến thị dân.",
+        "furigana": [
+          {
+            "text": "市民",
+            "reading": "しみん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "意見",
+            "reading": "いけん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1570,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「市民」có nghĩa là gì?",
+      "prompt": "市民",
+      "options": [
+        "nam nữ",
+        "thị dân",
+        "dầu mỏ",
+        "người già"
+      ],
+      "answer": "thị dân",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しみん",
+      "example": {
+        "jp": "市民の意見を聞きます。",
+        "vi": "Lắng nghe ý kiến thị dân.",
+        "furigana": [
+          {
+            "text": "市民",
+            "reading": "しみん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "意見",
+            "reading": "いけん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1571,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「国民」đọc là gì?",
+      "prompt": "国民",
+      "options": [
+        "ちゅうしょく",
+        "こくみん",
+        "ちょきん",
+        "れんしゅう"
+      ],
+      "answer": "こくみん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: quốc dân",
+      "example": {
+        "jp": "国民全員の願いです。",
+        "vi": "Đây là nguyện vọng của toàn dân.",
+        "furigana": [
+          {
+            "text": "国民",
+            "reading": "こくみん"
+          },
+          {
+            "text": "全員",
+            "reading": "ぜんいん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1572,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「国民」có nghĩa là gì?",
+      "prompt": "国民",
+      "options": [
+        "người trẻ",
+        "hải ngoại",
+        "quốc dân",
+        "nam giới"
+      ],
+      "answer": "quốc dân",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こくみん",
+      "example": {
+        "jp": "国民全員の願いです。",
+        "vi": "Đây là nguyện vọng của toàn dân.",
+        "furigana": [
+          {
+            "text": "国民",
+            "reading": "こくみん"
+          },
+          {
+            "text": "全員",
+            "reading": "ぜんいん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1573,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「国家」đọc là gì?",
+      "prompt": "国家",
+      "options": [
+        "こっか",
+        "げんざい",
+        "けが",
+        "かんりょう"
+      ],
+      "answer": "こっか",
+      "answer_index": 0,
+      "explanation": "Nghĩa: quốc gia",
+      "example": {
+        "jp": "国家のために働きます。",
+        "vi": "Tôi làm việc vì đất nước.",
+        "furigana": [
+          {
+            "text": "国家",
+            "reading": "こっか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "ため",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1574,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「国家」có nghĩa là gì?",
+      "prompt": "国家",
+      "options": [
+        "trúng cử",
+        "người già",
+        "hòa bình",
+        "quốc gia"
+      ],
+      "answer": "quốc gia",
+      "answer_index": 3,
+      "explanation": "Cách đọc: こっか",
+      "example": {
+        "jp": "国家のために働きます。",
+        "vi": "Tôi làm việc vì đất nước.",
+        "furigana": [
+          {
+            "text": "国家",
+            "reading": "こっか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "ため",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1575,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「国際」đọc là gì?",
+      "prompt": "国際",
+      "options": [
+        "かいとう",
+        "せいべつ",
+        "こくさい",
+        "おんがく"
+      ],
+      "answer": "こくさい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: quốc tế",
+      "example": {
+        "jp": "国際会議に参加しました。",
+        "vi": "Tôi tham dự hội nghị quốc tế.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1576,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「国際」có nghĩa là gì?",
+      "prompt": "国際",
+      "options": [
+        "quốc tế",
+        "người trẻ",
+        "văn hóa",
+        "dầu mỏ"
+      ],
+      "answer": "quốc tế",
+      "answer_index": 0,
+      "explanation": "Cách đọc: こくさい",
+      "example": {
+        "jp": "国際会議に参加しました。",
+        "vi": "Tôi tham dự hội nghị quốc tế.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1577,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「国内」đọc là gì?",
+      "prompt": "国内",
+      "options": [
+        "へんじ",
+        "ごご",
+        "こうりゅう",
+        "こくない"
+      ],
+      "answer": "こくない",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trong nước",
+      "example": {
+        "jp": "国内旅行が好きです。",
+        "vi": "Tôi thích du lịch trong nước.",
+        "furigana": [
+          {
+            "text": "国内",
+            "reading": "こくない"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1578,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「国内」có nghĩa là gì?",
+      "prompt": "国内",
+      "options": [
+        "trong nước",
+        "thiếu niên",
+        "quốc gia",
+        "người trưởng thành"
+      ],
+      "answer": "trong nước",
+      "answer_index": 0,
+      "explanation": "Cách đọc: こくない",
+      "example": {
+        "jp": "国内旅行が好きです。",
+        "vi": "Tôi thích du lịch trong nước.",
+        "furigana": [
+          {
+            "text": "国内",
+            "reading": "こくない"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1579,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「国外」đọc là gì?",
+      "prompt": "国外",
+      "options": [
+        "くふう",
+        "へんとう",
+        "こんや",
+        "こくがい"
+      ],
+      "answer": "こくがい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngoài nước",
+      "example": {
+        "jp": "国外に出張します。",
+        "vi": "Tôi đi công tác nước ngoài.",
+        "furigana": [
+          {
+            "text": "国外",
+            "reading": "こくがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1580,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「国外」có nghĩa là gì?",
+      "prompt": "国外",
+      "options": [
+        "thiếu nữ",
+        "chiến tranh",
+        "ngoài nước",
+        "thiếu niên"
+      ],
+      "answer": "ngoài nước",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こくがい",
+      "example": {
+        "jp": "国外に出張します。",
+        "vi": "Tôi đi công tác nước ngoài.",
+        "furigana": [
+          {
+            "text": "国外",
+            "reading": "こくがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1581,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「外国」đọc là gì?",
+      "prompt": "外国",
+      "options": [
+        "ふるほん",
+        "ざんぎょう",
+        "がいこく",
+        "せいかつ"
+      ],
+      "answer": "がいこく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nước ngoài",
+      "example": {
+        "jp": "外国に行ったことがあります。",
+        "vi": "Tôi đã từng ra nước ngoài.",
+        "furigana": [
+          {
+            "text": "外国",
+            "reading": "がいこく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1582,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「外国」có nghĩa là gì?",
+      "prompt": "外国",
+      "options": [
+        "nước ngoài",
+        "văn minh",
+        "hải ngoại",
+        "bầu cử"
+      ],
+      "answer": "nước ngoài",
+      "answer_index": 0,
+      "explanation": "Cách đọc: がいこく",
+      "example": {
+        "jp": "外国に行ったことがあります。",
+        "vi": "Tôi đã từng ra nước ngoài.",
+        "furigana": [
+          {
+            "text": "外国",
+            "reading": "がいこく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1583,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「海外」đọc là gì?",
+      "prompt": "海外",
+      "options": [
+        "かかく",
+        "かいがい",
+        "しんめんもく",
+        "べんり"
+      ],
+      "answer": "かいがい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hải ngoại",
+      "example": {
+        "jp": "海外で働きたい。",
+        "vi": "Tôi muốn làm việc ở hải ngoại.",
+        "furigana": [
+          {
+            "text": "海外",
+            "reading": "かいがい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1584,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「海外」có nghĩa là gì?",
+      "prompt": "海外",
+      "options": [
+        "hải ngoại",
+        "chiến tranh",
+        "chính trị",
+        "quy định, quy chế"
+      ],
+      "answer": "hải ngoại",
+      "answer_index": 0,
+      "explanation": "Cách đọc: かいがい",
+      "example": {
+        "jp": "海外で働きたい。",
+        "vi": "Tôi muốn làm việc ở hải ngoại.",
+        "furigana": [
+          {
+            "text": "海外",
+            "reading": "かいがい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1585,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「世界」đọc là gì?",
+      "prompt": "世界",
+      "options": [
+        "とうろん",
+        "ほんもの",
+        "せかい",
+        "とうあん"
+      ],
+      "answer": "せかい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thế giới",
+      "example": {
+        "jp": "世界中を旅したい。",
+        "vi": "Tôi muốn đi khắp thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "旅",
+            "reading": "たび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1586,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「世界」có nghĩa là gì?",
+      "prompt": "世界",
+      "options": [
+        "người trưởng thành",
+        "chính phủ",
+        "thế giới",
+        "văn hóa"
+      ],
+      "answer": "thế giới",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せかい",
+      "example": {
+        "jp": "世界中を旅したい。",
+        "vi": "Tôi muốn đi khắp thế giới.",
+        "furigana": [
+          {
+            "text": "世界",
+            "reading": "せかい"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "旅",
+            "reading": "たび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1595,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「住民」đọc là gì?",
+      "prompt": "住民",
+      "options": [
+        "じゅうみん",
+        "どりょく",
+        "じじつ",
+        "いりぐち"
+      ],
+      "answer": "じゅうみん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: cư dân",
+      "example": {
+        "jp": "住民が反対しています。",
+        "vi": "Cư dân đang phản đối.",
+        "furigana": [
+          {
+            "text": "住民",
+            "reading": "じゅうみん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1596,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「住民」có nghĩa là gì?",
+      "prompt": "住民",
+      "options": [
+        "trúng cử",
+        "dân số",
+        "cư dân",
+        "chính trị"
+      ],
+      "answer": "cư dân",
+      "answer_index": 2,
+      "explanation": "Cách đọc: じゅうみん",
+      "example": {
+        "jp": "住民が反対しています。",
+        "vi": "Cư dân đang phản đối.",
+        "furigana": [
+          {
+            "text": "住民",
+            "reading": "じゅうみん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "反対",
+            "reading": "はんたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1597,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「人口」đọc là gì?",
+      "prompt": "人口",
+      "options": [
+        "わだい",
+        "としょ",
+        "こうぎ",
+        "じんこう"
+      ],
+      "answer": "じんこう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: dân số",
+      "example": {
+        "jp": "東京の人口は多い。",
+        "vi": "Dân số Tokyo đông.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "人口",
+            "reading": "じんこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1598,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「人口」có nghĩa là gì?",
+      "prompt": "人口",
+      "options": [
+        "người trưởng thành",
+        "dân số",
+        "kinh tế",
+        "thị dân"
+      ],
+      "answer": "dân số",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じんこう",
+      "example": {
+        "jp": "東京の人口は多い。",
+        "vi": "Dân số Tokyo đông.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "人口",
+            "reading": "じんこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1601,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「男性」đọc là gì?",
+      "prompt": "男性",
+      "options": [
+        "しゅっぱつ",
+        "だんせい",
+        "じんぶつ",
+        "はつめい"
+      ],
+      "answer": "だんせい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nam giới",
+      "example": {
+        "jp": "男性のお客さんです。",
+        "vi": "Khách hàng là nam.",
+        "furigana": [
+          {
+            "text": "男性",
+            "reading": "だんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "客",
+            "reading": "きゃく"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1602,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「男性」có nghĩa là gì?",
+      "prompt": "男性",
+      "options": [
+        "văn hóa",
+        "quốc gia",
+        "thiếu nữ",
+        "nam giới"
+      ],
+      "answer": "nam giới",
+      "answer_index": 3,
+      "explanation": "Cách đọc: だんせい",
+      "example": {
+        "jp": "男性のお客さんです。",
+        "vi": "Khách hàng là nam.",
+        "furigana": [
+          {
+            "text": "男性",
+            "reading": "だんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "客",
+            "reading": "きゃく"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1603,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「女性」đọc là gì?",
+      "prompt": "女性",
+      "options": [
+        "しんせき",
+        "どくりつ",
+        "じょせい",
+        "かいが"
+      ],
+      "answer": "じょせい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nữ giới",
+      "example": {
+        "jp": "女性に人気のお店。",
+        "vi": "Cửa hàng được phụ nữ yêu thích.",
+        "furigana": [
+          {
+            "text": "女性",
+            "reading": "じょせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "人気",
+            "reading": "にんき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1604,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「女性」có nghĩa là gì?",
+      "prompt": "女性",
+      "options": [
+        "thị dân",
+        "trong nước",
+        "nữ giới",
+        "chiến tranh"
+      ],
+      "answer": "nữ giới",
+      "answer_index": 2,
+      "explanation": "Cách đọc: じょせい",
+      "example": {
+        "jp": "女性に人気のお店。",
+        "vi": "Cửa hàng được phụ nữ yêu thích.",
+        "furigana": [
+          {
+            "text": "女性",
+            "reading": "じょせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "人気",
+            "reading": "にんき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1605,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「男女」đọc là gì?",
+      "prompt": "男女",
+      "options": [
+        "だんじょ",
+        "せいかく",
+        "ははおや",
+        "せいかつ"
+      ],
+      "answer": "だんじょ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: nam nữ",
+      "example": {
+        "jp": "男女平等が大切です。",
+        "vi": "Bình đẳng nam nữ quan trọng.",
+        "furigana": [
+          {
+            "text": "男女",
+            "reading": "だんじょ"
+          },
+          {
+            "text": "平等",
+            "reading": "びょうどう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1606,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「男女」có nghĩa là gì?",
+      "prompt": "男女",
+      "options": [
+        "nam nữ",
+        "người già",
+        "quốc tế",
+        "phân biệt"
+      ],
+      "answer": "nam nữ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: だんじょ",
+      "example": {
+        "jp": "男女平等が大切です。",
+        "vi": "Bình đẳng nam nữ quan trọng.",
+        "furigana": [
+          {
+            "text": "男女",
+            "reading": "だんじょ"
+          },
+          {
+            "text": "平等",
+            "reading": "びょうどう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1607,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「少年」đọc là gì?",
+      "prompt": "少年",
+      "options": [
+        "しょうねん",
+        "くうこう",
+        "さべつ",
+        "たいわ"
+      ],
+      "answer": "しょうねん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thiếu niên",
+      "example": {
+        "jp": "少年の頃の夢。",
+        "vi": "Ước mơ thời thiếu niên.",
+        "furigana": [
+          {
+            "text": "少年",
+            "reading": "しょうねん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "頃",
+            "reading": "ころ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1608,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「少年」có nghĩa là gì?",
+      "prompt": "少年",
+      "options": [
+        "hòa bình",
+        "thiếu niên",
+        "chính phủ",
+        "phân biệt"
+      ],
+      "answer": "thiếu niên",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょうねん",
+      "example": {
+        "jp": "少年の頃の夢。",
+        "vi": "Ước mơ thời thiếu niên.",
+        "furigana": [
+          {
+            "text": "少年",
+            "reading": "しょうねん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "頃",
+            "reading": "ころ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1609,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「少女」đọc là gì?",
+      "prompt": "少女",
+      "options": [
+        "しょうじょ",
+        "きじ",
+        "じかん",
+        "びみ"
+      ],
+      "answer": "しょうじょ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thiếu nữ",
+      "example": {
+        "jp": "少女が泣いています。",
+        "vi": "Cô bé đang khóc.",
+        "furigana": [
+          {
+            "text": "少女",
+            "reading": "しょうじょ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1610,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「少女」có nghĩa là gì?",
+      "prompt": "少女",
+      "options": [
+        "chiến tranh",
+        "thiếu nữ",
+        "bỏ phiếu",
+        "hòa bình"
+      ],
+      "answer": "thiếu nữ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょうじょ",
+      "example": {
+        "jp": "少女が泣いています。",
+        "vi": "Cô bé đang khóc.",
+        "furigana": [
+          {
+            "text": "少女",
+            "reading": "しょうじょ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1611,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「若者」đọc là gì?",
+      "prompt": "若者",
+      "options": [
+        "うんめい",
+        "わかもの",
+        "しょうたい",
+        "ぎんこう"
+      ],
+      "answer": "わかもの",
+      "answer_index": 1,
+      "explanation": "Nghĩa: người trẻ",
+      "example": {
+        "jp": "若者文化を研究します。",
+        "vi": "Tôi nghiên cứu văn hóa giới trẻ.",
+        "furigana": [
+          {
+            "text": "若者",
+            "reading": "わかもの"
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1612,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「若者」có nghĩa là gì?",
+      "prompt": "若者",
+      "options": [
+        "thị dân",
+        "người trẻ",
+        "nước ngoài",
+        "thiếu niên"
+      ],
+      "answer": "người trẻ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: わかもの",
+      "example": {
+        "jp": "若者文化を研究します。",
+        "vi": "Tôi nghiên cứu văn hóa giới trẻ.",
+        "furigana": [
+          {
+            "text": "若者",
+            "reading": "わかもの"
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1613,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「老人」đọc là gì?",
+      "prompt": "老人",
+      "options": [
+        "げいじゅつ",
+        "ろうじん",
+        "おもいで",
+        "しょくどう"
+      ],
+      "answer": "ろうじん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: người già",
+      "example": {
+        "jp": "老人に席を譲りました。",
+        "vi": "Tôi nhường chỗ cho người già.",
+        "furigana": [
+          {
+            "text": "老人",
+            "reading": "ろうじん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "譲り",
+            "reading": "ゆずり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1614,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「老人」có nghĩa là gì?",
+      "prompt": "老人",
+      "options": [
+        "thiếu niên",
+        "ngoài nước",
+        "hòa bình",
+        "người già"
+      ],
+      "answer": "người già",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ろうじん",
+      "example": {
+        "jp": "老人に席を譲りました。",
+        "vi": "Tôi nhường chỗ cho người già.",
+        "furigana": [
+          {
+            "text": "老人",
+            "reading": "ろうじん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "譲り",
+            "reading": "ゆずり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1615,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「成人」đọc là gì?",
+      "prompt": "成人",
+      "options": [
+        "かつどう",
+        "じゅしん",
+        "かちょう",
+        "せいじん"
+      ],
+      "answer": "せいじん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: người trưởng thành",
+      "example": {
+        "jp": "成人式に出ました。",
+        "vi": "Tôi đã dự lễ thành nhân.",
+        "furigana": [
+          {
+            "text": "成人",
+            "reading": "せいじん"
+          },
+          {
+            "text": "式",
+            "reading": "しき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1616,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「成人」có nghĩa là gì?",
+      "prompt": "成人",
+      "options": [
+        "chính trị",
+        "người già",
+        "người trưởng thành",
+        "nam giới"
+      ],
+      "answer": "người trưởng thành",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せいじん",
+      "example": {
+        "jp": "成人式に出ました。",
+        "vi": "Tôi đã dự lễ thành nhân.",
+        "furigana": [
+          {
+            "text": "成人",
+            "reading": "せいじん"
+          },
+          {
+            "text": "式",
+            "reading": "しき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1679,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「選挙」đọc là gì?",
+      "prompt": "選挙",
+      "options": [
+        "じゆう",
+        "せんきょ",
+        "しんがた",
+        "こてん"
+      ],
+      "answer": "せんきょ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bầu cử",
+      "example": {
+        "jp": "選挙に行きました。",
+        "vi": "Tôi đã đi bầu cử.",
+        "furigana": [
+          {
+            "text": "選挙",
+            "reading": "せんきょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1680,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「選挙」có nghĩa là gì?",
+      "prompt": "選挙",
+      "options": [
+        "dầu mỏ",
+        "nữ giới",
+        "bầu cử",
+        "quốc dân"
+      ],
+      "answer": "bầu cử",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せんきょ",
+      "example": {
+        "jp": "選挙に行きました。",
+        "vi": "Tôi đã đi bầu cử.",
+        "furigana": [
+          {
+            "text": "選挙",
+            "reading": "せんきょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1681,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「当選」đọc là gì?",
+      "prompt": "当選",
+      "options": [
+        "じゅんび",
+        "だんじょ",
+        "とうせん",
+        "ゆうりょう"
+      ],
+      "answer": "とうせん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: trúng cử",
+      "example": {
+        "jp": "彼は当選しました。",
+        "vi": "Anh ấy đã trúng cử.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "当選",
+            "reading": "とうせん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1682,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「当選」có nghĩa là gì?",
+      "prompt": "当選",
+      "options": [
+        "hòa bình",
+        "chính phủ",
+        "trúng cử",
+        "nam nữ"
+      ],
+      "answer": "trúng cử",
+      "answer_index": 2,
+      "explanation": "Cách đọc: とうせん",
+      "example": {
+        "jp": "彼は当選しました。",
+        "vi": "Anh ấy đã trúng cử.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "当選",
+            "reading": "とうせん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1683,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「投票」đọc là gì?",
+      "prompt": "投票",
+      "options": [
+        "いんりょう",
+        "とうひょう",
+        "ぎょぎょう",
+        "ねんれい"
+      ],
+      "answer": "とうひょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bỏ phiếu",
+      "example": {
+        "jp": "投票してきました。",
+        "vi": "Tôi vừa đi bỏ phiếu.",
+        "furigana": [
+          {
+            "text": "投票",
+            "reading": "とうひょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "き",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1684,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「投票」có nghĩa là gì?",
+      "prompt": "投票",
+      "options": [
+        "thiếu niên",
+        "hòa bình",
+        "bỏ phiếu",
+        "văn hóa"
+      ],
+      "answer": "bỏ phiếu",
+      "answer_index": 2,
+      "explanation": "Cách đọc: とうひょう",
+      "example": {
+        "jp": "投票してきました。",
+        "vi": "Tôi vừa đi bỏ phiếu.",
+        "furigana": [
+          {
+            "text": "投票",
+            "reading": "とうひょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "き",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1747,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「権利」đọc là gì?",
+      "prompt": "権利",
+      "options": [
+        "けんり",
+        "しゃいん",
+        "こくがい",
+        "げいのうじん"
+      ],
+      "answer": "けんり",
+      "answer_index": 0,
+      "explanation": "Nghĩa: quyền lợi",
+      "example": {
+        "jp": "自分の権利を守ります。",
+        "vi": "Bảo vệ quyền lợi của mình.",
+        "furigana": [
+          {
+            "text": "自分",
+            "reading": "じぶん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "権利",
+            "reading": "けんり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "守り",
+            "reading": "まもり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1748,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「権利」có nghĩa là gì?",
+      "prompt": "権利",
+      "options": [
+        "quốc tế",
+        "dầu mỏ",
+        "nước ngoài",
+        "quyền lợi"
+      ],
+      "answer": "quyền lợi",
+      "answer_index": 3,
+      "explanation": "Cách đọc: けんり",
+      "example": {
+        "jp": "自分の権利を守ります。",
+        "vi": "Bảo vệ quyền lợi của mình.",
+        "furigana": [
+          {
+            "text": "自分",
+            "reading": "じぶん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "権利",
+            "reading": "けんり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "守り",
+            "reading": "まもり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1759,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「差別」đọc là gì?",
+      "prompt": "差別",
+      "options": [
+        "おもいで",
+        "きょうりょくしゃ",
+        "かいしゃ",
+        "さべつ"
+      ],
+      "answer": "さべつ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phân biệt",
+      "example": {
+        "jp": "差別は許されません。",
+        "vi": "Phân biệt là không thể tha thứ.",
+        "furigana": [
+          {
+            "text": "差別",
+            "reading": "さべつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "許さ",
+            "reading": "ゆるさ"
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1760,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「差別」có nghĩa là gì?",
+      "prompt": "差別",
+      "options": [
+        "phân biệt",
+        "quy định, quy chế",
+        "bỏ phiếu",
+        "dầu mỏ"
+      ],
+      "answer": "phân biệt",
+      "answer_index": 0,
+      "explanation": "Cách đọc: さべつ",
+      "example": {
+        "jp": "差別は許されません。",
+        "vi": "Phân biệt là không thể tha thứ.",
+        "furigana": [
+          {
+            "text": "差別",
+            "reading": "さべつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "許さ",
+            "reading": "ゆるさ"
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1771,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「文化」đọc là gì?",
+      "prompt": "文化",
+      "options": [
+        "かいけい",
+        "りゆう",
+        "きょか",
+        "ぶんか"
+      ],
+      "answer": "ぶんか",
+      "answer_index": 3,
+      "explanation": "Nghĩa: văn hóa",
+      "example": {
+        "jp": "日本の文化を学びたい。",
+        "vi": "Tôi muốn học văn hóa Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1772,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「文化」có nghĩa là gì?",
+      "prompt": "文化",
+      "options": [
+        "người già",
+        "văn hóa",
+        "quy định, quy chế",
+        "thiếu nữ"
+      ],
+      "answer": "văn hóa",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ぶんか",
+      "example": {
+        "jp": "日本の文化を学びたい。",
+        "vi": "Tôi muốn học văn hóa Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1773,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「文明」đọc là gì?",
+      "prompt": "文明",
+      "options": [
+        "しゅっせき",
+        "くうふく",
+        "ぶんめい",
+        "きゅうけい"
+      ],
+      "answer": "ぶんめい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: văn minh",
+      "example": {
+        "jp": "古代文明を研究します。",
+        "vi": "Nghiên cứu văn minh cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "文明",
+            "reading": "ぶんめい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1774,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「文明」có nghĩa là gì?",
+      "prompt": "文明",
+      "options": [
+        "người già",
+        "văn minh",
+        "nam giới",
+        "cư dân"
+      ],
+      "answer": "văn minh",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ぶんめい",
+      "example": {
+        "jp": "古代文明を研究します。",
+        "vi": "Nghiên cứu văn minh cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "文明",
+            "reading": "ぶんめい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "研究",
+            "reading": "けんきゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1855,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "society",
+      "question": "「規制」đọc là gì?",
+      "prompt": "規制",
+      "options": [
+        "にゅうがく",
+        "きせい",
+        "かくにん",
+        "ひじょうぐち"
+      ],
+      "answer": "きせい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: quy định, quy chế",
+      "example": {
+        "jp": "新しい規制ができました。",
+        "vi": "Đã có quy định mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "規制",
+            "reading": "きせい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1856,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "society",
+      "question": "「規制」có nghĩa là gì?",
+      "prompt": "規制",
+      "options": [
+        "quốc dân",
+        "quốc gia",
+        "quyền lợi",
+        "quy định, quy chế"
+      ],
+      "answer": "quy định, quy chế",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きせい",
+      "example": {
+        "jp": "新しい規制ができました。",
+        "vi": "Đã có quy định mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "規制",
+            "reading": "きせい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

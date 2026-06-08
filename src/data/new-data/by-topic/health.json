@@ -1,0 +1,2596 @@
+{
+  "level": "N3",
+  "topic": "health",
+  "topic_name_vi": "Sức khỏe & y tế",
+  "total_vocab": 18,
+  "total_questions": 36,
+  "vocab_list": [
+    {
+      "word": "食欲",
+      "topic": "health",
+      "reading": "しょくよく",
+      "all_readings": [
+        "しょくよく"
+      ],
+      "meaning_vi": "sự thèm ăn",
+      "meaning_en": "appetite (for food)",
+      "example": {
+        "jp": "最近食欲がありません。",
+        "vi": "Gần đây tôi không có cảm giác thèm ăn.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "食欲",
+            "reading": "しょくよく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "病気",
+      "topic": "health",
+      "reading": "びょうき",
+      "all_readings": [
+        "びょうき"
+      ],
+      "meaning_vi": "bệnh",
+      "meaning_en": "illness (usu. excluding minor ailments, e.g. colds), disease, sickness",
+      "example": {
+        "jp": "病気で会社を休みました。",
+        "vi": "Tôi nghỉ làm vì bị bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "休み",
+            "reading": "やすみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "病院",
+      "topic": "health",
+      "reading": "びょういん",
+      "all_readings": [
+        "びょういん"
+      ],
+      "meaning_vi": "bệnh viện",
+      "meaning_en": "hospital, clinic, doctor's office",
+      "example": {
+        "jp": "病院へ行きます。",
+        "vi": "Tôi đi bệnh viện.",
+        "furigana": [
+          {
+            "text": "病院",
+            "reading": "びょういん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "医者",
+      "topic": "health",
+      "reading": "いしゃ",
+      "all_readings": [
+        "いしゃ"
+      ],
+      "meaning_vi": "bác sĩ",
+      "meaning_en": "(medical) doctor, physician",
+      "example": {
+        "jp": "医者に診てもらいました。",
+        "vi": "Tôi đã được bác sĩ khám.",
+        "furigana": [
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "診",
+            "reading": "み"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "もらい",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "看護",
+      "topic": "health",
+      "reading": "かんご",
+      "all_readings": [
+        "かんご"
+      ],
+      "meaning_vi": "điều dưỡng",
+      "meaning_en": "nursing, (army) nurse",
+      "example": {
+        "jp": "看護の仕事は大変です。",
+        "vi": "Công việc điều dưỡng rất vất vả.",
+        "furigana": [
+          {
+            "text": "看護",
+            "reading": "かんご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大変",
+            "reading": "たいへん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "治療",
+      "topic": "health",
+      "reading": "ちりょう",
+      "all_readings": [
+        "ちりょう",
+        "じりょう"
+      ],
+      "meaning_vi": "điều trị",
+      "meaning_en": "(medical) treatment, care, therapy",
+      "example": {
+        "jp": "治療を受けています。",
+        "vi": "Tôi đang được điều trị.",
+        "furigana": [
+          {
+            "text": "治療",
+            "reading": "ちりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "薬局",
+      "topic": "health",
+      "reading": "やっきょく",
+      "all_readings": [
+        "やっきょく"
+      ],
+      "meaning_vi": "hiệu thuốc",
+      "meaning_en": "pharmacy, drugstore, chemist's (shop)",
+      "example": {
+        "jp": "薬局で薬を買いました。",
+        "vi": "Tôi mua thuốc ở hiệu thuốc.",
+        "furigana": [
+          {
+            "text": "薬局",
+            "reading": "やっきょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "薬",
+            "reading": "くすり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "健康",
+      "topic": "health",
+      "reading": "けんこう",
+      "all_readings": [
+        "けんこう"
+      ],
+      "meaning_vi": "sức khỏe",
+      "meaning_en": "health",
+      "example": {
+        "jp": "健康が一番大切です。",
+        "vi": "Sức khỏe là quan trọng nhất.",
+        "furigana": [
+          {
+            "text": "健康",
+            "reading": "けんこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "怪我",
+      "topic": "health",
+      "reading": "けが",
+      "all_readings": [
+        "けが",
+        "ケガ"
+      ],
+      "meaning_vi": "thương tích",
+      "meaning_en": "injury (to animate object), hurt",
+      "example": {
+        "jp": "怪我をしないように気をつけて。",
+        "vi": "Hãy cẩn thận để không bị thương.",
+        "furigana": [
+          {
+            "text": "怪我",
+            "reading": "けが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "よう",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "入院",
+      "topic": "health",
+      "reading": "にゅういん",
+      "all_readings": [
+        "にゅういん"
+      ],
+      "meaning_vi": "nhập viện",
+      "meaning_en": "hospitalization, hospitalisation",
+      "example": {
+        "jp": "祖父が入院しました。",
+        "vi": "Ông tôi đã nhập viện.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "入院",
+            "reading": "にゅういん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "退院",
+      "topic": "health",
+      "reading": "たいいん",
+      "all_readings": [
+        "たいいん"
+      ],
+      "meaning_vi": "xuất viện",
+      "meaning_en": "leaving hospital, discharge from hospital",
+      "example": {
+        "jp": "明日退院します。",
+        "vi": "Ngày mai tôi xuất viện.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "退院",
+            "reading": "たいいん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "手術",
+      "topic": "health",
+      "reading": "しゅじゅつ",
+      "all_readings": [
+        "しゅじゅつ",
+        "しゅずつ"
+      ],
+      "meaning_vi": "phẫu thuật",
+      "meaning_en": "surgery, operation, procedure",
+      "example": {
+        "jp": "来週手術を受けます。",
+        "vi": "Tuần sau tôi sẽ phẫu thuật.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "手術",
+            "reading": "しゅじゅつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "検査",
+      "topic": "health",
+      "reading": "けんさ",
+      "all_readings": [
+        "けんさ"
+      ],
+      "meaning_vi": "kiểm tra, xét nghiệm",
+      "meaning_en": "inspection (e.g. customs, factory), examination, scan (e.g. MRI, PET, etc.)",
+      "example": {
+        "jp": "血液検査をしました。",
+        "vi": "Tôi đã xét nghiệm máu.",
+        "furigana": [
+          {
+            "text": "血液",
+            "reading": "けつえき"
+          },
+          {
+            "text": "検査",
+            "reading": "けんさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予防",
+      "topic": "health",
+      "reading": "よぼう",
+      "all_readings": [
+        "よぼう"
+      ],
+      "meaning_vi": "phòng ngừa",
+      "meaning_en": "prevention, precaution, protection against",
+      "example": {
+        "jp": "病気の予防が大切です。",
+        "vi": "Phòng ngừa bệnh tật rất quan trọng.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予防",
+            "reading": "よぼう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "風邪",
+      "topic": "health",
+      "reading": "かぜ",
+      "all_readings": [
+        "かぜ",
+        "ふうじゃ"
+      ],
+      "meaning_vi": "cảm lạnh",
+      "meaning_en": "(common) cold, influenza, flu",
+      "example": {
+        "jp": "風邪を引きました。",
+        "vi": "Tôi bị cảm.",
+        "furigana": [
+          {
+            "text": "風邪",
+            "reading": "かぜ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "引き",
+            "reading": "ひき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "頭痛",
+      "topic": "health",
+      "reading": "ずつう",
+      "all_readings": [
+        "ずつう"
+      ],
+      "meaning_vi": "đau đầu",
+      "meaning_en": "headache",
+      "example": {
+        "jp": "頭痛がします。",
+        "vi": "Tôi bị đau đầu.",
+        "furigana": [
+          {
+            "text": "頭痛",
+            "reading": "ずつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "腹痛",
+      "topic": "health",
+      "reading": "ふくつう",
+      "all_readings": [
+        "ふくつう",
+        "はらいた"
+      ],
+      "meaning_vi": "đau bụng",
+      "meaning_en": "stomach ache, abdominal pain",
+      "example": {
+        "jp": "腹痛で寝られません。",
+        "vi": "Tôi đau bụng không ngủ được.",
+        "furigana": [
+          {
+            "text": "腹痛",
+            "reading": "ふくつう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "寝",
+            "reading": "ね"
+          },
+          {
+            "text": "られ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "老化",
+      "topic": "health",
+      "reading": "ろうか",
+      "all_readings": [
+        "ろうか"
+      ],
+      "meaning_vi": "lão hóa",
+      "meaning_en": "ageing, aging, senile deterioration",
+      "example": {
+        "jp": "老化を防ぎたい。",
+        "vi": "Tôi muốn ngăn lão hóa.",
+        "furigana": [
+          {
+            "text": "老化",
+            "reading": "ろうか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "防ぎ",
+            "reading": "ふせぎ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1115,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「食欲」đọc là gì?",
+      "prompt": "食欲",
+      "options": [
+        "たいしょく",
+        "よそう",
+        "きゅうけい",
+        "しょくよく"
+      ],
+      "answer": "しょくよく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: sự thèm ăn",
+      "example": {
+        "jp": "最近食欲がありません。",
+        "vi": "Gần đây tôi không có cảm giác thèm ăn.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "食欲",
+            "reading": "しょくよく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1116,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「食欲」có nghĩa là gì?",
+      "prompt": "食欲",
+      "options": [
+        "bác sĩ",
+        "sự thèm ăn",
+        "đau bụng",
+        "bệnh viện"
+      ],
+      "answer": "sự thèm ăn",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょくよく",
+      "example": {
+        "jp": "最近食欲がありません。",
+        "vi": "Gần đây tôi không có cảm giác thèm ăn.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "食欲",
+            "reading": "しょくよく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1121,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「病気」đọc là gì?",
+      "prompt": "病気",
+      "options": [
+        "びょうき",
+        "けんせつ",
+        "じつりょく",
+        "ぎむ"
+      ],
+      "answer": "びょうき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: bệnh",
+      "example": {
+        "jp": "病気で会社を休みました。",
+        "vi": "Tôi nghỉ làm vì bị bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "休み",
+            "reading": "やすみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1122,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「病気」có nghĩa là gì?",
+      "prompt": "病気",
+      "options": [
+        "xuất viện",
+        "đau bụng",
+        "điều dưỡng",
+        "bệnh"
+      ],
+      "answer": "bệnh",
+      "answer_index": 3,
+      "explanation": "Cách đọc: びょうき",
+      "example": {
+        "jp": "病気で会社を休みました。",
+        "vi": "Tôi nghỉ làm vì bị bệnh.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "休み",
+            "reading": "やすみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1123,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「病院」đọc là gì?",
+      "prompt": "病院",
+      "options": [
+        "しつれい",
+        "あんぜん",
+        "ぶんるい",
+        "びょういん"
+      ],
+      "answer": "びょういん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bệnh viện",
+      "example": {
+        "jp": "病院へ行きます。",
+        "vi": "Tôi đi bệnh viện.",
+        "furigana": [
+          {
+            "text": "病院",
+            "reading": "びょういん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1124,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「病院」có nghĩa là gì?",
+      "prompt": "病院",
+      "options": [
+        "phẫu thuật",
+        "thương tích",
+        "bệnh viện",
+        "phòng ngừa"
+      ],
+      "answer": "bệnh viện",
+      "answer_index": 2,
+      "explanation": "Cách đọc: びょういん",
+      "example": {
+        "jp": "病院へ行きます。",
+        "vi": "Tôi đi bệnh viện.",
+        "furigana": [
+          {
+            "text": "病院",
+            "reading": "びょういん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1125,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「医者」đọc là gì?",
+      "prompt": "医者",
+      "options": [
+        "たいいん",
+        "きおん",
+        "いしゃ",
+        "ちゅうしゃ"
+      ],
+      "answer": "いしゃ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: bác sĩ",
+      "example": {
+        "jp": "医者に診てもらいました。",
+        "vi": "Tôi đã được bác sĩ khám.",
+        "furigana": [
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "診",
+            "reading": "み"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "もらい",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1126,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「医者」có nghĩa là gì?",
+      "prompt": "医者",
+      "options": [
+        "phòng ngừa",
+        "bác sĩ",
+        "điều dưỡng",
+        "đau đầu"
+      ],
+      "answer": "bác sĩ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: いしゃ",
+      "example": {
+        "jp": "医者に診てもらいました。",
+        "vi": "Tôi đã được bác sĩ khám.",
+        "furigana": [
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "診",
+            "reading": "み"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "もらい",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1127,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「看護」đọc là gì?",
+      "prompt": "看護",
+      "options": [
+        "ふべん",
+        "かんご",
+        "じゅうよう",
+        "ぎむ"
+      ],
+      "answer": "かんご",
+      "answer_index": 1,
+      "explanation": "Nghĩa: điều dưỡng",
+      "example": {
+        "jp": "看護の仕事は大変です。",
+        "vi": "Công việc điều dưỡng rất vất vả.",
+        "furigana": [
+          {
+            "text": "看護",
+            "reading": "かんご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大変",
+            "reading": "たいへん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1128,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「看護」có nghĩa là gì?",
+      "prompt": "看護",
+      "options": [
+        "cảm lạnh",
+        "lão hóa",
+        "điều dưỡng",
+        "phòng ngừa"
+      ],
+      "answer": "điều dưỡng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんご",
+      "example": {
+        "jp": "看護の仕事は大変です。",
+        "vi": "Công việc điều dưỡng rất vất vả.",
+        "furigana": [
+          {
+            "text": "看護",
+            "reading": "かんご"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大変",
+            "reading": "たいへん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1129,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「治療」đọc là gì?",
+      "prompt": "治療",
+      "options": [
+        "ちりょう",
+        "ふごうかく",
+        "わかもの",
+        "ちゅうしゃ"
+      ],
+      "answer": "ちりょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: điều trị",
+      "example": {
+        "jp": "治療を受けています。",
+        "vi": "Tôi đang được điều trị.",
+        "furigana": [
+          {
+            "text": "治療",
+            "reading": "ちりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1130,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「治療」có nghĩa là gì?",
+      "prompt": "治療",
+      "options": [
+        "sự thèm ăn",
+        "thương tích",
+        "sức khỏe",
+        "điều trị"
+      ],
+      "answer": "điều trị",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちりょう",
+      "example": {
+        "jp": "治療を受けています。",
+        "vi": "Tôi đang được điều trị.",
+        "furigana": [
+          {
+            "text": "治療",
+            "reading": "ちりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1131,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「薬局」đọc là gì?",
+      "prompt": "薬局",
+      "options": [
+        "こうつう",
+        "げんだい",
+        "ふるほん",
+        "やっきょく"
+      ],
+      "answer": "やっきょく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: hiệu thuốc",
+      "example": {
+        "jp": "薬局で薬を買いました。",
+        "vi": "Tôi mua thuốc ở hiệu thuốc.",
+        "furigana": [
+          {
+            "text": "薬局",
+            "reading": "やっきょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "薬",
+            "reading": "くすり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1132,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「薬局」có nghĩa là gì?",
+      "prompt": "薬局",
+      "options": [
+        "điều trị",
+        "hiệu thuốc",
+        "bệnh viện",
+        "đau bụng"
+      ],
+      "answer": "hiệu thuốc",
+      "answer_index": 1,
+      "explanation": "Cách đọc: やっきょく",
+      "example": {
+        "jp": "薬局で薬を買いました。",
+        "vi": "Tôi mua thuốc ở hiệu thuốc.",
+        "furigana": [
+          {
+            "text": "薬局",
+            "reading": "やっきょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "薬",
+            "reading": "くすり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1133,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「健康」đọc là gì?",
+      "prompt": "健康",
+      "options": [
+        "ごご",
+        "ちいき",
+        "けんこう",
+        "かんきょう"
+      ],
+      "answer": "けんこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: sức khỏe",
+      "example": {
+        "jp": "健康が一番大切です。",
+        "vi": "Sức khỏe là quan trọng nhất.",
+        "furigana": [
+          {
+            "text": "健康",
+            "reading": "けんこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1134,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「健康」có nghĩa là gì?",
+      "prompt": "健康",
+      "options": [
+        "bệnh",
+        "sự thèm ăn",
+        "sức khỏe",
+        "điều dưỡng"
+      ],
+      "answer": "sức khỏe",
+      "answer_index": 2,
+      "explanation": "Cách đọc: けんこう",
+      "example": {
+        "jp": "健康が一番大切です。",
+        "vi": "Sức khỏe là quan trọng nhất.",
+        "furigana": [
+          {
+            "text": "健康",
+            "reading": "けんこう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1135,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「怪我」đọc là gì?",
+      "prompt": "怪我",
+      "options": [
+        "じゆう",
+        "けが",
+        "けっこん",
+        "やっきょく"
+      ],
+      "answer": "けが",
+      "answer_index": 1,
+      "explanation": "Nghĩa: thương tích",
+      "example": {
+        "jp": "怪我をしないように気をつけて。",
+        "vi": "Hãy cẩn thận để không bị thương.",
+        "furigana": [
+          {
+            "text": "怪我",
+            "reading": "けが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "よう",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1136,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「怪我」có nghĩa là gì?",
+      "prompt": "怪我",
+      "options": [
+        "đau đầu",
+        "xuất viện",
+        "thương tích",
+        "cảm lạnh"
+      ],
+      "answer": "thương tích",
+      "answer_index": 2,
+      "explanation": "Cách đọc: けが",
+      "example": {
+        "jp": "怪我をしないように気をつけて。",
+        "vi": "Hãy cẩn thận để không bị thương.",
+        "furigana": [
+          {
+            "text": "怪我",
+            "reading": "けが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "よう",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1137,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「入院」đọc là gì?",
+      "prompt": "入院",
+      "options": [
+        "がいこく",
+        "にゅういん",
+        "ぶんがく",
+        "じじつ"
+      ],
+      "answer": "にゅういん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nhập viện",
+      "example": {
+        "jp": "祖父が入院しました。",
+        "vi": "Ông tôi đã nhập viện.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "入院",
+            "reading": "にゅういん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1138,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「入院」có nghĩa là gì?",
+      "prompt": "入院",
+      "options": [
+        "sự thèm ăn",
+        "nhập viện",
+        "cảm lạnh",
+        "đau bụng"
+      ],
+      "answer": "nhập viện",
+      "answer_index": 1,
+      "explanation": "Cách đọc: にゅういん",
+      "example": {
+        "jp": "祖父が入院しました。",
+        "vi": "Ông tôi đã nhập viện.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "入院",
+            "reading": "にゅういん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1139,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「退院」đọc là gì?",
+      "prompt": "退院",
+      "options": [
+        "たいいん",
+        "だんじょ",
+        "ちかてつ",
+        "どうろ"
+      ],
+      "answer": "たいいん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: xuất viện",
+      "example": {
+        "jp": "明日退院します。",
+        "vi": "Ngày mai tôi xuất viện.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "退院",
+            "reading": "たいいん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1140,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「退院」có nghĩa là gì?",
+      "prompt": "退院",
+      "options": [
+        "bác sĩ",
+        "kiểm tra, xét nghiệm",
+        "nhập viện",
+        "xuất viện"
+      ],
+      "answer": "xuất viện",
+      "answer_index": 3,
+      "explanation": "Cách đọc: たいいん",
+      "example": {
+        "jp": "明日退院します。",
+        "vi": "Ngày mai tôi xuất viện.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "退院",
+            "reading": "たいいん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1141,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「手術」đọc là gì?",
+      "prompt": "手術",
+      "options": [
+        "もんだい",
+        "しゅじゅつ",
+        "ゆうびん",
+        "よぼう"
+      ],
+      "answer": "しゅじゅつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: phẫu thuật",
+      "example": {
+        "jp": "来週手術を受けます。",
+        "vi": "Tuần sau tôi sẽ phẫu thuật.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "手術",
+            "reading": "しゅじゅつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1142,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「手術」có nghĩa là gì?",
+      "prompt": "手術",
+      "options": [
+        "phẫu thuật",
+        "đau bụng",
+        "xuất viện",
+        "sức khỏe"
+      ],
+      "answer": "phẫu thuật",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しゅじゅつ",
+      "example": {
+        "jp": "来週手術を受けます。",
+        "vi": "Tuần sau tôi sẽ phẫu thuật.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "手術",
+            "reading": "しゅじゅつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1143,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「検査」đọc là gì?",
+      "prompt": "検査",
+      "options": [
+        "ふごうかく",
+        "ぶちょう",
+        "けんちく",
+        "けんさ"
+      ],
+      "answer": "けんさ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: kiểm tra, xét nghiệm",
+      "example": {
+        "jp": "血液検査をしました。",
+        "vi": "Tôi đã xét nghiệm máu.",
+        "furigana": [
+          {
+            "text": "血液",
+            "reading": "けつえき"
+          },
+          {
+            "text": "検査",
+            "reading": "けんさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1144,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「検査」có nghĩa là gì?",
+      "prompt": "検査",
+      "options": [
+        "kiểm tra, xét nghiệm",
+        "xuất viện",
+        "cảm lạnh",
+        "điều trị"
+      ],
+      "answer": "kiểm tra, xét nghiệm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: けんさ",
+      "example": {
+        "jp": "血液検査をしました。",
+        "vi": "Tôi đã xét nghiệm máu.",
+        "furigana": [
+          {
+            "text": "血液",
+            "reading": "けつえき"
+          },
+          {
+            "text": "検査",
+            "reading": "けんさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1145,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「予防」đọc là gì?",
+      "prompt": "予防",
+      "options": [
+        "よぼう",
+        "ふべん",
+        "げんざい",
+        "つうきん"
+      ],
+      "answer": "よぼう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: phòng ngừa",
+      "example": {
+        "jp": "病気の予防が大切です。",
+        "vi": "Phòng ngừa bệnh tật rất quan trọng.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予防",
+            "reading": "よぼう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1146,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「予防」có nghĩa là gì?",
+      "prompt": "予防",
+      "options": [
+        "bệnh",
+        "điều trị",
+        "phòng ngừa",
+        "xuất viện"
+      ],
+      "answer": "phòng ngừa",
+      "answer_index": 2,
+      "explanation": "Cách đọc: よぼう",
+      "example": {
+        "jp": "病気の予防が大切です。",
+        "vi": "Phòng ngừa bệnh tật rất quan trọng.",
+        "furigana": [
+          {
+            "text": "病気",
+            "reading": "びょうき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予防",
+            "reading": "よぼう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1147,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「風邪」đọc là gì?",
+      "prompt": "風邪",
+      "options": [
+        "かぜ",
+        "しゅるい",
+        "しんせき",
+        "ほうめん"
+      ],
+      "answer": "かぜ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: cảm lạnh",
+      "example": {
+        "jp": "風邪を引きました。",
+        "vi": "Tôi bị cảm.",
+        "furigana": [
+          {
+            "text": "風邪",
+            "reading": "かぜ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "引き",
+            "reading": "ひき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1148,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「風邪」có nghĩa là gì?",
+      "prompt": "風邪",
+      "options": [
+        "thương tích",
+        "cảm lạnh",
+        "lão hóa",
+        "bệnh viện"
+      ],
+      "answer": "cảm lạnh",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かぜ",
+      "example": {
+        "jp": "風邪を引きました。",
+        "vi": "Tôi bị cảm.",
+        "furigana": [
+          {
+            "text": "風邪",
+            "reading": "かぜ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "引き",
+            "reading": "ひき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1149,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「頭痛」đọc là gì?",
+      "prompt": "頭痛",
+      "options": [
+        "しゅっちょう",
+        "ずつう",
+        "ほんき",
+        "ちゅうこ"
+      ],
+      "answer": "ずつう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đau đầu",
+      "example": {
+        "jp": "頭痛がします。",
+        "vi": "Tôi bị đau đầu.",
+        "furigana": [
+          {
+            "text": "頭痛",
+            "reading": "ずつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1150,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「頭痛」có nghĩa là gì?",
+      "prompt": "頭痛",
+      "options": [
+        "điều dưỡng",
+        "phẫu thuật",
+        "đau đầu",
+        "điều trị"
+      ],
+      "answer": "đau đầu",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ずつう",
+      "example": {
+        "jp": "頭痛がします。",
+        "vi": "Tôi bị đau đầu.",
+        "furigana": [
+          {
+            "text": "頭痛",
+            "reading": "ずつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1151,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「腹痛」đọc là gì?",
+      "prompt": "腹痛",
+      "options": [
+        "ふくつう",
+        "しんかんせん",
+        "けっこん",
+        "けんちく"
+      ],
+      "answer": "ふくつう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đau bụng",
+      "example": {
+        "jp": "腹痛で寝られません。",
+        "vi": "Tôi đau bụng không ngủ được.",
+        "furigana": [
+          {
+            "text": "腹痛",
+            "reading": "ふくつう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "寝",
+            "reading": "ね"
+          },
+          {
+            "text": "られ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1152,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「腹痛」có nghĩa là gì?",
+      "prompt": "腹痛",
+      "options": [
+        "kiểm tra, xét nghiệm",
+        "phòng ngừa",
+        "đau đầu",
+        "đau bụng"
+      ],
+      "answer": "đau bụng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ふくつう",
+      "example": {
+        "jp": "腹痛で寝られません。",
+        "vi": "Tôi đau bụng không ngủ được.",
+        "furigana": [
+          {
+            "text": "腹痛",
+            "reading": "ふくつう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "寝",
+            "reading": "ね"
+          },
+          {
+            "text": "られ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1623,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "health",
+      "question": "「老化」đọc là gì?",
+      "prompt": "老化",
+      "options": [
+        "ぎろん",
+        "びみ",
+        "ろうか",
+        "じしん"
+      ],
+      "answer": "ろうか",
+      "answer_index": 2,
+      "explanation": "Nghĩa: lão hóa",
+      "example": {
+        "jp": "老化を防ぎたい。",
+        "vi": "Tôi muốn ngăn lão hóa.",
+        "furigana": [
+          {
+            "text": "老化",
+            "reading": "ろうか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "防ぎ",
+            "reading": "ふせぎ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1624,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "health",
+      "question": "「老化」có nghĩa là gì?",
+      "prompt": "老化",
+      "options": [
+        "điều dưỡng",
+        "xuất viện",
+        "lão hóa",
+        "đau đầu"
+      ],
+      "answer": "lão hóa",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ろうか",
+      "example": {
+        "jp": "老化を防ぎたい。",
+        "vi": "Tôi muốn ngăn lão hóa.",
+        "furigana": [
+          {
+            "text": "老化",
+            "reading": "ろうか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "防ぎ",
+            "reading": "ふせぎ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

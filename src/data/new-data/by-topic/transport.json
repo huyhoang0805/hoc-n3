@@ -1,0 +1,3612 @@
+{
+  "level": "N3",
+  "topic": "transport",
+  "topic_name_vi": "Giao thông & du lịch",
+  "total_vocab": 24,
+  "total_questions": 48,
+  "vocab_list": [
+    {
+      "word": "駐車",
+      "topic": "transport",
+      "reading": "ちゅうしゃ",
+      "all_readings": [
+        "ちゅうしゃ"
+      ],
+      "meaning_vi": "đỗ xe",
+      "meaning_en": "parking (e.g. car)",
+      "example": {
+        "jp": "ここに駐車してもいいですか。",
+        "vi": "Tôi đỗ xe ở đây có được không?",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "満員",
+      "topic": "transport",
+      "reading": "まんいん",
+      "all_readings": [
+        "まんいん"
+      ],
+      "meaning_vi": "đầy chỗ, hết chỗ",
+      "meaning_en": "full house, no vacancy, sold out",
+      "example": {
+        "jp": "朝の電車はいつも満員だ。",
+        "vi": "Tàu điện buổi sáng lúc nào cũng đầy người.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いつ",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "満員",
+            "reading": "まんいん"
+          },
+          {
+            "text": "だ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "電車",
+      "topic": "transport",
+      "reading": "でんしゃ",
+      "all_readings": [
+        "でんしゃ"
+      ],
+      "meaning_vi": "tàu điện",
+      "meaning_en": "train, electric train",
+      "example": {
+        "jp": "電車で会社に行きます。",
+        "vi": "Tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "自転車",
+      "topic": "transport",
+      "reading": "じてんしゃ",
+      "all_readings": [
+        "じてんしゃ",
+        "じでんしゃ"
+      ],
+      "meaning_vi": "xe đạp",
+      "meaning_en": "bicycle, bike",
+      "example": {
+        "jp": "自転車で学校へ行きます。",
+        "vi": "Tôi đi học bằng xe đạp.",
+        "furigana": [
+          {
+            "text": "自転",
+            "reading": "じてん"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "自動車",
+      "topic": "transport",
+      "reading": "じどうしゃ",
+      "all_readings": [
+        "じどうしゃ"
+      ],
+      "meaning_vi": "ô tô",
+      "meaning_en": "car, automobile, motorcar",
+      "example": {
+        "jp": "自動車を運転できますか。",
+        "vi": "Bạn có thể lái ô tô không?",
+        "furigana": [
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新幹線",
+      "topic": "transport",
+      "reading": "しんかんせん",
+      "all_readings": [
+        "しんかんせん"
+      ],
+      "meaning_vi": "tàu cao tốc Shinkansen",
+      "meaning_en": "Shinkansen, bullet train",
+      "example": {
+        "jp": "新幹線は速いです。",
+        "vi": "Tàu Shinkansen rất nhanh.",
+        "furigana": [
+          {
+            "text": "新",
+            "reading": "しん"
+          },
+          {
+            "text": "幹線",
+            "reading": "かんせん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "速い",
+            "reading": "はやい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地下鉄",
+      "topic": "transport",
+      "reading": "ちかてつ",
+      "all_readings": [
+        "ちかてつ"
+      ],
+      "meaning_vi": "tàu điện ngầm",
+      "meaning_en": "underground train, subway",
+      "example": {
+        "jp": "地下鉄で銀座へ行きます。",
+        "vi": "Tôi đi đến Ginza bằng tàu điện ngầm.",
+        "furigana": [
+          {
+            "text": "地下",
+            "reading": "ちか"
+          },
+          {
+            "text": "鉄",
+            "reading": "てつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "銀座",
+            "reading": "ぎんざ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "運転",
+      "topic": "transport",
+      "reading": "うんてん",
+      "all_readings": [
+        "うんてん"
+      ],
+      "meaning_vi": "lái xe",
+      "meaning_en": "operation (of a machine, etc.), operating, running",
+      "example": {
+        "jp": "私は車の運転ができません。",
+        "vi": "Tôi không biết lái xe.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "通勤",
+      "topic": "transport",
+      "reading": "つうきん",
+      "all_readings": [
+        "つうきん"
+      ],
+      "meaning_vi": "đi làm",
+      "meaning_en": "commuting to work",
+      "example": {
+        "jp": "毎日電車で通勤しています。",
+        "vi": "Hàng ngày tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通勤",
+            "reading": "つうきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "通学",
+      "topic": "transport",
+      "reading": "つうがく",
+      "all_readings": [
+        "つうがく"
+      ],
+      "meaning_vi": "đi học",
+      "meaning_en": "commuting to school, school commute",
+      "example": {
+        "jp": "バスで通学します。",
+        "vi": "Tôi đi học bằng xe buýt.",
+        "furigana": [
+          {
+            "text": "バス",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通学",
+            "reading": "つうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出発",
+      "topic": "transport",
+      "reading": "しゅっぱつ",
+      "all_readings": [
+        "しゅっぱつ"
+      ],
+      "meaning_vi": "khởi hành",
+      "meaning_en": "departure",
+      "example": {
+        "jp": "飛行機は10時に出発します。",
+        "vi": "Máy bay khởi hành lúc 10 giờ.",
+        "furigana": [
+          {
+            "text": "飛行",
+            "reading": "ひこう"
+          },
+          {
+            "text": "機",
+            "reading": "き"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "到着",
+      "topic": "transport",
+      "reading": "とうちゃく",
+      "all_readings": [
+        "とうちゃく"
+      ],
+      "meaning_vi": "đến nơi",
+      "meaning_en": "arrival",
+      "example": {
+        "jp": "東京駅に到着しました。",
+        "vi": "Tôi đã đến ga Tokyo.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "到着",
+            "reading": "とうちゃく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "切符",
+      "topic": "transport",
+      "reading": "きっぷ",
+      "all_readings": [
+        "きっぷ"
+      ],
+      "meaning_vi": "vé",
+      "meaning_en": "ticket",
+      "example": {
+        "jp": "切符を二枚ください。",
+        "vi": "Cho tôi hai vé.",
+        "furigana": [
+          {
+            "text": "切符",
+            "reading": "きっぷ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "枚",
+            "reading": "まい"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "乗車",
+      "topic": "transport",
+      "reading": "じょうしゃ",
+      "all_readings": [
+        "じょうしゃ"
+      ],
+      "meaning_vi": "lên xe",
+      "meaning_en": "boarding (a train, bus, etc.), getting into (e.g. a taxi)",
+      "example": {
+        "jp": "ここで乗車します。",
+        "vi": "Tôi sẽ lên xe ở đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗車",
+            "reading": "じょうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "下車",
+      "topic": "transport",
+      "reading": "げしゃ",
+      "all_readings": [
+        "げしゃ"
+      ],
+      "meaning_vi": "xuống xe",
+      "meaning_en": "alighting (from a train, bus, etc.), getting off, getting out (of a car)",
+      "example": {
+        "jp": "次の駅で下車します。",
+        "vi": "Tôi sẽ xuống ở ga kế tiếp.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "下車",
+            "reading": "げしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "乗換",
+      "topic": "transport",
+      "reading": "のりかえ",
+      "all_readings": [
+        "のりかえ"
+      ],
+      "meaning_vi": "đổi tàu/xe",
+      "meaning_en": "transfer (trains, buses, etc.), change, connection",
+      "example": {
+        "jp": "新宿で乗換えてください。",
+        "vi": "Vui lòng đổi tàu ở Shinjuku.",
+        "furigana": [
+          {
+            "text": "新宿",
+            "reading": "しんじゅく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗換え",
+            "reading": "のりかえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "交通",
+      "topic": "transport",
+      "reading": "こうつう",
+      "all_readings": [
+        "こうつう"
+      ],
+      "meaning_vi": "giao thông",
+      "meaning_en": "traffic, transportation, communication",
+      "example": {
+        "jp": "交通が混んでいます。",
+        "vi": "Giao thông kẹt.",
+        "furigana": [
+          {
+            "text": "交通",
+            "reading": "こうつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "混ん",
+            "reading": "こん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "信号",
+      "topic": "transport",
+      "reading": "しんごう",
+      "all_readings": [
+        "しんごう"
+      ],
+      "meaning_vi": "tín hiệu, đèn giao thông",
+      "meaning_en": "signal, signalling, signaling",
+      "example": {
+        "jp": "信号が赤です。",
+        "vi": "Đèn tín hiệu đỏ.",
+        "furigana": [
+          {
+            "text": "信号",
+            "reading": "しんごう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "赤",
+            "reading": "あか"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "横断",
+      "topic": "transport",
+      "reading": "おうだん",
+      "all_readings": [
+        "おうだん"
+      ],
+      "meaning_vi": "băng qua",
+      "meaning_en": "crossing, traversing",
+      "example": {
+        "jp": "ここを横断してはいけません。",
+        "vi": "Không được băng qua đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "横断",
+            "reading": "おうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いけ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "歩道",
+      "topic": "transport",
+      "reading": "ほどう",
+      "all_readings": [
+        "ほどう"
+      ],
+      "meaning_vi": "vỉa hè",
+      "meaning_en": "footpath, walkway, sidewalk",
+      "example": {
+        "jp": "歩道を歩いてください。",
+        "vi": "Hãy đi trên vỉa hè.",
+        "furigana": [
+          {
+            "text": "歩道",
+            "reading": "ほどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩い",
+            "reading": "あるい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "車道",
+      "topic": "transport",
+      "reading": "しゃどう",
+      "all_readings": [
+        "しゃどう"
+      ],
+      "meaning_vi": "lòng đường",
+      "meaning_en": "roadway",
+      "example": {
+        "jp": "車道に出ないで。",
+        "vi": "Đừng ra lòng đường.",
+        "furigana": [
+          {
+            "text": "車道",
+            "reading": "しゃどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "道路",
+      "topic": "transport",
+      "reading": "どうろ",
+      "all_readings": [
+        "どうろ"
+      ],
+      "meaning_vi": "đường",
+      "meaning_en": "road, highway",
+      "example": {
+        "jp": "道路が広いです。",
+        "vi": "Đường rộng.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "広い",
+            "reading": "ひろい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "経路",
+      "topic": "transport",
+      "reading": "けいろ",
+      "all_readings": [
+        "けいろ"
+      ],
+      "meaning_vi": "tuyến đường",
+      "meaning_en": "course, route, path",
+      "example": {
+        "jp": "最短経路を調べます。",
+        "vi": "Tôi tìm tuyến đường ngắn nhất.",
+        "furigana": [
+          {
+            "text": "最短",
+            "reading": "さいたん"
+          },
+          {
+            "text": "経路",
+            "reading": "けいろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "調べ",
+            "reading": "しらべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "運送",
+      "topic": "transport",
+      "reading": "うんそう",
+      "all_readings": [
+        "うんそう"
+      ],
+      "meaning_vi": "vận chuyển",
+      "meaning_en": "transport, freight, shipping",
+      "example": {
+        "jp": "荷物を運送します。",
+        "vi": "Vận chuyển hành lý.",
+        "furigana": [
+          {
+            "text": "荷物",
+            "reading": "にもつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運送",
+            "reading": "うんそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 853,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「駐車」đọc là gì?",
+      "prompt": "駐車",
+      "options": [
+        "よぼう",
+        "ちゅうしゃ",
+        "よほう",
+        "きもち"
+      ],
+      "answer": "ちゅうしゃ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đỗ xe",
+      "example": {
+        "jp": "ここに駐車してもいいですか。",
+        "vi": "Tôi đỗ xe ở đây có được không?",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 854,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「駐車」có nghĩa là gì?",
+      "prompt": "駐車",
+      "options": [
+        "đỗ xe",
+        "ô tô",
+        "tàu điện ngầm",
+        "lái xe"
+      ],
+      "answer": "đỗ xe",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ちゅうしゃ",
+      "example": {
+        "jp": "ここに駐車してもいいですか。",
+        "vi": "Tôi đỗ xe ở đây có được không?",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 857,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「満員」đọc là gì?",
+      "prompt": "満員",
+      "options": [
+        "かいけい",
+        "にゅうがく",
+        "まんいん",
+        "ごかい"
+      ],
+      "answer": "まんいん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: đầy chỗ, hết chỗ",
+      "example": {
+        "jp": "朝の電車はいつも満員だ。",
+        "vi": "Tàu điện buổi sáng lúc nào cũng đầy người.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いつ",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "満員",
+            "reading": "まんいん"
+          },
+          {
+            "text": "だ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 858,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「満員」có nghĩa là gì?",
+      "prompt": "満員",
+      "options": [
+        "đến nơi",
+        "đổi tàu/xe",
+        "đầy chỗ, hết chỗ",
+        "lòng đường"
+      ],
+      "answer": "đầy chỗ, hết chỗ",
+      "answer_index": 2,
+      "explanation": "Cách đọc: まんいん",
+      "example": {
+        "jp": "朝の電車はいつも満員だ。",
+        "vi": "Tàu điện buổi sáng lúc nào cũng đầy người.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いつ",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "満員",
+            "reading": "まんいん"
+          },
+          {
+            "text": "だ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 913,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「電車」đọc là gì?",
+      "prompt": "電車",
+      "options": [
+        "さいご",
+        "じだい",
+        "くべつ",
+        "でんしゃ"
+      ],
+      "answer": "でんしゃ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tàu điện",
+      "example": {
+        "jp": "電車で会社に行きます。",
+        "vi": "Tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 914,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「電車」có nghĩa là gì?",
+      "prompt": "電車",
+      "options": [
+        "đến nơi",
+        "đi làm",
+        "đổi tàu/xe",
+        "tàu điện"
+      ],
+      "answer": "tàu điện",
+      "answer_index": 3,
+      "explanation": "Cách đọc: でんしゃ",
+      "example": {
+        "jp": "電車で会社に行きます。",
+        "vi": "Tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 915,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「自転車」đọc là gì?",
+      "prompt": "自転車",
+      "options": [
+        "とちゅう",
+        "じてんしゃ",
+        "ちょうしょく",
+        "きょり"
+      ],
+      "answer": "じてんしゃ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: xe đạp",
+      "example": {
+        "jp": "自転車で学校へ行きます。",
+        "vi": "Tôi đi học bằng xe đạp.",
+        "furigana": [
+          {
+            "text": "自転",
+            "reading": "じてん"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 916,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「自転車」có nghĩa là gì?",
+      "prompt": "自転車",
+      "options": [
+        "tuyến đường",
+        "xe đạp",
+        "vận chuyển",
+        "đi làm"
+      ],
+      "answer": "xe đạp",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じてんしゃ",
+      "example": {
+        "jp": "自転車で学校へ行きます。",
+        "vi": "Tôi đi học bằng xe đạp.",
+        "furigana": [
+          {
+            "text": "自転",
+            "reading": "じてん"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 917,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「自動車」đọc là gì?",
+      "prompt": "自動車",
+      "options": [
+        "じどうしゃ",
+        "しょうらい",
+        "しゃいん",
+        "じかん"
+      ],
+      "answer": "じどうしゃ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: ô tô",
+      "example": {
+        "jp": "自動車を運転できますか。",
+        "vi": "Bạn có thể lái ô tô không?",
+        "furigana": [
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 918,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「自動車」có nghĩa là gì?",
+      "prompt": "自動車",
+      "options": [
+        "tuyến đường",
+        "tàu điện",
+        "ô tô",
+        "đến nơi"
+      ],
+      "answer": "ô tô",
+      "answer_index": 2,
+      "explanation": "Cách đọc: じどうしゃ",
+      "example": {
+        "jp": "自動車を運転できますか。",
+        "vi": "Bạn có thể lái ô tô không?",
+        "furigana": [
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 919,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「新幹線」đọc là gì?",
+      "prompt": "新幹線",
+      "options": [
+        "しんかんせん",
+        "こくがい",
+        "いがい",
+        "しょうかい"
+      ],
+      "answer": "しんかんせん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tàu cao tốc Shinkansen",
+      "example": {
+        "jp": "新幹線は速いです。",
+        "vi": "Tàu Shinkansen rất nhanh.",
+        "furigana": [
+          {
+            "text": "新",
+            "reading": "しん"
+          },
+          {
+            "text": "幹線",
+            "reading": "かんせん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "速い",
+            "reading": "はやい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 920,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「新幹線」có nghĩa là gì?",
+      "prompt": "新幹線",
+      "options": [
+        "đi làm",
+        "giao thông",
+        "tàu cao tốc Shinkansen",
+        "lái xe"
+      ],
+      "answer": "tàu cao tốc Shinkansen",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しんかんせん",
+      "example": {
+        "jp": "新幹線は速いです。",
+        "vi": "Tàu Shinkansen rất nhanh.",
+        "furigana": [
+          {
+            "text": "新",
+            "reading": "しん"
+          },
+          {
+            "text": "幹線",
+            "reading": "かんせん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "速い",
+            "reading": "はやい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 921,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「地下鉄」đọc là gì?",
+      "prompt": "地下鉄",
+      "options": [
+        "きょうぎ",
+        "ちかてつ",
+        "えんげき",
+        "じこく"
+      ],
+      "answer": "ちかてつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tàu điện ngầm",
+      "example": {
+        "jp": "地下鉄で銀座へ行きます。",
+        "vi": "Tôi đi đến Ginza bằng tàu điện ngầm.",
+        "furigana": [
+          {
+            "text": "地下",
+            "reading": "ちか"
+          },
+          {
+            "text": "鉄",
+            "reading": "てつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "銀座",
+            "reading": "ぎんざ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 922,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「地下鉄」có nghĩa là gì?",
+      "prompt": "地下鉄",
+      "options": [
+        "tàu điện",
+        "xe đạp",
+        "tuyến đường",
+        "tàu điện ngầm"
+      ],
+      "answer": "tàu điện ngầm",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちかてつ",
+      "example": {
+        "jp": "地下鉄で銀座へ行きます。",
+        "vi": "Tôi đi đến Ginza bằng tàu điện ngầm.",
+        "furigana": [
+          {
+            "text": "地下",
+            "reading": "ちか"
+          },
+          {
+            "text": "鉄",
+            "reading": "てつ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "銀座",
+            "reading": "ぎんざ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 923,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「運転」đọc là gì?",
+      "prompt": "運転",
+      "options": [
+        "げしゃ",
+        "うんてん",
+        "きょり",
+        "せいじん"
+      ],
+      "answer": "うんてん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: lái xe",
+      "example": {
+        "jp": "私は車の運転ができません。",
+        "vi": "Tôi không biết lái xe.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 924,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「運転」có nghĩa là gì?",
+      "prompt": "運転",
+      "options": [
+        "lái xe",
+        "giao thông",
+        "tàu cao tốc Shinkansen",
+        "tín hiệu, đèn giao thông"
+      ],
+      "answer": "lái xe",
+      "answer_index": 0,
+      "explanation": "Cách đọc: うんてん",
+      "example": {
+        "jp": "私は車の運転ができません。",
+        "vi": "Tôi không biết lái xe.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 925,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「通勤」đọc là gì?",
+      "prompt": "通勤",
+      "options": [
+        "てんすう",
+        "まんぷく",
+        "さらいねん",
+        "つうきん"
+      ],
+      "answer": "つうきん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: đi làm",
+      "example": {
+        "jp": "毎日電車で通勤しています。",
+        "vi": "Hàng ngày tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通勤",
+            "reading": "つうきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 926,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「通勤」có nghĩa là gì?",
+      "prompt": "通勤",
+      "options": [
+        "lên xe",
+        "tín hiệu, đèn giao thông",
+        "đi làm",
+        "vé"
+      ],
+      "answer": "đi làm",
+      "answer_index": 2,
+      "explanation": "Cách đọc: つうきん",
+      "example": {
+        "jp": "毎日電車で通勤しています。",
+        "vi": "Hàng ngày tôi đi làm bằng tàu điện.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通勤",
+            "reading": "つうきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 927,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「通学」đọc là gì?",
+      "prompt": "通学",
+      "options": [
+        "さんぎょう",
+        "つうがく",
+        "かいしゃ",
+        "まどぐち"
+      ],
+      "answer": "つうがく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đi học",
+      "example": {
+        "jp": "バスで通学します。",
+        "vi": "Tôi đi học bằng xe buýt.",
+        "furigana": [
+          {
+            "text": "バス",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通学",
+            "reading": "つうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 928,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「通学」có nghĩa là gì?",
+      "prompt": "通学",
+      "options": [
+        "lên xe",
+        "đi học",
+        "vỉa hè",
+        "xe đạp"
+      ],
+      "answer": "đi học",
+      "answer_index": 1,
+      "explanation": "Cách đọc: つうがく",
+      "example": {
+        "jp": "バスで通学します。",
+        "vi": "Tôi đi học bằng xe buýt.",
+        "furigana": [
+          {
+            "text": "バス",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "通学",
+            "reading": "つうがく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 929,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「出発」đọc là gì?",
+      "prompt": "出発",
+      "options": [
+        "じゅんび",
+        "しゅっぱつ",
+        "しょうらい",
+        "ざっし"
+      ],
+      "answer": "しゅっぱつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: khởi hành",
+      "example": {
+        "jp": "飛行機は10時に出発します。",
+        "vi": "Máy bay khởi hành lúc 10 giờ.",
+        "furigana": [
+          {
+            "text": "飛行",
+            "reading": "ひこう"
+          },
+          {
+            "text": "機",
+            "reading": "き"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 930,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「出発」có nghĩa là gì?",
+      "prompt": "出発",
+      "options": [
+        "giao thông",
+        "tàu cao tốc Shinkansen",
+        "vé",
+        "khởi hành"
+      ],
+      "answer": "khởi hành",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しゅっぱつ",
+      "example": {
+        "jp": "飛行機は10時に出発します。",
+        "vi": "Máy bay khởi hành lúc 10 giờ.",
+        "furigana": [
+          {
+            "text": "飛行",
+            "reading": "ひこう"
+          },
+          {
+            "text": "機",
+            "reading": "き"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 931,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「到着」đọc là gì?",
+      "prompt": "到着",
+      "options": [
+        "とうちゃく",
+        "びじん",
+        "だんせい",
+        "げいのうじん"
+      ],
+      "answer": "とうちゃく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đến nơi",
+      "example": {
+        "jp": "東京駅に到着しました。",
+        "vi": "Tôi đã đến ga Tokyo.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "到着",
+            "reading": "とうちゃく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 932,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「到着」có nghĩa là gì?",
+      "prompt": "到着",
+      "options": [
+        "tuyến đường",
+        "đến nơi",
+        "vỉa hè",
+        "ô tô"
+      ],
+      "answer": "đến nơi",
+      "answer_index": 1,
+      "explanation": "Cách đọc: とうちゃく",
+      "example": {
+        "jp": "東京駅に到着しました。",
+        "vi": "Tôi đã đến ga Tokyo.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "到着",
+            "reading": "とうちゃく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 935,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「切符」đọc là gì?",
+      "prompt": "切符",
+      "options": [
+        "きぼ",
+        "さんぎょう",
+        "きっぷ",
+        "じゅうだい"
+      ],
+      "answer": "きっぷ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: vé",
+      "example": {
+        "jp": "切符を二枚ください。",
+        "vi": "Cho tôi hai vé.",
+        "furigana": [
+          {
+            "text": "切符",
+            "reading": "きっぷ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "枚",
+            "reading": "まい"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 936,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「切符」có nghĩa là gì?",
+      "prompt": "切符",
+      "options": [
+        "vé",
+        "vận chuyển",
+        "lên xe",
+        "xe đạp"
+      ],
+      "answer": "vé",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きっぷ",
+      "example": {
+        "jp": "切符を二枚ください。",
+        "vi": "Cho tôi hai vé.",
+        "furigana": [
+          {
+            "text": "切符",
+            "reading": "きっぷ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "二",
+            "reading": "に"
+          },
+          {
+            "text": "枚",
+            "reading": "まい"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 939,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「乗車」đọc là gì?",
+      "prompt": "乗車",
+      "options": [
+        "じょうしゃ",
+        "つうろ",
+        "こっか",
+        "りょうり"
+      ],
+      "answer": "じょうしゃ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: lên xe",
+      "example": {
+        "jp": "ここで乗車します。",
+        "vi": "Tôi sẽ lên xe ở đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗車",
+            "reading": "じょうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 940,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「乗車」có nghĩa là gì?",
+      "prompt": "乗車",
+      "options": [
+        "đi học",
+        "đến nơi",
+        "khởi hành",
+        "lên xe"
+      ],
+      "answer": "lên xe",
+      "answer_index": 3,
+      "explanation": "Cách đọc: じょうしゃ",
+      "example": {
+        "jp": "ここで乗車します。",
+        "vi": "Tôi sẽ lên xe ở đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗車",
+            "reading": "じょうしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 941,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「下車」đọc là gì?",
+      "prompt": "下車",
+      "options": [
+        "ふるほん",
+        "しまい",
+        "しゅるい",
+        "げしゃ"
+      ],
+      "answer": "げしゃ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: xuống xe",
+      "example": {
+        "jp": "次の駅で下車します。",
+        "vi": "Tôi sẽ xuống ở ga kế tiếp.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "下車",
+            "reading": "げしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 942,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「下車」có nghĩa là gì?",
+      "prompt": "下車",
+      "options": [
+        "tàu cao tốc Shinkansen",
+        "đường",
+        "khởi hành",
+        "xuống xe"
+      ],
+      "answer": "xuống xe",
+      "answer_index": 3,
+      "explanation": "Cách đọc: げしゃ",
+      "example": {
+        "jp": "次の駅で下車します。",
+        "vi": "Tôi sẽ xuống ở ga kế tiếp.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "下車",
+            "reading": "げしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 943,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「乗換」đọc là gì?",
+      "prompt": "乗換",
+      "options": [
+        "のりかえ",
+        "そふ",
+        "ふくしゅう",
+        "しんぱい"
+      ],
+      "answer": "のりかえ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đổi tàu/xe",
+      "example": {
+        "jp": "新宿で乗換えてください。",
+        "vi": "Vui lòng đổi tàu ở Shinjuku.",
+        "furigana": [
+          {
+            "text": "新宿",
+            "reading": "しんじゅく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗換え",
+            "reading": "のりかえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 944,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「乗換」có nghĩa là gì?",
+      "prompt": "乗換",
+      "options": [
+        "khởi hành",
+        "đường",
+        "đổi tàu/xe",
+        "đi học"
+      ],
+      "answer": "đổi tàu/xe",
+      "answer_index": 2,
+      "explanation": "Cách đọc: のりかえ",
+      "example": {
+        "jp": "新宿で乗換えてください。",
+        "vi": "Vui lòng đổi tàu ở Shinjuku.",
+        "furigana": [
+          {
+            "text": "新宿",
+            "reading": "しんじゅく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "乗換え",
+            "reading": "のりかえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1685,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「交通」đọc là gì?",
+      "prompt": "交通",
+      "options": [
+        "かいわりょく",
+        "こうつう",
+        "じたく",
+        "てんき"
+      ],
+      "answer": "こうつう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: giao thông",
+      "example": {
+        "jp": "交通が混んでいます。",
+        "vi": "Giao thông kẹt.",
+        "furigana": [
+          {
+            "text": "交通",
+            "reading": "こうつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "混ん",
+            "reading": "こん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1686,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「交通」có nghĩa là gì?",
+      "prompt": "交通",
+      "options": [
+        "giao thông",
+        "đi học",
+        "khởi hành",
+        "lòng đường"
+      ],
+      "answer": "giao thông",
+      "answer_index": 0,
+      "explanation": "Cách đọc: こうつう",
+      "example": {
+        "jp": "交通が混んでいます。",
+        "vi": "Giao thông kẹt.",
+        "furigana": [
+          {
+            "text": "交通",
+            "reading": "こうつう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "混ん",
+            "reading": "こん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1687,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「信号」đọc là gì?",
+      "prompt": "信号",
+      "options": [
+        "じょうきょう",
+        "こうえん",
+        "かいわ",
+        "しんごう"
+      ],
+      "answer": "しんごう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tín hiệu, đèn giao thông",
+      "example": {
+        "jp": "信号が赤です。",
+        "vi": "Đèn tín hiệu đỏ.",
+        "furigana": [
+          {
+            "text": "信号",
+            "reading": "しんごう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "赤",
+            "reading": "あか"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1688,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「信号」có nghĩa là gì?",
+      "prompt": "信号",
+      "options": [
+        "tín hiệu, đèn giao thông",
+        "ô tô",
+        "tàu điện ngầm",
+        "vận chuyển"
+      ],
+      "answer": "tín hiệu, đèn giao thông",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しんごう",
+      "example": {
+        "jp": "信号が赤です。",
+        "vi": "Đèn tín hiệu đỏ.",
+        "furigana": [
+          {
+            "text": "信号",
+            "reading": "しんごう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "赤",
+            "reading": "あか"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1689,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「横断」đọc là gì?",
+      "prompt": "横断",
+      "options": [
+        "きりつ",
+        "かくにん",
+        "おうだん",
+        "せいかつ"
+      ],
+      "answer": "おうだん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: băng qua",
+      "example": {
+        "jp": "ここを横断してはいけません。",
+        "vi": "Không được băng qua đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "横断",
+            "reading": "おうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いけ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1690,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「横断」có nghĩa là gì?",
+      "prompt": "横断",
+      "options": [
+        "đỗ xe",
+        "băng qua",
+        "tín hiệu, đèn giao thông",
+        "vé"
+      ],
+      "answer": "băng qua",
+      "answer_index": 1,
+      "explanation": "Cách đọc: おうだん",
+      "example": {
+        "jp": "ここを横断してはいけません。",
+        "vi": "Không được băng qua đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "横断",
+            "reading": "おうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いけ",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1691,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「歩道」đọc là gì?",
+      "prompt": "歩道",
+      "options": [
+        "ほどう",
+        "げんりょう",
+        "こうどう",
+        "れんしゅう"
+      ],
+      "answer": "ほどう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: vỉa hè",
+      "example": {
+        "jp": "歩道を歩いてください。",
+        "vi": "Hãy đi trên vỉa hè.",
+        "furigana": [
+          {
+            "text": "歩道",
+            "reading": "ほどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩い",
+            "reading": "あるい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1692,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「歩道」có nghĩa là gì?",
+      "prompt": "歩道",
+      "options": [
+        "vé",
+        "tín hiệu, đèn giao thông",
+        "vỉa hè",
+        "vận chuyển"
+      ],
+      "answer": "vỉa hè",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ほどう",
+      "example": {
+        "jp": "歩道を歩いてください。",
+        "vi": "Hãy đi trên vỉa hè.",
+        "furigana": [
+          {
+            "text": "歩道",
+            "reading": "ほどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩い",
+            "reading": "あるい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1693,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「車道」đọc là gì?",
+      "prompt": "車道",
+      "options": [
+        "しゃどう",
+        "せいせき",
+        "いりぐち",
+        "べんり"
+      ],
+      "answer": "しゃどう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: lòng đường",
+      "example": {
+        "jp": "車道に出ないで。",
+        "vi": "Đừng ra lòng đường.",
+        "furigana": [
+          {
+            "text": "車道",
+            "reading": "しゃどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1694,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「車道」có nghĩa là gì?",
+      "prompt": "車道",
+      "options": [
+        "vận chuyển",
+        "lòng đường",
+        "xuống xe",
+        "đổi tàu/xe"
+      ],
+      "answer": "lòng đường",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しゃどう",
+      "example": {
+        "jp": "車道に出ないで。",
+        "vi": "Đừng ra lòng đường.",
+        "furigana": [
+          {
+            "text": "車道",
+            "reading": "しゃどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1695,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「道路」đọc là gì?",
+      "prompt": "道路",
+      "options": [
+        "はっぴょう",
+        "うわさ",
+        "どうろ",
+        "しゃいん"
+      ],
+      "answer": "どうろ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: đường",
+      "example": {
+        "jp": "道路が広いです。",
+        "vi": "Đường rộng.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "広い",
+            "reading": "ひろい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1696,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「道路」có nghĩa là gì?",
+      "prompt": "道路",
+      "options": [
+        "ô tô",
+        "tuyến đường",
+        "vé",
+        "đường"
+      ],
+      "answer": "đường",
+      "answer_index": 3,
+      "explanation": "Cách đọc: どうろ",
+      "example": {
+        "jp": "道路が広いです。",
+        "vi": "Đường rộng.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "広い",
+            "reading": "ひろい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1799,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「経路」đọc là gì?",
+      "prompt": "経路",
+      "options": [
+        "りょかん",
+        "かんじ",
+        "かんどう",
+        "けいろ"
+      ],
+      "answer": "けいろ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tuyến đường",
+      "example": {
+        "jp": "最短経路を調べます。",
+        "vi": "Tôi tìm tuyến đường ngắn nhất.",
+        "furigana": [
+          {
+            "text": "最短",
+            "reading": "さいたん"
+          },
+          {
+            "text": "経路",
+            "reading": "けいろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "調べ",
+            "reading": "しらべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1800,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「経路」có nghĩa là gì?",
+      "prompt": "経路",
+      "options": [
+        "xe đạp",
+        "đỗ xe",
+        "vỉa hè",
+        "tuyến đường"
+      ],
+      "answer": "tuyến đường",
+      "answer_index": 3,
+      "explanation": "Cách đọc: けいろ",
+      "example": {
+        "jp": "最短経路を調べます。",
+        "vi": "Tôi tìm tuyến đường ngắn nhất.",
+        "furigana": [
+          {
+            "text": "最短",
+            "reading": "さいたん"
+          },
+          {
+            "text": "経路",
+            "reading": "けいろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "調べ",
+            "reading": "しらべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1803,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "transport",
+      "question": "「運送」đọc là gì?",
+      "prompt": "運送",
+      "options": [
+        "こうじ",
+        "きょうどう",
+        "うんそう",
+        "りこん"
+      ],
+      "answer": "うんそう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: vận chuyển",
+      "example": {
+        "jp": "荷物を運送します。",
+        "vi": "Vận chuyển hành lý.",
+        "furigana": [
+          {
+            "text": "荷物",
+            "reading": "にもつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運送",
+            "reading": "うんそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1804,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "transport",
+      "question": "「運送」có nghĩa là gì?",
+      "prompt": "運送",
+      "options": [
+        "đi học",
+        "khởi hành",
+        "tàu cao tốc Shinkansen",
+        "vận chuyển"
+      ],
+      "answer": "vận chuyển",
+      "answer_index": 3,
+      "explanation": "Cách đọc: うんそう",
+      "example": {
+        "jp": "荷物を運送します。",
+        "vi": "Vận chuyển hành lý.",
+        "furigana": [
+          {
+            "text": "荷物",
+            "reading": "にもつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "運送",
+            "reading": "うんそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

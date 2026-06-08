@@ -1,0 +1,4200 @@
+{
+  "level": "N3",
+  "topic": "money",
+  "topic_name_vi": "Tiền bạc & mua sắm",
+  "total_vocab": 29,
+  "total_questions": 58,
+  "vocab_list": [
+    {
+      "word": "料金",
+      "topic": "money",
+      "reading": "りょうきん",
+      "all_readings": [
+        "りょうきん"
+      ],
+      "meaning_vi": "phí, cước",
+      "meaning_en": "fee, charge, fare",
+      "example": {
+        "jp": "料金は1000円です。",
+        "vi": "Phí là 1000 yên.",
+        "furigana": [
+          {
+            "text": "料金",
+            "reading": "りょうきん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "1000",
+            "reading": ""
+          },
+          {
+            "text": "円",
+            "reading": "えん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "値段",
+      "topic": "money",
+      "reading": "ねだん",
+      "all_readings": [
+        "ねだん"
+      ],
+      "meaning_vi": "giá tiền",
+      "meaning_en": "price, cost",
+      "example": {
+        "jp": "この時計の値段はいくらですか。",
+        "vi": "Cái đồng hồ này giá bao nhiêu?",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "時計",
+            "reading": "とけい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "値段",
+            "reading": "ねだん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いくら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "価格",
+      "topic": "money",
+      "reading": "かかく",
+      "all_readings": [
+        "かかく"
+      ],
+      "meaning_vi": "giá cả",
+      "meaning_en": "price, value, cost",
+      "example": {
+        "jp": "価格が上がりました。",
+        "vi": "Giá đã tăng.",
+        "furigana": [
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "税金",
+      "topic": "money",
+      "reading": "ぜいきん",
+      "all_readings": [
+        "ぜいきん"
+      ],
+      "meaning_vi": "thuế",
+      "meaning_en": "tax, duty",
+      "example": {
+        "jp": "税金を払いました。",
+        "vi": "Tôi đã nộp thuế.",
+        "furigana": [
+          {
+            "text": "税金",
+            "reading": "ぜいきん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "現金",
+      "topic": "money",
+      "reading": "げんきん",
+      "all_readings": [
+        "げんきん"
+      ],
+      "meaning_vi": "tiền mặt",
+      "meaning_en": "cash, ready money, money on hand",
+      "example": {
+        "jp": "現金で払います。",
+        "vi": "Tôi trả bằng tiền mặt.",
+        "furigana": [
+          {
+            "text": "現金",
+            "reading": "げんきん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "銀行",
+      "topic": "money",
+      "reading": "ぎんこう",
+      "all_readings": [
+        "ぎんこう"
+      ],
+      "meaning_vi": "ngân hàng",
+      "meaning_en": "bank, banking institution",
+      "example": {
+        "jp": "銀行でお金を下ろします。",
+        "vi": "Tôi rút tiền ở ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "金",
+            "reading": "かね"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "下ろし",
+            "reading": "おろし"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "預金",
+      "topic": "money",
+      "reading": "よきん",
+      "all_readings": [
+        "よきん"
+      ],
+      "meaning_vi": "gửi tiền",
+      "meaning_en": "deposit, bank account",
+      "example": {
+        "jp": "銀行に預金しています。",
+        "vi": "Tôi gửi tiền vào ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "預金",
+            "reading": "よきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "貯金",
+      "topic": "money",
+      "reading": "ちょきん",
+      "all_readings": [
+        "ちょきん"
+      ],
+      "meaning_vi": "tiết kiệm",
+      "meaning_en": "putting money aside, savings, deposit (e.g. in a bank)",
+      "example": {
+        "jp": "毎月貯金しています。",
+        "vi": "Tôi tiết kiệm hàng tháng.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "貯金",
+            "reading": "ちょきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "給料",
+      "topic": "money",
+      "reading": "きゅうりょう",
+      "all_readings": [
+        "きゅうりょう"
+      ],
+      "meaning_vi": "lương",
+      "meaning_en": "salary, wages, pay",
+      "example": {
+        "jp": "今月の給料が出ました。",
+        "vi": "Lương tháng này đã ra.",
+        "furigana": [
+          {
+            "text": "今月",
+            "reading": "こんげつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "給料",
+            "reading": "きゅうりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "費用",
+      "topic": "money",
+      "reading": "ひよう",
+      "all_readings": [
+        "ひよう"
+      ],
+      "meaning_vi": "chi phí",
+      "meaning_en": "cost, expense",
+      "example": {
+        "jp": "費用は会社が払います。",
+        "vi": "Công ty sẽ trả chi phí.",
+        "furigana": [
+          {
+            "text": "費用",
+            "reading": "ひよう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "会計",
+      "topic": "money",
+      "reading": "かいけい",
+      "all_readings": [
+        "かいけい"
+      ],
+      "meaning_vi": "kế toán, thanh toán",
+      "meaning_en": "accounting, finance, account",
+      "example": {
+        "jp": "会計をお願いします。",
+        "vi": "Cho tôi tính tiền.",
+        "furigana": [
+          {
+            "text": "会計",
+            "reading": "かいけい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "領収",
+      "topic": "money",
+      "reading": "りょうしゅう",
+      "all_readings": [
+        "りょうしゅう"
+      ],
+      "meaning_vi": "biên nhận",
+      "meaning_en": "receipt (of money), receiving",
+      "example": {
+        "jp": "領収書をください。",
+        "vi": "Cho tôi hóa đơn.",
+        "furigana": [
+          {
+            "text": "領収",
+            "reading": "りょうしゅう"
+          },
+          {
+            "text": "書",
+            "reading": "しょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "支払",
+      "topic": "money",
+      "reading": "しはらい",
+      "all_readings": [
+        "しはらい"
+      ],
+      "meaning_vi": "trả tiền",
+      "meaning_en": "payment",
+      "example": {
+        "jp": "支払はカードでお願いします。",
+        "vi": "Vui lòng thanh toán bằng thẻ.",
+        "furigana": [
+          {
+            "text": "支払",
+            "reading": "しはらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "カード",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "販売",
+      "topic": "money",
+      "reading": "はんばい",
+      "all_readings": [
+        "はんばい",
+        "ハンバイ"
+      ],
+      "meaning_vi": "bán hàng",
+      "meaning_en": "sales, selling, marketing",
+      "example": {
+        "jp": "この本は来月販売されます。",
+        "vi": "Sách này sẽ được bán vào tháng sau.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来月",
+            "reading": "らいげつ"
+          },
+          {
+            "text": "販売",
+            "reading": "はんばい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "購入",
+      "topic": "money",
+      "reading": "こうにゅう",
+      "all_readings": [
+        "こうにゅう"
+      ],
+      "meaning_vi": "mua",
+      "meaning_en": "purchase, buy",
+      "example": {
+        "jp": "新しい車を購入しました。",
+        "vi": "Tôi đã mua xe mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "購入",
+            "reading": "こうにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "商品",
+      "topic": "money",
+      "reading": "しょうひん",
+      "all_readings": [
+        "しょうひん"
+      ],
+      "meaning_vi": "hàng hóa",
+      "meaning_en": "commodity, article of commerce, goods",
+      "example": {
+        "jp": "新しい商品を見せてください。",
+        "vi": "Hãy cho tôi xem hàng mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "商品",
+            "reading": "しょうひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見せ",
+            "reading": "みせ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "品物",
+      "topic": "money",
+      "reading": "しなもの",
+      "all_readings": [
+        "しなもの"
+      ],
+      "meaning_vi": "vật phẩm",
+      "meaning_en": "goods, article, thing",
+      "example": {
+        "jp": "この品物は高いです。",
+        "vi": "Món hàng này đắt.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "品物",
+            "reading": "しなもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "製品",
+      "topic": "money",
+      "reading": "せいひん",
+      "all_readings": [
+        "せいひん"
+      ],
+      "meaning_vi": "sản phẩm",
+      "meaning_en": "manufactured goods, finished goods, product",
+      "example": {
+        "jp": "この製品は日本製です。",
+        "vi": "Sản phẩm này được sản xuất tại Nhật.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "製品",
+            "reading": "せいひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "製",
+            "reading": "せい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新品",
+      "topic": "money",
+      "reading": "しんぴん",
+      "all_readings": [
+        "しんぴん"
+      ],
+      "meaning_vi": "hàng mới",
+      "meaning_en": "(brand-)new article",
+      "example": {
+        "jp": "新品の靴を買いました。",
+        "vi": "Tôi đã mua đôi giày mới.",
+        "furigana": [
+          {
+            "text": "新品",
+            "reading": "しんぴん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "靴",
+            "reading": "くつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "中古",
+      "topic": "money",
+      "reading": "ちゅうこ",
+      "all_readings": [
+        "ちゅうこ",
+        "ちゅうぶる"
+      ],
+      "meaning_vi": "hàng cũ",
+      "meaning_en": "used, second-hand, old",
+      "example": {
+        "jp": "中古の車を買いました。",
+        "vi": "Tôi đã mua xe cũ.",
+        "furigana": [
+          {
+            "text": "中古",
+            "reading": "ちゅうこ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "半額",
+      "topic": "money",
+      "reading": "はんがく",
+      "all_readings": [
+        "はんがく"
+      ],
+      "meaning_vi": "nửa giá",
+      "meaning_en": "half the amount (of money), half price, half fare",
+      "example": {
+        "jp": "今日は半額セールです。",
+        "vi": "Hôm nay có khuyến mãi giảm 50%.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "半額",
+            "reading": "はんがく"
+          },
+          {
+            "text": "セール",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "割引",
+      "topic": "money",
+      "reading": "わりびき",
+      "all_readings": [
+        "わりびき"
+      ],
+      "meaning_vi": "giảm giá",
+      "meaning_en": "discount, reduction, rebate",
+      "example": {
+        "jp": "学生割引がありますか。",
+        "vi": "Có giảm giá cho sinh viên không?",
+        "furigana": [
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "割引",
+            "reading": "わりびき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "無料",
+      "topic": "money",
+      "reading": "むりょう",
+      "all_readings": [
+        "むりょう"
+      ],
+      "meaning_vi": "miễn phí",
+      "meaning_en": "free (of charge), gratuitous",
+      "example": {
+        "jp": "入場は無料です。",
+        "vi": "Vào cửa miễn phí.",
+        "furigana": [
+          {
+            "text": "入場",
+            "reading": "にゅうじょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "無料",
+            "reading": "むりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "有料",
+      "topic": "money",
+      "reading": "ゆうりょう",
+      "all_readings": [
+        "ゆうりょう"
+      ],
+      "meaning_vi": "có phí",
+      "meaning_en": "fee-charging, paid, not free",
+      "example": {
+        "jp": "駐車場は有料です。",
+        "vi": "Bãi đỗ xe có tính phí.",
+        "furigana": [
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "場",
+            "reading": "じょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有料",
+            "reading": "ゆうりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "運賃",
+      "topic": "money",
+      "reading": "うんちん",
+      "all_readings": [
+        "うんちん"
+      ],
+      "meaning_vi": "cước phí",
+      "meaning_en": "(passenger) fare",
+      "example": {
+        "jp": "電車の運賃が上がりました。",
+        "vi": "Cước tàu đã tăng.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運賃",
+            "reading": "うんちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "家賃",
+      "topic": "money",
+      "reading": "やちん",
+      "all_readings": [
+        "やちん"
+      ],
+      "meaning_vi": "tiền nhà",
+      "meaning_en": "rent",
+      "example": {
+        "jp": "家賃が高いです。",
+        "vi": "Tiền thuê nhà đắt.",
+        "furigana": [
+          {
+            "text": "家賃",
+            "reading": "やちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "税込",
+      "topic": "money",
+      "reading": "ぜいこみ",
+      "all_readings": [
+        "ぜいこみ"
+      ],
+      "meaning_vi": "đã gồm thuế",
+      "meaning_en": "tax included (e.g. price), before tax (e.g. salary)",
+      "example": {
+        "jp": "税込み価格です。",
+        "vi": "Đã bao gồm thuế.",
+        "furigana": [
+          {
+            "text": "税込み",
+            "reading": "ぜいこみ"
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "利益",
+      "topic": "money",
+      "reading": "りえき",
+      "all_readings": [
+        "りえき",
+        "りやく"
+      ],
+      "meaning_vi": "lợi nhuận",
+      "meaning_en": "profit, gains",
+      "example": {
+        "jp": "会社の利益が増えました。",
+        "vi": "Lợi nhuận công ty đã tăng.",
+        "furigana": [
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "利益",
+            "reading": "りえき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "損",
+      "topic": "money",
+      "reading": "そん",
+      "all_readings": [
+        "そん"
+      ],
+      "meaning_vi": "lỗ, thiệt hại",
+      "meaning_en": "loss, damage, harm",
+      "example": {
+        "jp": "損をしました。",
+        "vi": "Tôi đã bị lỗ.",
+        "furigana": [
+          {
+            "text": "損",
+            "reading": "そん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 937,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「料金」đọc là gì?",
+      "prompt": "料金",
+      "options": [
+        "きたい",
+        "ぜいこみ",
+        "よきん",
+        "りょうきん"
+      ],
+      "answer": "りょうきん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phí, cước",
+      "example": {
+        "jp": "料金は1000円です。",
+        "vi": "Phí là 1000 yên.",
+        "furigana": [
+          {
+            "text": "料金",
+            "reading": "りょうきん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "1000",
+            "reading": ""
+          },
+          {
+            "text": "円",
+            "reading": "えん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 938,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「料金」có nghĩa là gì?",
+      "prompt": "料金",
+      "options": [
+        "phí, cước",
+        "chi phí",
+        "trả tiền",
+        "hàng mới"
+      ],
+      "answer": "phí, cước",
+      "answer_index": 0,
+      "explanation": "Cách đọc: りょうきん",
+      "example": {
+        "jp": "料金は1000円です。",
+        "vi": "Phí là 1000 yên.",
+        "furigana": [
+          {
+            "text": "料金",
+            "reading": "りょうきん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "1000",
+            "reading": ""
+          },
+          {
+            "text": "円",
+            "reading": "えん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1041,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「値段」đọc là gì?",
+      "prompt": "値段",
+      "options": [
+        "せいふ",
+        "かんそう",
+        "ざんぎょう",
+        "ねだん"
+      ],
+      "answer": "ねだん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: giá tiền",
+      "example": {
+        "jp": "この時計の値段はいくらですか。",
+        "vi": "Cái đồng hồ này giá bao nhiêu?",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "時計",
+            "reading": "とけい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "値段",
+            "reading": "ねだん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いくら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1042,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「値段」có nghĩa là gì?",
+      "prompt": "値段",
+      "options": [
+        "ngân hàng",
+        "giá tiền",
+        "tiết kiệm",
+        "giảm giá"
+      ],
+      "answer": "giá tiền",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ねだん",
+      "example": {
+        "jp": "この時計の値段はいくらですか。",
+        "vi": "Cái đồng hồ này giá bao nhiêu?",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "時計",
+            "reading": "とけい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "値段",
+            "reading": "ねだん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "いくら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1043,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「価格」đọc là gì?",
+      "prompt": "価格",
+      "options": [
+        "ふくつう",
+        "やっきょく",
+        "かかく",
+        "のうりょく"
+      ],
+      "answer": "かかく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giá cả",
+      "example": {
+        "jp": "価格が上がりました。",
+        "vi": "Giá đã tăng.",
+        "furigana": [
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1044,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「価格」có nghĩa là gì?",
+      "prompt": "価格",
+      "options": [
+        "tiền mặt",
+        "hàng mới",
+        "giá cả",
+        "cước phí"
+      ],
+      "answer": "giá cả",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かかく",
+      "example": {
+        "jp": "価格が上がりました。",
+        "vi": "Giá đã tăng.",
+        "furigana": [
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1045,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「税金」đọc là gì?",
+      "prompt": "税金",
+      "options": [
+        "でんしゃ",
+        "しんや",
+        "ぎょぎょう",
+        "ぜいきん"
+      ],
+      "answer": "ぜいきん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: thuế",
+      "example": {
+        "jp": "税金を払いました。",
+        "vi": "Tôi đã nộp thuế.",
+        "furigana": [
+          {
+            "text": "税金",
+            "reading": "ぜいきん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1046,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「税金」có nghĩa là gì?",
+      "prompt": "税金",
+      "options": [
+        "lợi nhuận",
+        "thuế",
+        "cước phí",
+        "giảm giá"
+      ],
+      "answer": "thuế",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ぜいきん",
+      "example": {
+        "jp": "税金を払いました。",
+        "vi": "Tôi đã nộp thuế.",
+        "furigana": [
+          {
+            "text": "税金",
+            "reading": "ぜいきん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1047,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「現金」đọc là gì?",
+      "prompt": "現金",
+      "options": [
+        "げんきん",
+        "びょういん",
+        "そうぞう",
+        "しなもの"
+      ],
+      "answer": "げんきん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tiền mặt",
+      "example": {
+        "jp": "現金で払います。",
+        "vi": "Tôi trả bằng tiền mặt.",
+        "furigana": [
+          {
+            "text": "現金",
+            "reading": "げんきん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1048,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「現金」có nghĩa là gì?",
+      "prompt": "現金",
+      "options": [
+        "tiền mặt",
+        "lương",
+        "nửa giá",
+        "hàng cũ"
+      ],
+      "answer": "tiền mặt",
+      "answer_index": 0,
+      "explanation": "Cách đọc: げんきん",
+      "example": {
+        "jp": "現金で払います。",
+        "vi": "Tôi trả bằng tiền mặt.",
+        "furigana": [
+          {
+            "text": "現金",
+            "reading": "げんきん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1049,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「銀行」đọc là gì?",
+      "prompt": "銀行",
+      "options": [
+        "ちほう",
+        "ぎんこう",
+        "りえき",
+        "しまい"
+      ],
+      "answer": "ぎんこう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: ngân hàng",
+      "example": {
+        "jp": "銀行でお金を下ろします。",
+        "vi": "Tôi rút tiền ở ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "金",
+            "reading": "かね"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "下ろし",
+            "reading": "おろし"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1050,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「銀行」có nghĩa là gì?",
+      "prompt": "銀行",
+      "options": [
+        "có phí",
+        "trả tiền",
+        "ngân hàng",
+        "giảm giá"
+      ],
+      "answer": "ngân hàng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ぎんこう",
+      "example": {
+        "jp": "銀行でお金を下ろします。",
+        "vi": "Tôi rút tiền ở ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "金",
+            "reading": "かね"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "下ろし",
+            "reading": "おろし"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1051,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「預金」đọc là gì?",
+      "prompt": "預金",
+      "options": [
+        "よきん",
+        "こうふく",
+        "うんちん",
+        "けが"
+      ],
+      "answer": "よきん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: gửi tiền",
+      "example": {
+        "jp": "銀行に預金しています。",
+        "vi": "Tôi gửi tiền vào ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "預金",
+            "reading": "よきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1052,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「預金」có nghĩa là gì?",
+      "prompt": "預金",
+      "options": [
+        "gửi tiền",
+        "mua",
+        "tiền nhà",
+        "phí, cước"
+      ],
+      "answer": "gửi tiền",
+      "answer_index": 0,
+      "explanation": "Cách đọc: よきん",
+      "example": {
+        "jp": "銀行に預金しています。",
+        "vi": "Tôi gửi tiền vào ngân hàng.",
+        "furigana": [
+          {
+            "text": "銀行",
+            "reading": "ぎんこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "預金",
+            "reading": "よきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1053,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「貯金」đọc là gì?",
+      "prompt": "貯金",
+      "options": [
+        "きょうぎ",
+        "けんきゅう",
+        "ちょきん",
+        "とうろん"
+      ],
+      "answer": "ちょきん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tiết kiệm",
+      "example": {
+        "jp": "毎月貯金しています。",
+        "vi": "Tôi tiết kiệm hàng tháng.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "貯金",
+            "reading": "ちょきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1054,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「貯金」có nghĩa là gì?",
+      "prompt": "貯金",
+      "options": [
+        "lỗ, thiệt hại",
+        "biên nhận",
+        "có phí",
+        "tiết kiệm"
+      ],
+      "answer": "tiết kiệm",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちょきん",
+      "example": {
+        "jp": "毎月貯金しています。",
+        "vi": "Tôi tiết kiệm hàng tháng.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "貯金",
+            "reading": "ちょきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1055,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「給料」đọc là gì?",
+      "prompt": "給料",
+      "options": [
+        "きゅうりょう",
+        "とうひょう",
+        "りょうきん",
+        "こてん"
+      ],
+      "answer": "きゅうりょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: lương",
+      "example": {
+        "jp": "今月の給料が出ました。",
+        "vi": "Lương tháng này đã ra.",
+        "furigana": [
+          {
+            "text": "今月",
+            "reading": "こんげつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "給料",
+            "reading": "きゅうりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1056,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「給料」có nghĩa là gì?",
+      "prompt": "給料",
+      "options": [
+        "thuế",
+        "hàng hóa",
+        "sản phẩm",
+        "lương"
+      ],
+      "answer": "lương",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きゅうりょう",
+      "example": {
+        "jp": "今月の給料が出ました。",
+        "vi": "Lương tháng này đã ra.",
+        "furigana": [
+          {
+            "text": "今月",
+            "reading": "こんげつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "給料",
+            "reading": "きゅうりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1057,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「費用」đọc là gì?",
+      "prompt": "費用",
+      "options": [
+        "にせもの",
+        "よやく",
+        "ひよう",
+        "にんき"
+      ],
+      "answer": "ひよう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: chi phí",
+      "example": {
+        "jp": "費用は会社が払います。",
+        "vi": "Công ty sẽ trả chi phí.",
+        "furigana": [
+          {
+            "text": "費用",
+            "reading": "ひよう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1058,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「費用」có nghĩa là gì?",
+      "prompt": "費用",
+      "options": [
+        "chi phí",
+        "hàng hóa",
+        "bán hàng",
+        "kế toán, thanh toán"
+      ],
+      "answer": "chi phí",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ひよう",
+      "example": {
+        "jp": "費用は会社が払います。",
+        "vi": "Công ty sẽ trả chi phí.",
+        "furigana": [
+          {
+            "text": "費用",
+            "reading": "ひよう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "払い",
+            "reading": "はらい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1059,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「会計」đọc là gì?",
+      "prompt": "会計",
+      "options": [
+        "せんげつ",
+        "せいせき",
+        "かいけい",
+        "ないよう"
+      ],
+      "answer": "かいけい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: kế toán, thanh toán",
+      "example": {
+        "jp": "会計をお願いします。",
+        "vi": "Cho tôi tính tiền.",
+        "furigana": [
+          {
+            "text": "会計",
+            "reading": "かいけい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1060,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「会計」có nghĩa là gì?",
+      "prompt": "会計",
+      "options": [
+        "cước phí",
+        "sản phẩm",
+        "kế toán, thanh toán",
+        "giá cả"
+      ],
+      "answer": "kế toán, thanh toán",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かいけい",
+      "example": {
+        "jp": "会計をお願いします。",
+        "vi": "Cho tôi tính tiền.",
+        "furigana": [
+          {
+            "text": "会計",
+            "reading": "かいけい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1063,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「領収」đọc là gì?",
+      "prompt": "領収",
+      "options": [
+        "ようしょく",
+        "こうふく",
+        "りょうしゅう",
+        "しつぎょう"
+      ],
+      "answer": "りょうしゅう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: biên nhận",
+      "example": {
+        "jp": "領収書をください。",
+        "vi": "Cho tôi hóa đơn.",
+        "furigana": [
+          {
+            "text": "領収",
+            "reading": "りょうしゅう"
+          },
+          {
+            "text": "書",
+            "reading": "しょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1064,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「領収」có nghĩa là gì?",
+      "prompt": "領収",
+      "options": [
+        "trả tiền",
+        "giảm giá",
+        "giá cả",
+        "biên nhận"
+      ],
+      "answer": "biên nhận",
+      "answer_index": 3,
+      "explanation": "Cách đọc: りょうしゅう",
+      "example": {
+        "jp": "領収書をください。",
+        "vi": "Cho tôi hóa đơn.",
+        "furigana": [
+          {
+            "text": "領収",
+            "reading": "りょうしゅう"
+          },
+          {
+            "text": "書",
+            "reading": "しょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1065,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「支払」đọc là gì?",
+      "prompt": "支払",
+      "options": [
+        "げしゃ",
+        "しんねん",
+        "しはらい",
+        "こてん"
+      ],
+      "answer": "しはらい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: trả tiền",
+      "example": {
+        "jp": "支払はカードでお願いします。",
+        "vi": "Vui lòng thanh toán bằng thẻ.",
+        "furigana": [
+          {
+            "text": "支払",
+            "reading": "しはらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "カード",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1066,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「支払」có nghĩa là gì?",
+      "prompt": "支払",
+      "options": [
+        "trả tiền",
+        "ngân hàng",
+        "tiền mặt",
+        "lỗ, thiệt hại"
+      ],
+      "answer": "trả tiền",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しはらい",
+      "example": {
+        "jp": "支払はカードでお願いします。",
+        "vi": "Vui lòng thanh toán bằng thẻ.",
+        "furigana": [
+          {
+            "text": "支払",
+            "reading": "しはらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "カード",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1067,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「販売」đọc là gì?",
+      "prompt": "販売",
+      "options": [
+        "へいわ",
+        "こんや",
+        "あんぜん",
+        "はんばい"
+      ],
+      "answer": "はんばい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bán hàng",
+      "example": {
+        "jp": "この本は来月販売されます。",
+        "vi": "Sách này sẽ được bán vào tháng sau.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来月",
+            "reading": "らいげつ"
+          },
+          {
+            "text": "販売",
+            "reading": "はんばい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1068,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「販売」có nghĩa là gì?",
+      "prompt": "販売",
+      "options": [
+        "bán hàng",
+        "tiền mặt",
+        "gửi tiền",
+        "thuế"
+      ],
+      "answer": "bán hàng",
+      "answer_index": 0,
+      "explanation": "Cách đọc: はんばい",
+      "example": {
+        "jp": "この本は来月販売されます。",
+        "vi": "Sách này sẽ được bán vào tháng sau.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "来月",
+            "reading": "らいげつ"
+          },
+          {
+            "text": "販売",
+            "reading": "はんばい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1069,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「購入」đọc là gì?",
+      "prompt": "購入",
+      "options": [
+        "でぐち",
+        "かちょう",
+        "じこ",
+        "こうにゅう"
+      ],
+      "answer": "こうにゅう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: mua",
+      "example": {
+        "jp": "新しい車を購入しました。",
+        "vi": "Tôi đã mua xe mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "購入",
+            "reading": "こうにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1070,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「購入」có nghĩa là gì?",
+      "prompt": "購入",
+      "options": [
+        "nửa giá",
+        "mua",
+        "tiết kiệm",
+        "vật phẩm"
+      ],
+      "answer": "mua",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうにゅう",
+      "example": {
+        "jp": "新しい車を購入しました。",
+        "vi": "Tôi đã mua xe mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "購入",
+            "reading": "こうにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1071,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「商品」đọc là gì?",
+      "prompt": "商品",
+      "options": [
+        "しゃどう",
+        "しょうひん",
+        "さべつ",
+        "かんじ"
+      ],
+      "answer": "しょうひん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hàng hóa",
+      "example": {
+        "jp": "新しい商品を見せてください。",
+        "vi": "Hãy cho tôi xem hàng mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "商品",
+            "reading": "しょうひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見せ",
+            "reading": "みせ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1072,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「商品」có nghĩa là gì?",
+      "prompt": "商品",
+      "options": [
+        "hàng hóa",
+        "lương",
+        "tiết kiệm",
+        "hàng mới"
+      ],
+      "answer": "hàng hóa",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しょうひん",
+      "example": {
+        "jp": "新しい商品を見せてください。",
+        "vi": "Hãy cho tôi xem hàng mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "商品",
+            "reading": "しょうひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見せ",
+            "reading": "みせ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1073,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「品物」đọc là gì?",
+      "prompt": "品物",
+      "options": [
+        "てんすう",
+        "しみん",
+        "しなもの",
+        "きこう"
+      ],
+      "answer": "しなもの",
+      "answer_index": 2,
+      "explanation": "Nghĩa: vật phẩm",
+      "example": {
+        "jp": "この品物は高いです。",
+        "vi": "Món hàng này đắt.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "品物",
+            "reading": "しなもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1074,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「品物」có nghĩa là gì?",
+      "prompt": "品物",
+      "options": [
+        "vật phẩm",
+        "miễn phí",
+        "hàng cũ",
+        "lợi nhuận"
+      ],
+      "answer": "vật phẩm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しなもの",
+      "example": {
+        "jp": "この品物は高いです。",
+        "vi": "Món hàng này đắt.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "品物",
+            "reading": "しなもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1077,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「製品」đọc là gì?",
+      "prompt": "製品",
+      "options": [
+        "しょうじょ",
+        "しゅうしょく",
+        "じゅうよう",
+        "せいひん"
+      ],
+      "answer": "せいひん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: sản phẩm",
+      "example": {
+        "jp": "この製品は日本製です。",
+        "vi": "Sản phẩm này được sản xuất tại Nhật.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "製品",
+            "reading": "せいひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "製",
+            "reading": "せい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1078,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「製品」có nghĩa là gì?",
+      "prompt": "製品",
+      "options": [
+        "sản phẩm",
+        "lợi nhuận",
+        "hàng mới",
+        "giá cả"
+      ],
+      "answer": "sản phẩm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せいひん",
+      "example": {
+        "jp": "この製品は日本製です。",
+        "vi": "Sản phẩm này được sản xuất tại Nhật.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "製品",
+            "reading": "せいひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "製",
+            "reading": "せい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1079,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「新品」đọc là gì?",
+      "prompt": "新品",
+      "options": [
+        "めじるし",
+        "りょうり",
+        "ざんぎょう",
+        "しんぴん"
+      ],
+      "answer": "しんぴん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: hàng mới",
+      "example": {
+        "jp": "新品の靴を買いました。",
+        "vi": "Tôi đã mua đôi giày mới.",
+        "furigana": [
+          {
+            "text": "新品",
+            "reading": "しんぴん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "靴",
+            "reading": "くつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1080,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「新品」có nghĩa là gì?",
+      "prompt": "新品",
+      "options": [
+        "gửi tiền",
+        "nửa giá",
+        "hàng mới",
+        "có phí"
+      ],
+      "answer": "hàng mới",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しんぴん",
+      "example": {
+        "jp": "新品の靴を買いました。",
+        "vi": "Tôi đã mua đôi giày mới.",
+        "furigana": [
+          {
+            "text": "新品",
+            "reading": "しんぴん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "靴",
+            "reading": "くつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1081,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「中古」đọc là gì?",
+      "prompt": "中古",
+      "options": [
+        "ほうほう",
+        "ちゅうこ",
+        "ばあい",
+        "いんしょう"
+      ],
+      "answer": "ちゅうこ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hàng cũ",
+      "example": {
+        "jp": "中古の車を買いました。",
+        "vi": "Tôi đã mua xe cũ.",
+        "furigana": [
+          {
+            "text": "中古",
+            "reading": "ちゅうこ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1082,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「中古」có nghĩa là gì?",
+      "prompt": "中古",
+      "options": [
+        "tiền mặt",
+        "nửa giá",
+        "hàng mới",
+        "hàng cũ"
+      ],
+      "answer": "hàng cũ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちゅうこ",
+      "example": {
+        "jp": "中古の車を買いました。",
+        "vi": "Tôi đã mua xe cũ.",
+        "furigana": [
+          {
+            "text": "中古",
+            "reading": "ちゅうこ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1083,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「半額」đọc là gì?",
+      "prompt": "半額",
+      "options": [
+        "ちゅうもく",
+        "はんがく",
+        "ろんぶん",
+        "さっか"
+      ],
+      "answer": "はんがく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nửa giá",
+      "example": {
+        "jp": "今日は半額セールです。",
+        "vi": "Hôm nay có khuyến mãi giảm 50%.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "半額",
+            "reading": "はんがく"
+          },
+          {
+            "text": "セール",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1084,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「半額」có nghĩa là gì?",
+      "prompt": "半額",
+      "options": [
+        "phí, cước",
+        "nửa giá",
+        "mua",
+        "thuế"
+      ],
+      "answer": "nửa giá",
+      "answer_index": 1,
+      "explanation": "Cách đọc: はんがく",
+      "example": {
+        "jp": "今日は半額セールです。",
+        "vi": "Hôm nay có khuyến mãi giảm 50%.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "半額",
+            "reading": "はんがく"
+          },
+          {
+            "text": "セール",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1085,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「割引」đọc là gì?",
+      "prompt": "割引",
+      "options": [
+        "わりびき",
+        "そうちょう",
+        "しんや",
+        "ちこく"
+      ],
+      "answer": "わりびき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: giảm giá",
+      "example": {
+        "jp": "学生割引がありますか。",
+        "vi": "Có giảm giá cho sinh viên không?",
+        "furigana": [
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "割引",
+            "reading": "わりびき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1086,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「割引」có nghĩa là gì?",
+      "prompt": "割引",
+      "options": [
+        "giảm giá",
+        "phí, cước",
+        "nửa giá",
+        "gửi tiền"
+      ],
+      "answer": "giảm giá",
+      "answer_index": 0,
+      "explanation": "Cách đọc: わりびき",
+      "example": {
+        "jp": "学生割引がありますか。",
+        "vi": "Có giảm giá cho sinh viên không?",
+        "furigana": [
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "割引",
+            "reading": "わりびき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1087,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「無料」đọc là gì?",
+      "prompt": "無料",
+      "options": [
+        "じゅうだい",
+        "むりょう",
+        "あんぜん",
+        "ひょうじゅん"
+      ],
+      "answer": "むりょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: miễn phí",
+      "example": {
+        "jp": "入場は無料です。",
+        "vi": "Vào cửa miễn phí.",
+        "furigana": [
+          {
+            "text": "入場",
+            "reading": "にゅうじょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "無料",
+            "reading": "むりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1088,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「無料」có nghĩa là gì?",
+      "prompt": "無料",
+      "options": [
+        "kế toán, thanh toán",
+        "trả tiền",
+        "miễn phí",
+        "giảm giá"
+      ],
+      "answer": "miễn phí",
+      "answer_index": 2,
+      "explanation": "Cách đọc: むりょう",
+      "example": {
+        "jp": "入場は無料です。",
+        "vi": "Vào cửa miễn phí.",
+        "furigana": [
+          {
+            "text": "入場",
+            "reading": "にゅうじょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "無料",
+            "reading": "むりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1089,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「有料」đọc là gì?",
+      "prompt": "有料",
+      "options": [
+        "くふう",
+        "のうりつ",
+        "きゅうけい",
+        "ゆうりょう"
+      ],
+      "answer": "ゆうりょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: có phí",
+      "example": {
+        "jp": "駐車場は有料です。",
+        "vi": "Bãi đỗ xe có tính phí.",
+        "furigana": [
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "場",
+            "reading": "じょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有料",
+            "reading": "ゆうりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1090,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「有料」có nghĩa là gì?",
+      "prompt": "有料",
+      "options": [
+        "hàng hóa",
+        "tiền mặt",
+        "nửa giá",
+        "có phí"
+      ],
+      "answer": "có phí",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ゆうりょう",
+      "example": {
+        "jp": "駐車場は有料です。",
+        "vi": "Bãi đỗ xe có tính phí.",
+        "furigana": [
+          {
+            "text": "駐車",
+            "reading": "ちゅうしゃ"
+          },
+          {
+            "text": "場",
+            "reading": "じょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有料",
+            "reading": "ゆうりょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1825,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「運賃」đọc là gì?",
+      "prompt": "運賃",
+      "options": [
+        "ちょうしょく",
+        "がっこう",
+        "うんちん",
+        "けが"
+      ],
+      "answer": "うんちん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: cước phí",
+      "example": {
+        "jp": "電車の運賃が上がりました。",
+        "vi": "Cước tàu đã tăng.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運賃",
+            "reading": "うんちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1826,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「運賃」có nghĩa là gì?",
+      "prompt": "運賃",
+      "options": [
+        "bán hàng",
+        "cước phí",
+        "biên nhận",
+        "miễn phí"
+      ],
+      "answer": "cước phí",
+      "answer_index": 1,
+      "explanation": "Cách đọc: うんちん",
+      "example": {
+        "jp": "電車の運賃が上がりました。",
+        "vi": "Cước tàu đã tăng.",
+        "furigana": [
+          {
+            "text": "電車",
+            "reading": "でんしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "運賃",
+            "reading": "うんちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上がり",
+            "reading": "あがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1827,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「家賃」đọc là gì?",
+      "prompt": "家賃",
+      "options": [
+        "かいがん",
+        "りえき",
+        "やちん",
+        "よしゅう"
+      ],
+      "answer": "やちん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tiền nhà",
+      "example": {
+        "jp": "家賃が高いです。",
+        "vi": "Tiền thuê nhà đắt.",
+        "furigana": [
+          {
+            "text": "家賃",
+            "reading": "やちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1828,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「家賃」có nghĩa là gì?",
+      "prompt": "家賃",
+      "options": [
+        "tiết kiệm",
+        "giá cả",
+        "tiền nhà",
+        "tiền mặt"
+      ],
+      "answer": "tiền nhà",
+      "answer_index": 2,
+      "explanation": "Cách đọc: やちん",
+      "example": {
+        "jp": "家賃が高いです。",
+        "vi": "Tiền thuê nhà đắt.",
+        "furigana": [
+          {
+            "text": "家賃",
+            "reading": "やちん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "高い",
+            "reading": "たかい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1829,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「税込」đọc là gì?",
+      "prompt": "税込",
+      "options": [
+        "つゆ",
+        "ぜいこみ",
+        "しょるい",
+        "ちゅうもん"
+      ],
+      "answer": "ぜいこみ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: đã gồm thuế",
+      "example": {
+        "jp": "税込み価格です。",
+        "vi": "Đã bao gồm thuế.",
+        "furigana": [
+          {
+            "text": "税込み",
+            "reading": "ぜいこみ"
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1830,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「税込」có nghĩa là gì?",
+      "prompt": "税込",
+      "options": [
+        "đã gồm thuế",
+        "hàng hóa",
+        "bán hàng",
+        "có phí"
+      ],
+      "answer": "đã gồm thuế",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ぜいこみ",
+      "example": {
+        "jp": "税込み価格です。",
+        "vi": "Đã bao gồm thuế.",
+        "furigana": [
+          {
+            "text": "税込み",
+            "reading": "ぜいこみ"
+          },
+          {
+            "text": "価格",
+            "reading": "かかく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1831,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「利益」đọc là gì?",
+      "prompt": "利益",
+      "options": [
+        "しんぴん",
+        "りえき",
+        "けしき",
+        "りかい"
+      ],
+      "answer": "りえき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: lợi nhuận",
+      "example": {
+        "jp": "会社の利益が増えました。",
+        "vi": "Lợi nhuận công ty đã tăng.",
+        "furigana": [
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "利益",
+            "reading": "りえき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1832,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「利益」có nghĩa là gì?",
+      "prompt": "利益",
+      "options": [
+        "ngân hàng",
+        "lợi nhuận",
+        "hàng cũ",
+        "cước phí"
+      ],
+      "answer": "lợi nhuận",
+      "answer_index": 1,
+      "explanation": "Cách đọc: りえき",
+      "example": {
+        "jp": "会社の利益が増えました。",
+        "vi": "Lợi nhuận công ty đã tăng.",
+        "furigana": [
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "利益",
+            "reading": "りえき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1833,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "money",
+      "question": "「損」đọc là gì?",
+      "prompt": "損",
+      "options": [
+        "かんじ",
+        "せんげつ",
+        "そん",
+        "さいご"
+      ],
+      "answer": "そん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: lỗ, thiệt hại",
+      "example": {
+        "jp": "損をしました。",
+        "vi": "Tôi đã bị lỗ.",
+        "furigana": [
+          {
+            "text": "損",
+            "reading": "そん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1834,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "money",
+      "question": "「損」có nghĩa là gì?",
+      "prompt": "損",
+      "options": [
+        "lỗ, thiệt hại",
+        "ngân hàng",
+        "lương",
+        "bán hàng"
+      ],
+      "answer": "lỗ, thiệt hại",
+      "answer_index": 0,
+      "explanation": "Cách đọc: そん",
+      "example": {
+        "jp": "損をしました。",
+        "vi": "Tôi đã bị lỗ.",
+        "furigana": [
+          {
+            "text": "損",
+            "reading": "そん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

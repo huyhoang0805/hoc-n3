@@ -1,0 +1,3920 @@
+{
+  "level": "N3",
+  "topic": "emotion",
+  "topic_name_vi": "Cảm xúc & tính cách",
+  "total_vocab": 27,
+  "total_questions": 54,
+  "vocab_list": [
+    {
+      "word": "感情",
+      "topic": "emotion",
+      "reading": "かんじょう",
+      "all_readings": [
+        "かんじょう"
+      ],
+      "meaning_vi": "cảm xúc",
+      "meaning_en": "emotion, feeling, feelings",
+      "example": {
+        "jp": "感情を抑えるのは難しい。",
+        "vi": "Khó kiềm chế cảm xúc.",
+        "furigana": [
+          {
+            "text": "感情",
+            "reading": "かんじょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "抑える",
+            "reading": "おさえる"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "気分",
+      "topic": "emotion",
+      "reading": "きぶん",
+      "all_readings": [
+        "きぶん"
+      ],
+      "meaning_vi": "tâm trạng",
+      "meaning_en": "feeling, mood",
+      "example": {
+        "jp": "今日は気分がいいです。",
+        "vi": "Hôm nay tâm trạng tốt.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "気分",
+            "reading": "きぶん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "気持",
+      "topic": "emotion",
+      "reading": "きもち",
+      "all_readings": [
+        "きもち"
+      ],
+      "meaning_vi": "tâm trạng, cảm giác",
+      "meaning_en": "feeling, sensation, mood",
+      "example": {
+        "jp": "気持ちが伝わりました。",
+        "vi": "Tâm tư đã được truyền đạt.",
+        "furigana": [
+          {
+            "text": "気持ち",
+            "reading": "きもち"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "伝わり",
+            "reading": "つたわり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "心配",
+      "topic": "emotion",
+      "reading": "しんぱい",
+      "all_readings": [
+        "しんぱい"
+      ],
+      "meaning_vi": "lo lắng",
+      "meaning_en": "worry, concern, anxiety",
+      "example": {
+        "jp": "母のことが心配です。",
+        "vi": "Tôi lo lắng cho mẹ.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "心配",
+            "reading": "しんぱい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "安心",
+      "topic": "emotion",
+      "reading": "あんしん",
+      "all_readings": [
+        "あんしん"
+      ],
+      "meaning_vi": "yên tâm",
+      "meaning_en": "relief, peace of mind",
+      "example": {
+        "jp": "彼が無事で安心しました。",
+        "vi": "Tôi yên tâm vì anh ấy bình an.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "無事",
+            "reading": "ぶじ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "安心",
+            "reading": "あんしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "幸福",
+      "topic": "emotion",
+      "reading": "こうふく",
+      "all_readings": [
+        "こうふく"
+      ],
+      "meaning_vi": "hạnh phúc",
+      "meaning_en": "happiness, well-being, joy",
+      "example": {
+        "jp": "家族と一緒にいると幸福です。",
+        "vi": "Ở cùng gia đình tôi hạnh phúc.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "いる",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "幸福",
+            "reading": "こうふく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "不幸",
+      "topic": "emotion",
+      "reading": "ふこう",
+      "all_readings": [
+        "ふこう"
+      ],
+      "meaning_vi": "bất hạnh",
+      "meaning_en": "unhappiness, sorrow, misfortune",
+      "example": {
+        "jp": "彼女は不幸な人生を送りました。",
+        "vi": "Cô ấy đã sống một cuộc đời bất hạnh.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "不幸",
+            "reading": "ふこう"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人生",
+            "reading": "じんせい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "幸運",
+      "topic": "emotion",
+      "reading": "こううん",
+      "all_readings": [
+        "こううん"
+      ],
+      "meaning_vi": "may mắn",
+      "meaning_en": "good luck, fortune",
+      "example": {
+        "jp": "幸運を祈ります。",
+        "vi": "Chúc may mắn.",
+        "furigana": [
+          {
+            "text": "幸運",
+            "reading": "こううん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "性格",
+      "topic": "emotion",
+      "reading": "せいかく",
+      "all_readings": [
+        "せいかく"
+      ],
+      "meaning_vi": "tính cách",
+      "meaning_en": "character (of a person), personality, disposition",
+      "example": {
+        "jp": "彼は性格が明るい。",
+        "vi": "Anh ấy có tính cách vui vẻ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "性格",
+            "reading": "せいかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "親切",
+      "topic": "emotion",
+      "reading": "しんせつ",
+      "all_readings": [
+        "しんせつ"
+      ],
+      "meaning_vi": "tử tế",
+      "meaning_en": "kind, gentle, considerate",
+      "example": {
+        "jp": "店員さんは親切でした。",
+        "vi": "Nhân viên cửa hàng rất tử tế.",
+        "furigana": [
+          {
+            "text": "店員",
+            "reading": "てんいん"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "正直",
+      "topic": "emotion",
+      "reading": "しょうじき",
+      "all_readings": [
+        "しょうじき"
+      ],
+      "meaning_vi": "thật thà",
+      "meaning_en": "honest, frank, candid",
+      "example": {
+        "jp": "正直に言ってください。",
+        "vi": "Hãy nói thật đi.",
+        "furigana": [
+          {
+            "text": "正直",
+            "reading": "しょうじき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "言っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "真面目",
+      "topic": "emotion",
+      "reading": "しんめんもく",
+      "all_readings": [
+        "しんめんもく",
+        "しんめんぼく"
+      ],
+      "meaning_vi": "nghiêm túc",
+      "meaning_en": "one's true character, one's true self, one's true worth",
+      "example": {
+        "jp": "彼はとても真面目です。",
+        "vi": "Anh ấy rất nghiêm túc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "真面目",
+            "reading": "まじめ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "熱心",
+      "topic": "emotion",
+      "reading": "ねっしん",
+      "all_readings": [
+        "ねっしん"
+      ],
+      "meaning_vi": "nhiệt tình",
+      "meaning_en": "zealous, enthusiastic, ardent",
+      "example": {
+        "jp": "彼は仕事に熱心です。",
+        "vi": "Anh ấy nhiệt tình với công việc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "熱心",
+            "reading": "ねっしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "平気",
+      "topic": "emotion",
+      "reading": "へいき",
+      "all_readings": [
+        "へいき"
+      ],
+      "meaning_vi": "bình thản",
+      "meaning_en": "coolness, calmness, composure",
+      "example": {
+        "jp": "失敗しても平気です。",
+        "vi": "Thất bại cũng không sao.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "平気",
+            "reading": "へいき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "元気",
+      "topic": "emotion",
+      "reading": "げんき",
+      "all_readings": [
+        "げんき"
+      ],
+      "meaning_vi": "khỏe mạnh",
+      "meaning_en": "lively, full of spirit, energetic",
+      "example": {
+        "jp": "お元気ですか。",
+        "vi": "Bạn khỏe không?",
+        "furigana": [
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "元気",
+            "reading": "げんき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "本気",
+      "topic": "emotion",
+      "reading": "ほんき",
+      "all_readings": [
+        "ほんき"
+      ],
+      "meaning_vi": "nghiêm túc, thật lòng",
+      "meaning_en": "seriousness, earnestness, truth",
+      "example": {
+        "jp": "本気で勉強します。",
+        "vi": "Tôi học thật nghiêm túc.",
+        "furigana": [
+          {
+            "text": "本気",
+            "reading": "ほんき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "勇気",
+      "topic": "emotion",
+      "reading": "ゆうき",
+      "all_readings": [
+        "ゆうき"
+      ],
+      "meaning_vi": "dũng cảm",
+      "meaning_en": "courage, bravery, valour",
+      "example": {
+        "jp": "勇気を出して話しかけました。",
+        "vi": "Tôi đã lấy can đảm để bắt chuyện.",
+        "furigana": [
+          {
+            "text": "勇気",
+            "reading": "ゆうき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出し",
+            "reading": "だし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "話しかけ",
+            "reading": "はなしかけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "失礼",
+      "topic": "emotion",
+      "reading": "しつれい",
+      "all_readings": [
+        "しつれい",
+        "しつらい",
+        "しちらい"
+      ],
+      "meaning_vi": "thất lễ",
+      "meaning_en": "discourtesy, impoliteness",
+      "example": {
+        "jp": "失礼しました。",
+        "vi": "Xin lỗi đã thất lễ.",
+        "furigana": [
+          {
+            "text": "失礼",
+            "reading": "しつれい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "遠慮",
+      "topic": "emotion",
+      "reading": "えんりょ",
+      "all_readings": [
+        "えんりょ"
+      ],
+      "meaning_vi": "khách khí, e ngại",
+      "meaning_en": "reserve, constraint, restraint",
+      "example": {
+        "jp": "遠慮しないで食べてください。",
+        "vi": "Đừng ngại, cứ ăn đi.",
+        "furigana": [
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "期待",
+      "topic": "emotion",
+      "reading": "きたい",
+      "all_readings": [
+        "きたい"
+      ],
+      "meaning_vi": "kỳ vọng",
+      "meaning_en": "expectation, anticipation, hope",
+      "example": {
+        "jp": "あなたに期待しています。",
+        "vi": "Tôi kỳ vọng vào bạn.",
+        "furigana": [
+          {
+            "text": "あなた",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "期待",
+            "reading": "きたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "関心",
+      "topic": "emotion",
+      "reading": "かんしん",
+      "all_readings": [
+        "かんしん"
+      ],
+      "meaning_vi": "sự quan tâm",
+      "meaning_en": "concern, interest",
+      "example": {
+        "jp": "音楽に関心があります。",
+        "vi": "Tôi quan tâm đến âm nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "必死",
+      "topic": "emotion",
+      "reading": "ひっし",
+      "all_readings": [
+        "ひっし"
+      ],
+      "meaning_vi": "liều mạng",
+      "meaning_en": "frantic, frenetic, desperate",
+      "example": {
+        "jp": "必死に勉強しました。",
+        "vi": "Tôi đã học liều mạng.",
+        "furigana": [
+          {
+            "text": "必死",
+            "reading": "ひっし"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "感謝",
+      "topic": "emotion",
+      "reading": "かんしゃ",
+      "all_readings": [
+        "かんしゃ"
+      ],
+      "meaning_vi": "cảm ơn",
+      "meaning_en": "thanks, gratitude",
+      "example": {
+        "jp": "ご協力に感謝します。",
+        "vi": "Cảm ơn sự hợp tác.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感謝",
+            "reading": "かんしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "感動",
+      "topic": "emotion",
+      "reading": "かんどう",
+      "all_readings": [
+        "かんどう"
+      ],
+      "meaning_vi": "cảm động",
+      "meaning_en": "being deeply moved emotionally, excitement, passion",
+      "example": {
+        "jp": "映画に感動しました。",
+        "vi": "Tôi xúc động vì bộ phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感動",
+            "reading": "かんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "感想",
+      "topic": "emotion",
+      "reading": "かんそう",
+      "all_readings": [
+        "かんそう"
+      ],
+      "meaning_vi": "cảm tưởng",
+      "meaning_en": "impressions, thoughts, feelings",
+      "example": {
+        "jp": "感想を教えてください。",
+        "vi": "Hãy cho tôi biết cảm tưởng.",
+        "furigana": [
+          {
+            "text": "感想",
+            "reading": "かんそう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "教え",
+            "reading": "おしえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "印象",
+      "topic": "emotion",
+      "reading": "いんしょう",
+      "all_readings": [
+        "いんしょう"
+      ],
+      "meaning_vi": "ấn tượng",
+      "meaning_en": "impression",
+      "example": {
+        "jp": "良い印象を受けました。",
+        "vi": "Tôi có ấn tượng tốt.",
+        "furigana": [
+          {
+            "text": "良い",
+            "reading": "よい"
+          },
+          {
+            "text": "印象",
+            "reading": "いんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "想い出",
+      "topic": "emotion",
+      "reading": "おもいで",
+      "all_readings": [
+        "おもいで"
+      ],
+      "meaning_vi": "kỷ niệm",
+      "meaning_en": "memories, recollections, reminiscence",
+      "example": {
+        "jp": "楽しい想い出があります。",
+        "vi": "Tôi có kỷ niệm vui.",
+        "furigana": [
+          {
+            "text": "楽しい",
+            "reading": "たのしい"
+          },
+          {
+            "text": "想い出",
+            "reading": "おもいで"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1179,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「感情」đọc là gì?",
+      "prompt": "感情",
+      "options": [
+        "げいのうじん",
+        "てんすう",
+        "かんじょう",
+        "こども"
+      ],
+      "answer": "かんじょう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: cảm xúc",
+      "example": {
+        "jp": "感情を抑えるのは難しい。",
+        "vi": "Khó kiềm chế cảm xúc.",
+        "furigana": [
+          {
+            "text": "感情",
+            "reading": "かんじょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "抑える",
+            "reading": "おさえる"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1180,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「感情」có nghĩa là gì?",
+      "prompt": "感情",
+      "options": [
+        "nghiêm túc, thật lòng",
+        "lo lắng",
+        "cảm xúc",
+        "ấn tượng"
+      ],
+      "answer": "cảm xúc",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんじょう",
+      "example": {
+        "jp": "感情を抑えるのは難しい。",
+        "vi": "Khó kiềm chế cảm xúc.",
+        "furigana": [
+          {
+            "text": "感情",
+            "reading": "かんじょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "抑える",
+            "reading": "おさえる"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しい",
+            "reading": "むずかしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1181,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「気分」đọc là gì?",
+      "prompt": "気分",
+      "options": [
+        "しつれい",
+        "じじつ",
+        "きぶん",
+        "よやく"
+      ],
+      "answer": "きぶん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tâm trạng",
+      "example": {
+        "jp": "今日は気分がいいです。",
+        "vi": "Hôm nay tâm trạng tốt.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "気分",
+            "reading": "きぶん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1182,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「気分」có nghĩa là gì?",
+      "prompt": "気分",
+      "options": [
+        "tâm trạng",
+        "yên tâm",
+        "liều mạng",
+        "cảm động"
+      ],
+      "answer": "tâm trạng",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きぶん",
+      "example": {
+        "jp": "今日は気分がいいです。",
+        "vi": "Hôm nay tâm trạng tốt.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "気分",
+            "reading": "きぶん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1183,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「気持」đọc là gì?",
+      "prompt": "気持",
+      "options": [
+        "かんりょう",
+        "たいいん",
+        "きもち",
+        "どくりつ"
+      ],
+      "answer": "きもち",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tâm trạng, cảm giác",
+      "example": {
+        "jp": "気持ちが伝わりました。",
+        "vi": "Tâm tư đã được truyền đạt.",
+        "furigana": [
+          {
+            "text": "気持ち",
+            "reading": "きもち"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "伝わり",
+            "reading": "つたわり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1184,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「気持」có nghĩa là gì?",
+      "prompt": "気持",
+      "options": [
+        "tính cách",
+        "cảm tưởng",
+        "kỳ vọng",
+        "tâm trạng, cảm giác"
+      ],
+      "answer": "tâm trạng, cảm giác",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きもち",
+      "example": {
+        "jp": "気持ちが伝わりました。",
+        "vi": "Tâm tư đã được truyền đạt.",
+        "furigana": [
+          {
+            "text": "気持ち",
+            "reading": "きもち"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "伝わり",
+            "reading": "つたわり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1185,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「心配」đọc là gì?",
+      "prompt": "心配",
+      "options": [
+        "ぶんがく",
+        "じたく",
+        "しんぱい",
+        "あんぜん"
+      ],
+      "answer": "しんぱい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: lo lắng",
+      "example": {
+        "jp": "母のことが心配です。",
+        "vi": "Tôi lo lắng cho mẹ.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "心配",
+            "reading": "しんぱい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1186,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「心配」có nghĩa là gì?",
+      "prompt": "心配",
+      "options": [
+        "kỷ niệm",
+        "lo lắng",
+        "nghiêm túc",
+        "tâm trạng"
+      ],
+      "answer": "lo lắng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しんぱい",
+      "example": {
+        "jp": "母のことが心配です。",
+        "vi": "Tôi lo lắng cho mẹ.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "こと",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "心配",
+            "reading": "しんぱい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1187,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「安心」đọc là gì?",
+      "prompt": "安心",
+      "options": [
+        "あんしん",
+        "きこう",
+        "じゅしん",
+        "でぐち"
+      ],
+      "answer": "あんしん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: yên tâm",
+      "example": {
+        "jp": "彼が無事で安心しました。",
+        "vi": "Tôi yên tâm vì anh ấy bình an.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "無事",
+            "reading": "ぶじ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "安心",
+            "reading": "あんしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1188,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「安心」có nghĩa là gì?",
+      "prompt": "安心",
+      "options": [
+        "dũng cảm",
+        "yên tâm",
+        "hạnh phúc",
+        "cảm tưởng"
+      ],
+      "answer": "yên tâm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: あんしん",
+      "example": {
+        "jp": "彼が無事で安心しました。",
+        "vi": "Tôi yên tâm vì anh ấy bình an.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "無事",
+            "reading": "ぶじ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "安心",
+            "reading": "あんしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1189,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「幸福」đọc là gì?",
+      "prompt": "幸福",
+      "options": [
+        "こうふく",
+        "まんが",
+        "しゅっちょう",
+        "くうふく"
+      ],
+      "answer": "こうふく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: hạnh phúc",
+      "example": {
+        "jp": "家族と一緒にいると幸福です。",
+        "vi": "Ở cùng gia đình tôi hạnh phúc.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "いる",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "幸福",
+            "reading": "こうふく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1190,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「幸福」có nghĩa là gì?",
+      "prompt": "幸福",
+      "options": [
+        "kỷ niệm",
+        "thật thà",
+        "lo lắng",
+        "hạnh phúc"
+      ],
+      "answer": "hạnh phúc",
+      "answer_index": 3,
+      "explanation": "Cách đọc: こうふく",
+      "example": {
+        "jp": "家族と一緒にいると幸福です。",
+        "vi": "Ở cùng gia đình tôi hạnh phúc.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "一緒",
+            "reading": "いっしょ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "いる",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "幸福",
+            "reading": "こうふく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1191,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「不幸」đọc là gì?",
+      "prompt": "不幸",
+      "options": [
+        "こうにゅう",
+        "せいと",
+        "わりびき",
+        "ふこう"
+      ],
+      "answer": "ふこう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bất hạnh",
+      "example": {
+        "jp": "彼女は不幸な人生を送りました。",
+        "vi": "Cô ấy đã sống một cuộc đời bất hạnh.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "不幸",
+            "reading": "ふこう"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人生",
+            "reading": "じんせい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1192,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「不幸」có nghĩa là gì?",
+      "prompt": "不幸",
+      "options": [
+        "tâm trạng, cảm giác",
+        "may mắn",
+        "kỷ niệm",
+        "bất hạnh"
+      ],
+      "answer": "bất hạnh",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ふこう",
+      "example": {
+        "jp": "彼女は不幸な人生を送りました。",
+        "vi": "Cô ấy đã sống một cuộc đời bất hạnh.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "不幸",
+            "reading": "ふこう"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人生",
+            "reading": "じんせい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1193,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「幸運」đọc là gì?",
+      "prompt": "幸運",
+      "options": [
+        "しょくどう",
+        "こううん",
+        "たいしょく",
+        "けんこう"
+      ],
+      "answer": "こううん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: may mắn",
+      "example": {
+        "jp": "幸運を祈ります。",
+        "vi": "Chúc may mắn.",
+        "furigana": [
+          {
+            "text": "幸運",
+            "reading": "こううん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1194,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「幸運」có nghĩa là gì?",
+      "prompt": "幸運",
+      "options": [
+        "nghiêm túc",
+        "hạnh phúc",
+        "may mắn",
+        "kỳ vọng"
+      ],
+      "answer": "may mắn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こううん",
+      "example": {
+        "jp": "幸運を祈ります。",
+        "vi": "Chúc may mắn.",
+        "furigana": [
+          {
+            "text": "幸運",
+            "reading": "こううん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1197,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「性格」đọc là gì?",
+      "prompt": "性格",
+      "options": [
+        "かいがん",
+        "しゅくじつ",
+        "しんがた",
+        "せいかく"
+      ],
+      "answer": "せいかく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tính cách",
+      "example": {
+        "jp": "彼は性格が明るい。",
+        "vi": "Anh ấy có tính cách vui vẻ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "性格",
+            "reading": "せいかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1198,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「性格」có nghĩa là gì?",
+      "prompt": "性格",
+      "options": [
+        "cảm xúc",
+        "tính cách",
+        "hạnh phúc",
+        "tâm trạng, cảm giác"
+      ],
+      "answer": "tính cách",
+      "answer_index": 1,
+      "explanation": "Cách đọc: せいかく",
+      "example": {
+        "jp": "彼は性格が明るい。",
+        "vi": "Anh ấy có tính cách vui vẻ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "性格",
+            "reading": "せいかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1199,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「親切」đọc là gì?",
+      "prompt": "親切",
+      "options": [
+        "いんりょう",
+        "ほうこく",
+        "しんせつ",
+        "よぼう"
+      ],
+      "answer": "しんせつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tử tế",
+      "example": {
+        "jp": "店員さんは親切でした。",
+        "vi": "Nhân viên cửa hàng rất tử tế.",
+        "furigana": [
+          {
+            "text": "店員",
+            "reading": "てんいん"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1200,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「親切」có nghĩa là gì?",
+      "prompt": "親切",
+      "options": [
+        "may mắn",
+        "tử tế",
+        "hạnh phúc",
+        "khỏe mạnh"
+      ],
+      "answer": "tử tế",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しんせつ",
+      "example": {
+        "jp": "店員さんは親切でした。",
+        "vi": "Nhân viên cửa hàng rất tử tế.",
+        "furigana": [
+          {
+            "text": "店員",
+            "reading": "てんいん"
+          },
+          {
+            "text": "さん",
+            "reading": ""
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "親切",
+            "reading": "しんせつ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1201,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「正直」đọc là gì?",
+      "prompt": "正直",
+      "options": [
+        "しょうじき",
+        "じたく",
+        "ふうふ",
+        "たいせつ"
+      ],
+      "answer": "しょうじき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thật thà",
+      "example": {
+        "jp": "正直に言ってください。",
+        "vi": "Hãy nói thật đi.",
+        "furigana": [
+          {
+            "text": "正直",
+            "reading": "しょうじき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "言っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1202,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「正直」có nghĩa là gì?",
+      "prompt": "正直",
+      "options": [
+        "may mắn",
+        "thật thà",
+        "bất hạnh",
+        "khách khí, e ngại"
+      ],
+      "answer": "thật thà",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょうじき",
+      "example": {
+        "jp": "正直に言ってください。",
+        "vi": "Hãy nói thật đi.",
+        "furigana": [
+          {
+            "text": "正直",
+            "reading": "しょうじき"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "言っ",
+            "reading": "いっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1203,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「真面目」đọc là gì?",
+      "prompt": "真面目",
+      "options": [
+        "すいじゅん",
+        "じゅうみん",
+        "しょうたい",
+        "しんめんもく"
+      ],
+      "answer": "しんめんもく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: nghiêm túc",
+      "example": {
+        "jp": "彼はとても真面目です。",
+        "vi": "Anh ấy rất nghiêm túc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "真面目",
+            "reading": "まじめ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1204,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「真面目」có nghĩa là gì?",
+      "prompt": "真面目",
+      "options": [
+        "bất hạnh",
+        "tâm trạng",
+        "nghiêm túc",
+        "tính cách"
+      ],
+      "answer": "nghiêm túc",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しんめんもく",
+      "example": {
+        "jp": "彼はとても真面目です。",
+        "vi": "Anh ấy rất nghiêm túc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "真面目",
+            "reading": "まじめ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1205,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「熱心」đọc là gì?",
+      "prompt": "熱心",
+      "options": [
+        "かんじょう",
+        "しつれい",
+        "ねっしん",
+        "じこ"
+      ],
+      "answer": "ねっしん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhiệt tình",
+      "example": {
+        "jp": "彼は仕事に熱心です。",
+        "vi": "Anh ấy nhiệt tình với công việc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "熱心",
+            "reading": "ねっしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1206,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「熱心」có nghĩa là gì?",
+      "prompt": "熱心",
+      "options": [
+        "tử tế",
+        "nhiệt tình",
+        "bất hạnh",
+        "khỏe mạnh"
+      ],
+      "answer": "nhiệt tình",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ねっしん",
+      "example": {
+        "jp": "彼は仕事に熱心です。",
+        "vi": "Anh ấy nhiệt tình với công việc.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "熱心",
+            "reading": "ねっしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1207,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「平気」đọc là gì?",
+      "prompt": "平気",
+      "options": [
+        "へいき",
+        "ごうかく",
+        "げしゃ",
+        "しはらい"
+      ],
+      "answer": "へいき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: bình thản",
+      "example": {
+        "jp": "失敗しても平気です。",
+        "vi": "Thất bại cũng không sao.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "平気",
+            "reading": "へいき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1208,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「平気」có nghĩa là gì?",
+      "prompt": "平気",
+      "options": [
+        "lo lắng",
+        "thất lễ",
+        "bình thản",
+        "dũng cảm"
+      ],
+      "answer": "bình thản",
+      "answer_index": 2,
+      "explanation": "Cách đọc: へいき",
+      "example": {
+        "jp": "失敗しても平気です。",
+        "vi": "Thất bại cũng không sao.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "平気",
+            "reading": "へいき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1209,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「元気」đọc là gì?",
+      "prompt": "元気",
+      "options": [
+        "こんや",
+        "げんき",
+        "きんむ",
+        "さんか"
+      ],
+      "answer": "げんき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: khỏe mạnh",
+      "example": {
+        "jp": "お元気ですか。",
+        "vi": "Bạn khỏe không?",
+        "furigana": [
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "元気",
+            "reading": "げんき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1210,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「元気」có nghĩa là gì?",
+      "prompt": "元気",
+      "options": [
+        "thật thà",
+        "khỏe mạnh",
+        "lo lắng",
+        "may mắn"
+      ],
+      "answer": "khỏe mạnh",
+      "answer_index": 1,
+      "explanation": "Cách đọc: げんき",
+      "example": {
+        "jp": "お元気ですか。",
+        "vi": "Bạn khỏe không?",
+        "furigana": [
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "元気",
+            "reading": "げんき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1211,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「本気」đọc là gì?",
+      "prompt": "本気",
+      "options": [
+        "ほんき",
+        "ほうもん",
+        "ろうか",
+        "さんこう"
+      ],
+      "answer": "ほんき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: nghiêm túc, thật lòng",
+      "example": {
+        "jp": "本気で勉強します。",
+        "vi": "Tôi học thật nghiêm túc.",
+        "furigana": [
+          {
+            "text": "本気",
+            "reading": "ほんき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1212,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「本気」có nghĩa là gì?",
+      "prompt": "本気",
+      "options": [
+        "tâm trạng",
+        "nghiêm túc, thật lòng",
+        "yên tâm",
+        "bình thản"
+      ],
+      "answer": "nghiêm túc, thật lòng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ほんき",
+      "example": {
+        "jp": "本気で勉強します。",
+        "vi": "Tôi học thật nghiêm túc.",
+        "furigana": [
+          {
+            "text": "本気",
+            "reading": "ほんき"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1213,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「勇気」đọc là gì?",
+      "prompt": "勇気",
+      "options": [
+        "びよう",
+        "かくにん",
+        "ゆうき",
+        "にせもの"
+      ],
+      "answer": "ゆうき",
+      "answer_index": 2,
+      "explanation": "Nghĩa: dũng cảm",
+      "example": {
+        "jp": "勇気を出して話しかけました。",
+        "vi": "Tôi đã lấy can đảm để bắt chuyện.",
+        "furigana": [
+          {
+            "text": "勇気",
+            "reading": "ゆうき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出し",
+            "reading": "だし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "話しかけ",
+            "reading": "はなしかけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1214,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「勇気」có nghĩa là gì?",
+      "prompt": "勇気",
+      "options": [
+        "tính cách",
+        "liều mạng",
+        "dũng cảm",
+        "nghiêm túc"
+      ],
+      "answer": "dũng cảm",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ゆうき",
+      "example": {
+        "jp": "勇気を出して話しかけました。",
+        "vi": "Tôi đã lấy can đảm để bắt chuyện.",
+        "furigana": [
+          {
+            "text": "勇気",
+            "reading": "ゆうき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出し",
+            "reading": "だし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "話しかけ",
+            "reading": "はなしかけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1215,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「失礼」đọc là gì?",
+      "prompt": "失礼",
+      "options": [
+        "かいけつ",
+        "しつれい",
+        "じどうしゃ",
+        "こうこう"
+      ],
+      "answer": "しつれい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: thất lễ",
+      "example": {
+        "jp": "失礼しました。",
+        "vi": "Xin lỗi đã thất lễ.",
+        "furigana": [
+          {
+            "text": "失礼",
+            "reading": "しつれい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1216,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「失礼」có nghĩa là gì?",
+      "prompt": "失礼",
+      "options": [
+        "thất lễ",
+        "bình thản",
+        "khỏe mạnh",
+        "hạnh phúc"
+      ],
+      "answer": "thất lễ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しつれい",
+      "example": {
+        "jp": "失礼しました。",
+        "vi": "Xin lỗi đã thất lễ.",
+        "furigana": [
+          {
+            "text": "失礼",
+            "reading": "しつれい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1217,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「遠慮」đọc là gì?",
+      "prompt": "遠慮",
+      "options": [
+        "えんりょ",
+        "びじゅつ",
+        "しょうじき",
+        "やまみち"
+      ],
+      "answer": "えんりょ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: khách khí, e ngại",
+      "example": {
+        "jp": "遠慮しないで食べてください。",
+        "vi": "Đừng ngại, cứ ăn đi.",
+        "furigana": [
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1218,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「遠慮」có nghĩa là gì?",
+      "prompt": "遠慮",
+      "options": [
+        "nghiêm túc, thật lòng",
+        "bất hạnh",
+        "kỳ vọng",
+        "khách khí, e ngại"
+      ],
+      "answer": "khách khí, e ngại",
+      "answer_index": 3,
+      "explanation": "Cách đọc: えんりょ",
+      "example": {
+        "jp": "遠慮しないで食べてください。",
+        "vi": "Đừng ngại, cứ ăn đi.",
+        "furigana": [
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1375,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「期待」đọc là gì?",
+      "prompt": "期待",
+      "options": [
+        "でぐち",
+        "わかもの",
+        "きたい",
+        "かんさつ"
+      ],
+      "answer": "きたい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: kỳ vọng",
+      "example": {
+        "jp": "あなたに期待しています。",
+        "vi": "Tôi kỳ vọng vào bạn.",
+        "furigana": [
+          {
+            "text": "あなた",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "期待",
+            "reading": "きたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1376,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「期待」có nghĩa là gì?",
+      "prompt": "期待",
+      "options": [
+        "thật thà",
+        "yên tâm",
+        "cảm động",
+        "kỳ vọng"
+      ],
+      "answer": "kỳ vọng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きたい",
+      "example": {
+        "jp": "あなたに期待しています。",
+        "vi": "Tôi kỳ vọng vào bạn.",
+        "furigana": [
+          {
+            "text": "あなた",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "期待",
+            "reading": "きたい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1453,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「関心」đọc là gì?",
+      "prompt": "関心",
+      "options": [
+        "うちがわ",
+        "こんや",
+        "かんしん",
+        "せんしゅ"
+      ],
+      "answer": "かんしん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: sự quan tâm",
+      "example": {
+        "jp": "音楽に関心があります。",
+        "vi": "Tôi quan tâm đến âm nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1454,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「関心」có nghĩa là gì?",
+      "prompt": "関心",
+      "options": [
+        "nghiêm túc",
+        "sự quan tâm",
+        "tính cách",
+        "cảm xúc"
+      ],
+      "answer": "sự quan tâm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かんしん",
+      "example": {
+        "jp": "音楽に関心があります。",
+        "vi": "Tôi quan tâm đến âm nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "関心",
+            "reading": "かんしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1465,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「必死」đọc là gì?",
+      "prompt": "必死",
+      "options": [
+        "かんどう",
+        "つうろ",
+        "ひっし",
+        "てんき"
+      ],
+      "answer": "ひっし",
+      "answer_index": 2,
+      "explanation": "Nghĩa: liều mạng",
+      "example": {
+        "jp": "必死に勉強しました。",
+        "vi": "Tôi đã học liều mạng.",
+        "furigana": [
+          {
+            "text": "必死",
+            "reading": "ひっし"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1466,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「必死」có nghĩa là gì?",
+      "prompt": "必死",
+      "options": [
+        "nghiêm túc, thật lòng",
+        "bình thản",
+        "liều mạng",
+        "yên tâm"
+      ],
+      "answer": "liều mạng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ひっし",
+      "example": {
+        "jp": "必死に勉強しました。",
+        "vi": "Tôi đã học liều mạng.",
+        "furigana": [
+          {
+            "text": "必死",
+            "reading": "ひっし"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1723,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「感謝」đọc là gì?",
+      "prompt": "感謝",
+      "options": [
+        "いしき",
+        "かんしゃ",
+        "じゅうみん",
+        "せきゆ"
+      ],
+      "answer": "かんしゃ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: cảm ơn",
+      "example": {
+        "jp": "ご協力に感謝します。",
+        "vi": "Cảm ơn sự hợp tác.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感謝",
+            "reading": "かんしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1724,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「感謝」có nghĩa là gì?",
+      "prompt": "感謝",
+      "options": [
+        "nhiệt tình",
+        "cảm xúc",
+        "cảm ơn",
+        "lo lắng"
+      ],
+      "answer": "cảm ơn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんしゃ",
+      "example": {
+        "jp": "ご協力に感謝します。",
+        "vi": "Cảm ơn sự hợp tác.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感謝",
+            "reading": "かんしゃ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1725,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「感動」đọc là gì?",
+      "prompt": "感動",
+      "options": [
+        "かんたん",
+        "ほんき",
+        "わしょく",
+        "かんどう"
+      ],
+      "answer": "かんどう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: cảm động",
+      "example": {
+        "jp": "映画に感動しました。",
+        "vi": "Tôi xúc động vì bộ phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感動",
+            "reading": "かんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1726,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「感動」có nghĩa là gì?",
+      "prompt": "感動",
+      "options": [
+        "khách khí, e ngại",
+        "cảm ơn",
+        "cảm động",
+        "tử tế"
+      ],
+      "answer": "cảm động",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんどう",
+      "example": {
+        "jp": "映画に感動しました。",
+        "vi": "Tôi xúc động vì bộ phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "感動",
+            "reading": "かんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1727,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「感想」đọc là gì?",
+      "prompt": "感想",
+      "options": [
+        "こうぎょう",
+        "しょうじき",
+        "みなと",
+        "かんそう"
+      ],
+      "answer": "かんそう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: cảm tưởng",
+      "example": {
+        "jp": "感想を教えてください。",
+        "vi": "Hãy cho tôi biết cảm tưởng.",
+        "furigana": [
+          {
+            "text": "感想",
+            "reading": "かんそう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "教え",
+            "reading": "おしえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1728,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「感想」có nghĩa là gì?",
+      "prompt": "感想",
+      "options": [
+        "liều mạng",
+        "kỷ niệm",
+        "cảm động",
+        "cảm tưởng"
+      ],
+      "answer": "cảm tưởng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: かんそう",
+      "example": {
+        "jp": "感想を教えてください。",
+        "vi": "Hãy cho tôi biết cảm tưởng.",
+        "furigana": [
+          {
+            "text": "感想",
+            "reading": "かんそう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "教え",
+            "reading": "おしえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1729,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「印象」đọc là gì?",
+      "prompt": "印象",
+      "options": [
+        "けしき",
+        "いんしょう",
+        "とちゅう",
+        "しゃいん"
+      ],
+      "answer": "いんしょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: ấn tượng",
+      "example": {
+        "jp": "良い印象を受けました。",
+        "vi": "Tôi có ấn tượng tốt.",
+        "furigana": [
+          {
+            "text": "良い",
+            "reading": "よい"
+          },
+          {
+            "text": "印象",
+            "reading": "いんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1730,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「印象」có nghĩa là gì?",
+      "prompt": "印象",
+      "options": [
+        "ấn tượng",
+        "cảm động",
+        "tính cách",
+        "khách khí, e ngại"
+      ],
+      "answer": "ấn tượng",
+      "answer_index": 0,
+      "explanation": "Cách đọc: いんしょう",
+      "example": {
+        "jp": "良い印象を受けました。",
+        "vi": "Tôi có ấn tượng tốt.",
+        "furigana": [
+          {
+            "text": "良い",
+            "reading": "よい"
+          },
+          {
+            "text": "印象",
+            "reading": "いんしょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受け",
+            "reading": "うけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1731,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "emotion",
+      "question": "「想い出」đọc là gì?",
+      "prompt": "想い出",
+      "options": [
+        "じかん",
+        "いりぐち",
+        "おもいで",
+        "ごご"
+      ],
+      "answer": "おもいで",
+      "answer_index": 2,
+      "explanation": "Nghĩa: kỷ niệm",
+      "example": {
+        "jp": "楽しい想い出があります。",
+        "vi": "Tôi có kỷ niệm vui.",
+        "furigana": [
+          {
+            "text": "楽しい",
+            "reading": "たのしい"
+          },
+          {
+            "text": "想い出",
+            "reading": "おもいで"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1732,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "emotion",
+      "question": "「想い出」có nghĩa là gì?",
+      "prompt": "想い出",
+      "options": [
+        "ấn tượng",
+        "kỷ niệm",
+        "khỏe mạnh",
+        "dũng cảm"
+      ],
+      "answer": "kỷ niệm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: おもいで",
+      "example": {
+        "jp": "楽しい想い出があります。",
+        "vi": "Tôi có kỷ niệm vui.",
+        "furigana": [
+          {
+            "text": "楽しい",
+            "reading": "たのしい"
+          },
+          {
+            "text": "想い出",
+            "reading": "おもいで"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

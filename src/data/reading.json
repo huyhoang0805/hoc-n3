@@ -1,0 +1,484 @@
+{
+  "title": "JLPT N3 Reading Comprehension",
+  "version": "1.0",
+  "stats": {
+    "total_passages": 8,
+    "by_type": { "short": 4, "medium": 2, "long": 1, "info": 1 },
+    "total_questions": 16
+  },
+  "passages": [
+    {
+      "id": "r-s-001",
+      "type": "short",
+      "level": "N3",
+      "title": "有給休暇の申請について",
+      "topic": "workplace",
+      "difficulty": 1,
+      "source": "ai-generated",
+      "text": "社員の皆様\n\n来月の有給休暇の申請について連絡いたします。希望日に取りたい場合は、必ず一週間前までに直属の上司にメールで申請してください。なお、年末年始は申請が集中するため、できるだけ早めに連絡をお願いします。申請が遅れた場合、希望通りに取れない可能性もありますのでご注意ください。\n\n人事部",
+      "furigana_hints": {
+        "有給": "ゆうきゅう",
+        "休暇": "きゅうか",
+        "申請": "しんせい",
+        "皆様": "みなさま",
+        "希望": "きぼう",
+        "直属": "ちょくぞく",
+        "上司": "じょうし",
+        "年末年始": "ねんまつねんし",
+        "集中": "しゅうちゅう",
+        "可能性": "かのうせい",
+        "注意": "ちゅうい",
+        "人事部": "じんじぶ"
+      },
+      "translation_vi": "Gửi các nhân viên,\n\nXin thông báo về việc đăng ký nghỉ phép có lương cho tháng tới. Nếu muốn nghỉ vào ngày mong muốn, hãy nhất định gửi email đăng ký với cấp trên trực tiếp ít nhất 1 tuần trước. Ngoài ra, vì cuối năm đầu năm các đơn đăng ký dồn dập, mong các bạn liên hệ càng sớm càng tốt. Nếu đăng ký muộn, có thể không lấy được ngày mong muốn, xin lưu ý.\n\nPhòng nhân sự",
+      "grammar_refs": ["n4-035", "n3-021"],
+      "questions": [
+        {
+          "question": "有給休暇の申請について、正しいものはどれですか。",
+          "options": [
+            "申請は電話でもメールでもよい。",
+            "一週間前までに上司にメールで申請する必要がある。",
+            "年末年始の申請は受け付けない。",
+            "申請が遅れても希望日に必ず取れる。"
+          ],
+          "answer_index": 1,
+          "explanation": "本文に「必ず一週間前までに直属の上司にメールで申請してください」とあるので、Bが正しい。電話は認められておらず、年末年始も申請は受け付けられるが集中するだけ、申請が遅れた場合は希望通りに取れない可能性がある。",
+          "grammar_refs": ["n4-035"]
+        }
+      ]
+    },
+    {
+      "id": "r-s-002",
+      "type": "short",
+      "level": "N3",
+      "title": "先生からのメール",
+      "topic": "study",
+      "difficulty": 1,
+      "source": "ai-generated",
+      "text": "田中さんへ\n\n来週月曜日の日本語クラスは、先生の都合により休講となります。代わりに、水曜日の午後3時から行います。場所は普段と同じ301教室です。出席できない人は、必ず前日までに私に連絡してください。なお、宿題は予定通り月曜日に提出してくれて構いません。\n\n山田より",
+      "furigana_hints": {
+        "都合": "つごう",
+        "休講": "きゅうこう",
+        "普段": "ふだん",
+        "教室": "きょうしつ",
+        "出席": "しゅっせき",
+        "前日": "ぜんじつ",
+        "宿題": "しゅくだい",
+        "予定": "よてい",
+        "提出": "ていしゅつ"
+      },
+      "translation_vi": "Gửi Tanaka,\n\nLớp tiếng Nhật thứ Hai tuần sau sẽ bị nghỉ do thầy có việc. Thay vào đó sẽ học vào 3 giờ chiều thứ Tư. Địa điểm vẫn là phòng 301 như bình thường. Ai không tham dự được, hãy nhất định liên hệ với tôi trước 1 ngày. Ngoài ra, bài tập về nhà có thể nộp vào thứ Hai như dự định cũng được.\n\nYamada",
+      "grammar_refs": ["n3-011", "n3-060"],
+      "questions": [
+        {
+          "question": "来週の月曜日について、正しいものはどれですか。",
+          "options": [
+            "クラスはいつもと同じ場所で行われる。",
+            "クラスはない。",
+            "宿題の提出は水曜日に延びる。",
+            "田中さんが先生の代わりに教える。"
+          ],
+          "answer_index": 1,
+          "explanation": "本文に「来週月曜日の日本語クラスは、先生の都合により休講となります」とある。月曜日のクラスは休講（中止）になり、代わりに水曜日に行う。宿題は予定通り月曜日に提出してもよい。",
+          "grammar_refs": ["n3-011"]
+        }
+      ]
+    },
+    {
+      "id": "r-s-003",
+      "type": "short",
+      "level": "N3",
+      "title": "休憩時間に関する通知",
+      "topic": "workplace",
+      "difficulty": 2,
+      "source": "ai-generated",
+      "text": "社員各位\n\n最近、休憩時間に関する苦情がいくつか寄せられています。特に、お昼休みの後すぐに会議を入れることは避けるようにしてください。また、休憩中は他の人の邪魔にならないように、騒がしい話は控えめにお願いします。皆さんの協力により、より働きやすい職場を作っていきたいと思います。\n\n総務部",
+      "furigana_hints": {
+        "各位": "かくい",
+        "休憩": "きゅうけい",
+        "苦情": "くじょう",
+        "寄せられて": "よせられて",
+        "会議": "かいぎ",
+        "邪魔": "じゃま",
+        "騒がしい": "さわがしい",
+        "控えめ": "ひかえめ",
+        "協力": "きょうりょく",
+        "職場": "しょくば",
+        "総務部": "そうむぶ"
+      },
+      "translation_vi": "Gửi toàn thể nhân viên,\n\nGần đây nhận được một số phàn nàn liên quan đến giờ nghỉ. Đặc biệt, xin tránh xếp họp ngay sau giờ nghỉ trưa. Ngoài ra, trong giờ nghỉ, để không làm phiền người khác, xin hạn chế nói chuyện ồn ào. Bằng sự hợp tác của mọi người, chúng tôi muốn xây dựng nơi làm việc dễ chịu hơn.\n\nPhòng tổng vụ",
+      "grammar_refs": ["n4-031", "n3-011"],
+      "questions": [
+        {
+          "question": "この通知の目的は何ですか。",
+          "options": [
+            "休憩時間を短くすること。",
+            "会議の時間を変えること。",
+            "職場のルールを守ってもらうこと。",
+            "苦情を出した人を探すこと。"
+          ],
+          "answer_index": 2,
+          "explanation": "通知の最後に「より働きやすい職場を作っていきたい」とあり、休憩時間や騒音に関するマナーを守ってほしいというのが目的。具体的な時間変更や個人特定の話はない。",
+          "grammar_refs": ["n4-031"]
+        }
+      ]
+    },
+    {
+      "id": "r-s-004",
+      "type": "short",
+      "level": "N3",
+      "title": "ルームメイトからのメモ",
+      "topic": "daily-life",
+      "difficulty": 1,
+      "source": "ai-generated",
+      "text": "リンさんへ\n\n今日は早く帰れないので、夕食は一人で食べてください。冷蔵庫にカレーが入っているので、温めて食べていいですよ。それから、洗濯機が壊れていて、修理の人が明日の朝来ることになっています。明日は私が部屋にいるから、心配しないで大学に行ってきてください。\n\nハナ",
+      "furigana_hints": {
+        "夕食": "ゆうしょく",
+        "冷蔵庫": "れいぞうこ",
+        "温めて": "あたためて",
+        "洗濯機": "せんたくき",
+        "壊れて": "こわれて",
+        "修理": "しゅうり",
+        "心配": "しんぱい"
+      },
+      "translation_vi": "Gửi Lin,\n\nHôm nay mình không về sớm được, bữa tối bạn ăn một mình nhé. Trong tủ lạnh có cà ri, bạn có thể hâm nóng và ăn. Còn nữa, máy giặt bị hỏng, người sửa sẽ đến vào sáng mai. Mai mình sẽ ở phòng nên bạn đừng lo, cứ đi học bình thường.\n\nHana",
+      "grammar_refs": ["n4-003", "n5-025"],
+      "questions": [
+        {
+          "question": "ハナさんはリンさんに何を伝えたいですか。",
+          "options": [
+            "今日は一緒に夕食を食べたい。",
+            "明日、洗濯機を使ってほしい。",
+            "修理の人を待つために大学を休んでほしい。",
+            "夕食は冷蔵庫のカレーを食べてよい。"
+          ],
+          "answer_index": 3,
+          "explanation": "「冷蔵庫にカレーが入っているので、温めて食べていいですよ」と書いてある。また、ハナさんが明日部屋にいるので、リンさんは大学に行けばよいとも言っている。",
+          "grammar_refs": ["n4-003"]
+        }
+      ]
+    },
+    {
+      "id": "r-m-001",
+      "type": "medium",
+      "level": "N3",
+      "title": "朝のジョギングを始めて",
+      "topic": "daily-life",
+      "difficulty": 2,
+      "source": "ai-generated",
+      "text": "私は半年前まで、朝起きるのが苦手でした。目覚まし時計を3つも使っていましたが、それでも遅刻しがちでした。ある日、健康診断で「運動不足」と言われたのをきっかけに、毎朝30分のジョギングを始めることにしました。\n\n最初の一週間はとてもつらかったのですが、続けているうちに体が慣れてきました。今では、ジョギングをしない日のほうが調子が悪いと感じるほどです。早く起きることもできるようになり、生活全体が変わりました。続けることの大切さを実感しています。",
+      "furigana_hints": {
+        "半年": "はんとし",
+        "苦手": "にがて",
+        "目覚まし": "めざまし",
+        "遅刻": "ちこく",
+        "健康": "けんこう",
+        "診断": "しんだん",
+        "運動": "うんどう",
+        "不足": "ふそく",
+        "続けて": "つづけて",
+        "慣れて": "なれて",
+        "調子": "ちょうし",
+        "全体": "ぜんたい",
+        "実感": "じっかん"
+      },
+      "translation_vi": "Cho đến nửa năm trước, tôi rất kém ở khoản dậy sớm. Dùng đến 3 chiếc đồng hồ báo thức mà vẫn hay đi muộn. Một ngày nọ, nhân dịp được nói rằng tôi \"thiếu vận động\" trong kỳ khám sức khỏe, tôi quyết định bắt đầu chạy bộ 30 phút mỗi sáng.\n\nTuần đầu rất khổ sở, nhưng trong khi tiếp tục thì cơ thể đã quen dần. Bây giờ, ngày nào không chạy thì tôi cảm thấy người không khỏe đến mức đó. Tôi cũng đã có thể dậy sớm, cuộc sống nói chung đã thay đổi. Tôi thực sự cảm nhận được tầm quan trọng của việc kiên trì.",
+      "grammar_refs": ["n3-052", "n3-031", "n3-001", "n3-039", "n4-032"],
+      "questions": [
+        {
+          "question": "筆者がジョギングを始めた理由は何ですか。",
+          "options": [
+            "早く起きたかったから。",
+            "健康診断で運動不足と言われたから。",
+            "友達と一緒に走りたかったから。",
+            "痩せたかったから。"
+          ],
+          "answer_index": 1,
+          "explanation": "「健康診断で『運動不足』と言われたのをきっかけに」とある。「〜をきっかけに」は何かが始まる契機を表す。",
+          "grammar_refs": ["n3-031"]
+        },
+        {
+          "question": "ジョギングを始めて、筆者はどう変わりましたか。",
+          "options": [
+            "目覚まし時計が3つ必要になった。",
+            "早起きが苦手になった。",
+            "ジョギングをしない日のほうが調子が悪い。",
+            "健康診断の結果が悪くなった。"
+          ],
+          "answer_index": 2,
+          "explanation": "「ジョギングをしない日のほうが調子が悪いと感じるほどです」とある。「〜ほど」は程度を表し、ジョギングが習慣になったことを示す。",
+          "grammar_refs": ["n3-039"]
+        },
+        {
+          "question": "筆者がこの文章で最も言いたいことは何ですか。",
+          "options": [
+            "朝のジョギングは誰でも楽しい。",
+            "続けることが大切だ。",
+            "目覚まし時計は3つ必要だ。",
+            "健康診断は意味がない。"
+          ],
+          "answer_index": 1,
+          "explanation": "最後の文「続けることの大切さを実感しています」が筆者の主張。文章全体で「続けたからこそ変化が起きた」ことを伝えている。",
+          "grammar_refs": []
+        }
+      ]
+    },
+    {
+      "id": "r-m-002",
+      "type": "medium",
+      "level": "N3",
+      "title": "高齢者とスマートフォン",
+      "topic": "society",
+      "difficulty": 3,
+      "source": "ai-generated",
+      "text": "最近、お年寄りの間でもスマートフォンを使う人が増えています。ある調査によると、60歳以上でスマホを持っている人は、10年前に比べて約3倍になったそうです。\n\n理由として、家族とのテレビ電話が簡単にできることや、健康管理のアプリが使えることが挙げられます。一方で、操作が難しくて使いこなせないという声も多く、地域によっては高齢者向けのスマホ教室を開くところも出てきました。\n\n技術が進歩するにつれて、誰もが恩恵を受けられる社会を作ることが今後の課題と言えるでしょう。",
+      "furigana_hints": {
+        "年寄り": "としより",
+        "増えて": "ふえて",
+        "調査": "ちょうさ",
+        "比べて": "くらべて",
+        "倍": "ばい",
+        "理由": "りゆう",
+        "家族": "かぞく",
+        "管理": "かんり",
+        "挙げられ": "あげられ",
+        "操作": "そうさ",
+        "地域": "ちいき",
+        "高齢者": "こうれいしゃ",
+        "教室": "きょうしつ",
+        "技術": "ぎじゅつ",
+        "進歩": "しんぽ",
+        "恩恵": "おんけい",
+        "今後": "こんご",
+        "課題": "かだい"
+      },
+      "translation_vi": "Gần đây, số người sử dụng smartphone trong người cao tuổi cũng ngày càng tăng. Theo một khảo sát, số người trên 60 tuổi có smartphone đã tăng khoảng 3 lần so với 10 năm trước.\n\nLý do được nêu ra bao gồm: có thể dễ dàng gọi video với gia đình, có thể sử dụng các ứng dụng quản lý sức khỏe. Mặt khác, cũng có nhiều ý kiến cho rằng việc sử dụng quá khó, không thể vận hành thành thạo. Tuỳ địa phương, có nơi đã bắt đầu mở lớp dạy smartphone dành cho người cao tuổi.\n\nKhi công nghệ tiến bộ, có thể nói rằng việc xây dựng một xã hội mà ai cũng được hưởng lợi ích sẽ là bài toán của tương lai.",
+      "grammar_refs": ["n3-014", "n3-027"],
+      "questions": [
+        {
+          "question": "お年寄りがスマートフォンを使う理由として挙げられていないものはどれですか。",
+          "options": [
+            "家族とテレビ電話ができる。",
+            "健康管理のアプリが使える。",
+            "インターネットでゲームができる。",
+            "操作が簡単になった。"
+          ],
+          "answer_index": 2,
+          "explanation": "本文では「家族とのテレビ電話」と「健康管理のアプリ」が理由として挙げられている。ゲームや操作の簡単化については書かれていない。",
+          "grammar_refs": []
+        },
+        {
+          "question": "お年寄りがスマートフォンを使う上での問題は何ですか。",
+          "options": [
+            "値段が高い。",
+            "操作が難しくて使いこなせない。",
+            "インターネットが遅い。",
+            "家族と話したくない。"
+          ],
+          "answer_index": 1,
+          "explanation": "「操作が難しくて使いこなせないという声も多く」とある。値段や速度、家族関係の問題には言及していない。",
+          "grammar_refs": []
+        },
+        {
+          "question": "この文章で筆者が言いたいことは何ですか。",
+          "options": [
+            "お年寄りはスマホを使うべきではない。",
+            "技術の進歩で誰もが恩恵を受けられる社会を作る必要がある。",
+            "スマホ教室は税金の無駄だ。",
+            "テレビ電話よりメールのほうがいい。"
+          ],
+          "answer_index": 1,
+          "explanation": "最後の文に「技術が進歩するにつれて、誰もが恩恵を受けられる社会を作ることが今後の課題」とある。「〜につれて」で2つの変化の連動を表現している。",
+          "grammar_refs": ["n3-014"]
+        }
+      ]
+    },
+    {
+      "id": "r-l-001",
+      "type": "long",
+      "level": "N3",
+      "title": "外国語を学ぶということ",
+      "topic": "study",
+      "difficulty": 3,
+      "source": "ai-generated",
+      "text": "外国語を学ぶことは、ただ言葉を覚えるだけではないと、私は最近強く感じています。大学に入ってから日本語を勉強し始めた私にとって、初めの一年は本当に苦労の連続でした。文法は複雑で、漢字は難しく、何度も「自分には無理なのではないか」と思ったものです。\n\nしかし、二年目になって、日本人の友達ができたことをきっかけに、私の考えは大きく変わりました。彼との会話を通じて、日本語は単なる言葉ではなく、日本人の考え方や文化そのものだということが分かってきたのです。例えば、「すみません」という一言にも、ありがとう、ごめんなさい、お願いします、など様々な意味があります。これは日本人の「相手を思いやる心」が言葉に表れているのだと先生が教えてくれました。\n\n外国語を学ぶことで、私は自分の母語や文化を客観的に見られるようになりました。違う言葉を知ることは、違う世界を知ることでもあるのです。今でも難しいと感じることは多いですが、続けてよかったと心から思っています。",
+      "furigana_hints": {
+        "外国語": "がいこくご",
+        "言葉": "ことば",
+        "感じて": "かんじて",
+        "苦労": "くろう",
+        "連続": "れんぞく",
+        "文法": "ぶんぽう",
+        "複雑": "ふくざつ",
+        "漢字": "かんじ",
+        "無理": "むり",
+        "考え": "かんがえ",
+        "会話": "かいわ",
+        "単なる": "たんなる",
+        "文化": "ぶんか",
+        "様々": "さまざま",
+        "意味": "いみ",
+        "相手": "あいて",
+        "思いやる": "おもいやる",
+        "表れて": "あらわれて",
+        "母語": "ぼご",
+        "客観的": "きゃっかんてき",
+        "違う": "ちがう",
+        "世界": "せかい"
+      },
+      "translation_vi": "Tôi gần đây cảm thấy mạnh mẽ rằng việc học một ngoại ngữ không chỉ đơn thuần là ghi nhớ từ vựng. Với tôi - người bắt đầu học tiếng Nhật sau khi vào đại học, năm đầu thực sự là chuỗi ngày khổ sở. Ngữ pháp phức tạp, kanji khó, đã bao lần tôi nghĩ \"có lẽ mình không thể làm được\".\n\nTuy nhiên, sang năm thứ hai, nhân dịp có được người bạn Nhật, suy nghĩ của tôi đã thay đổi lớn. Thông qua những cuộc trò chuyện với cậu ấy, tôi dần hiểu được rằng tiếng Nhật không chỉ đơn thuần là ngôn ngữ, mà chính là cách suy nghĩ và văn hoá của người Nhật. Ví dụ, chỉ một từ \"sumimasen\" cũng có nhiều ý nghĩa: cảm ơn, xin lỗi, làm phiền, v.v. Thầy giáo nói với tôi rằng đây là \"tấm lòng nghĩ cho đối phương\" của người Nhật được thể hiện qua ngôn từ.\n\nNhờ học ngoại ngữ, tôi đã có thể nhìn nhận tiếng mẹ đẻ và văn hoá của mình một cách khách quan hơn. Biết một ngôn ngữ khác chính là biết một thế giới khác. Bây giờ vẫn thường thấy khó, nhưng tôi thực sự nghĩ rằng đã rất tốt khi tiếp tục.",
+      "grammar_refs": ["n3-026", "n3-022", "n3-031", "n4-032"],
+      "questions": [
+        {
+          "question": "筆者は初めの一年、どう感じていましたか。",
+          "options": [
+            "日本語は簡単だった。",
+            "自分には無理だと感じることがあった。",
+            "すぐに友達ができた。",
+            "文化に興味がなかった。"
+          ],
+          "answer_index": 1,
+          "explanation": "「何度も『自分には無理なのではないか』と思ったものです」とある。「〜ものだ」は過去の習慣や感情を懐かしむ表現。",
+          "grammar_refs": ["n3-022"]
+        },
+        {
+          "question": "二年目に筆者の考えが変わったきっかけは何ですか。",
+          "options": [
+            "先生が変わった。",
+            "漢字が読めるようになった。",
+            "日本人の友達ができた。",
+            "大学を卒業した。"
+          ],
+          "answer_index": 2,
+          "explanation": "「日本人の友達ができたことをきっかけに、私の考えは大きく変わりました」とある。",
+          "grammar_refs": ["n3-031"]
+        },
+        {
+          "question": "筆者は「すみません」という言葉から何を学びましたか。",
+          "options": [
+            "日本人の挨拶の仕方。",
+            "日本人の相手を思いやる心が言葉に表れていること。",
+            "日本語の発音の難しさ。",
+            "言葉の歴史。"
+          ],
+          "answer_index": 1,
+          "explanation": "「これは日本人の『相手を思いやる心』が言葉に表れているのだと先生が教えてくれました」と本文にある。",
+          "grammar_refs": []
+        },
+        {
+          "question": "この文章で筆者が一番伝えたいことは何ですか。",
+          "options": [
+            "日本語は世界で一番難しい言語だ。",
+            "外国語を学ぶことは違う世界を知ることだ。",
+            "大学では日本語を勉強すべきだ。",
+            "友達を作ることが大切だ。"
+          ],
+          "answer_index": 1,
+          "explanation": "「違う言葉を知ることは、違う世界を知ることでもあるのです」が主張の核心。最初と最後で筆者は「外国語学習＝新しい世界を知ること」を強調している。",
+          "grammar_refs": []
+        }
+      ]
+    },
+    {
+      "id": "r-i-001",
+      "type": "info",
+      "level": "N3",
+      "title": "さくら電鉄 春の観光列車「桜号」運行案内",
+      "topic": "travel",
+      "difficulty": 2,
+      "source": "ai-generated",
+      "text": "",
+      "structured": {
+        "header": "さくら電鉄 春の観光列車「桜号」運行案内",
+        "sections": [
+          {
+            "label": "運行期間",
+            "value": "2026年3月20日 ～ 4月15日"
+          },
+          {
+            "label": "出発駅",
+            "value": "中央駅"
+          },
+          {
+            "label": "到着駅",
+            "value": "桜山駅"
+          }
+        ],
+        "table": {
+          "caption": "運行時刻表",
+          "headers": ["便", "中央駅発", "桜山駅着", "種類"],
+          "rows": [
+            ["1便", "8:30", "10:00", "各駅停車"],
+            ["2便", "10:30", "11:30", "特急"],
+            ["3便", "13:00", "14:30", "各駅停車"],
+            ["4便", "15:00", "16:00", "特急"]
+          ]
+        },
+        "fees": [
+          "大人: 2,500円",
+          "子供（小学生以下）: 1,200円",
+          "シニア（65歳以上）: 2,000円",
+          "特急料金: 大人のみ別途500円（子供・シニアは不要）"
+        ],
+        "notes": [
+          "予約必須（前日までにウェブサイトまたは駅窓口にて）",
+          "雨天時は1便と3便のみ運行",
+          "桜山駅にて駅弁の販売あり（限定数）"
+        ]
+      },
+      "furigana_hints": {
+        "電鉄": "でんてつ",
+        "観光": "かんこう",
+        "列車": "れっしゃ",
+        "桜号": "さくらごう",
+        "運行": "うんこう",
+        "案内": "あんない",
+        "期間": "きかん",
+        "出発駅": "しゅっぱつえき",
+        "到着駅": "とうちゃくえき",
+        "中央駅": "ちゅうおうえき",
+        "桜山駅": "さくらやまえき",
+        "時刻表": "じこくひょう",
+        "便": "びん",
+        "各駅停車": "かくえきていしゃ",
+        "特急": "とっきゅう",
+        "料金": "りょうきん",
+        "別途": "べっと",
+        "予約必須": "よやくひっす",
+        "窓口": "まどぐち",
+        "雨天時": "うてんじ",
+        "駅弁": "えきべん",
+        "販売": "はんばい",
+        "限定": "げんてい"
+      },
+      "translation_vi": "Tàu du lịch mùa xuân \"Sakura\" — Đường sắt Sakura\n\nThời gian: 20/3/2026 ~ 15/4/2026\nGa đi: Ga Trung tâm\nGa đến: Ga Sakurayama\n\nLịch trình:\n- Chuyến 1: 8:30 → 10:00 (Tàu thường)\n- Chuyến 2: 10:30 → 11:30 (Đặc biệt)\n- Chuyến 3: 13:00 → 14:30 (Tàu thường)\n- Chuyến 4: 15:00 → 16:00 (Đặc biệt)\n\nGiá vé:\n- Người lớn: 2,500 yên\n- Trẻ em (tiểu học trở xuống): 1,200 yên\n- Người cao tuổi (từ 65 tuổi): 2,000 yên\n- Phí tàu đặc biệt: chỉ người lớn 500 yên/lượt (trẻ em và người cao tuổi miễn phí)\n\nLưu ý:\n- Bắt buộc đặt trước (qua web hoặc quầy vé, trước 1 ngày)\n- Khi trời mưa chỉ chạy chuyến 1 và 3\n- Có bán bento tại ga Sakurayama (số lượng giới hạn)",
+      "grammar_refs": ["n4-035"],
+      "questions": [
+        {
+          "question": "大人2人と子供1人が特急で行く場合、料金はいくらですか。",
+          "options": [
+            "6,200円",
+            "7,200円",
+            "5,700円",
+            "6,700円"
+          ],
+          "answer_index": 1,
+          "explanation": "大人2人 2,500×2 = 5,000円、子供1人 1,200円、特急料金は大人のみ別途500円なので 500×2 = 1,000円。合計 5,000 + 1,200 + 1,000 = 7,200円。",
+          "grammar_refs": []
+        },
+        {
+          "question": "雨が降っている日に桜山駅に午後行きたい人は、何便に乗るのが良いですか。",
+          "options": [
+            "1便",
+            "2便",
+            "3便",
+            "4便"
+          ],
+          "answer_index": 2,
+          "explanation": "「雨天時は1便と3便のみ運行」とあり、午後に行きたい場合は1便（8:30発）ではなく3便（13:00発）が適切。2便と4便は特急だが雨天時は運行しない。",
+          "grammar_refs": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "topics": [
+    {
+      "key": "abstract",
+      "name_vi": "Trừu tượng & khái niệm",
+      "file": "by-topic/abstract.json",
+      "vocab_count": 87,
+      "question_count": 174
+    },
+    {
+      "key": "action",
+      "name_vi": "Hành động",
+      "file": "by-topic/action.json",
+      "vocab_count": 30,
+      "question_count": 60
+    },
+    {
+      "key": "communication",
+      "name_vi": "Giao tiếp",
+      "file": "by-topic/communication.json",
+      "vocab_count": 25,
+      "question_count": 50
+    },
+    {
+      "key": "daily",
+      "name_vi": "Đời sống hàng ngày",
+      "file": "by-topic/daily.json",
+      "vocab_count": 40,
+      "question_count": 80
+    },
+    {
+      "key": "emotion",
+      "name_vi": "Cảm xúc & tính cách",
+      "file": "by-topic/emotion.json",
+      "vocab_count": 27,
+      "question_count": 54
+    },
+    {
+      "key": "family",
+      "name_vi": "Gia đình",
+      "file": "by-topic/family.json",
+      "vocab_count": 18,
+      "question_count": 36
+    },
+    {
+      "key": "food",
+      "name_vi": "Ẩm thực & ăn uống",
+      "file": "by-topic/food.json",
+      "vocab_count": 17,
+      "question_count": 34
+    },
+    {
+      "key": "health",
+      "name_vi": "Sức khỏe & y tế",
+      "file": "by-topic/health.json",
+      "vocab_count": 18,
+      "question_count": 36
+    },
+    {
+      "key": "money",
+      "name_vi": "Tiền bạc & mua sắm",
+      "file": "by-topic/money.json",
+      "vocab_count": 29,
+      "question_count": 58
+    },
+    {
+      "key": "nature",
+      "name_vi": "Thiên nhiên & thời tiết",
+      "file": "by-topic/nature.json",
+      "vocab_count": 14,
+      "question_count": 28
+    },
+    {
+      "key": "place",
+      "name_vi": "Địa điểm",
+      "file": "by-topic/place.json",
+      "vocab_count": 22,
+      "question_count": 44
+    },
+    {
+      "key": "school",
+      "name_vi": "Học tập",
+      "file": "by-topic/school.json",
+      "vocab_count": 50,
+      "question_count": 100
+    },
+    {
+      "key": "society",
+      "name_vi": "Xã hội & chính trị",
+      "file": "by-topic/society.json",
+      "vocab_count": 33,
+      "question_count": 66
+    },
+    {
+      "key": "time",
+      "name_vi": "Thời gian",
+      "file": "by-topic/time.json",
+      "vocab_count": 46,
+      "question_count": 92
+    },
+    {
+      "key": "transport",
+      "name_vi": "Giao thông & du lịch",
+      "file": "by-topic/transport.json",
+      "vocab_count": 24,
+      "question_count": 48
+    },
+    {
+      "key": "work",
+      "name_vi": "Công việc & văn phòng",
+      "file": "by-topic/work.json",
+      "vocab_count": 45,
+      "question_count": 90
+    }
+  ]
+}

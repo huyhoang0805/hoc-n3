@@ -1,0 +1,3554 @@
+{
+  "level": "N3",
+  "topic": "communication",
+  "topic_name_vi": "Giao tiếp",
+  "total_vocab": 25,
+  "total_questions": 50,
+  "vocab_list": [
+    {
+      "word": "議論",
+      "topic": "communication",
+      "reading": "ぎろん",
+      "all_readings": [
+        "ぎろん"
+      ],
+      "meaning_vi": "tranh luận",
+      "meaning_en": "argument, discussion, dispute",
+      "example": {
+        "jp": "活発に議論しました。",
+        "vi": "Chúng tôi đã tranh luận sôi nổi.",
+        "furigana": [
+          {
+            "text": "活発",
+            "reading": "かっぱつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "議論",
+            "reading": "ぎろん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "討論",
+      "topic": "communication",
+      "reading": "とうろん",
+      "all_readings": [
+        "とうろん"
+      ],
+      "meaning_vi": "thảo luận",
+      "meaning_en": "debate, discussion",
+      "example": {
+        "jp": "討論会に参加します。",
+        "vi": "Tôi tham gia hội thảo luận.",
+        "furigana": [
+          {
+            "text": "討論",
+            "reading": "とうろん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "相談",
+      "topic": "communication",
+      "reading": "そうだん",
+      "all_readings": [
+        "そうだん"
+      ],
+      "meaning_vi": "bàn bạc",
+      "meaning_en": "consultation, discussion, discussing",
+      "example": {
+        "jp": "先生に相談しました。",
+        "vi": "Tôi đã bàn với thầy.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "相談",
+            "reading": "そうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "連絡",
+      "topic": "communication",
+      "reading": "れんらく",
+      "all_readings": [
+        "れんらく"
+      ],
+      "meaning_vi": "liên lạc",
+      "meaning_en": "contacting, (making) contact, getting in touch",
+      "example": {
+        "jp": "後で連絡します。",
+        "vi": "Sau này tôi sẽ liên lạc.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "連絡",
+            "reading": "れんらく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "返事",
+      "topic": "communication",
+      "reading": "へんじ",
+      "all_readings": [
+        "へんじ"
+      ],
+      "meaning_vi": "trả lời",
+      "meaning_en": "reply, answer, response",
+      "example": {
+        "jp": "返事を待っています。",
+        "vi": "Tôi đang đợi trả lời.",
+        "furigana": [
+          {
+            "text": "返事",
+            "reading": "へんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "返信",
+      "topic": "communication",
+      "reading": "へんしん",
+      "all_readings": [
+        "へんしん"
+      ],
+      "meaning_vi": "trả lời thư",
+      "meaning_en": "reply (e.g. email, fax, letter), answer",
+      "example": {
+        "jp": "メールの返信をしました。",
+        "vi": "Tôi đã trả lời email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "返信",
+            "reading": "へんしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "送信",
+      "topic": "communication",
+      "reading": "そうしん",
+      "all_readings": [
+        "そうしん"
+      ],
+      "meaning_vi": "gửi tin",
+      "meaning_en": "transmission, sending",
+      "example": {
+        "jp": "メールを送信しました。",
+        "vi": "Tôi đã gửi email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送信",
+            "reading": "そうしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "受信",
+      "topic": "communication",
+      "reading": "じゅしん",
+      "all_readings": [
+        "じゅしん"
+      ],
+      "meaning_vi": "nhận tin",
+      "meaning_en": "receiving (a message, letter, email, etc.), reception (radio, TV, etc.)",
+      "example": {
+        "jp": "メールを受信しました。",
+        "vi": "Tôi đã nhận email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受信",
+            "reading": "じゅしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "会話",
+      "topic": "communication",
+      "reading": "かいわ",
+      "all_readings": [
+        "かいわ"
+      ],
+      "meaning_vi": "hội thoại",
+      "meaning_en": "conversation",
+      "example": {
+        "jp": "日本人と会話したい。",
+        "vi": "Tôi muốn hội thoại với người Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "対話",
+      "topic": "communication",
+      "reading": "たいわ",
+      "all_readings": [
+        "たいわ"
+      ],
+      "meaning_vi": "đối thoại",
+      "meaning_en": "dialogue, discussion, conversation",
+      "example": {
+        "jp": "対話が大切です。",
+        "vi": "Đối thoại rất quan trọng.",
+        "furigana": [
+          {
+            "text": "対話",
+            "reading": "たいわ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "話題",
+      "topic": "communication",
+      "reading": "わだい",
+      "all_readings": [
+        "わだい"
+      ],
+      "meaning_vi": "chủ đề nói chuyện",
+      "meaning_en": "topic, subject",
+      "example": {
+        "jp": "話題を変えましょう。",
+        "vi": "Hãy đổi chủ đề.",
+        "furigana": [
+          {
+            "text": "話題",
+            "reading": "わだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "変え",
+            "reading": "かえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "噂",
+      "topic": "communication",
+      "reading": "うわさ",
+      "all_readings": [
+        "うわさ"
+      ],
+      "meaning_vi": "tin đồn",
+      "meaning_en": "rumour, rumor, report",
+      "example": {
+        "jp": "噂を聞きました。",
+        "vi": "Tôi đã nghe tin đồn.",
+        "furigana": [
+          {
+            "text": "噂",
+            "reading": "うわさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "紹介",
+      "topic": "communication",
+      "reading": "しょうかい",
+      "all_readings": [
+        "しょうかい"
+      ],
+      "meaning_vi": "giới thiệu",
+      "meaning_en": "introduction, presentation, referral",
+      "example": {
+        "jp": "友達を紹介します。",
+        "vi": "Tôi giới thiệu bạn của tôi.",
+        "furigana": [
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "紹介",
+            "reading": "しょうかい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "招待",
+      "topic": "communication",
+      "reading": "しょうたい",
+      "all_readings": [
+        "しょうたい",
+        "しょうだい"
+      ],
+      "meaning_vi": "mời",
+      "meaning_en": "invitation",
+      "example": {
+        "jp": "パーティーに招待されました。",
+        "vi": "Tôi được mời đến bữa tiệc.",
+        "furigana": [
+          {
+            "text": "パーティー",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "招待",
+            "reading": "しょうたい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "訪問",
+      "topic": "communication",
+      "reading": "ほうもん",
+      "all_readings": [
+        "ほうもん"
+      ],
+      "meaning_vi": "viếng thăm",
+      "meaning_en": "call, visit",
+      "example": {
+        "jp": "先生のお宅を訪問します。",
+        "vi": "Tôi đến thăm nhà thầy giáo.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "宅",
+            "reading": "たく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪問",
+            "reading": "ほうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "面会",
+      "topic": "communication",
+      "reading": "めんかい",
+      "all_readings": [
+        "めんかい"
+      ],
+      "meaning_vi": "gặp mặt",
+      "meaning_en": "meeting (face-to-face), seeing, visit",
+      "example": {
+        "jp": "面会時間は午後です。",
+        "vi": "Giờ gặp mặt là buổi chiều.",
+        "furigana": [
+          {
+            "text": "面会",
+            "reading": "めんかい"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "挨拶",
+      "topic": "communication",
+      "reading": "あいさつ",
+      "all_readings": [
+        "あいさつ"
+      ],
+      "meaning_vi": "chào hỏi",
+      "meaning_en": "greeting, greetings, salutation",
+      "example": {
+        "jp": "朝の挨拶を忘れないで。",
+        "vi": "Đừng quên chào buổi sáng.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "挨拶",
+            "reading": "あいさつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "返答",
+      "topic": "communication",
+      "reading": "へんとう",
+      "all_readings": [
+        "へんとう"
+      ],
+      "meaning_vi": "trả lời",
+      "meaning_en": "reply, answer",
+      "example": {
+        "jp": "返答を考えています。",
+        "vi": "Tôi đang nghĩ câu trả lời.",
+        "furigana": [
+          {
+            "text": "返答",
+            "reading": "へんとう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "応答",
+      "topic": "communication",
+      "reading": "おうとう",
+      "all_readings": [
+        "おうとう"
+      ],
+      "meaning_vi": "hồi đáp",
+      "meaning_en": "reply, answer, response",
+      "example": {
+        "jp": "電話に応答してください。",
+        "vi": "Hãy nghe điện thoại.",
+        "furigana": [
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "応答",
+            "reading": "おうとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "回答",
+      "topic": "communication",
+      "reading": "かいとう",
+      "all_readings": [
+        "かいとう"
+      ],
+      "meaning_vi": "trả lời, hồi đáp",
+      "meaning_en": "reply, answer",
+      "example": {
+        "jp": "アンケートに回答しました。",
+        "vi": "Tôi đã trả lời khảo sát.",
+        "furigana": [
+          {
+            "text": "アンケート",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "回答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "誤解",
+      "topic": "communication",
+      "reading": "ごかい",
+      "all_readings": [
+        "ごかい"
+      ],
+      "meaning_vi": "hiểu lầm",
+      "meaning_en": "misunderstanding",
+      "example": {
+        "jp": "誤解を解きたい。",
+        "vi": "Tôi muốn giải tỏa hiểu lầm.",
+        "furigana": [
+          {
+            "text": "誤解",
+            "reading": "ごかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解き",
+            "reading": "とき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "交流",
+      "topic": "communication",
+      "reading": "こうりゅう",
+      "all_readings": [
+        "こうりゅう"
+      ],
+      "meaning_vi": "giao lưu",
+      "meaning_en": "exchange (e.g. cultural), interchange, interaction",
+      "example": {
+        "jp": "国際交流が盛んです。",
+        "vi": "Giao lưu quốc tế sôi nổi.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "交流",
+            "reading": "こうりゅう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "郵便",
+      "topic": "communication",
+      "reading": "ゆうびん",
+      "all_readings": [
+        "ゆうびん"
+      ],
+      "meaning_vi": "bưu điện",
+      "meaning_en": "mail service, postal service, mail",
+      "example": {
+        "jp": "郵便で送ります。",
+        "vi": "Tôi gửi qua đường bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "講演",
+      "topic": "communication",
+      "reading": "こうえん",
+      "all_readings": [
+        "こうえん"
+      ],
+      "meaning_vi": "diễn thuyết",
+      "meaning_en": "lecture, address, speech",
+      "example": {
+        "jp": "講演会を開きます。",
+        "vi": "Tổ chức buổi diễn thuyết.",
+        "furigana": [
+          {
+            "text": "講演",
+            "reading": "こうえん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "開き",
+            "reading": "ひらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "演説",
+      "topic": "communication",
+      "reading": "えんぜつ",
+      "all_readings": [
+        "えんぜつ"
+      ],
+      "meaning_vi": "diễn thuyết",
+      "meaning_en": "speech, address",
+      "example": {
+        "jp": "首相が演説しました。",
+        "vi": "Thủ tướng đã diễn thuyết.",
+        "furigana": [
+          {
+            "text": "首相",
+            "reading": "しゅしょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "演説",
+            "reading": "えんぜつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1271,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「議論」đọc là gì?",
+      "prompt": "議論",
+      "options": [
+        "ぎろん",
+        "はかせ",
+        "ごご",
+        "かくにん"
+      ],
+      "answer": "ぎろん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tranh luận",
+      "example": {
+        "jp": "活発に議論しました。",
+        "vi": "Chúng tôi đã tranh luận sôi nổi.",
+        "furigana": [
+          {
+            "text": "活発",
+            "reading": "かっぱつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "議論",
+            "reading": "ぎろん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1272,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「議論」có nghĩa là gì?",
+      "prompt": "議論",
+      "options": [
+        "đối thoại",
+        "chào hỏi",
+        "tranh luận",
+        "liên lạc"
+      ],
+      "answer": "tranh luận",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ぎろん",
+      "example": {
+        "jp": "活発に議論しました。",
+        "vi": "Chúng tôi đã tranh luận sôi nổi.",
+        "furigana": [
+          {
+            "text": "活発",
+            "reading": "かっぱつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "議論",
+            "reading": "ぎろん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1273,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「討論」đọc là gì?",
+      "prompt": "討論",
+      "options": [
+        "ぜいこみ",
+        "とうろん",
+        "とちゅう",
+        "けんり"
+      ],
+      "answer": "とうろん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: thảo luận",
+      "example": {
+        "jp": "討論会に参加します。",
+        "vi": "Tôi tham gia hội thảo luận.",
+        "furigana": [
+          {
+            "text": "討論",
+            "reading": "とうろん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1274,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「討論」có nghĩa là gì?",
+      "prompt": "討論",
+      "options": [
+        "trả lời, hồi đáp",
+        "gửi tin",
+        "thảo luận",
+        "đối thoại"
+      ],
+      "answer": "thảo luận",
+      "answer_index": 2,
+      "explanation": "Cách đọc: とうろん",
+      "example": {
+        "jp": "討論会に参加します。",
+        "vi": "Tôi tham gia hội thảo luận.",
+        "furigana": [
+          {
+            "text": "討論",
+            "reading": "とうろん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1275,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「相談」đọc là gì?",
+      "prompt": "相談",
+      "options": [
+        "せかい",
+        "そうだん",
+        "けいろ",
+        "ちりょう"
+      ],
+      "answer": "そうだん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bàn bạc",
+      "example": {
+        "jp": "先生に相談しました。",
+        "vi": "Tôi đã bàn với thầy.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "相談",
+            "reading": "そうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1276,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「相談」có nghĩa là gì?",
+      "prompt": "相談",
+      "options": [
+        "bàn bạc",
+        "viếng thăm",
+        "giới thiệu",
+        "giao lưu"
+      ],
+      "answer": "bàn bạc",
+      "answer_index": 0,
+      "explanation": "Cách đọc: そうだん",
+      "example": {
+        "jp": "先生に相談しました。",
+        "vi": "Tôi đã bàn với thầy.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "相談",
+            "reading": "そうだん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1279,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「連絡」đọc là gì?",
+      "prompt": "連絡",
+      "options": [
+        "かぜ",
+        "こくさい",
+        "れんらく",
+        "ぎんこう"
+      ],
+      "answer": "れんらく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: liên lạc",
+      "example": {
+        "jp": "後で連絡します。",
+        "vi": "Sau này tôi sẽ liên lạc.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "連絡",
+            "reading": "れんらく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1280,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「連絡」có nghĩa là gì?",
+      "prompt": "連絡",
+      "options": [
+        "chào hỏi",
+        "liên lạc",
+        "giới thiệu",
+        "viếng thăm"
+      ],
+      "answer": "liên lạc",
+      "answer_index": 1,
+      "explanation": "Cách đọc: れんらく",
+      "example": {
+        "jp": "後で連絡します。",
+        "vi": "Sau này tôi sẽ liên lạc.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "連絡",
+            "reading": "れんらく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1281,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「返事」đọc là gì?",
+      "prompt": "返事",
+      "options": [
+        "へんじ",
+        "きほん",
+        "しょうかい",
+        "かんきょう"
+      ],
+      "answer": "へんじ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trả lời",
+      "example": {
+        "jp": "返事を待っています。",
+        "vi": "Tôi đang đợi trả lời.",
+        "furigana": [
+          {
+            "text": "返事",
+            "reading": "へんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1282,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「返事」có nghĩa là gì?",
+      "prompt": "返事",
+      "options": [
+        "gặp mặt",
+        "bàn bạc",
+        "trả lời",
+        "viếng thăm"
+      ],
+      "answer": "trả lời",
+      "answer_index": 2,
+      "explanation": "Cách đọc: へんじ",
+      "example": {
+        "jp": "返事を待っています。",
+        "vi": "Tôi đang đợi trả lời.",
+        "furigana": [
+          {
+            "text": "返事",
+            "reading": "へんじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "待っ",
+            "reading": "まっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1283,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「返信」đọc là gì?",
+      "prompt": "返信",
+      "options": [
+        "へんしん",
+        "ぶひん",
+        "こうりつ",
+        "せいふ"
+      ],
+      "answer": "へんしん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trả lời thư",
+      "example": {
+        "jp": "メールの返信をしました。",
+        "vi": "Tôi đã trả lời email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "返信",
+            "reading": "へんしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1284,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「返信」có nghĩa là gì?",
+      "prompt": "返信",
+      "options": [
+        "hiểu lầm",
+        "trả lời thư",
+        "tin đồn",
+        "trả lời"
+      ],
+      "answer": "trả lời thư",
+      "answer_index": 1,
+      "explanation": "Cách đọc: へんしん",
+      "example": {
+        "jp": "メールの返信をしました。",
+        "vi": "Tôi đã trả lời email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "返信",
+            "reading": "へんしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1285,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「送信」đọc là gì?",
+      "prompt": "送信",
+      "options": [
+        "そうしん",
+        "きょねん",
+        "めんせつ",
+        "ちゅうしょく"
+      ],
+      "answer": "そうしん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: gửi tin",
+      "example": {
+        "jp": "メールを送信しました。",
+        "vi": "Tôi đã gửi email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送信",
+            "reading": "そうしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1286,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「送信」có nghĩa là gì?",
+      "prompt": "送信",
+      "options": [
+        "gửi tin",
+        "chủ đề nói chuyện",
+        "diễn thuyết",
+        "hội thoại"
+      ],
+      "answer": "gửi tin",
+      "answer_index": 0,
+      "explanation": "Cách đọc: そうしん",
+      "example": {
+        "jp": "メールを送信しました。",
+        "vi": "Tôi đã gửi email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "送信",
+            "reading": "そうしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1287,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「受信」đọc là gì?",
+      "prompt": "受信",
+      "options": [
+        "ちゅうこ",
+        "かんどう",
+        "じゅしん",
+        "きょうだい"
+      ],
+      "answer": "じゅしん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhận tin",
+      "example": {
+        "jp": "メールを受信しました。",
+        "vi": "Tôi đã nhận email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受信",
+            "reading": "じゅしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1288,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「受信」có nghĩa là gì?",
+      "prompt": "受信",
+      "options": [
+        "thảo luận",
+        "gửi tin",
+        "nhận tin",
+        "viếng thăm"
+      ],
+      "answer": "nhận tin",
+      "answer_index": 2,
+      "explanation": "Cách đọc: じゅしん",
+      "example": {
+        "jp": "メールを受信しました。",
+        "vi": "Tôi đã nhận email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "受信",
+            "reading": "じゅしん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1293,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「会話」đọc là gì?",
+      "prompt": "会話",
+      "options": [
+        "うわさ",
+        "きゅうりょう",
+        "かいわ",
+        "しゅっちょう"
+      ],
+      "answer": "かいわ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hội thoại",
+      "example": {
+        "jp": "日本人と会話したい。",
+        "vi": "Tôi muốn hội thoại với người Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1294,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「会話」có nghĩa là gì?",
+      "prompt": "会話",
+      "options": [
+        "diễn thuyết",
+        "tranh luận",
+        "hội thoại",
+        "hồi đáp"
+      ],
+      "answer": "hội thoại",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かいわ",
+      "example": {
+        "jp": "日本人と会話したい。",
+        "vi": "Tôi muốn hội thoại với người Nhật.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "会話",
+            "reading": "かいわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1295,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「対話」đọc là gì?",
+      "prompt": "対話",
+      "options": [
+        "こうかん",
+        "よほう",
+        "たいわ",
+        "だんじょ"
+      ],
+      "answer": "たいわ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: đối thoại",
+      "example": {
+        "jp": "対話が大切です。",
+        "vi": "Đối thoại rất quan trọng.",
+        "furigana": [
+          {
+            "text": "対話",
+            "reading": "たいわ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1296,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「対話」có nghĩa là gì?",
+      "prompt": "対話",
+      "options": [
+        "gửi tin",
+        "mời",
+        "đối thoại",
+        "viếng thăm"
+      ],
+      "answer": "đối thoại",
+      "answer_index": 2,
+      "explanation": "Cách đọc: たいわ",
+      "example": {
+        "jp": "対話が大切です。",
+        "vi": "Đối thoại rất quan trọng.",
+        "furigana": [
+          {
+            "text": "対話",
+            "reading": "たいわ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1297,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「話題」đọc là gì?",
+      "prompt": "話題",
+      "options": [
+        "わしょく",
+        "わだい",
+        "ゆうびんきょく",
+        "けいけん"
+      ],
+      "answer": "わだい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: chủ đề nói chuyện",
+      "example": {
+        "jp": "話題を変えましょう。",
+        "vi": "Hãy đổi chủ đề.",
+        "furigana": [
+          {
+            "text": "話題",
+            "reading": "わだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "変え",
+            "reading": "かえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1298,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「話題」có nghĩa là gì?",
+      "prompt": "話題",
+      "options": [
+        "giới thiệu",
+        "chào hỏi",
+        "chủ đề nói chuyện",
+        "diễn thuyết"
+      ],
+      "answer": "chủ đề nói chuyện",
+      "answer_index": 2,
+      "explanation": "Cách đọc: わだい",
+      "example": {
+        "jp": "話題を変えましょう。",
+        "vi": "Hãy đổi chủ đề.",
+        "furigana": [
+          {
+            "text": "話題",
+            "reading": "わだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "変え",
+            "reading": "かえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1299,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「噂」đọc là gì?",
+      "prompt": "噂",
+      "options": [
+        "うわさ",
+        "こうぎ",
+        "しゅっきん",
+        "しんせき"
+      ],
+      "answer": "うわさ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tin đồn",
+      "example": {
+        "jp": "噂を聞きました。",
+        "vi": "Tôi đã nghe tin đồn.",
+        "furigana": [
+          {
+            "text": "噂",
+            "reading": "うわさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1300,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「噂」có nghĩa là gì?",
+      "prompt": "噂",
+      "options": [
+        "gặp mặt",
+        "hiểu lầm",
+        "tin đồn",
+        "diễn thuyết"
+      ],
+      "answer": "tin đồn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: うわさ",
+      "example": {
+        "jp": "噂を聞きました。",
+        "vi": "Tôi đã nghe tin đồn.",
+        "furigana": [
+          {
+            "text": "噂",
+            "reading": "うわさ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞き",
+            "reading": "きき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1301,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「紹介」đọc là gì?",
+      "prompt": "紹介",
+      "options": [
+        "おうだん",
+        "じょうきょう",
+        "かいとう",
+        "しょうかい"
+      ],
+      "answer": "しょうかい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: giới thiệu",
+      "example": {
+        "jp": "友達を紹介します。",
+        "vi": "Tôi giới thiệu bạn của tôi.",
+        "furigana": [
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "紹介",
+            "reading": "しょうかい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1302,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「紹介」có nghĩa là gì?",
+      "prompt": "紹介",
+      "options": [
+        "tin đồn",
+        "giới thiệu",
+        "chào hỏi",
+        "bưu điện"
+      ],
+      "answer": "giới thiệu",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょうかい",
+      "example": {
+        "jp": "友達を紹介します。",
+        "vi": "Tôi giới thiệu bạn của tôi.",
+        "furigana": [
+          {
+            "text": "友達",
+            "reading": "ともだち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "紹介",
+            "reading": "しょうかい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1303,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「招待」đọc là gì?",
+      "prompt": "招待",
+      "options": [
+        "にんき",
+        "どくりつ",
+        "しょうたい",
+        "はんばい"
+      ],
+      "answer": "しょうたい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: mời",
+      "example": {
+        "jp": "パーティーに招待されました。",
+        "vi": "Tôi được mời đến bữa tiệc.",
+        "furigana": [
+          {
+            "text": "パーティー",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "招待",
+            "reading": "しょうたい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1304,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「招待」có nghĩa là gì?",
+      "prompt": "招待",
+      "options": [
+        "diễn thuyết",
+        "mời",
+        "trả lời, hồi đáp",
+        "giới thiệu"
+      ],
+      "answer": "mời",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょうたい",
+      "example": {
+        "jp": "パーティーに招待されました。",
+        "vi": "Tôi được mời đến bữa tiệc.",
+        "furigana": [
+          {
+            "text": "パーティー",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "招待",
+            "reading": "しょうたい"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1305,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「訪問」đọc là gì?",
+      "prompt": "訪問",
+      "options": [
+        "ほうもん",
+        "ねんれい",
+        "がくせい",
+        "けっせき"
+      ],
+      "answer": "ほうもん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: viếng thăm",
+      "example": {
+        "jp": "先生のお宅を訪問します。",
+        "vi": "Tôi đến thăm nhà thầy giáo.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "宅",
+            "reading": "たく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪問",
+            "reading": "ほうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1306,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「訪問」có nghĩa là gì?",
+      "prompt": "訪問",
+      "options": [
+        "liên lạc",
+        "mời",
+        "nhận tin",
+        "viếng thăm"
+      ],
+      "answer": "viếng thăm",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ほうもん",
+      "example": {
+        "jp": "先生のお宅を訪問します。",
+        "vi": "Tôi đến thăm nhà thầy giáo.",
+        "furigana": [
+          {
+            "text": "先生",
+            "reading": "せんせい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "宅",
+            "reading": "たく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪問",
+            "reading": "ほうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1307,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「面会」đọc là gì?",
+      "prompt": "面会",
+      "options": [
+        "しゃしんか",
+        "ぜいこみ",
+        "かいがい",
+        "めんかい"
+      ],
+      "answer": "めんかい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: gặp mặt",
+      "example": {
+        "jp": "面会時間は午後です。",
+        "vi": "Giờ gặp mặt là buổi chiều.",
+        "furigana": [
+          {
+            "text": "面会",
+            "reading": "めんかい"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1308,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「面会」có nghĩa là gì?",
+      "prompt": "面会",
+      "options": [
+        "gặp mặt",
+        "liên lạc",
+        "viếng thăm",
+        "trả lời"
+      ],
+      "answer": "gặp mặt",
+      "answer_index": 0,
+      "explanation": "Cách đọc: めんかい",
+      "example": {
+        "jp": "面会時間は午後です。",
+        "vi": "Giờ gặp mặt là buổi chiều.",
+        "furigana": [
+          {
+            "text": "面会",
+            "reading": "めんかい"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1311,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「挨拶」đọc là gì?",
+      "prompt": "挨拶",
+      "options": [
+        "べんり",
+        "さいがい",
+        "あいさつ",
+        "きんべん"
+      ],
+      "answer": "あいさつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: chào hỏi",
+      "example": {
+        "jp": "朝の挨拶を忘れないで。",
+        "vi": "Đừng quên chào buổi sáng.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "挨拶",
+            "reading": "あいさつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1312,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「挨拶」có nghĩa là gì?",
+      "prompt": "挨拶",
+      "options": [
+        "viếng thăm",
+        "đối thoại",
+        "gửi tin",
+        "chào hỏi"
+      ],
+      "answer": "chào hỏi",
+      "answer_index": 3,
+      "explanation": "Cách đọc: あいさつ",
+      "example": {
+        "jp": "朝の挨拶を忘れないで。",
+        "vi": "Đừng quên chào buổi sáng.",
+        "furigana": [
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "挨拶",
+            "reading": "あいさつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1313,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「返答」đọc là gì?",
+      "prompt": "返答",
+      "options": [
+        "じどうしゃ",
+        "しゅうまつ",
+        "けんちく",
+        "へんとう"
+      ],
+      "answer": "へんとう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trả lời",
+      "example": {
+        "jp": "返答を考えています。",
+        "vi": "Tôi đang nghĩ câu trả lời.",
+        "furigana": [
+          {
+            "text": "返答",
+            "reading": "へんとう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1314,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「返答」có nghĩa là gì?",
+      "prompt": "返答",
+      "options": [
+        "mời",
+        "gặp mặt",
+        "tin đồn",
+        "trả lời"
+      ],
+      "answer": "trả lời",
+      "answer_index": 3,
+      "explanation": "Cách đọc: へんとう",
+      "example": {
+        "jp": "返答を考えています。",
+        "vi": "Tôi đang nghĩ câu trả lời.",
+        "furigana": [
+          {
+            "text": "返答",
+            "reading": "へんとう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1315,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「応答」đọc là gì?",
+      "prompt": "応答",
+      "options": [
+        "しんかんせん",
+        "べんり",
+        "おうとう",
+        "しつれい"
+      ],
+      "answer": "おうとう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hồi đáp",
+      "example": {
+        "jp": "電話に応答してください。",
+        "vi": "Hãy nghe điện thoại.",
+        "furigana": [
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "応答",
+            "reading": "おうとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1316,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「応答」có nghĩa là gì?",
+      "prompt": "応答",
+      "options": [
+        "diễn thuyết",
+        "trả lời",
+        "đối thoại",
+        "hồi đáp"
+      ],
+      "answer": "hồi đáp",
+      "answer_index": 3,
+      "explanation": "Cách đọc: おうとう",
+      "example": {
+        "jp": "電話に応答してください。",
+        "vi": "Hãy nghe điện thoại.",
+        "furigana": [
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "応答",
+            "reading": "おうとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1317,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「回答」đọc là gì?",
+      "prompt": "回答",
+      "options": [
+        "かいとう",
+        "はかせ",
+        "りえき",
+        "めんきょ"
+      ],
+      "answer": "かいとう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trả lời, hồi đáp",
+      "example": {
+        "jp": "アンケートに回答しました。",
+        "vi": "Tôi đã trả lời khảo sát.",
+        "furigana": [
+          {
+            "text": "アンケート",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "回答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1318,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「回答」có nghĩa là gì?",
+      "prompt": "回答",
+      "options": [
+        "giới thiệu",
+        "hội thoại",
+        "gặp mặt",
+        "trả lời, hồi đáp"
+      ],
+      "answer": "trả lời, hồi đáp",
+      "answer_index": 3,
+      "explanation": "Cách đọc: かいとう",
+      "example": {
+        "jp": "アンケートに回答しました。",
+        "vi": "Tôi đã trả lời khảo sát.",
+        "furigana": [
+          {
+            "text": "アンケート",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "回答",
+            "reading": "かいとう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1437,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「誤解」đọc là gì?",
+      "prompt": "誤解",
+      "options": [
+        "ごかい",
+        "くうこう",
+        "しゅうまつ",
+        "ちほう"
+      ],
+      "answer": "ごかい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: hiểu lầm",
+      "example": {
+        "jp": "誤解を解きたい。",
+        "vi": "Tôi muốn giải tỏa hiểu lầm.",
+        "furigana": [
+          {
+            "text": "誤解",
+            "reading": "ごかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解き",
+            "reading": "とき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1438,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「誤解」có nghĩa là gì?",
+      "prompt": "誤解",
+      "options": [
+        "hiểu lầm",
+        "thảo luận",
+        "chào hỏi",
+        "trả lời thư"
+      ],
+      "answer": "hiểu lầm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ごかい",
+      "example": {
+        "jp": "誤解を解きたい。",
+        "vi": "Tôi muốn giải tỏa hiểu lầm.",
+        "furigana": [
+          {
+            "text": "誤解",
+            "reading": "ごかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解き",
+            "reading": "とき"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1753,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「交流」đọc là gì?",
+      "prompt": "交流",
+      "options": [
+        "きっぷ",
+        "いしゃ",
+        "にんげん",
+        "こうりゅう"
+      ],
+      "answer": "こうりゅう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: giao lưu",
+      "example": {
+        "jp": "国際交流が盛んです。",
+        "vi": "Giao lưu quốc tế sôi nổi.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "交流",
+            "reading": "こうりゅう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1754,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「交流」có nghĩa là gì?",
+      "prompt": "交流",
+      "options": [
+        "thảo luận",
+        "bưu điện",
+        "giao lưu",
+        "trả lời thư"
+      ],
+      "answer": "giao lưu",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こうりゅう",
+      "example": {
+        "jp": "国際交流が盛んです。",
+        "vi": "Giao lưu quốc tế sôi nổi.",
+        "furigana": [
+          {
+            "text": "国際",
+            "reading": "こくさい"
+          },
+          {
+            "text": "交流",
+            "reading": "こうりゅう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1807,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「郵便」đọc là gì?",
+      "prompt": "郵便",
+      "options": [
+        "かいとう",
+        "あいさつ",
+        "まいしゅう",
+        "ゆうびん"
+      ],
+      "answer": "ゆうびん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: bưu điện",
+      "example": {
+        "jp": "郵便で送ります。",
+        "vi": "Tôi gửi qua đường bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1808,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「郵便」có nghĩa là gì?",
+      "prompt": "郵便",
+      "options": [
+        "tin đồn",
+        "bưu điện",
+        "đối thoại",
+        "hiểu lầm"
+      ],
+      "answer": "bưu điện",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ゆうびん",
+      "example": {
+        "jp": "郵便で送ります。",
+        "vi": "Tôi gửi qua đường bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1867,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「講演」đọc là gì?",
+      "prompt": "講演",
+      "options": [
+        "ふくつう",
+        "しょるい",
+        "こうえん",
+        "うけつけ"
+      ],
+      "answer": "こうえん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: diễn thuyết",
+      "example": {
+        "jp": "講演会を開きます。",
+        "vi": "Tổ chức buổi diễn thuyết.",
+        "furigana": [
+          {
+            "text": "講演",
+            "reading": "こうえん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "開き",
+            "reading": "ひらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1868,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「講演」có nghĩa là gì?",
+      "prompt": "講演",
+      "options": [
+        "trả lời, hồi đáp",
+        "diễn thuyết",
+        "giới thiệu",
+        "thảo luận"
+      ],
+      "answer": "diễn thuyết",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうえん",
+      "example": {
+        "jp": "講演会を開きます。",
+        "vi": "Tổ chức buổi diễn thuyết.",
+        "furigana": [
+          {
+            "text": "講演",
+            "reading": "こうえん"
+          },
+          {
+            "text": "会",
+            "reading": "かい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "開き",
+            "reading": "ひらき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1869,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "communication",
+      "question": "「演説」đọc là gì?",
+      "prompt": "演説",
+      "options": [
+        "えんぜつ",
+        "せいせき",
+        "そうしん",
+        "うけつけ"
+      ],
+      "answer": "えんぜつ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: diễn thuyết",
+      "example": {
+        "jp": "首相が演説しました。",
+        "vi": "Thủ tướng đã diễn thuyết.",
+        "furigana": [
+          {
+            "text": "首相",
+            "reading": "しゅしょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "演説",
+            "reading": "えんぜつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1870,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "communication",
+      "question": "「演説」có nghĩa là gì?",
+      "prompt": "演説",
+      "options": [
+        "hiểu lầm",
+        "trả lời thư",
+        "diễn thuyết",
+        "hội thoại"
+      ],
+      "answer": "diễn thuyết",
+      "answer_index": 2,
+      "explanation": "Cách đọc: えんぜつ",
+      "example": {
+        "jp": "首相が演説しました。",
+        "vi": "Thủ tướng đã diễn thuyết.",
+        "furigana": [
+          {
+            "text": "首相",
+            "reading": "しゅしょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "演説",
+            "reading": "えんぜつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

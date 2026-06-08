@@ -1,0 +1,6679 @@
+{
+  "level": "N3",
+  "topic": "work",
+  "topic_name_vi": "Công việc & văn phòng",
+  "total_vocab": 45,
+  "total_questions": 90,
+  "vocab_list": [
+    {
+      "word": "営業",
+      "topic": "work",
+      "reading": "えいぎょう",
+      "all_readings": [
+        "えいぎょう"
+      ],
+      "meaning_vi": "kinh doanh, mở cửa",
+      "meaning_en": "business, trade, operations",
+      "example": {
+        "jp": "この店は10時から営業します。",
+        "vi": "Cửa hàng này mở cửa từ 10 giờ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "営業",
+            "reading": "えいぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "会議",
+      "topic": "work",
+      "reading": "かいぎ",
+      "all_readings": [
+        "かいぎ"
+      ],
+      "meaning_vi": "cuộc họp",
+      "meaning_en": "meeting, conference, session",
+      "example": {
+        "jp": "明日会議があります。",
+        "vi": "Ngày mai có cuộc họp.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "会社",
+      "topic": "work",
+      "reading": "かいしゃ",
+      "all_readings": [
+        "かいしゃ"
+      ],
+      "meaning_vi": "công ty",
+      "meaning_en": "company, corporation",
+      "example": {
+        "jp": "彼は大きい会社で働いています。",
+        "vi": "Anh ấy làm ở công ty lớn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大きい",
+            "reading": "おおきい"
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "社員",
+      "topic": "work",
+      "reading": "しゃいん",
+      "all_readings": [
+        "しゃいん"
+      ],
+      "meaning_vi": "nhân viên công ty",
+      "meaning_en": "company employee",
+      "example": {
+        "jp": "私はこの会社の社員です。",
+        "vi": "Tôi là nhân viên của công ty này.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "社員",
+            "reading": "しゃいん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "社長",
+      "topic": "work",
+      "reading": "しゃちょう",
+      "all_readings": [
+        "しゃちょう"
+      ],
+      "meaning_vi": "giám đốc",
+      "meaning_en": "company president, manager, director",
+      "example": {
+        "jp": "社長と話したいです。",
+        "vi": "Tôi muốn nói chuyện với giám đốc.",
+        "furigana": [
+          {
+            "text": "社長",
+            "reading": "しゃちょう"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "話し",
+            "reading": "はなし"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "部長",
+      "topic": "work",
+      "reading": "ぶちょう",
+      "all_readings": [
+        "ぶちょう"
+      ],
+      "meaning_vi": "trưởng phòng",
+      "meaning_en": "head (chief, director) of a section or department",
+      "example": {
+        "jp": "部長は今出張中です。",
+        "vi": "Trưởng phòng hiện đang đi công tác.",
+        "furigana": [
+          {
+            "text": "部長",
+            "reading": "ぶちょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "課長",
+      "topic": "work",
+      "reading": "かちょう",
+      "all_readings": [
+        "かちょう"
+      ],
+      "meaning_vi": "trưởng ban",
+      "meaning_en": "section manager, section chief",
+      "example": {
+        "jp": "課長に報告してください。",
+        "vi": "Hãy báo cáo cho trưởng ban.",
+        "furigana": [
+          {
+            "text": "課長",
+            "reading": "かちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出席",
+      "topic": "work",
+      "reading": "しゅっせき",
+      "all_readings": [
+        "しゅっせき"
+      ],
+      "meaning_vi": "tham dự",
+      "meaning_en": "attendance, presence, appearance",
+      "example": {
+        "jp": "会議に出席します。",
+        "vi": "Tôi sẽ tham dự cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出張",
+      "topic": "work",
+      "reading": "しゅっちょう",
+      "all_readings": [
+        "しゅっちょう"
+      ],
+      "meaning_vi": "đi công tác",
+      "meaning_en": "business trip, official trip",
+      "example": {
+        "jp": "来週東京へ出張します。",
+        "vi": "Tuần sau tôi đi công tác Tokyo.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "協議",
+      "topic": "work",
+      "reading": "きょうぎ",
+      "all_readings": [
+        "きょうぎ"
+      ],
+      "meaning_vi": "thương thảo",
+      "meaning_en": "conference, consultation, discussion",
+      "example": {
+        "jp": "協議の結果を発表します。",
+        "vi": "Tôi công bố kết quả thương thảo.",
+        "furigana": [
+          {
+            "text": "協議",
+            "reading": "きょうぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "報告",
+      "topic": "work",
+      "reading": "ほうこく",
+      "all_readings": [
+        "ほうこく"
+      ],
+      "meaning_vi": "báo cáo",
+      "meaning_en": "report, information",
+      "example": {
+        "jp": "結果を報告します。",
+        "vi": "Tôi sẽ báo cáo kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "面接",
+      "topic": "work",
+      "reading": "めんせつ",
+      "all_readings": [
+        "めんせつ"
+      ],
+      "meaning_vi": "phỏng vấn",
+      "meaning_en": "interview (e.g. for a job)",
+      "example": {
+        "jp": "明日面接があります。",
+        "vi": "Ngày mai có phỏng vấn.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "面接",
+            "reading": "めんせつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "経営",
+      "topic": "work",
+      "reading": "けいえい",
+      "all_readings": [
+        "けいえい"
+      ],
+      "meaning_vi": "quản lý kinh doanh",
+      "meaning_en": "management, administration, operation",
+      "example": {
+        "jp": "彼は会社を経営しています。",
+        "vi": "Anh ấy quản lý công ty.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "経営",
+            "reading": "けいえい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "産業",
+      "topic": "work",
+      "reading": "さんぎょう",
+      "all_readings": [
+        "さんぎょう"
+      ],
+      "meaning_vi": "ngành công nghiệp",
+      "meaning_en": "industry",
+      "example": {
+        "jp": "日本の自動車産業は強い。",
+        "vi": "Ngành ô tô Nhật rất mạnh.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "産業",
+            "reading": "さんぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "強い",
+            "reading": "つよい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "工業",
+      "topic": "work",
+      "reading": "こうぎょう",
+      "all_readings": [
+        "こうぎょう"
+      ],
+      "meaning_vi": "công nghiệp",
+      "meaning_en": "(manufacturing) industry",
+      "example": {
+        "jp": "工業地帯を訪れました。",
+        "vi": "Tôi đã thăm khu công nghiệp.",
+        "furigana": [
+          {
+            "text": "工業",
+            "reading": "こうぎょう"
+          },
+          {
+            "text": "地帯",
+            "reading": "ちたい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪れ",
+            "reading": "おとずれ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "農業",
+      "topic": "work",
+      "reading": "のうぎょう",
+      "all_readings": [
+        "のうぎょう"
+      ],
+      "meaning_vi": "nông nghiệp",
+      "meaning_en": "agriculture",
+      "example": {
+        "jp": "農業を勉強しています。",
+        "vi": "Tôi đang học nông nghiệp.",
+        "furigana": [
+          {
+            "text": "農業",
+            "reading": "のうぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "漁業",
+      "topic": "work",
+      "reading": "ぎょぎょう",
+      "all_readings": [
+        "ぎょぎょう"
+      ],
+      "meaning_vi": "ngư nghiệp",
+      "meaning_en": "fishing (industry)",
+      "example": {
+        "jp": "この町は漁業が盛んです。",
+        "vi": "Thị trấn này nghề cá rất phát triển.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "町",
+            "reading": "まち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "漁業",
+            "reading": "ぎょぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "商業",
+      "topic": "work",
+      "reading": "しょうぎょう",
+      "all_readings": [
+        "しょうぎょう"
+      ],
+      "meaning_vi": "thương nghiệp",
+      "meaning_en": "commerce, trade, business",
+      "example": {
+        "jp": "商業地区に行きました。",
+        "vi": "Tôi đến khu thương mại.",
+        "furigana": [
+          {
+            "text": "商業",
+            "reading": "しょうぎょう"
+          },
+          {
+            "text": "地区",
+            "reading": "ちく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "事業",
+      "topic": "work",
+      "reading": "じぎょう",
+      "all_readings": [
+        "じぎょう",
+        "ことわざ"
+      ],
+      "meaning_vi": "sự nghiệp",
+      "meaning_en": "project, enterprise, business",
+      "example": {
+        "jp": "新しい事業を始めます。",
+        "vi": "Tôi bắt đầu sự nghiệp mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "事業",
+            "reading": "じぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "始め",
+            "reading": "はじめ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "企業",
+      "topic": "work",
+      "reading": "きぎょう",
+      "all_readings": [
+        "きぎょう"
+      ],
+      "meaning_vi": "doanh nghiệp",
+      "meaning_en": "enterprise, business, company",
+      "example": {
+        "jp": "大企業に就職しました。",
+        "vi": "Tôi vào làm doanh nghiệp lớn.",
+        "furigana": [
+          {
+            "text": "大",
+            "reading": "だい"
+          },
+          {
+            "text": "企業",
+            "reading": "きぎょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "就職",
+      "topic": "work",
+      "reading": "しゅうしょく",
+      "all_readings": [
+        "しゅうしょく"
+      ],
+      "meaning_vi": "tìm việc",
+      "meaning_en": "finding employment, getting a job",
+      "example": {
+        "jp": "来年就職します。",
+        "vi": "Năm sau tôi đi làm.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "失業",
+      "topic": "work",
+      "reading": "しつぎょう",
+      "all_readings": [
+        "しつぎょう"
+      ],
+      "meaning_vi": "thất nghiệp",
+      "meaning_en": "unemployment",
+      "example": {
+        "jp": "失業中です。",
+        "vi": "Tôi đang thất nghiệp.",
+        "furigana": [
+          {
+            "text": "失業",
+            "reading": "しつぎょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "退職",
+      "topic": "work",
+      "reading": "たいしょく",
+      "all_readings": [
+        "たいしょく"
+      ],
+      "meaning_vi": "nghỉ việc",
+      "meaning_en": "retirement, resignation",
+      "example": {
+        "jp": "60歳で退職します。",
+        "vi": "Tôi nghỉ hưu ở tuổi 60.",
+        "furigana": [
+          {
+            "text": "60",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "退職",
+            "reading": "たいしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "勤務",
+      "topic": "work",
+      "reading": "きんむ",
+      "all_readings": [
+        "きんむ"
+      ],
+      "meaning_vi": "làm việc",
+      "meaning_en": "service, duty, work",
+      "example": {
+        "jp": "8時から勤務します。",
+        "vi": "Tôi làm việc từ 8 giờ.",
+        "furigana": [
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "勤務",
+            "reading": "きんむ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "勤勉",
+      "topic": "work",
+      "reading": "きんべん",
+      "all_readings": [
+        "きんべん"
+      ],
+      "meaning_vi": "chăm chỉ",
+      "meaning_en": "diligent, industrious",
+      "example": {
+        "jp": "彼は勤勉な人です。",
+        "vi": "Anh ấy là người chăm chỉ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "勤勉",
+            "reading": "きんべん"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "ひと"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出勤",
+      "topic": "work",
+      "reading": "しゅっきん",
+      "all_readings": [
+        "しゅっきん"
+      ],
+      "meaning_vi": "đi làm",
+      "meaning_en": "going to work, leaving for work, attendance (at work)",
+      "example": {
+        "jp": "毎日9時に出勤します。",
+        "vi": "Mỗi ngày tôi đi làm lúc 9 giờ.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "9",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出勤",
+            "reading": "しゅっきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "退勤",
+      "topic": "work",
+      "reading": "たいきん",
+      "all_readings": [
+        "たいきん"
+      ],
+      "meaning_vi": "tan làm",
+      "meaning_en": "leaving work, clocking out",
+      "example": {
+        "jp": "6時に退勤します。",
+        "vi": "Tôi tan làm lúc 6 giờ.",
+        "furigana": [
+          {
+            "text": "6",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "退勤",
+            "reading": "たいきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "残業",
+      "topic": "work",
+      "reading": "ざんぎょう",
+      "all_readings": [
+        "ざんぎょう"
+      ],
+      "meaning_vi": "tăng ca",
+      "meaning_en": "overtime (work)",
+      "example": {
+        "jp": "今日は残業します。",
+        "vi": "Hôm nay tôi tăng ca.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "残業",
+            "reading": "ざんぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "休憩",
+      "topic": "work",
+      "reading": "きゅうけい",
+      "all_readings": [
+        "きゅうけい"
+      ],
+      "meaning_vi": "nghỉ giải lao",
+      "meaning_en": "rest, break, recess",
+      "example": {
+        "jp": "少し休憩しましょう。",
+        "vi": "Hãy nghỉ một chút.",
+        "furigana": [
+          {
+            "text": "少し",
+            "reading": "すこし"
+          },
+          {
+            "text": "休憩",
+            "reading": "きゅうけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "製造",
+      "topic": "work",
+      "reading": "せいぞう",
+      "all_readings": [
+        "せいぞう"
+      ],
+      "meaning_vi": "sản xuất",
+      "meaning_en": "manufacture, production",
+      "example": {
+        "jp": "車を製造しています。",
+        "vi": "Chúng tôi sản xuất xe hơi.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製造",
+            "reading": "せいぞう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "製作",
+      "topic": "work",
+      "reading": "せいさく",
+      "all_readings": [
+        "せいさく"
+      ],
+      "meaning_vi": "chế tạo",
+      "meaning_en": "manufacture, production",
+      "example": {
+        "jp": "映画を製作します。",
+        "vi": "Tôi sản xuất phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製作",
+            "reading": "せいさく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "工場",
+      "topic": "work",
+      "reading": "こうじょう",
+      "all_readings": [
+        "こうじょう",
+        "こうば"
+      ],
+      "meaning_vi": "nhà máy",
+      "meaning_en": "factory, plant, mill",
+      "example": {
+        "jp": "工場で働いています。",
+        "vi": "Tôi làm việc ở nhà máy.",
+        "furigana": [
+          {
+            "text": "工場",
+            "reading": "こうじょう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "工事",
+      "topic": "work",
+      "reading": "こうじ",
+      "all_readings": [
+        "こうじ"
+      ],
+      "meaning_vi": "công trình",
+      "meaning_en": "construction work",
+      "example": {
+        "jp": "道路工事が始まりました。",
+        "vi": "Đã bắt đầu công trình đường.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "工事",
+            "reading": "こうじ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "設計",
+      "topic": "work",
+      "reading": "せっけい",
+      "all_readings": [
+        "せっけい"
+      ],
+      "meaning_vi": "thiết kế",
+      "meaning_en": "plan, design, layout",
+      "example": {
+        "jp": "建物を設計しました。",
+        "vi": "Tôi đã thiết kế tòa nhà.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "設計",
+            "reading": "せっけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "建設",
+      "topic": "work",
+      "reading": "けんせつ",
+      "all_readings": [
+        "けんせつ"
+      ],
+      "meaning_vi": "xây dựng",
+      "meaning_en": "construction, establishment",
+      "example": {
+        "jp": "新しい橋を建設中です。",
+        "vi": "Đang xây dựng cây cầu mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "橋",
+            "reading": "はし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "建設",
+            "reading": "けんせつ"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "建築",
+      "topic": "work",
+      "reading": "けんちく",
+      "all_readings": [
+        "けんちく"
+      ],
+      "meaning_vi": "kiến trúc",
+      "meaning_en": "construction, architecture (of buildings)",
+      "example": {
+        "jp": "建築の仕事をしています。",
+        "vi": "Tôi làm trong ngành kiến trúc.",
+        "furigana": [
+          {
+            "text": "建築",
+            "reading": "けんちく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "原料",
+      "topic": "work",
+      "reading": "げんりょう",
+      "all_readings": [
+        "げんりょう"
+      ],
+      "meaning_vi": "nguyên liệu thô",
+      "meaning_en": "raw materials",
+      "example": {
+        "jp": "原料が不足しています。",
+        "vi": "Nguyên liệu thô đang thiếu.",
+        "furigana": [
+          {
+            "text": "原料",
+            "reading": "げんりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "不足",
+            "reading": "ふそく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "部品",
+      "topic": "work",
+      "reading": "ぶひん",
+      "all_readings": [
+        "ぶひん"
+      ],
+      "meaning_vi": "linh kiện",
+      "meaning_en": "parts, accessories, components",
+      "example": {
+        "jp": "車の部品を交換しました。",
+        "vi": "Tôi đã thay linh kiện xe.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "部品",
+            "reading": "ぶひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新人",
+      "topic": "work",
+      "reading": "しんじん",
+      "all_readings": [
+        "しんじん"
+      ],
+      "meaning_vi": "người mới",
+      "meaning_en": "new face, newcomer, rookie",
+      "example": {
+        "jp": "新人を歓迎します。",
+        "vi": "Chào mừng người mới.",
+        "furigana": [
+          {
+            "text": "新人",
+            "reading": "しんじん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歓迎",
+            "reading": "かんげい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "協力者",
+      "topic": "work",
+      "reading": "きょうりょくしゃ",
+      "all_readings": [
+        "きょうりょくしゃ"
+      ],
+      "meaning_vi": "cộng tác viên",
+      "meaning_en": "collaborator, cooperator, coworker",
+      "example": {
+        "jp": "協力者を募集します。",
+        "vi": "Tuyển cộng tác viên.",
+        "furigana": [
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "募集",
+            "reading": "ぼしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "資料",
+      "topic": "work",
+      "reading": "しりょう",
+      "all_readings": [
+        "しりょう"
+      ],
+      "meaning_vi": "tài liệu",
+      "meaning_en": "materials, data, document",
+      "example": {
+        "jp": "資料を準備しました。",
+        "vi": "Tôi đã chuẩn bị tài liệu.",
+        "furigana": [
+          {
+            "text": "資料",
+            "reading": "しりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "書類",
+      "topic": "work",
+      "reading": "しょるい",
+      "all_readings": [
+        "しょるい"
+      ],
+      "meaning_vi": "giấy tờ",
+      "meaning_en": "document, official papers",
+      "example": {
+        "jp": "書類に名前を書いてください。",
+        "vi": "Hãy ghi tên vào tài liệu.",
+        "furigana": [
+          {
+            "text": "書類",
+            "reading": "しょるい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "資格",
+      "topic": "work",
+      "reading": "しかく",
+      "all_readings": [
+        "しかく"
+      ],
+      "meaning_vi": "tư cách, bằng cấp",
+      "meaning_en": "qualifications, requirements, capabilities",
+      "example": {
+        "jp": "運転免許の資格があります。",
+        "vi": "Tôi có bằng lái xe.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "資格",
+            "reading": "しかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "免許",
+      "topic": "work",
+      "reading": "めんきょ",
+      "all_readings": [
+        "めんきょ"
+      ],
+      "meaning_vi": "giấy phép, bằng",
+      "meaning_en": "license, permit, licence",
+      "example": {
+        "jp": "運転免許を取りました。",
+        "vi": "Tôi đã lấy bằng lái.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "取り",
+            "reading": "とり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "能率",
+      "topic": "work",
+      "reading": "のうりつ",
+      "all_readings": [
+        "のうりつ"
+      ],
+      "meaning_vi": "hiệu suất",
+      "meaning_en": "efficiency",
+      "example": {
+        "jp": "仕事の能率を上げます。",
+        "vi": "Nâng cao hiệu suất công việc.",
+        "furigana": [
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "能率",
+            "reading": "のうりつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 861,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「営業」đọc là gì?",
+      "prompt": "営業",
+      "options": [
+        "さいじつ",
+        "いどう",
+        "こうりつ",
+        "えいぎょう"
+      ],
+      "answer": "えいぎょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: kinh doanh, mở cửa",
+      "example": {
+        "jp": "この店は10時から営業します。",
+        "vi": "Cửa hàng này mở cửa từ 10 giờ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "営業",
+            "reading": "えいぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 862,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「営業」có nghĩa là gì?",
+      "prompt": "営業",
+      "options": [
+        "kinh doanh, mở cửa",
+        "công trình",
+        "tham dự",
+        "nguyên liệu thô"
+      ],
+      "answer": "kinh doanh, mở cửa",
+      "answer_index": 0,
+      "explanation": "Cách đọc: えいぎょう",
+      "example": {
+        "jp": "この店は10時から営業します。",
+        "vi": "Cửa hàng này mở cửa từ 10 giờ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "営業",
+            "reading": "えいぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 867,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「会議」đọc là gì?",
+      "prompt": "会議",
+      "options": [
+        "あかちゃん",
+        "かてい",
+        "さいてい",
+        "かいぎ"
+      ],
+      "answer": "かいぎ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: cuộc họp",
+      "example": {
+        "jp": "明日会議があります。",
+        "vi": "Ngày mai có cuộc họp.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 868,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「会議」có nghĩa là gì?",
+      "prompt": "会議",
+      "options": [
+        "cuộc họp",
+        "giấy phép, bằng",
+        "tài liệu",
+        "ngư nghiệp"
+      ],
+      "answer": "cuộc họp",
+      "answer_index": 0,
+      "explanation": "Cách đọc: かいぎ",
+      "example": {
+        "jp": "明日会議があります。",
+        "vi": "Ngày mai có cuộc họp.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 869,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「会社」đọc là gì?",
+      "prompt": "会社",
+      "options": [
+        "はつおん",
+        "かいしゃ",
+        "ちゅうい",
+        "きぶん"
+      ],
+      "answer": "かいしゃ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: công ty",
+      "example": {
+        "jp": "彼は大きい会社で働いています。",
+        "vi": "Anh ấy làm ở công ty lớn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大きい",
+            "reading": "おおきい"
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 870,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「会社」có nghĩa là gì?",
+      "prompt": "会社",
+      "options": [
+        "nhân viên công ty",
+        "nông nghiệp",
+        "làm việc",
+        "công ty"
+      ],
+      "answer": "công ty",
+      "answer_index": 3,
+      "explanation": "Cách đọc: かいしゃ",
+      "example": {
+        "jp": "彼は大きい会社で働いています。",
+        "vi": "Anh ấy làm ở công ty lớn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "大きい",
+            "reading": "おおきい"
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 871,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「社員」đọc là gì?",
+      "prompt": "社員",
+      "options": [
+        "わかもの",
+        "しゃいん",
+        "さくしゃ",
+        "いぜん"
+      ],
+      "answer": "しゃいん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nhân viên công ty",
+      "example": {
+        "jp": "私はこの会社の社員です。",
+        "vi": "Tôi là nhân viên của công ty này.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "社員",
+            "reading": "しゃいん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 872,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「社員」có nghĩa là gì?",
+      "prompt": "社員",
+      "options": [
+        "đi làm",
+        "xây dựng",
+        "chăm chỉ",
+        "nhân viên công ty"
+      ],
+      "answer": "nhân viên công ty",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しゃいん",
+      "example": {
+        "jp": "私はこの会社の社員です。",
+        "vi": "Tôi là nhân viên của công ty này.",
+        "furigana": [
+          {
+            "text": "私",
+            "reading": "わたくし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "社員",
+            "reading": "しゃいん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 873,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「社長」đọc là gì?",
+      "prompt": "社長",
+      "options": [
+        "きっぷ",
+        "しつぎょう",
+        "しゃちょう",
+        "しはらい"
+      ],
+      "answer": "しゃちょう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giám đốc",
+      "example": {
+        "jp": "社長と話したいです。",
+        "vi": "Tôi muốn nói chuyện với giám đốc.",
+        "furigana": [
+          {
+            "text": "社長",
+            "reading": "しゃちょう"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "話し",
+            "reading": "はなし"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 874,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「社長」có nghĩa là gì?",
+      "prompt": "社長",
+      "options": [
+        "người mới",
+        "linh kiện",
+        "giám đốc",
+        "kiến trúc"
+      ],
+      "answer": "giám đốc",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しゃちょう",
+      "example": {
+        "jp": "社長と話したいです。",
+        "vi": "Tôi muốn nói chuyện với giám đốc.",
+        "furigana": [
+          {
+            "text": "社長",
+            "reading": "しゃちょう"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "話し",
+            "reading": "はなし"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 875,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「部長」đọc là gì?",
+      "prompt": "部長",
+      "options": [
+        "ねんだい",
+        "きょうだい",
+        "じょせい",
+        "ぶちょう"
+      ],
+      "answer": "ぶちょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trưởng phòng",
+      "example": {
+        "jp": "部長は今出張中です。",
+        "vi": "Trưởng phòng hiện đang đi công tác.",
+        "furigana": [
+          {
+            "text": "部長",
+            "reading": "ぶちょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 876,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「部長」có nghĩa là gì?",
+      "prompt": "部長",
+      "options": [
+        "công trình",
+        "trưởng phòng",
+        "nhà máy",
+        "làm việc"
+      ],
+      "answer": "trưởng phòng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ぶちょう",
+      "example": {
+        "jp": "部長は今出張中です。",
+        "vi": "Trưởng phòng hiện đang đi công tác.",
+        "furigana": [
+          {
+            "text": "部長",
+            "reading": "ぶちょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "今",
+            "reading": "いま"
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 877,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「課長」đọc là gì?",
+      "prompt": "課長",
+      "options": [
+        "かちょう",
+        "こううん",
+        "びじゅつ",
+        "こうかん"
+      ],
+      "answer": "かちょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trưởng ban",
+      "example": {
+        "jp": "課長に報告してください。",
+        "vi": "Hãy báo cáo cho trưởng ban.",
+        "furigana": [
+          {
+            "text": "課長",
+            "reading": "かちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 878,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「課長」có nghĩa là gì?",
+      "prompt": "課長",
+      "options": [
+        "quản lý kinh doanh",
+        "công nghiệp",
+        "trưởng ban",
+        "báo cáo"
+      ],
+      "answer": "trưởng ban",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かちょう",
+      "example": {
+        "jp": "課長に報告してください。",
+        "vi": "Hãy báo cáo cho trưởng ban.",
+        "furigana": [
+          {
+            "text": "課長",
+            "reading": "かちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 879,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「出席」đọc là gì?",
+      "prompt": "出席",
+      "options": [
+        "しゅっせき",
+        "きゅうけい",
+        "そうちょう",
+        "びじゅつ"
+      ],
+      "answer": "しゅっせき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tham dự",
+      "example": {
+        "jp": "会議に出席します。",
+        "vi": "Tôi sẽ tham dự cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 880,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「出席」có nghĩa là gì?",
+      "prompt": "出席",
+      "options": [
+        "nhà máy",
+        "tham dự",
+        "người mới",
+        "công nghiệp"
+      ],
+      "answer": "tham dự",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しゅっせき",
+      "example": {
+        "jp": "会議に出席します。",
+        "vi": "Tôi sẽ tham dự cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出席",
+            "reading": "しゅっせき"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 881,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「出張」đọc là gì?",
+      "prompt": "出張",
+      "options": [
+        "しゅっちょう",
+        "まいにち",
+        "のりかえ",
+        "りょこう"
+      ],
+      "answer": "しゅっちょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đi công tác",
+      "example": {
+        "jp": "来週東京へ出張します。",
+        "vi": "Tuần sau tôi đi công tác Tokyo.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 882,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「出張」có nghĩa là gì?",
+      "prompt": "出張",
+      "options": [
+        "giấy tờ",
+        "đi công tác",
+        "thiết kế",
+        "thương thảo"
+      ],
+      "answer": "đi công tác",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しゅっちょう",
+      "example": {
+        "jp": "来週東京へ出張します。",
+        "vi": "Tuần sau tôi đi công tác Tokyo.",
+        "furigana": [
+          {
+            "text": "来週",
+            "reading": "らいしゅう"
+          },
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "出張",
+            "reading": "しゅっちょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1269,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「協議」đọc là gì?",
+      "prompt": "協議",
+      "options": [
+        "うんそう",
+        "へんとう",
+        "きょうぎ",
+        "こうぎ"
+      ],
+      "answer": "きょうぎ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thương thảo",
+      "example": {
+        "jp": "協議の結果を発表します。",
+        "vi": "Tôi công bố kết quả thương thảo.",
+        "furigana": [
+          {
+            "text": "協議",
+            "reading": "きょうぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1270,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「協議」có nghĩa là gì?",
+      "prompt": "協議",
+      "options": [
+        "giấy tờ",
+        "tìm việc",
+        "thương nghiệp",
+        "thương thảo"
+      ],
+      "answer": "thương thảo",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きょうぎ",
+      "example": {
+        "jp": "協議の結果を発表します。",
+        "vi": "Tôi công bố kết quả thương thảo.",
+        "furigana": [
+          {
+            "text": "協議",
+            "reading": "きょうぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1277,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「報告」đọc là gì?",
+      "prompt": "報告",
+      "options": [
+        "ほうこく",
+        "はっけん",
+        "かんけい",
+        "ちちおや"
+      ],
+      "answer": "ほうこく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: báo cáo",
+      "example": {
+        "jp": "結果を報告します。",
+        "vi": "Tôi sẽ báo cáo kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1278,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「報告」có nghĩa là gì?",
+      "prompt": "報告",
+      "options": [
+        "kiến trúc",
+        "báo cáo",
+        "thất nghiệp",
+        "hiệu suất"
+      ],
+      "answer": "báo cáo",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ほうこく",
+      "example": {
+        "jp": "結果を報告します。",
+        "vi": "Tôi sẽ báo cáo kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "報告",
+            "reading": "ほうこく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1309,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「面接」đọc là gì?",
+      "prompt": "面接",
+      "options": [
+        "げいじゅつ",
+        "かんご",
+        "めんせつ",
+        "じこ"
+      ],
+      "answer": "めんせつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: phỏng vấn",
+      "example": {
+        "jp": "明日面接があります。",
+        "vi": "Ngày mai có phỏng vấn.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "面接",
+            "reading": "めんせつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1310,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「面接」có nghĩa là gì?",
+      "prompt": "面接",
+      "options": [
+        "hiệu suất",
+        "công trình",
+        "phỏng vấn",
+        "giám đốc"
+      ],
+      "answer": "phỏng vấn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: めんせつ",
+      "example": {
+        "jp": "明日面接があります。",
+        "vi": "Ngày mai có phỏng vấn.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "面接",
+            "reading": "めんせつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1499,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「経営」đọc là gì?",
+      "prompt": "経営",
+      "options": [
+        "ぶんぽう",
+        "さらいねん",
+        "けいえい",
+        "りょかん"
+      ],
+      "answer": "けいえい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: quản lý kinh doanh",
+      "example": {
+        "jp": "彼は会社を経営しています。",
+        "vi": "Anh ấy quản lý công ty.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "経営",
+            "reading": "けいえい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1500,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「経営」có nghĩa là gì?",
+      "prompt": "経営",
+      "options": [
+        "quản lý kinh doanh",
+        "tư cách, bằng cấp",
+        "tài liệu",
+        "doanh nghiệp"
+      ],
+      "answer": "quản lý kinh doanh",
+      "answer_index": 0,
+      "explanation": "Cách đọc: けいえい",
+      "example": {
+        "jp": "彼は会社を経営しています。",
+        "vi": "Anh ấy quản lý công ty.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "経営",
+            "reading": "けいえい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1501,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「産業」đọc là gì?",
+      "prompt": "産業",
+      "options": [
+        "じこく",
+        "きょり",
+        "いしき",
+        "さんぎょう"
+      ],
+      "answer": "さんぎょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngành công nghiệp",
+      "example": {
+        "jp": "日本の自動車産業は強い。",
+        "vi": "Ngành ô tô Nhật rất mạnh.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "産業",
+            "reading": "さんぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "強い",
+            "reading": "つよい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1502,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「産業」có nghĩa là gì?",
+      "prompt": "産業",
+      "options": [
+        "thiết kế",
+        "doanh nghiệp",
+        "ngành công nghiệp",
+        "người mới"
+      ],
+      "answer": "ngành công nghiệp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: さんぎょう",
+      "example": {
+        "jp": "日本の自動車産業は強い。",
+        "vi": "Ngành ô tô Nhật rất mạnh.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "自動",
+            "reading": "じどう"
+          },
+          {
+            "text": "車",
+            "reading": "しゃ"
+          },
+          {
+            "text": "産業",
+            "reading": "さんぎょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "強い",
+            "reading": "つよい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1503,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「工業」đọc là gì?",
+      "prompt": "工業",
+      "options": [
+        "じんるい",
+        "おやこ",
+        "こうぎょう",
+        "じゅうよう"
+      ],
+      "answer": "こうぎょう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: công nghiệp",
+      "example": {
+        "jp": "工業地帯を訪れました。",
+        "vi": "Tôi đã thăm khu công nghiệp.",
+        "furigana": [
+          {
+            "text": "工業",
+            "reading": "こうぎょう"
+          },
+          {
+            "text": "地帯",
+            "reading": "ちたい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪れ",
+            "reading": "おとずれ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1504,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「工業」có nghĩa là gì?",
+      "prompt": "工業",
+      "options": [
+        "nghỉ giải lao",
+        "ngành công nghiệp",
+        "công nghiệp",
+        "tài liệu"
+      ],
+      "answer": "công nghiệp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こうぎょう",
+      "example": {
+        "jp": "工業地帯を訪れました。",
+        "vi": "Tôi đã thăm khu công nghiệp.",
+        "furigana": [
+          {
+            "text": "工業",
+            "reading": "こうぎょう"
+          },
+          {
+            "text": "地帯",
+            "reading": "ちたい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "訪れ",
+            "reading": "おとずれ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1505,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「農業」đọc là gì?",
+      "prompt": "農業",
+      "options": [
+        "げんざい",
+        "のうぎょう",
+        "いしき",
+        "もじ"
+      ],
+      "answer": "のうぎょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nông nghiệp",
+      "example": {
+        "jp": "農業を勉強しています。",
+        "vi": "Tôi đang học nông nghiệp.",
+        "furigana": [
+          {
+            "text": "農業",
+            "reading": "のうぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1506,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「農業」có nghĩa là gì?",
+      "prompt": "農業",
+      "options": [
+        "ngành công nghiệp",
+        "nông nghiệp",
+        "nghỉ việc",
+        "chế tạo"
+      ],
+      "answer": "nông nghiệp",
+      "answer_index": 1,
+      "explanation": "Cách đọc: のうぎょう",
+      "example": {
+        "jp": "農業を勉強しています。",
+        "vi": "Tôi đang học nông nghiệp.",
+        "furigana": [
+          {
+            "text": "農業",
+            "reading": "のうぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1507,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「漁業」đọc là gì?",
+      "prompt": "漁業",
+      "options": [
+        "ぜいこみ",
+        "ぎょぎょう",
+        "えいぎょう",
+        "まんいん"
+      ],
+      "answer": "ぎょぎょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: ngư nghiệp",
+      "example": {
+        "jp": "この町は漁業が盛んです。",
+        "vi": "Thị trấn này nghề cá rất phát triển.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "町",
+            "reading": "まち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "漁業",
+            "reading": "ぎょぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1508,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「漁業」có nghĩa là gì?",
+      "prompt": "漁業",
+      "options": [
+        "nguyên liệu thô",
+        "tăng ca",
+        "công trình",
+        "ngư nghiệp"
+      ],
+      "answer": "ngư nghiệp",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ぎょぎょう",
+      "example": {
+        "jp": "この町は漁業が盛んです。",
+        "vi": "Thị trấn này nghề cá rất phát triển.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "町",
+            "reading": "まち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "漁業",
+            "reading": "ぎょぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "盛ん",
+            "reading": "さかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1509,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「商業」đọc là gì?",
+      "prompt": "商業",
+      "options": [
+        "しょうぎょう",
+        "ぶんるい",
+        "じてんしゃ",
+        "ははおや"
+      ],
+      "answer": "しょうぎょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thương nghiệp",
+      "example": {
+        "jp": "商業地区に行きました。",
+        "vi": "Tôi đến khu thương mại.",
+        "furigana": [
+          {
+            "text": "商業",
+            "reading": "しょうぎょう"
+          },
+          {
+            "text": "地区",
+            "reading": "ちく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1510,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「商業」có nghĩa là gì?",
+      "prompt": "商業",
+      "options": [
+        "thương nghiệp",
+        "cộng tác viên",
+        "đi làm",
+        "làm việc"
+      ],
+      "answer": "thương nghiệp",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しょうぎょう",
+      "example": {
+        "jp": "商業地区に行きました。",
+        "vi": "Tôi đến khu thương mại.",
+        "furigana": [
+          {
+            "text": "商業",
+            "reading": "しょうぎょう"
+          },
+          {
+            "text": "地区",
+            "reading": "ちく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1511,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「事業」đọc là gì?",
+      "prompt": "事業",
+      "options": [
+        "ろうじん",
+        "ようしょく",
+        "じぎょう",
+        "いどう"
+      ],
+      "answer": "じぎょう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: sự nghiệp",
+      "example": {
+        "jp": "新しい事業を始めます。",
+        "vi": "Tôi bắt đầu sự nghiệp mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "事業",
+            "reading": "じぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "始め",
+            "reading": "はじめ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1512,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「事業」có nghĩa là gì?",
+      "prompt": "事業",
+      "options": [
+        "cuộc họp",
+        "sự nghiệp",
+        "công nghiệp",
+        "thương nghiệp"
+      ],
+      "answer": "sự nghiệp",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じぎょう",
+      "example": {
+        "jp": "新しい事業を始めます。",
+        "vi": "Tôi bắt đầu sự nghiệp mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "事業",
+            "reading": "じぎょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "始め",
+            "reading": "はじめ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1513,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「企業」đọc là gì?",
+      "prompt": "企業",
+      "options": [
+        "さっか",
+        "だいじ",
+        "ほうもん",
+        "きぎょう"
+      ],
+      "answer": "きぎょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: doanh nghiệp",
+      "example": {
+        "jp": "大企業に就職しました。",
+        "vi": "Tôi vào làm doanh nghiệp lớn.",
+        "furigana": [
+          {
+            "text": "大",
+            "reading": "だい"
+          },
+          {
+            "text": "企業",
+            "reading": "きぎょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1514,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「企業」có nghĩa là gì?",
+      "prompt": "企業",
+      "options": [
+        "doanh nghiệp",
+        "cộng tác viên",
+        "thương nghiệp",
+        "công trình"
+      ],
+      "answer": "doanh nghiệp",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きぎょう",
+      "example": {
+        "jp": "大企業に就職しました。",
+        "vi": "Tôi vào làm doanh nghiệp lớn.",
+        "furigana": [
+          {
+            "text": "大",
+            "reading": "だい"
+          },
+          {
+            "text": "企業",
+            "reading": "きぎょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1515,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「就職」đọc là gì?",
+      "prompt": "就職",
+      "options": [
+        "しんぴん",
+        "けつろん",
+        "にんき",
+        "しゅうしょく"
+      ],
+      "answer": "しゅうしょく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tìm việc",
+      "example": {
+        "jp": "来年就職します。",
+        "vi": "Năm sau tôi đi làm.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1516,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「就職」có nghĩa là gì?",
+      "prompt": "就職",
+      "options": [
+        "tìm việc",
+        "hiệu suất",
+        "giấy phép, bằng",
+        "linh kiện"
+      ],
+      "answer": "tìm việc",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しゅうしょく",
+      "example": {
+        "jp": "来年就職します。",
+        "vi": "Năm sau tôi đi làm.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "就職",
+            "reading": "しゅうしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1517,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「失業」đọc là gì?",
+      "prompt": "失業",
+      "options": [
+        "がくせい",
+        "しつぎょう",
+        "とちゅう",
+        "いんしょく"
+      ],
+      "answer": "しつぎょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: thất nghiệp",
+      "example": {
+        "jp": "失業中です。",
+        "vi": "Tôi đang thất nghiệp.",
+        "furigana": [
+          {
+            "text": "失業",
+            "reading": "しつぎょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1518,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「失業」có nghĩa là gì?",
+      "prompt": "失業",
+      "options": [
+        "quản lý kinh doanh",
+        "hiệu suất",
+        "thất nghiệp",
+        "cuộc họp"
+      ],
+      "answer": "thất nghiệp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しつぎょう",
+      "example": {
+        "jp": "失業中です。",
+        "vi": "Tôi đang thất nghiệp.",
+        "furigana": [
+          {
+            "text": "失業",
+            "reading": "しつぎょう"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1519,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「退職」đọc là gì?",
+      "prompt": "退職",
+      "options": [
+        "まんいん",
+        "たいしょく",
+        "いんしょう",
+        "ごうかく"
+      ],
+      "answer": "たいしょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nghỉ việc",
+      "example": {
+        "jp": "60歳で退職します。",
+        "vi": "Tôi nghỉ hưu ở tuổi 60.",
+        "furigana": [
+          {
+            "text": "60",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "退職",
+            "reading": "たいしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1520,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「退職」có nghĩa là gì?",
+      "prompt": "退職",
+      "options": [
+        "thương nghiệp",
+        "hiệu suất",
+        "tham dự",
+        "nghỉ việc"
+      ],
+      "answer": "nghỉ việc",
+      "answer_index": 3,
+      "explanation": "Cách đọc: たいしょく",
+      "example": {
+        "jp": "60歳で退職します。",
+        "vi": "Tôi nghỉ hưu ở tuổi 60.",
+        "furigana": [
+          {
+            "text": "60",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "退職",
+            "reading": "たいしょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1521,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「勤務」đọc là gì?",
+      "prompt": "勤務",
+      "options": [
+        "げしゃ",
+        "きんむ",
+        "あいさつ",
+        "くうこう"
+      ],
+      "answer": "きんむ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: làm việc",
+      "example": {
+        "jp": "8時から勤務します。",
+        "vi": "Tôi làm việc từ 8 giờ.",
+        "furigana": [
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "勤務",
+            "reading": "きんむ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1522,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「勤務」có nghĩa là gì?",
+      "prompt": "勤務",
+      "options": [
+        "tan làm",
+        "tìm việc",
+        "làm việc",
+        "kinh doanh, mở cửa"
+      ],
+      "answer": "làm việc",
+      "answer_index": 2,
+      "explanation": "Cách đọc: きんむ",
+      "example": {
+        "jp": "8時から勤務します。",
+        "vi": "Tôi làm việc từ 8 giờ.",
+        "furigana": [
+          {
+            "text": "8",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "勤務",
+            "reading": "きんむ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1523,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「勤勉」đọc là gì?",
+      "prompt": "勤勉",
+      "options": [
+        "おうとう",
+        "さらいねん",
+        "きんべん",
+        "まいつき"
+      ],
+      "answer": "きんべん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: chăm chỉ",
+      "example": {
+        "jp": "彼は勤勉な人です。",
+        "vi": "Anh ấy là người chăm chỉ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "勤勉",
+            "reading": "きんべん"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "ひと"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1524,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「勤勉」có nghĩa là gì?",
+      "prompt": "勤勉",
+      "options": [
+        "thất nghiệp",
+        "chăm chỉ",
+        "doanh nghiệp",
+        "báo cáo"
+      ],
+      "answer": "chăm chỉ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: きんべん",
+      "example": {
+        "jp": "彼は勤勉な人です。",
+        "vi": "Anh ấy là người chăm chỉ.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "勤勉",
+            "reading": "きんべん"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "ひと"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1525,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「出勤」đọc là gì?",
+      "prompt": "出勤",
+      "options": [
+        "しゅっきん",
+        "こうりつ",
+        "どりょく",
+        "らいねん"
+      ],
+      "answer": "しゅっきん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đi làm",
+      "example": {
+        "jp": "毎日9時に出勤します。",
+        "vi": "Mỗi ngày tôi đi làm lúc 9 giờ.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "9",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出勤",
+            "reading": "しゅっきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1526,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「出勤」có nghĩa là gì?",
+      "prompt": "出勤",
+      "options": [
+        "trưởng ban",
+        "nông nghiệp",
+        "ngư nghiệp",
+        "đi làm"
+      ],
+      "answer": "đi làm",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しゅっきん",
+      "example": {
+        "jp": "毎日9時に出勤します。",
+        "vi": "Mỗi ngày tôi đi làm lúc 9 giờ.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "9",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "出勤",
+            "reading": "しゅっきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1527,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「退勤」đọc là gì?",
+      "prompt": "退勤",
+      "options": [
+        "たいきん",
+        "もくざい",
+        "しんぶん",
+        "せいせき"
+      ],
+      "answer": "たいきん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tan làm",
+      "example": {
+        "jp": "6時に退勤します。",
+        "vi": "Tôi tan làm lúc 6 giờ.",
+        "furigana": [
+          {
+            "text": "6",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "退勤",
+            "reading": "たいきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1528,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「退勤」có nghĩa là gì?",
+      "prompt": "退勤",
+      "options": [
+        "giấy tờ",
+        "sản xuất",
+        "tan làm",
+        "trưởng ban"
+      ],
+      "answer": "tan làm",
+      "answer_index": 2,
+      "explanation": "Cách đọc: たいきん",
+      "example": {
+        "jp": "6時に退勤します。",
+        "vi": "Tôi tan làm lúc 6 giờ.",
+        "furigana": [
+          {
+            "text": "6",
+            "reading": ""
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "退勤",
+            "reading": "たいきん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1529,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「残業」đọc là gì?",
+      "prompt": "残業",
+      "options": [
+        "しんじん",
+        "せいふ",
+        "ざんぎょう",
+        "ちかてつ"
+      ],
+      "answer": "ざんぎょう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tăng ca",
+      "example": {
+        "jp": "今日は残業します。",
+        "vi": "Hôm nay tôi tăng ca.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "残業",
+            "reading": "ざんぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1530,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「残業」có nghĩa là gì?",
+      "prompt": "残業",
+      "options": [
+        "nhân viên công ty",
+        "doanh nghiệp",
+        "sản xuất",
+        "tăng ca"
+      ],
+      "answer": "tăng ca",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ざんぎょう",
+      "example": {
+        "jp": "今日は残業します。",
+        "vi": "Hôm nay tôi tăng ca.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "残業",
+            "reading": "ざんぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1531,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「休憩」đọc là gì?",
+      "prompt": "休憩",
+      "options": [
+        "かんれん",
+        "がっこう",
+        "ごうかく",
+        "きゅうけい"
+      ],
+      "answer": "きゅうけい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: nghỉ giải lao",
+      "example": {
+        "jp": "少し休憩しましょう。",
+        "vi": "Hãy nghỉ một chút.",
+        "furigana": [
+          {
+            "text": "少し",
+            "reading": "すこし"
+          },
+          {
+            "text": "休憩",
+            "reading": "きゅうけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1532,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「休憩」có nghĩa là gì?",
+      "prompt": "休憩",
+      "options": [
+        "nghỉ giải lao",
+        "công nghiệp",
+        "tan làm",
+        "tài liệu"
+      ],
+      "answer": "nghỉ giải lao",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きゅうけい",
+      "example": {
+        "jp": "少し休憩しましょう。",
+        "vi": "Hãy nghỉ một chút.",
+        "furigana": [
+          {
+            "text": "少し",
+            "reading": "すこし"
+          },
+          {
+            "text": "休憩",
+            "reading": "きゅうけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1539,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「製造」đọc là gì?",
+      "prompt": "製造",
+      "options": [
+        "てんき",
+        "せいぞう",
+        "しょるい",
+        "あんぜん"
+      ],
+      "answer": "せいぞう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: sản xuất",
+      "example": {
+        "jp": "車を製造しています。",
+        "vi": "Chúng tôi sản xuất xe hơi.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製造",
+            "reading": "せいぞう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1540,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「製造」có nghĩa là gì?",
+      "prompt": "製造",
+      "options": [
+        "sản xuất",
+        "người mới",
+        "kinh doanh, mở cửa",
+        "xây dựng"
+      ],
+      "answer": "sản xuất",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せいぞう",
+      "example": {
+        "jp": "車を製造しています。",
+        "vi": "Chúng tôi sản xuất xe hơi.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製造",
+            "reading": "せいぞう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1541,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「製作」đọc là gì?",
+      "prompt": "製作",
+      "options": [
+        "せいせき",
+        "せいさく",
+        "すいじゅん",
+        "せんげつ"
+      ],
+      "answer": "せいさく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: chế tạo",
+      "example": {
+        "jp": "映画を製作します。",
+        "vi": "Tôi sản xuất phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製作",
+            "reading": "せいさく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1542,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「製作」có nghĩa là gì?",
+      "prompt": "製作",
+      "options": [
+        "chế tạo",
+        "quản lý kinh doanh",
+        "giấy tờ",
+        "giám đốc"
+      ],
+      "answer": "chế tạo",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せいさく",
+      "example": {
+        "jp": "映画を製作します。",
+        "vi": "Tôi sản xuất phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "製作",
+            "reading": "せいさく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1543,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「工場」đọc là gì?",
+      "prompt": "工場",
+      "options": [
+        "じょうほう",
+        "こうじょう",
+        "きゅうけい",
+        "せいぞう"
+      ],
+      "answer": "こうじょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nhà máy",
+      "example": {
+        "jp": "工場で働いています。",
+        "vi": "Tôi làm việc ở nhà máy.",
+        "furigana": [
+          {
+            "text": "工場",
+            "reading": "こうじょう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1544,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「工場」có nghĩa là gì?",
+      "prompt": "工場",
+      "options": [
+        "sản xuất",
+        "nhà máy",
+        "trưởng ban",
+        "báo cáo"
+      ],
+      "answer": "nhà máy",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうじょう",
+      "example": {
+        "jp": "工場で働いています。",
+        "vi": "Tôi làm việc ở nhà máy.",
+        "furigana": [
+          {
+            "text": "工場",
+            "reading": "こうじょう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "働い",
+            "reading": "はたらい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1545,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「工事」đọc là gì?",
+      "prompt": "工事",
+      "options": [
+        "めんせつ",
+        "あんない",
+        "えんげき",
+        "こうじ"
+      ],
+      "answer": "こうじ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: công trình",
+      "example": {
+        "jp": "道路工事が始まりました。",
+        "vi": "Đã bắt đầu công trình đường.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "工事",
+            "reading": "こうじ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1546,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「工事」có nghĩa là gì?",
+      "prompt": "工事",
+      "options": [
+        "thất nghiệp",
+        "chế tạo",
+        "nông nghiệp",
+        "công trình"
+      ],
+      "answer": "công trình",
+      "answer_index": 3,
+      "explanation": "Cách đọc: こうじ",
+      "example": {
+        "jp": "道路工事が始まりました。",
+        "vi": "Đã bắt đầu công trình đường.",
+        "furigana": [
+          {
+            "text": "道路",
+            "reading": "どうろ"
+          },
+          {
+            "text": "工事",
+            "reading": "こうじ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "始まり",
+            "reading": "はじまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1549,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「設計」đọc là gì?",
+      "prompt": "設計",
+      "options": [
+        "ちいき",
+        "げしゃ",
+        "せっけい",
+        "はつめい"
+      ],
+      "answer": "せっけい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thiết kế",
+      "example": {
+        "jp": "建物を設計しました。",
+        "vi": "Tôi đã thiết kế tòa nhà.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "設計",
+            "reading": "せっけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1550,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「設計」có nghĩa là gì?",
+      "prompt": "設計",
+      "options": [
+        "phỏng vấn",
+        "sự nghiệp",
+        "thiết kế",
+        "công nghiệp"
+      ],
+      "answer": "thiết kế",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せっけい",
+      "example": {
+        "jp": "建物を設計しました。",
+        "vi": "Tôi đã thiết kế tòa nhà.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "設計",
+            "reading": "せっけい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1555,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「建設」đọc là gì?",
+      "prompt": "建設",
+      "options": [
+        "くうふく",
+        "けんせつ",
+        "ちゅうしょく",
+        "かぜ"
+      ],
+      "answer": "けんせつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: xây dựng",
+      "example": {
+        "jp": "新しい橋を建設中です。",
+        "vi": "Đang xây dựng cây cầu mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "橋",
+            "reading": "はし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "建設",
+            "reading": "けんせつ"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1556,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「建設」có nghĩa là gì?",
+      "prompt": "建設",
+      "options": [
+        "tìm việc",
+        "làm việc",
+        "cộng tác viên",
+        "xây dựng"
+      ],
+      "answer": "xây dựng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: けんせつ",
+      "example": {
+        "jp": "新しい橋を建設中です。",
+        "vi": "Đang xây dựng cây cầu mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "橋",
+            "reading": "はし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "建設",
+            "reading": "けんせつ"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1557,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「建築」đọc là gì?",
+      "prompt": "建築",
+      "options": [
+        "かんれん",
+        "えきまえ",
+        "けんちく",
+        "ようい"
+      ],
+      "answer": "けんちく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: kiến trúc",
+      "example": {
+        "jp": "建築の仕事をしています。",
+        "vi": "Tôi làm trong ngành kiến trúc.",
+        "furigana": [
+          {
+            "text": "建築",
+            "reading": "けんちく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1558,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「建築」có nghĩa là gì?",
+      "prompt": "建築",
+      "options": [
+        "nhân viên công ty",
+        "kiến trúc",
+        "thương nghiệp",
+        "giấy tờ"
+      ],
+      "answer": "kiến trúc",
+      "answer_index": 1,
+      "explanation": "Cách đọc: けんちく",
+      "example": {
+        "jp": "建築の仕事をしています。",
+        "vi": "Tôi làm trong ngành kiến trúc.",
+        "furigana": [
+          {
+            "text": "建築",
+            "reading": "けんちく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1565,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「原料」đọc là gì?",
+      "prompt": "原料",
+      "options": [
+        "けっこん",
+        "げんりょう",
+        "びみ",
+        "きげん"
+      ],
+      "answer": "げんりょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nguyên liệu thô",
+      "example": {
+        "jp": "原料が不足しています。",
+        "vi": "Nguyên liệu thô đang thiếu.",
+        "furigana": [
+          {
+            "text": "原料",
+            "reading": "げんりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "不足",
+            "reading": "ふそく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1566,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「原料」có nghĩa là gì?",
+      "prompt": "原料",
+      "options": [
+        "nguyên liệu thô",
+        "nghỉ giải lao",
+        "nghỉ việc",
+        "thiết kế"
+      ],
+      "answer": "nguyên liệu thô",
+      "answer_index": 0,
+      "explanation": "Cách đọc: げんりょう",
+      "example": {
+        "jp": "原料が不足しています。",
+        "vi": "Nguyên liệu thô đang thiếu.",
+        "furigana": [
+          {
+            "text": "原料",
+            "reading": "げんりょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "不足",
+            "reading": "ふそく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1567,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「部品」đọc là gì?",
+      "prompt": "部品",
+      "options": [
+        "ゆうびん",
+        "かんそう",
+        "せいさく",
+        "ぶひん"
+      ],
+      "answer": "ぶひん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: linh kiện",
+      "example": {
+        "jp": "車の部品を交換しました。",
+        "vi": "Tôi đã thay linh kiện xe.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "部品",
+            "reading": "ぶひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1568,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「部品」có nghĩa là gì?",
+      "prompt": "部品",
+      "options": [
+        "tan làm",
+        "linh kiện",
+        "làm việc",
+        "nhà máy"
+      ],
+      "answer": "linh kiện",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ぶひん",
+      "example": {
+        "jp": "車の部品を交換しました。",
+        "vi": "Tôi đã thay linh kiện xe.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "部品",
+            "reading": "ぶひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1627,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「新人」đọc là gì?",
+      "prompt": "新人",
+      "options": [
+        "じぎょう",
+        "めんかい",
+        "しんじん",
+        "ふるほん"
+      ],
+      "answer": "しんじん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: người mới",
+      "example": {
+        "jp": "新人を歓迎します。",
+        "vi": "Chào mừng người mới.",
+        "furigana": [
+          {
+            "text": "新人",
+            "reading": "しんじん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歓迎",
+            "reading": "かんげい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1628,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「新人」có nghĩa là gì?",
+      "prompt": "新人",
+      "options": [
+        "nhà máy",
+        "người mới",
+        "quản lý kinh doanh",
+        "giám đốc"
+      ],
+      "answer": "người mới",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しんじん",
+      "example": {
+        "jp": "新人を歓迎します。",
+        "vi": "Chào mừng người mới.",
+        "furigana": [
+          {
+            "text": "新人",
+            "reading": "しんじん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歓迎",
+            "reading": "かんげい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1741,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「協力者」đọc là gì?",
+      "prompt": "協力者",
+      "options": [
+        "きょうりょくしゃ",
+        "しんねん",
+        "えんぜつ",
+        "しょうじき"
+      ],
+      "answer": "きょうりょくしゃ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: cộng tác viên",
+      "example": {
+        "jp": "協力者を募集します。",
+        "vi": "Tuyển cộng tác viên.",
+        "furigana": [
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "募集",
+            "reading": "ぼしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1742,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「協力者」có nghĩa là gì?",
+      "prompt": "協力者",
+      "options": [
+        "cộng tác viên",
+        "xây dựng",
+        "nông nghiệp",
+        "hiệu suất"
+      ],
+      "answer": "cộng tác viên",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きょうりょくしゃ",
+      "example": {
+        "jp": "協力者を募集します。",
+        "vi": "Tuyển cộng tác viên.",
+        "furigana": [
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "者",
+            "reading": "しゃ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "募集",
+            "reading": "ぼしゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1813,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「資料」đọc là gì?",
+      "prompt": "資料",
+      "options": [
+        "りかい",
+        "しりょう",
+        "げんりょう",
+        "しはらい"
+      ],
+      "answer": "しりょう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tài liệu",
+      "example": {
+        "jp": "資料を準備しました。",
+        "vi": "Tôi đã chuẩn bị tài liệu.",
+        "furigana": [
+          {
+            "text": "資料",
+            "reading": "しりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1814,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「資料」có nghĩa là gì?",
+      "prompt": "資料",
+      "options": [
+        "tài liệu",
+        "ngư nghiệp",
+        "kinh doanh, mở cửa",
+        "giám đốc"
+      ],
+      "answer": "tài liệu",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しりょう",
+      "example": {
+        "jp": "資料を準備しました。",
+        "vi": "Tôi đã chuẩn bị tài liệu.",
+        "furigana": [
+          {
+            "text": "資料",
+            "reading": "しりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1815,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「書類」đọc là gì?",
+      "prompt": "書類",
+      "options": [
+        "ぎょぎょう",
+        "きおん",
+        "かつどう",
+        "しょるい"
+      ],
+      "answer": "しょるい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: giấy tờ",
+      "example": {
+        "jp": "書類に名前を書いてください。",
+        "vi": "Hãy ghi tên vào tài liệu.",
+        "furigana": [
+          {
+            "text": "書類",
+            "reading": "しょるい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1816,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「書類」có nghĩa là gì?",
+      "prompt": "書類",
+      "options": [
+        "giám đốc",
+        "tham dự",
+        "nguyên liệu thô",
+        "giấy tờ"
+      ],
+      "answer": "giấy tờ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しょるい",
+      "example": {
+        "jp": "書類に名前を書いてください。",
+        "vi": "Hãy ghi tên vào tài liệu.",
+        "furigana": [
+          {
+            "text": "書類",
+            "reading": "しょるい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1817,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「資格」đọc là gì?",
+      "prompt": "資格",
+      "options": [
+        "きぎょう",
+        "しかく",
+        "ずつう",
+        "こども"
+      ],
+      "answer": "しかく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tư cách, bằng cấp",
+      "example": {
+        "jp": "運転免許の資格があります。",
+        "vi": "Tôi có bằng lái xe.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "資格",
+            "reading": "しかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1818,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「資格」có nghĩa là gì?",
+      "prompt": "資格",
+      "options": [
+        "nghỉ việc",
+        "nhà máy",
+        "tìm việc",
+        "tư cách, bằng cấp"
+      ],
+      "answer": "tư cách, bằng cấp",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しかく",
+      "example": {
+        "jp": "運転免許の資格があります。",
+        "vi": "Tôi có bằng lái xe.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "資格",
+            "reading": "しかく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1819,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「免許」đọc là gì?",
+      "prompt": "免許",
+      "options": [
+        "せきゆ",
+        "りょかん",
+        "けが",
+        "めんきょ"
+      ],
+      "answer": "めんきょ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: giấy phép, bằng",
+      "example": {
+        "jp": "運転免許を取りました。",
+        "vi": "Tôi đã lấy bằng lái.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "取り",
+            "reading": "とり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1820,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「免許」có nghĩa là gì?",
+      "prompt": "免許",
+      "options": [
+        "công nghiệp",
+        "nhà máy",
+        "xây dựng",
+        "giấy phép, bằng"
+      ],
+      "answer": "giấy phép, bằng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: めんきょ",
+      "example": {
+        "jp": "運転免許を取りました。",
+        "vi": "Tôi đã lấy bằng lái.",
+        "furigana": [
+          {
+            "text": "運転",
+            "reading": "うんてん"
+          },
+          {
+            "text": "免許",
+            "reading": "めんきょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "取り",
+            "reading": "とり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1835,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "work",
+      "question": "「能率」đọc là gì?",
+      "prompt": "能率",
+      "options": [
+        "しゃしんか",
+        "そうしん",
+        "のうりつ",
+        "ていしょく"
+      ],
+      "answer": "のうりつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hiệu suất",
+      "example": {
+        "jp": "仕事の能率を上げます。",
+        "vi": "Nâng cao hiệu suất công việc.",
+        "furigana": [
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "能率",
+            "reading": "のうりつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1836,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "work",
+      "question": "「能率」có nghĩa là gì?",
+      "prompt": "能率",
+      "options": [
+        "hiệu suất",
+        "kiến trúc",
+        "người mới",
+        "phỏng vấn"
+      ],
+      "answer": "hiệu suất",
+      "answer_index": 0,
+      "explanation": "Cách đọc: のうりつ",
+      "example": {
+        "jp": "仕事の能率を上げます。",
+        "vi": "Nâng cao hiệu suất công việc.",
+        "furigana": [
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "能率",
+            "reading": "のうりつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "上げ",
+            "reading": "あげ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

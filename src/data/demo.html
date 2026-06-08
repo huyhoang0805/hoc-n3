@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📖 Kanji N3 – Học & Kiểm Tra</title>
+<style>
+/* ════ RESET & ROOT ════ */
+:root{
+  --bg:#0f172a;--bg2:#1e293b;--bg3:#334155;--bg4:#475569;
+  --text:#f1f5f9;--muted:#94a3b8;
+  --purple:#8b5cf6;--purple2:#7c3aed;
+  --green:#22c55e;--red:#ef4444;
+  --yellow:#f59e0b;--blue:#3b82f6;
+  --orange:#f97316;--pink:#ec4899;--teal:#14b8a6;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Meiryo,sans-serif;
+  background:var(--bg);color:var(--text);min-height:100vh;font-size:14px}
+.jp{font-family:'Noto Sans JP','Hiragino Kana','YuGothic',Meiryo,sans-serif}
+button{cursor:pointer;font-family:inherit}
+a{text-decoration:none}
+/* ════ SCROLLBAR ════ */
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--bg3);border-radius:3px}
+/* ════ HEADER ════ */
+#header{background:var(--bg2);border-bottom:1px solid var(--bg3);
+  padding:10px 16px;display:flex;align-items:center;gap:12px;
+  flex-wrap:wrap;position:sticky;top:0;z-index:200}
+.logo{font-size:1.1rem;font-weight:800;white-space:nowrap;color:var(--text)}
+.logo span{color:var(--purple)}
+.search-wrap{flex:1;min-width:160px;max-width:360px;position:relative}
+.search-wrap input{width:100%;background:var(--bg3);border:none;outline:none;
+  color:var(--text);padding:7px 12px 7px 32px;border-radius:8px;font-size:.82rem}
+.search-wrap input::placeholder{color:var(--muted)}
+.si{position:absolute;left:9px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.hstats{display:flex;gap:7px;margin-left:auto;flex-wrap:wrap}
+.hs{font-size:.7rem;background:var(--bg3);padding:3px 10px;border-radius:99px;
+  color:var(--muted);white-space:nowrap}
+.hs span{color:var(--text);font-weight:700}
+/* ════ TABS ════ */
+.tabs{background:var(--bg2);border-bottom:1px solid var(--bg3);
+  display:flex;padding:0 12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{height:0}
+.tbtn{padding:10px 18px;border:none;background:transparent;color:var(--muted);
+  font-size:.84rem;font-weight:600;border-bottom:3px solid transparent;
+  transition:all .2s;white-space:nowrap;flex-shrink:0}
+.tbtn:hover{color:var(--text)}
+.tbtn.active{color:var(--purple);border-bottom-color:var(--purple)}
+/* ════ LAYOUT ════ */
+.layout{display:flex;min-height:calc(100vh - 110px)}
+#sidebar{width:220px;flex-shrink:0;background:var(--bg2);
+  border-right:1px solid var(--bg3);overflow-y:auto;
+  position:sticky;top:110px;height:calc(100vh - 110px)}
+#main{flex:1;padding:16px;min-width:0}
+/* ════ SIDEBAR ════ */
+.sb-head{padding:7px 13px;font-size:.63rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--muted);font-weight:700;margin-top:6px}
+.sb-item{display:flex;align-items:center;gap:7px;padding:6px 13px;
+  color:var(--muted);cursor:pointer;font-size:.77rem;
+  border-left:2px solid transparent;transition:all .15s}
+.sb-item:hover{color:var(--text);background:rgba(255,255,255,.03)}
+.sb-item.active{border-left-color:var(--purple);color:var(--text);
+  background:rgba(139,92,246,.08)}
+.sb-count{font-size:.63rem;background:var(--bg3);padding:1px 6px;
+  border-radius:99px;margin-left:auto}
+/* ════ GROUP GRID ════ */
+.grp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+  gap:9px;margin-bottom:16px}
+.grp-card{background:var(--bg2);border:1px solid var(--bg3);border-radius:10px;
+  padding:13px;cursor:pointer;transition:all .2s;position:relative;overflow:hidden}
+.grp-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.grp-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--color)}
+.grp-icon{font-size:1.7rem;margin-bottom:5px}
+.grp-name{font-size:.8rem;font-weight:700;margin-bottom:2px}
+.grp-desc{font-size:.66rem;color:var(--muted);margin-bottom:6px}
+.grp-bottom{font-size:.68rem;color:var(--muted);display:flex;justify-content:space-between}
+.grp-pbar{height:3px;background:var(--bg3);border-radius:99px;margin-top:5px;overflow:hidden}
+.grp-pfill{height:100%;border-radius:99px;transition:width .5s}
+/* ════ KANJI GRID ════ */
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:7px}
+.ktile{background:var(--bg2);border:1px solid var(--bg3);border-radius:8px;
+  padding:9px 5px;text-align:center;cursor:pointer;transition:all .2s;position:relative}
+.ktile:hover{border-color:var(--purple);transform:scale(1.05)}
+.ktile.known{border-color:var(--green)!important;background:rgba(34,197,94,.08)}
+.ktile.hard{border-color:var(--red)!important;background:rgba(239,68,68,.08)}
+.kchar{font-family:'Noto Sans JP','Hiragino Kana',Meiryo,sans-serif;
+  font-size:1.9rem;font-weight:700;line-height:1.1;margin-bottom:2px}
+.kread{font-size:.57rem;color:var(--blue);font-family:'Noto Sans JP',Meiryo,sans-serif}
+.kvi{font-size:.58rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;max-width:100%;margin-top:1px}
+.kst{position:absolute;top:2px;right:3px;font-size:.58rem}
+/* ════ KANJI DETAIL ════ */
+.kdwrap{background:var(--bg2);border:1px solid var(--bg3);border-radius:12px;
+  padding:18px;max-width:660px}
+.kd-top{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;flex-wrap:wrap}
+.kd-char{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:4.5rem;
+  font-weight:900;line-height:1;min-width:80px;text-align:center}
+.kd-badges{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px}
+.kbadge{padding:2px 8px;border-radius:4px;font-size:.67rem;font-weight:700;
+  border:1px solid currentColor}
+.b-rad{color:var(--yellow)}.b-st{color:var(--blue)}
+.b-on{color:var(--orange)}.b-kun{color:var(--green)}.b-vi{color:var(--purple)}
+.kd-mean{font-size:.95rem;font-weight:700;margin-bottom:5px}
+.kd-tip{background:rgba(139,92,246,.1);border-left:3px solid var(--purple);
+  padding:6px 10px;border-radius:0 6px 6px 0;font-size:.77rem;color:#c4b5fd;margin-top:7px}
+.kd-wtitle{font-size:.67rem;text-transform:uppercase;letter-spacing:.07em;
+  color:var(--muted);font-weight:700;margin:12px 0 7px}
+.wlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:6px}
+.wi{background:var(--bg3);border-radius:7px;padding:7px 9px}
+.wi-w{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:.93rem;font-weight:700}
+.wi-r{font-size:.7rem;color:var(--blue);font-family:'Noto Sans JP',Meiryo,sans-serif}
+.wi-v{font-size:.7rem;color:var(--muted);margin-top:1px}
+.kd-acts{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
+.ka{padding:7px 13px;border-radius:7px;font-size:.77rem;font-weight:600;border:none;
+  transition:all .2s}
+.ka-kn{background:rgba(34,197,94,.14);color:var(--green);border:1px solid var(--green)}
+.ka-kn:hover{background:var(--green);color:#000}
+.ka-hd{background:rgba(239,68,68,.14);color:var(--red);border:1px solid var(--red)}
+.ka-hd:hover{background:var(--red);color:#fff}
+.ka-rs{background:var(--bg3);color:var(--muted);border:1px solid var(--bg3)}
+.ka-rs:hover{border-color:var(--muted)}
+/* ════ FLASHCARD ════ */
+.fc-wrap{max-width:560px;margin:0 auto}
+.fc-settings{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.fc-opt{padding:5px 12px;border:1px solid var(--bg3);border-radius:6px;
+  background:transparent;color:var(--muted);font-size:.75rem;transition:all .2s}
+.fc-opt:hover{border-color:var(--purple);color:var(--text)}
+.fc-opt.act{background:var(--purple);color:#fff;border-color:var(--purple)}
+.fc-top{display:flex;justify-content:space-between;align-items:center;
+  font-size:.78rem;color:var(--muted);margin-bottom:8px}
+.fc-pb{height:4px;background:var(--bg3);border-radius:99px;margin-bottom:12px;overflow:hidden}
+.fc-pf{height:100%;background:var(--purple);border-radius:99px;transition:width .4s}
+.fc-scene{perspective:1000px;margin-bottom:13px;height:320px}
+.fc-card{width:100%;height:100%;position:relative;transform-style:preserve-3d;
+  transition:transform .5s cubic-bezier(.4,0,.2,1);cursor:pointer}
+.fc-card.flipped{transform:rotateY(180deg)}
+.fc-front,.fc-back{position:absolute;inset:0;backface-visibility:hidden;
+  -webkit-backface-visibility:hidden;background:var(--bg2);
+  border:1px solid var(--bg3);border-radius:14px;display:flex;
+  flex-direction:column;align-items:center;justify-content:center;
+  padding:20px;text-align:center;gap:6px}
+.fc-back{transform:rotateY(180deg)}
+.fc-hint{position:absolute;bottom:10px;font-size:.62rem;color:var(--bg4)}
+.fc-big{font-family:'Noto Sans JP','Hiragino Kana',Meiryo,sans-serif;
+  font-size:5.5rem;font-weight:900;line-height:1}
+.fc-sub{font-size:.73rem;color:var(--muted)}
+.fc-b-vi{font-size:1.15rem;font-weight:700;margin-bottom:4px}
+.fc-b-char{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:2.5rem;font-weight:900}
+.fc-readings{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:6px}
+.fon{background:rgba(249,115,22,.15);color:var(--orange);padding:3px 8px;
+  border-radius:4px;font-size:.77rem;font-family:'Noto Sans JP',Meiryo,sans-serif;font-weight:700}
+.fkn{background:rgba(34,197,94,.15);color:var(--green);padding:3px 8px;
+  border-radius:4px;font-size:.77rem;font-family:'Noto Sans JP',Meiryo,sans-serif;font-weight:700}
+.fc-ex{background:var(--bg3);border-radius:6px;padding:7px 9px;
+  margin-top:5px;text-align:left;width:100%;max-width:300px}
+.fex-w{font-family:'Noto Sans JP',Meiryo,sans-serif;font-weight:700;font-size:.87rem}
+.fex-r{font-size:.7rem;color:var(--blue);font-family:'Noto Sans JP',Meiryo,sans-serif}
+.fex-v{font-size:.7rem;color:var(--muted)}
+.fc-tip{font-size:.7rem;color:var(--muted);font-style:italic;max-width:280px}
+.fc-ctrls{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+.fcc{padding:9px 18px;border-radius:8px;border:none;font-size:.8rem;font-weight:600;transition:all .2s}
+.fcc-p{background:var(--bg3);color:var(--muted)}.fcc-p:hover{color:var(--text)}
+.fcc-kn{background:rgba(34,197,94,.14);color:var(--green);border:1px solid var(--green)}
+.fcc-kn:hover{background:var(--green);color:#000}
+.fcc-hd{background:rgba(239,68,68,.14);color:var(--red);border:1px solid var(--red)}
+.fcc-hd:hover{background:var(--red);color:#fff}
+.fcc-nx{background:var(--purple);color:#fff}.fcc-nx:hover{background:var(--purple2)}
+.fc-sc{text-align:center;font-size:.66rem;color:var(--bg4);margin-top:7px}
+/* ════ QUIZ SETUP ════ */
+.qz-wrap{max-width:560px;margin:0 auto}
+.qz-head{text-align:center;margin-bottom:16px}
+.qz-head h2{font-size:1.15rem;font-weight:800;margin-top:5px}
+.qz-head p{color:var(--muted);font-size:.8rem;margin-top:3px}
+.qz-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:13px}
+.qzs{background:var(--bg2);border:1px solid var(--bg3);border-radius:9px;
+  text-align:center;padding:10px 5px}
+.qzs strong{display:block;font-size:1.4rem;font-weight:800}
+.qzs span{font-size:.63rem;color:var(--muted)}
+.qzs.sa strong{color:var(--purple)}.qzs.sk strong{color:var(--green)}
+.qzs.sh strong{color:var(--red)}.qzs.su strong{color:var(--yellow)}
+.qz-warn{background:rgba(251,191,36,.09);border:1px solid rgba(251,191,36,.3);
+  border-radius:9px;padding:12px;margin-bottom:12px;text-align:center;
+  font-size:.78rem;color:#fde68a;line-height:1.8}
+.setup-box{background:var(--bg2);border:1px solid var(--bg3);border-radius:10px;
+  padding:14px;margin-bottom:10px}
+.setup-box h3{font-size:.8rem;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:5px}
+.sopts{display:flex;gap:6px;flex-wrap:wrap}
+.sopt{padding:5px 12px;border:1px solid var(--bg3);border-radius:6px;
+  background:transparent;color:var(--muted);font-size:.76rem;transition:all .2s}
+.sopt:hover{border-color:var(--purple);color:var(--text)}
+.sopt.act{background:var(--purple);color:#fff;border-color:var(--purple)}
+.grp-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));
+  gap:5px;max-height:200px;overflow-y:auto;margin-top:6px}
+.gcc{display:flex;align-items:center;gap:6px;padding:5px 8px;
+  border:1px solid var(--bg3);border-radius:6px;cursor:pointer;transition:all .15s;font-size:.73rem}
+.gcc:hover{border-color:var(--purple)}
+.gcc.on{border-color:var(--purple);background:rgba(139,92,246,.08);color:var(--text)}
+.gcc .gsc{margin-left:auto;color:var(--muted);font-size:.63rem}
+.sa-row{display:flex;gap:6px;margin-bottom:7px}
+.sabtn{font-size:.7rem;padding:3px 9px;border:1px solid var(--bg3);
+  border-radius:4px;background:transparent;color:var(--muted);transition:all .2s}
+.sabtn:hover{border-color:var(--purple);color:var(--text)}
+.start-btn{width:100%;padding:12px;background:linear-gradient(135deg,var(--purple),var(--purple2));
+  color:#fff;border:none;border-radius:9px;font-size:.93rem;font-weight:700;
+  transition:all .2s;margin-top:4px}
+.start-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(139,92,246,.4)}
+.start-btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+/* ════ QUIZ PLAY ════ */
+.qq-wrap{max-width:560px;margin:0 auto}
+.qq-top{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.qq-exit{background:none;border:1px solid var(--bg3);color:var(--muted);
+  padding:4px 10px;border-radius:5px;font-size:.72rem;transition:all .2s}
+.qq-exit:hover{border-color:var(--red);color:var(--red)}
+.qq-ptxt{flex:1;text-align:center;font-size:.78rem;color:var(--muted)}
+.qq-ptxt strong{color:var(--text)}
+.qq-meta{display:flex;gap:8px;font-size:.74rem}
+.qq-sc{color:var(--green);font-weight:700}
+.qq-str{color:var(--yellow);font-weight:700}
+.qq-tim{color:var(--purple);font-weight:700;font-variant-numeric:tabular-nums}
+.qq-pb{height:5px;background:var(--bg3);border-radius:99px;margin-bottom:12px;overflow:hidden}
+.qq-pf{height:100%;background:linear-gradient(90deg,var(--purple),#a78bfa);
+  border-radius:99px;transition:width .4s}
+.qq-qcard{background:var(--bg2);border:1px solid var(--bg3);border-radius:12px;
+  padding:20px 15px;text-align:center;margin-bottom:12px;min-height:95px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.qq-ql{font-size:.7rem;color:var(--muted)}
+.qq-qm{font-size:1.2rem;font-weight:800;line-height:1.3}
+.qq-qm.jp{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:2.2rem}
+.qq-qs{font-size:.78rem;color:var(--muted)}
+.qq-choices{display:flex;flex-direction:column;gap:6px}
+.qch{display:flex;align-items:center;gap:9px;padding:10px 12px;
+  border:1px solid var(--bg3);border-radius:9px;background:var(--bg2);
+  color:var(--text);text-align:left;width:100%;font-size:.83rem;transition:all .2s}
+.qch:hover:not(:disabled){border-color:var(--purple);background:rgba(139,92,246,.07);
+  transform:translateX(2px)}
+.qch:disabled{cursor:default}
+.qch .ql{width:25px;height:25px;border-radius:50%;background:var(--bg3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.67rem;font-weight:800;flex-shrink:0;transition:all .2s}
+.qch .qt{flex:1;line-height:1.4}
+.qch .qt.jp{font-family:'Noto Sans JP',Meiryo,sans-serif;font-weight:700;font-size:.9rem}
+.qch.correct{border-color:var(--green)!important;background:rgba(34,197,94,.1)!important;animation:pok .5s}
+.qch.correct .ql{background:var(--green);color:#000}
+.qch.wrong{border-color:var(--red)!important;background:rgba(239,68,68,.1)!important;animation:shake .3s}
+.qch.wrong .ql{background:var(--red);color:#fff}
+@keyframes pok{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.qq-skip{margin-top:6px;background:none;border:none;color:var(--muted);
+  font-size:.7rem;text-decoration:underline;width:100%;padding:3px}
+.qq-skip:hover{color:var(--text)}
+.qq-fb{margin-top:10px;border-radius:10px;padding:12px;animation:fup .25s}
+@keyframes fup{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.qq-fb.ok{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.3)}
+.qq-fb.ng{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.3)}
+.qq-fb.sk{background:rgba(148,163,184,.06);border:1px solid rgba(148,163,184,.2)}
+.fb-t{font-size:.9rem;font-weight:800;margin-bottom:6px}
+.ok .fb-t{color:var(--green)}.ng .fb-t{color:var(--red)}.sk .fb-t{color:var(--muted)}
+.fb-a{font-size:.75rem;margin-bottom:6px;padding:4px 8px;background:rgba(0,0,0,.2);border-radius:5px}
+.fb-box{background:rgba(0,0,0,.15);border-radius:7px;padding:9px;font-size:.77rem;line-height:1.75}
+.fb-kch{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:1.5rem;font-weight:900;
+  margin-right:7px;vertical-align:middle}
+.fb-kvi{font-weight:700}
+.fb-krd{font-size:.7rem;margin-top:3px;font-family:'Noto Sans JP',Meiryo,sans-serif}
+.fb-krd .fon2{color:var(--orange)}.fb-krd .fkn2{color:var(--green)}
+.fb-ktip{color:var(--muted);margin-top:4px;font-size:.74rem;line-height:1.6;font-style:italic}
+.fb-kex{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.08);font-size:.73rem}
+.fb-kex .fej{font-family:'Noto Sans JP',Meiryo,sans-serif;font-weight:700}
+.fb-kex .fev{color:var(--muted)}
+.fb-nx{width:100%;padding:9px;background:var(--purple);color:#fff;border:none;
+  border-radius:7px;font-size:.82rem;font-weight:700;margin-top:10px;transition:all .2s}
+.fb-nx:hover{background:var(--purple2)}
+/* ════ RESULT ════ */
+.res-wrap{max-width:560px;margin:0 auto}
+.res-hero{background:var(--bg2);border:1px solid var(--bg3);border-radius:12px;
+  padding:22px 18px;text-align:center;margin-bottom:11px}
+.res-m{font-size:2.8rem;display:block;margin-bottom:4px;animation:bi .6s}
+@keyframes bi{0%{transform:scale(0)}80%{transform:scale(1.1)}100%{transform:scale(1)}}
+.res-g{font-size:.9rem;font-weight:700;margin-bottom:9px}
+.res-big{font-size:2.8rem;font-weight:900;line-height:1}
+.res-pct{color:var(--muted);margin-top:2px;font-size:.87rem}
+.res-bw{height:6px;background:var(--bg3);border-radius:99px;margin:12px 0;overflow:hidden}
+.res-bf{height:100%;border-radius:99px;transition:width 1.2s cubic-bezier(.4,0,.2,1)}
+.res-metas{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;font-size:.71rem;color:var(--muted)}
+.res-btns{display:flex;gap:7px;margin-bottom:11px;flex-wrap:wrap}
+.rb{flex:1;min-width:88px;padding:8px;border-radius:7px;font-size:.75rem;font-weight:600;
+  text-align:center;border:1px solid var(--bg3);background:var(--bg2);color:var(--text);transition:all .2s}
+.rb:hover{border-color:var(--purple)}
+.rb.pri{background:var(--purple);border-color:var(--purple);color:#fff}
+.rb.pri:hover{background:var(--purple2)}
+.rb.dan{border-color:var(--red);color:var(--red)}
+.rb.dan:hover{background:rgba(239,68,68,.1)}
+.res-sec{background:var(--bg2);border:1px solid var(--bg3);border-radius:10px;
+  margin-bottom:8px;overflow:hidden}
+.rs-hd{padding:10px 13px;font-size:.83rem;font-weight:700;cursor:pointer;
+  display:flex;justify-content:space-between;user-select:none}
+.rs-hd:hover{background:rgba(255,255,255,.03)}
+.rs-bd{padding:3px 9px 9px}
+.ri{display:flex;align-items:center;gap:7px;padding:5px 3px;
+  border-bottom:1px solid var(--bg3);font-size:.76rem}
+.ri:last-child{border-bottom:none}
+.ri-ch{font-family:'Noto Sans JP',Meiryo,sans-serif;font-size:1.35rem;
+  font-weight:900;width:30px;text-align:center;flex-shrink:0}
+.ri-in{flex:1;min-width:0}
+.ri-vi{font-weight:600}
+.ri-rd{font-size:.63rem;color:var(--muted);font-family:'Noto Sans JP',Meiryo,sans-serif}
+/* ════ STATS ════ */
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));
+  gap:8px;margin-bottom:16px}
+.stc{background:var(--bg2);border:1px solid var(--bg3);border-radius:9px;
+  padding:12px;text-align:center}
+.stc strong{display:block;font-size:1.7rem;font-weight:900;margin-bottom:2px}
+.stc span{font-size:.68rem;color:var(--muted)}
+.stc.c1 strong{color:var(--purple)}.stc.c2 strong{color:var(--green)}
+.stc.c3 strong{color:var(--red)}.stc.c4 strong{color:var(--yellow)}
+.stc.c5 strong{color:var(--blue)}
+.gpl{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.gpl-i{background:var(--bg2);border:1px solid var(--bg3);border-radius:8px;
+  padding:9px 12px;display:flex;align-items:center;gap:9px}
+.gpl-ic{font-size:1.1rem;width:26px;text-align:center;flex-shrink:0}
+.gpl-n{flex:1;font-size:.78rem;font-weight:600}
+.gpl-p{font-size:.68rem;color:var(--muted);width:34px;text-align:right}
+.gpl-b{flex:2;height:5px;background:var(--bg3);border-radius:99px;overflow:hidden}
+.gpl-f{height:100%;border-radius:99px;transition:width .6s}
+/* ════ MISC ════ */
+.bkbtn{background:none;border:none;color:var(--muted);font-size:.78rem;
+  padding:3px 0;display:flex;align-items:center;gap:4px;margin-bottom:11px;transition:color .2s}
+.bkbtn:hover{color:var(--text)}
+.sec-title{font-size:.97rem;font-weight:800;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+.nores{text-align:center;padding:44px 20px;color:var(--muted)}
+.empty-ic{font-size:2.5rem;margin-bottom:8px}
+.sec-prog{margin-bottom:16px}
+.sec-prog-label{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);margin-bottom:5px}
+.sec-prog-bar{height:4px;background:var(--bg3);border-radius:99px;overflow:hidden}
+.sec-prog-fill{height:100%;border-radius:99px;transition:width .5s;background:var(--purple)}
+kbd{background:var(--bg3);border:1px solid rgba(255,255,255,.12);border-radius:3px;
+  padding:1px 5px;font-size:.65rem;font-family:monospace}
+.copy-btn{background:none;border:1px solid var(--bg3);color:var(--muted);
+  padding:2px 7px;border-radius:4px;font-size:.65rem;cursor:pointer;margin-left:6px}
+.copy-btn:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
+/* Mobile */
+@media(max-width:700px){#sidebar{display:none}#main{padding:10px}
+  .fc-big{font-size:4rem}.res-btns{flex-direction:column}
+  .qz-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.hstats{display:none}.tbtn{padding:8px 10px;font-size:.76rem}
+  .grp-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="header">
+  <div class="logo">📖 Kanji <span>N3</span></div>
+  <div class="search-wrap">
+    <span class="si">🔍</span>
+    <input id="searchInput" type="text" placeholder="Tìm kanji, nghĩa, cách đọc...">
+  </div>
+  <div class="hstats">
+    <div class="hs">Tổng: <span id="hTot">0</span></div>
+    <div class="hs">✅ Thuộc: <span id="hKn">0</span></div>
+    <div class="hs">🔴 Khó: <span id="hHd">0</span></div>
+  </div>
+</div>
+
+<!-- TABS -->
+<div class="tabs">
+  <button class="tbtn active" onclick="switchTab('browse')">📚 Duyệt</button>
+  <button class="tbtn" onclick="switchTab('flashcard')">🃏 Flashcard</button>
+  <button class="tbtn" onclick="switchTab('quiz')">🎯 Quiz</button>
+  <button class="tbtn" onclick="switchTab('stats')">📊 Thống kê</button>
+</div>
+
+<!-- LAYOUT -->
+<div class="layout">
+  <div id="sidebar"></div>
+  <div id="main"></div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════
+// 📦 LOAD DATA FROM JSON FILE (or use embedded data)
+// ═══════════════════════════════════════════════════════
+
+// Option 1: Load from external JSON file
+// Change the path to your JSON file location
+const JSON_PATH = './kanji_n3_data.json';
+
+// ═══════════════════════════════════════════════════════
+// 🗂️ EMBEDDED DATA (fallback if JSON not found)
+// ═══════════════════════════════════════════════════════
+const EMBEDDED_DATA = {
+  groups: [
+    {id:"g01",name:"亻 Người",icon:"👤",color:"#3b82f6",desc:"Bộ nhân biên"},
+    {id:"g02",name:"口 Miệng",icon:"👄",color:"#ef4444",desc:"Bộ khẩu"},
+    {id:"g03",name:"言 Ngôn",icon:"💬",color:"#8b5cf6",desc:"Bộ ngôn"},
+    {id:"g04",name:"氵 Nước",icon:"💧",color:"#06b6d4",desc:"Bộ thủy biên"},
+    {id:"g05",name:"木 Cây",icon:"🌳",color:"#22c55e",desc:"Bộ mộc"},
+    {id:"g06",name:"扌 Tay",icon:"✋",color:"#f97316",desc:"Bộ thủ biên"},
+    {id:"g07",name:"忄心 Tâm",icon:"❤️",color:"#ec4899",desc:"Bộ tâm biên"},
+    {id:"g08",name:"糸 Chỉ",icon:"🧵",color:"#14b8a6",desc:"Bộ mịch"},
+    {id:"g09",name:"火灬 Lửa",icon:"🔥",color:"#f43f5e",desc:"Bộ hỏa"},
+    {id:"g10",name:"力 Sức",icon:"💪",color:"#eab308",desc:"Bộ lực"},
+    {id:"g11",name:"攵 Giáo",icon:"📝",color:"#6366f1",desc:"Bộ phác"},
+    {id:"g12",name:"宀 Nhà",icon:"🏠",color:"#f59e0b",desc:"Bộ miên"},
+    {id:"g13",name:"日 Nhật",icon:"☀️",color:"#fb923c",desc:"Bộ nhật"},
+    {id:"g14",name:"月肉 Thân",icon:"🫀",color:"#f43f5e",desc:"Bộ nhục biên"},
+    {id:"g15",name:"禾 Lúa",icon:"🌾",color:"#84cc16",desc:"Bộ hòa"},
+    {id:"g16",name:"金 Kim",icon:"⚙️",color:"#64748b",desc:"Bộ kim biên"},
+    {id:"g17",name:"土 Đất",icon:"⛰️",color:"#a16207",desc:"Bộ thổ"},
+    {id:"g18",name:"彳 Đường",icon:"🚶",color:"#10b981",desc:"Bộ xích"},
+    {id:"g19",name:"社会 XH",icon:"🏛️",color:"#94a3b8",desc:"Xã hội"},
+    {id:"g20",name:"自然",icon:"🌿",color:"#4ade80",desc:"Thiên nhiên"},
+    {id:"g25",name:"門 Cổng",icon:"🚪",color:"#a78bfa",desc:"Bộ môn"},
+    {id:"g26",name:"🚇 Giao thông",icon:"🚇",color:"#fb7185",desc:"Giao thông"},
+    {id:"g27",name:"🏡 Đời sống",icon:"🏡",color:"#34d399",desc:"Cuộc sống"},
+    {id:"g28",name:"費・量",icon:"💰",color:"#f59e0b",desc:"Chi phí & Số lượng"},
+    {id:"g31",name:"増・減",icon:"📈",color:"#22c55e",desc:"Tăng & Giảm"},
+    {id:"g33",name:"警・救",icon:"🚨",color:"#ef4444",desc:"An ninh"},
+    {id:"g34",name:"医療",icon:"🏥",color:"#14b8a6",desc:"Y tế"},
+    {id:"g35",name:"商業",icon:"🏪",color:"#eab308",desc:"Thương mại"},
+    {id:"g37",name:"政経",icon:"🏛️",color:"#64748b",desc:"Chính trị & Kinh tế"}
+  ],
+  kanji: [
+    {id:"k001",k:"仮",on:"カ",kun:"かり",vi:"Tạm thời, giả định",rad:"亻",rn:"Nhân biên",st:6,g:"g01",w:[["仮定","かてい","giả định"],["仮名","かな","chữ kana"],["仮面","かめん","mặt nạ"],["仮説","かせつ","giả thuyết"]],tip:"亻+叚 → người thay thế tạm"},
+    {id:"k002",k:"伝",on:"デン",kun:"つた-える",vi:"Truyền đạt",rad:"亻",rn:"Nhân biên",st:6,g:"g01",w:[["伝える","つたえる","truyền đạt"],["伝統","でんとう","truyền thống"],["伝説","でんせつ","truyền thuyết"],["手伝い","てつだい","giúp đỡ"]],tip:"亻+云(nói) → người truyền lời"},
+    {id:"k003",k:"低",on:"テイ",kun:"ひく-い",vi:"Thấp, hạ thấp",rad:"亻",rn:"Nhân biên",st:7,g:"g01",w:[["低い","ひくい","thấp"],["低下","ていか","giảm xuống"],["最低","さいてい","thấp nhất"],["低音","ていおん","âm trầm"]],tip:"亻+氐 → người cúi thấp"},
+    {id:"k004",k:"優",on:"ユウ",kun:"やさ-しい",vi:"Ưu tú, dịu dàng",rad:"亻",rn:"Nhân biên",st:17,g:"g01",w:[["優しい","やさしい","dịu dàng"],["優秀","ゆうしゅう","xuất sắc"],["優勝","ゆうしょう","vô địch"],["優先","ゆうせん","ưu tiên"]],tip:"亻+憂(lo âu) → lo cho người → dịu dàng"},
+    {id:"k005",k:"信",on:"シン",kun:"",vi:"Tin tưởng, tín ngưỡng",rad:"亻",rn:"Nhân biên",st:9,g:"g01",w:[["信じる","しんじる","tin tưởng"],["自信","じしん","tự tin"],["信用","しんよう","tin cậy"],["信号","しんごう","đèn giao thông"]],tip:"亻+言(nói) → người nói thật → đáng tin"},
+    {id:"k006",k:"停",on:"テイ",kun:"と-まる",vi:"Dừng lại, đỗ",rad:"亻",rn:"Nhân biên",st:11,g:"g01",w:[["停車","ていしゃ","dừng xe"],["停止","ていし","dừng lại"],["停電","ていでん","cúp điện"],["バス停","バスてい","trạm xe buýt"]],tip:"亻+亭(đình) → đứng dừng ở đình"},
+    {id:"k007",k:"呼",on:"コ",kun:"よ-ぶ",vi:"Gọi, kêu, hô hấp",rad:"口",rn:"Khẩu",st:8,g:"g02",w:[["呼ぶ","よぶ","gọi"],["呼吸","こきゅう","hô hấp"],["呼び出し","よびだし","gọi ra"],["呼称","こしょう","danh xưng"]],tip:"口+乎 → dùng miệng gọi"},
+    {id:"k008",k:"味",on:"ミ",kun:"あじ",vi:"Mùi vị, ý nghĩa",rad:"口",rn:"Khẩu",st:8,g:"g02",w:[["味わう","あじわう","thưởng thức"],["意味","いみ","ý nghĩa"],["風味","ふうみ","hương vị"],["趣味","しゅみ","sở thích"]],tip:"口+未(chưa biết) → nếm thử xem"},
+    {id:"k009",k:"喜",on:"キ",kun:"よろこ-ぶ",vi:"Vui mừng",rad:"口",rn:"Khẩu",st:12,g:"g02",w:[["喜ぶ","よろこぶ","vui mừng"],["喜劇","きげき","hài kịch"],["喜び","よろこび","niềm vui"],["大喜び","おおよろこび","rất vui"]],tip:"口+壴(trống) → vui hát múa"},
+    {id:"k010",k:"調",on:"チョウ",kun:"しら-べる",vi:"Điều tra, điều chỉnh",rad:"言",rn:"Ngôn",st:15,g:"g03",w:[["調べる","しらべる","điều tra"],["調整","ちょうせい","điều chỉnh"],["調和","ちょうわ","hòa hợp"],["強調","きょうちょう","nhấn mạnh"]],tip:"言+周(xung quanh) → điều tra"},
+    {id:"k011",k:"論",on:"ロン",kun:"",vi:"Lý luận, thảo luận",rad:"言",rn:"Ngôn",st:15,g:"g03",w:[["議論","ぎろん","tranh luận"],["論文","ろんぶん","luận văn"],["結論","けつろん","kết luận"],["論理","ろんり","logic"]],tip:"言(lời) có lý → luận bàn"},
+    {id:"k012",k:"認",on:"ニン",kun:"みと-める",vi:"Thừa nhận, xác nhận",rad:"言",rn:"Ngôn",st:14,g:"g03",w:[["認める","みとめる","thừa nhận"],["確認","かくにん","xác nhận"],["承認","しょうにん","phê duyệt"],["認識","にんしき","nhận thức"]],tip:"言+忍(nhẫn) → chấp nhận bằng lời"},
+    {id:"k013",k:"消",on:"ショウ",kun:"き-える",vi:"Biến mất, tắt, xóa",rad:"氵",rn:"Thủy biên",st:10,g:"g04",w:[["消える","きえる","biến mất"],["消す","けす","tắt, xóa"],["消費","しょうひ","tiêu dùng"],["消防","しょうぼう","cứu hỏa"]],tip:"氵dập lửa → tắt, biến mất"},
+    {id:"k014",k:"深",on:"シン",kun:"ふか-い",vi:"Sâu, thâm sâu",rad:"氵",rn:"Thủy biên",st:11,g:"g04",w:[["深い","ふかい","sâu"],["深刻","しんこく","nghiêm trọng"],["深夜","しんや","đêm khuya"],["深呼吸","しんこきゅう","hít thở sâu"]],tip:"氵+罙(sâu) → nước sâu"},
+    {id:"k015",k:"満",on:"マン",kun:"み-ちる",vi:"Đầy, thỏa mãn",rad:"氵",rn:"Thủy biên",st:12,g:"g04",w:[["満ちる","みちる","đầy"],["満足","まんぞく","thỏa mãn"],["満員","まんいん","đông nghẹt"],["不満","ふまん","bất mãn"]],tip:"氵+㒼 → nước đầy tràn"},
+    {id:"k016",k:"機",on:"キ",kun:"",vi:"Máy móc, cơ hội",rad:"木",rn:"Mộc",st:16,g:"g05",w:[["機械","きかい","máy móc"],["機会","きかい","cơ hội"],["飛行機","ひこうき","máy bay"],["機能","きのう","chức năng"]],tip:"木+幾(bao nhiêu) → máy dệt"},
+    {id:"k017",k:"根",on:"コン",kun:"ね",vi:"Rễ, căn bản",rad:"木",rn:"Mộc",st:10,g:"g05",w:[["根","ね","rễ cây"],["根拠","こんきょ","cơ sở"],["根本","こんぽん","căn bản"],["大根","だいこん","củ cải"]],tip:"木+艮(kiên định) → rễ bền chắc"},
+    {id:"k018",k:"握",on:"アク",kun:"にぎ-る",vi:"Nắm, bắt tay",rad:"扌",rn:"Thủ biên",st:12,g:"g06",w:[["握る","にぎる","nắm chặt"],["握手","あくしゅ","bắt tay"],["把握","はあく","nắm bắt"],["握り寿司","にぎりずし","sushi nắm"]],tip:"扌+屋(nhà) → nắm chặt"},
+    {id:"k019",k:"推",on:"スイ",kun:"お-す",vi:"Đẩy, suy luận",rad:"扌",rn:"Thủ biên",st:11,g:"g06",w:[["推す","おす","đẩy, ủng hộ"],["推測","すいそく","suy đoán"],["推薦","すいせん","tiến cử"],["推理","すいり","suy lý"]],tip:"扌+隹(chim) → đẩy tới"},
+    {id:"k020",k:"忘",on:"ボウ",kun:"わす-れる",vi:"Quên",rad:"忄",rn:"Tâm biên",st:7,g:"g07",w:[["忘れる","わすれる","quên"],["忘却","ぼうきゃく","quên lãng"],["物忘れ","ものわすれ","hay quên"],["忘れ物","わすれもの","đồ bỏ quên"]],tip:"亡(mất)+心(tâm) → tim mất đi → quên"},
+    {id:"k021",k:"情",on:"ジョウ",kun:"なさ-け",vi:"Tình cảm, cảm xúc, thông tin",rad:"忄",rn:"Tâm biên",st:11,g:"g07",w:[["情報","じょうほう","thông tin"],["感情","かんじょう","cảm xúc"],["事情","じじょう","hoàn cảnh"],["同情","どうじょう","đồng cảm"]],tip:"忄+青(xanh) → tình cảm trong sáng"},
+    {id:"k022",k:"急",on:"キュウ",kun:"いそ-ぐ",vi:"Vội vàng, khẩn cấp",rad:"忄",rn:"Tâm biên",st:9,g:"g07",w:[["急ぐ","いそぐ","vội vàng"],["急に","きゅうに","đột ngột"],["緊急","きんきゅう","khẩn cấp"],["救急","きゅうきゅう","cấp cứu"]],tip:"及+心(tâm) → tim vội vàng"},
+    {id:"k023",k:"結",on:"ケツ",kun:"むす-ぶ",vi:"Buộc, kết quả, kết hôn",rad:"糸",rn:"Mịch",st:12,g:"g08",w:[["結ぶ","むすぶ","buộc"],["結果","けっか","kết quả"],["結婚","けっこん","kết hôn"],["結論","けつろん","kết luận"]],tip:"糸+吉(may mắn) → buộc chặt may mắn"},
+    {id:"k024",k:"続",on:"ゾク",kun:"つづ-く",vi:"Tiếp tục, kéo dài",rad:"糸",rn:"Mịch",st:13,g:"g08",w:[["続く","つづく","tiếp tục"],["続ける","つづける","tiếp tục làm"],["続き","つづき","phần tiếp"],["手続き","てつづき","thủ tục"]],tip:"糸+売(bán) → chỉ kéo dài"},
+    {id:"k025",k:"熱",on:"ネツ",kun:"あつ-い",vi:"Nóng, nhiệt, sốt",rad:"灬",rn:"Hỏa biên",st:15,g:"g09",w:[["熱い","あつい","nóng"],["熱中","ねっちゅう","say mê"],["体熱","たいねつ","thân nhiệt"],["情熱","じょうねつ","nhiệt tình"]],tip:"灬+丸 → nhiệt từ lửa"},
+    {id:"k026",k:"勝",on:"ショウ",kun:"か-つ",vi:"Thắng, chiến thắng",rad:"力",rn:"Lực",st:12,g:"g10",w:[["勝つ","かつ","thắng"],["優勝","ゆうしょう","vô địch"],["勝敗","しょうはい","thắng bại"],["勝利","しょうり","chiến thắng"]],tip:"朕+力 → dùng sức giành chiến thắng"},
+    {id:"k027",k:"容",on:"ヨウ",kun:"",vi:"Chứa đựng, dung mạo, nội dung",rad:"宀",rn:"Miên",st:10,g:"g12",w:[["内容","ないよう","nội dung"],["容器","ようき","đồ đựng"],["美容","びよう","làm đẹp"],["許容","きょよう","cho phép"]],tip:"宀+谷(thung lũng) → mái nhà che chứa"},
+    {id:"k028",k:"完",on:"カン",kun:"",vi:"Hoàn chỉnh, hoàn toàn",rad:"宀",rn:"Miên",st:7,g:"g12",w:[["完成","かんせい","hoàn thành"],["完璧","かんぺき","hoàn hảo"],["完全","かんぜん","hoàn toàn"],["完了","かんりょう","hoàn tất"]],tip:"宀+元(nguyên) → hoàn toàn nguyên vẹn"},
+    {id:"k029",k:"最",on:"サイ",kun:"もっと-も",vi:"Nhất, tối, cực",rad:"日",rn:"Nhật",st:12,g:"g13",w:[["最も","もっとも","nhất"],["最近","さいきん","gần đây"],["最高","さいこう","tối cao"],["最終","さいしゅう","cuối cùng"]],tip:"日+取(lấy) → lấy được nhiều nhất"},
+    {id:"k030",k:"普",on:"フ",kun:"",vi:"Phổ biến, bình thường",rad:"日",rn:"Nhật",st:12,g:"g13",w:[["普通","ふつう","bình thường"],["普及","ふきゅう","phổ biến"],["普段","ふだん","thường ngày"],["普遍","ふへん","phổ quát"]],tip:"並+日 → ngày thường → bình thường"},
+    {id:"k031",k:"腹",on:"フク",kun:"はら",vi:"Bụng, lòng dạ",rad:"月",rn:"Nhục biên",st:13,g:"g14",w:[["腹","はら","bụng"],["腹痛","ふくつう","đau bụng"],["腹立つ","はらたつ","tức giận"],["空腹","くうふく","đói bụng"]],tip:"月(肉)+复 → bụng"},
+    {id:"k032",k:"税",on:"ゼイ",kun:"",vi:"Thuế",rad:"禾",rn:"Hòa",st:12,g:"g15",w:[["税金","ぜいきん","tiền thuế"],["消費税","しょうひぜい","thuế tiêu dùng"],["課税","かぜい","đánh thuế"],["免税","めんぜい","miễn thuế"]],tip:"禾+兑(đổi) → nộp lúa đổi quyền"},
+    {id:"k033",k:"鉄",on:"テツ",kun:"てつ",vi:"Sắt, kiên cường",rad:"金",rn:"Kim biên",st:13,g:"g16",w:[["鉄道","てつどう","đường sắt"],["地下鉄","ちかてつ","tàu điện ngầm"],["鉄橋","てっきょう","cầu sắt"],["鉄則","てっそく","quy tắc sắt"]],tip:"金+矢+人 → kim loại cứng"},
+    {id:"k034",k:"境",on:"キョウ",kun:"さかい",vi:"Biên giới, ranh giới",rad:"土",rn:"Thổ",st:14,g:"g17",w:[["境","さかい","ranh giới"],["国境","こっきょう","biên giới"],["環境","かんきょう","môi trường"],["境界","きょうかい","ranh giới"]],tip:"土+竟(hết) → ranh giới của đất"},
+    {id:"k035",k:"得",on:"トク",kun:"え-る",vi:"Đạt được, lợi ích",rad:"彳",rn:"Xích",st:11,g:"g18",w:[["得る","える","đạt được"],["利得","りとく","lợi nhuận"],["習得","しゅうとく","học được"],["納得","なっとく","hiểu và chấp nhận"]],tip:"彳+見+寸 → đi tìm được"},
+    {id:"k036",k:"権",on:"ケン",kun:"",vi:"Quyền lực, quyền",rad:"木",rn:"Mộc",st:15,g:"g19",w:[["権利","けんり","quyền lợi"],["人権","じんけん","nhân quyền"],["権力","けんりょく","quyền lực"],["政権","せいけん","chính quyền"]],tip:"木+雚 → cây quyền lực"},
+    {id:"k037",k:"選",on:"セン",kun:"えら-ぶ",vi:"Chọn lựa, tuyển, bầu",rad:"辵",rn:"Sước",st:15,g:"g19",w:[["選ぶ","えらぶ","chọn"],["選択","せんたく","lựa chọn"],["選挙","せんきょ","bầu cử"],["当選","とうせん","trúng cử"]],tip:"巽+辵 → đi khắp nơi để lựa chọn"},
+    {id:"k038",k:"関",on:"カン",kun:"かか-わる",vi:"Liên quan, quan tâm",rad:"門",rn:"Môn",st:14,g:"g25",w:[["関係","かんけい","quan hệ"],["関心","かんしん","quan tâm"],["関する","かんする","liên quan đến"],["機関","きかん","cơ quan"]],tip:"門+丱(cuộn) → cửa giao thoa → liên quan"},
+    {id:"k039",k:"開",on:"カイ",kun:"ひら-く",vi:"Mở ra, khai trương",rad:"門",rn:"Môn",st:12,g:"g25",w:[["開く","ひらく","mở"],["開始","かいし","bắt đầu"],["公開","こうかい","công khai"],["開発","かいはつ","phát triển"]],tip:"門+升(nâng lên) → mở cánh cửa lên"},
+    {id:"k040",k:"駐",on:"チュウ",kun:"",vi:"Đậu xe, đóng quân",rad:"馬",rn:"Mã biên",st:15,g:"g26",w:[["駐車","ちゅうしゃ","đậu xe"],["駐車場","ちゅうしゃじょう","bãi đậu xe"],["駐在","ちゅうざい","trú đóng"],["駐留","ちゅうりゅう","đóng quân"]],tip:"馬+主(chủ) → ngựa đứng yên chờ chủ → đậu"},
+    {id:"k041",k:"飛",on:"ヒ",kun:"と-ぶ",vi:"Bay, phi",rad:"飛",rn:"Phi biên",st:9,g:"g26",w:[["飛ぶ","とぶ","bay"],["飛行機","ひこうき","máy bay"],["飛行場","ひこうじょう","sân bay"],["飛び込む","とびこむ","lao vào"]],tip:"Hình chim vỗ cánh bay → bay lên"},
+    {id:"k042",k:"過",on:"カ",kun:"す-ぎる",vi:"Qua, vượt quá, quá khứ",rad:"辵",rn:"Sước",st:12,g:"g26",w:[["過ぎる","すぎる","vượt quá"],["過去","かこ","quá khứ"],["通過","つうか","thông qua"],["過程","かてい","quá trình"]],tip:"辵+咼(cong) → đi vòng qua"},
+    {id:"k043",k:"無",on:"ム",kun:"な-い",vi:"Vô, không có",rad:"灬",rn:"Hỏa biên",st:12,g:"g27",w:[["無い","ない","không có"],["無料","むりょう","miễn phí"],["無理","むり","vô lý"],["無断","むだん","không xin phép"]],tip:"舞(múa)+灬 → lửa tắt → không còn gì"},
+    {id:"k044",k:"禁",on:"キン",kun:"",vi:"Cấm, nghiêm cấm",rad:"示",rn:"Thị",st:13,g:"g27",w:[["禁止","きんし","cấm"],["禁煙","きんえん","cấm hút thuốc"],["禁酒","きんしゅ","cấm uống rượu"],["厳禁","げんきん","nghiêm cấm"]],tip:"林(rừng)+示(thần) → thần linh cấm vào rừng"},
+    {id:"k045",k:"確",on:"カク",kun:"たし-か",vi:"Chắc chắn, xác nhận",rad:"石",rn:"Thạch",st:15,g:"g27",w:[["確か","たしか","chắc chắn"],["確認","かくにん","xác nhận"],["確かめる","たしかめる","kiểm tra"],["正確","せいかく","chính xác"]],tip:"石(đá)+隺(hạc) → đứng vững như đá"},
+    {id:"k046",k:"費",on:"ヒ",kun:"",vi:"Chi phí, tốn",rad:"貝",rn:"Bối",st:12,g:"g28",w:[["費用","ひよう","chi phí"],["消費","しょうひ","tiêu dùng"],["会費","かいひ","hội phí"],["旅費","りょひ","phí đi lại"]],tip:"弗+貝(của cải) → tốn của cải → chi phí"},
+    {id:"k047",k:"増",on:"ゾウ",kun:"ふ-える",vi:"Tăng thêm, gia tăng",rad:"土",rn:"Thổ",st:14,g:"g31",w:[["増える","ふえる","tăng lên"],["増加","ぞうか","tăng thêm"],["増やす","ふやす","tăng thêm"],["急増","きゅうぞう","tăng đột ngột"]],tip:"土+曾(từng tầng) → đất thêm từng lớp → tăng"},
+    {id:"k048",k:"減",on:"ゲン",kun:"へ-る",vi:"Giảm đi, suy giảm",rad:"氵",rn:"Thủy biên",st:12,g:"g31",w:[["減る","へる","giảm đi"],["減少","げんしょう","giảm đi"],["削減","さくげん","cắt giảm"],["減らす","へらす","giảm xuống"]],tip:"氵+咸(ít lại) → nước cạn đi → giảm"},
+    {id:"k049",k:"警",on:"ケイ",kun:"",vi:"Cảnh báo, cảnh sát",rad:"言",rn:"Ngôn",st:19,g:"g33",w:[["警察","けいさつ","cảnh sát"],["警備","けいび","bảo vệ"],["警告","けいこく","cảnh báo"],["警戒","けいかい","cảnh giác"]],tip:"敬(kính)+言(nói) → cảnh báo"},
+    {id:"k050",k:"治",on:"チ",kun:"なお-る",vi:"Trị, chữa, cai quản",rad:"氵",rn:"Thủy biên",st:8,g:"g34",w:[["治る","なおる","lành bệnh"],["治す","なおす","chữa bệnh"],["政治","せいじ","chính trị"],["治療","ちりょう","điều trị"]],tip:"氵+台 → nước được kiểm soát → trị"},
+    {id:"k051",k:"商",on:"ショウ",kun:"あきな-う",vi:"Thương mại, buôn bán",rad:"口",rn:"Khẩu",st:11,g:"g35",w:[["商業","しょうぎょう","thương mại"],["商品","しょうひん","sản phẩm"],["商店","しょうてん","cửa hàng"],["商談","しょうだん","đàm phán"]],tip:"冏+八+口 → nói chuyện mua bán"},
+    {id:"k052",k:"政",on:"セイ",kun:"まつりごと",vi:"Chính trị, chính quyền",rad:"攵",rn:"Phác",st:9,g:"g37",w:[["政治","せいじ","chính trị"],["政府","せいふ","chính phủ"],["政策","せいさく","chính sách"],["行政","ぎょうせい","hành chính"]],tip:"正+攵 → hành động cai trị đúng đắn"},
+    {id:"k053",k:"経",on:"ケイ",kun:"へ-る",vi:"Kinh qua, quản lý, kinh tế",rad:"糸",rn:"Mịch",st:11,g:"g37",w:[["経済","けいざい","kinh tế"],["経験","けいけん","kinh nghiệm"],["経営","けいえい","quản lý"],["経由","けいゆ","qua ngả"]],tip:"糸+巠(sợi dọc) → đường đi xuyên suốt"},
+    {id:"k054",k:"変",on:"ヘン",kun:"か-わる",vi:"Thay đổi, kỳ lạ",rad:"亻",rn:"Nhân biên",st:9,g:"g37",w:[["変化","へんか","thay đổi"],["変わる","かわる","thay đổi"],["変える","かえる","thay đổi"],["大変","たいへん","khó khăn, rất"]],tip:"亻+巳(rắn bò) → người biến dạng như rắn"}
+  ]
+};
+
+// ═══════════════════════════════════════════════════════
+// 🔧 STATE
+// ═══════════════════════════════════════════════════════
+let DATA = null;
+let GROUPS = [];
+let KANJI = [];
+let currentTab = 'browse';
+let learned = JSON.parse(localStorage.getItem('kn3_learned') || '{}');
+let marked = JSON.parse(localStorage.getItem('kn3_marked') || '{}'); // hard
+let viewState = {type:'groups', groupId:null, kanjiId:null};
+// Flashcard state
+let FC = {deck:[], idx:0, flipped:false, src:'all', grpFilter:[]};
+// Quiz state
+let QZ = {
+  phase:'setup', questions:[], qIdx:0,
+  score:0, streak:0, wrong:[], skipped:[],
+  src:'known', qTypes:['k2vi','vi2k','read2k'],
+  grpFilter:[], timer:null, timeLeft:0,
+  startTime:0
+};
+let QZ_HISTORY = JSON.parse(localStorage.getItem('kn3_qhist') || '[]');
+
+// ═══════════════════════════════════════════════════════
+// 📊 HELPERS
+// ═══════════════════════════════════════════════════════
+function getKnown(){return Object.keys(learned).filter(id=>learned[id])}
+function getHard(){return Object.keys(marked).filter(id=>marked[id])}
+function getKanjiByGroup(gid){return KANJI.filter(k=>k.g===gid)}
+function getGroupProgress(gid){
+  const ks=getKanjiByGroup(gid);
+  const n=ks.filter(k=>learned[k.id]).length;
+  return {count:n,total:ks.length,pct:ks.length?Math.round(n/ks.length*100):0};
+}
+function updateHeader(){
+  document.getElementById('hTot').textContent=KANJI.length;
+  document.getElementById('hKn').textContent=getKnown().length;
+  document.getElementById('hHd').textContent=getHard().length;
+}
+function rand(arr){return arr[Math.floor(Math.random()*arr.length)]}
+function shuffle(arr){
+  const a=[...arr];
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+  return a;
+}
+function getColor(gid){
+  const g=GROUPS.find(x=>x.id===gid);
+  return g?g.color:'#8b5cf6';
+}
+function gradeInfo(pct){
+  if(pct>=90)return{medal:'🏆',grade:'Xuất sắc!',color:'#22c55e'};
+  if(pct>=70)return{medal:'🥈',grade:'Tốt!',color:'#3b82f6'};
+  if(pct>=50)return{medal:'🥉',grade:'Khá!',color:'#f59e0b'};
+  return{medal:'📚',grade:'Cần luyện thêm',color:'#ef4444'};
+}
+
+// ═══════════════════════════════════════════════════════
+// 🚀 INIT
+// ═══════════════════════════════════════════════════════
+async function init(){
+  try{
+    const res = await fetch(JSON_PATH);
+    if(res.ok){
+      DATA = await res.json();
+      GROUPS = DATA.groups;
+      KANJI = DATA.kanji;
+      console.log(`✅ Loaded $${KANJI.length} kanji from $${JSON_PATH}`);
+    } else throw new Error('JSON not found');
+  } catch(e){
+    console.log('ℹ️ Using embedded data');
+    DATA = EMBEDDED_DATA;
+    GROUPS = DATA.groups;
+    KANJI = DATA.kanji;
+  }
+  updateHeader();
+  renderSidebar();
+  switchTab('browse');
+  // Keyboard shortcuts
+  document.addEventListener('keydown', handleKey);
+}
+
+// ═══════════════════════════════════════════════════════
+// ⌨️ KEYBOARD
+// ═══════════════════════════════════════════════════════
+function handleKey(e){
+  if(e.target.tagName==='INPUT') return;
+  if(currentTab==='flashcard'){
+    if(e.key===' '||e.key==='ArrowDown'){e.preventDefault();flipCard()}
+    if(e.key==='ArrowLeft'){e.preventDefault();fcPrev()}
+    if(e.key==='ArrowRight'){e.preventDefault();fcNext()}
+    if(e.key==='k'||e.key==='K'){fcMark('known')}
+    if(e.key==='h'||e.key==='H'){fcMark('hard')}
+  }
+}
+
+// ═══════════════════════════════════════════════════════
+// 🔍 SEARCH
+// ═══════════════════════════════════════════════════════
+let searchTimer;
+document.getElementById('searchInput').addEventListener('input', function(){
+  clearTimeout(searchTimer);
+  const q = this.value.trim();
+  if(!q){renderContent(); return;}
+  searchTimer = setTimeout(()=>renderSearch(q), 250);
+});
+
+function renderSearch(q){
+  const ql = q.toLowerCase();
+  const results = KANJI.filter(k=>{
+    return k.k.includes(q) ||
+      k.vi.toLowerCase().includes(ql) ||
+      k.on.toLowerCase().includes(ql) ||
+      (k.kun && k.kun.toLowerCase().includes(ql)) ||
+      k.w.some(w=>w[0].includes(q)||w[2].toLowerCase().includes(ql)||w[1].includes(q));
+  });
+  const M = document.getElementById('main');
+  if(!results.length){
+    M.innerHTML=`<div class="nores"><div class="empty-ic">🔍</div>
+      <p>Không tìm thấy "<strong>${q}</strong>"</p>
+      <p style="margin-top:8px;font-size:.82rem;color:var(--muted)">
+        Thử: kanji JP, nghĩa tiếng Việt, cách đọc romaji</p></div>`;
+    return;
+  }
+  M.innerHTML=`<div style="margin-bottom:12px;font-size:.82rem;color:var(--muted)">
+    Tìm thấy <strong style="color:var(--text)">$${results.length}</strong> kết quả cho "<strong style="color:var(--text)">$${q}</strong>"
+  </div><div class="kgrid">${results.map(k=>renderKTile(k,q)).join('')}</div>`;
+}
+
+function highlight(text, q){
+  if(!q) return text;
+  const re = new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+  return text.replace(re,'<mark style="background:rgba(251,191,36,.35);color:inherit;border-radius:3px">\$1</mark>');
+}
+
+// ═══════════════════════════════════════════════════════
+// 🗂️ SIDEBAR
+// ═══════════════════════════════════════════════════════
+function renderSidebar(){
+  const S = document.getElementById('sidebar');
+  S.innerHTML=`<div class="sb-head">📚 Nhóm Kanji</div>`+
+    GROUPS.map(g=>{
+      const {count,total}=getGroupProgress(g.id);
+      return `<div class="sb-item ${viewState.groupId===g.id?'active':''}"
+        onclick="viewGroup('${g.id}')">
+        <span>${g.icon}</span>
+        <span>${g.name}</span>
+        <span class="sb-count" style="color:$${g.color}">$${count}/${total}</span>
+      </div>`;
+    }).join('');
+}
+
+// ═══════════════════════════════════════════════════════
+// 📚 BROWSE TAB
+// ═══════════════════════════════════════════════════════
+function switchTab(tab){
+  currentTab = tab;
+  document.querySelectorAll('.tbtn').forEach((b,i)=>{
+    b.classList.toggle('active',['browse','flashcard','quiz','stats'][i]===tab);
+  });
+  document.getElementById('searchInput').value='';
+  renderContent();
+}
+
+function renderContent(){
+  const M = document.getElementById('main');
+  if(currentTab==='browse'){
+    if(viewState.type==='groups') renderGroupList(M);
+    else if(viewState.type==='group') renderGroupKanji(M);
+    else if(viewState.type==='kanji') renderKanjiDetail(M);
+  } else if(currentTab==='flashcard') renderFlashcard(M);
+  else if(currentTab==='quiz'){
+    if(QZ.phase==='setup') renderQuizSetup(M);
+    else if(QZ.phase==='play') renderQuizPlay(M);
+    else if(QZ.phase==='result') renderQuizResult(M);
+  } else if(currentTab==='stats') renderStats(M);
+}
+
+function renderGroupList(M){
+  viewState={type:'groups',groupId:null,kanjiId:null};
+  renderSidebar();
+  const knownCount=getKnown().length;
+  const hardCount=getHard().length;
+  M.innerHTML=`
+    <div class="sec-title">📖 Tổng hợp Kanji N3
+      <span style="font-size:.75rem;color:var(--muted);font-weight:400">
+        ($${KANJI.length} kanji · $${GROUPS.length} nhóm)</span>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
+      <div style="background:var(--bg2);border:1px solid var(--bg3);border-radius:8px;padding:10px 14px;flex:1;min-width:100px;text-align:center">
+        <div style="font-size:1.5rem;font-weight:900;color:var(--purple)">${KANJI.length}</div>
+        <div style="font-size:.68rem;color:var(--muted)">Tổng kanji</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid rgba(34,197,94,.3);border-radius:8px;padding:10px 14px;flex:1;min-width:100px;text-align:center">
+        <div style="font-size:1.5rem;font-weight:900;color:var(--green)">${knownCount}</div>
+        <div style="font-size:.68rem;color:var(--muted)">✅ Đã thuộc</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid rgba(239,68,68,.3);border-radius:8px;padding:10px 14px;flex:1;min-width:100px;text-align:center">
+        <div style="font-size:1.5rem;font-weight:900;color:var(--red)">${hardCount}</div>
+        <div style="font-size:.68rem;color:var(--muted)">🔴 Khó</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid rgba(251,191,36,.3);border-radius:8px;padding:10px 14px;flex:1;min-width:100px;text-align:center">
+        <div style="font-size:1.5rem;font-weight:900;color:var(--yellow)">${KANJI.length-knownCount-hardCount}</div>
+        <div style="font-size:.68rem;color:var(--muted)">⬜ Chưa học</div>
+      </div>
+    </div>
+    <div class="grp-grid">${GROUPS.map(g=>{
+      const {count,total,pct}=getGroupProgress(g.id);
+      return `<div class="grp-card" style="--color:$${g.color}" onclick="viewGroup('$${g.id}')">
+        <div class="grp-icon">${g.icon}</div>
+        <div class="grp-name">${g.name}</div>
+        <div class="grp-desc">${g.desc}</div>
+        <div class="grp-bottom"><span>$${total} kanji</span><span style="color:$${g.color}">${pct}%</span></div>
+        <div class="grp-pbar"><div class="grp-pfill" style="width:$${pct}%;background:$${g.color}"></div></div>
+      </div>`;
+    }).join('')}</div>`;
+}
+
+function viewGroup(gid){
+  viewState={type:'group',groupId:gid,kanjiId:null};
+  renderSidebar();
+  if(currentTab==='browse') renderGroupKanji(document.getElementById('main'));
+}
+
+function renderGroupKanji(M){
+  const g=GROUPS.find(x=>x.id===viewState.groupId);
+  if(!g){renderGroupList(M);return;}
+  const ks=getKanjiByGroup(g.id);
+  const {count,total,pct}=getGroupProgress(g.id);
+  M.innerHTML=`
+    <button class="bkbtn" onclick="renderGroupList(document.getElementById('main'))">← Quay lại</button>
+    <div class="sec-title">$${g.icon} $${g.name}
+      <span style="font-size:.75rem;color:var(--muted);font-weight:400">${g.desc}</span>
+    </div>
+    <div class="sec-prog">
+      <div class="sec-prog-label">
+        <span>Tiến độ học</span><span>$${count}/$${total} (${pct}%)</span>
+      </div>
+      <div class="sec-prog-bar">
+        <div class="sec-prog-fill" style="width:$${pct}%;background:$${g.color}"></div>
+      </div>
+    </div>
+    <div class="kgrid">${ks.map(k=>renderKTile(k)).join('')}</div>`;
+}
+
+function renderKTile(k, q=''){
+  const cls=[learned[k.id]?'known':'',marked[k.id]?'hard':''].filter(Boolean).join(' ');
+  const st=learned[k.id]?'✅':marked[k.id]?'🔴':'';
+  return `<div class="ktile $${cls}" onclick="viewKanji('$${k.id}')">
+    $${st?`<span class="kst">$${st}</span>`:''}
+    <div class="kchar jp">${highlight(k.k,q)}</div>
+    <div class="kread jp">$${k.on||''}$${k.kun?'·'+k.kun:''}</div>
+    <div class="kvi">${highlight(k.vi,q)}</div>
+  </div>`;
+}
+
+function viewKanji(kid){
+  viewState.type='kanji';
+  viewState.kanjiId=kid;
+  renderKanjiDetail(document.getElementById('main'));
+}
+
+function renderKanjiDetail(M){
+  const k=KANJI.find(x=>x.id===viewState.kanjiId);
+  if(!k){renderGroupKanji(M);return;}
+  const g=GROUPS.find(x=>x.id===k.g)||{color:'#8b5cf6',name:'',icon:''};
+  const isKnown=!!learned[k.id];
+  const isHard=!!marked[k.id];
+  M.innerHTML=`
+    <button class="bkbtn" onclick="viewGroup('$${k.g}');renderGroupKanji(document.getElementById('main'))">← Quay lại nhóm $${g.icon} ${g.name}</button>
+    <div class="kdwrap">
+      <div class="kd-top">
+        <div class="kd-char jp" style="color:$${g.color}">$${k.k}</div>
+        <div class="kd-inf" style="flex:1">
+          <div class="kd-badges">
+            <span class="kbadge b-rad">🔑 $${k.rad} ($${k.rn})</span>
+            <span class="kbadge b-st">✍️ ${k.st} nét</span>
+            $${k.on?`<span class="kbadge b-on">音: $${k.on}</span>`:''}
+            $${k.kun?`<span class="kbadge b-kun">訓: $${k.kun.replace(/-/g,'')}</span>`:''}
+          </div>
+          <div class="kd-mean">🇻🇳 ${k.vi}</div>
+          $${k.tip?`<div class="kd-tip">💡 <strong>Mẹo nhớ:</strong> $${k.tip}</div>`:''}
+        </div>
+      </div>
+      <div class="kd-wtitle">📖 Từ vựng liên quan (${k.w.length} từ)</div>
+      <div class="wlist">${k.w.map(w=>`
+        <div class="wi">
+          <div class="wi-w jp">${w[0]}</div>
+          <div class="wi-r jp">${w[1]}</div>
+          <div class="wi-v">${w[2]}</div>
+        </div>`).join('')}</div>
+      <div class="kd-acts">
+        <button class="ka ${isKnown?'ka-kn':''}" 
+          onclick="toggleKanji('known','${k.id}',this)"
+          style="${!isKnown?'background:var(--bg3);color:var(--muted);border:1px solid var(--bg3)':''}">
+          ${isKnown?'✅ Đã thuộc':'○ Đánh dấu thuộc'}
+        </button>
+        <button class="ka ${isHard?'ka-hd':''}"
+          onclick="toggleKanji('hard','${k.id}',this)"
+          style="${!isHard?'background:var(--bg3);color:var(--muted);border:1px solid var(--bg3)':''}">
+          ${isHard?'🔴 Đang khó':'⚐ Đánh dấu khó'}
+        </button>
+        <button class="ka ka-rs" onclick="toggleKanji('reset','${k.id}',this)">↺ Reset</button>
+      </div>
+    </div>`;
+}
+
+function toggleKanji(action, id, btn){
+  if(action==='known'){
+    learned[id]=!learned[id];
+    if(learned[id]) marked[id]=false;
+  } else if(action==='hard'){
+    marked[id]=!marked[id];
+    if(marked[id]) learned[id]=false;
+  } else {
+    learned[id]=false;
+    marked[id]=false;
+  }
+  localStorage.setItem('kn3_learned',JSON.stringify(learned));
+  localStorage.setItem('kn3_marked',JSON.stringify(marked));
+  updateHeader();
+  renderKanjiDetail(document.getElementById('main'));
+}
+
+// ═══════════════════════════════════════════════════════
+// 🃏 FLASHCARD
+// ═══════════════════════════════════════════════════════
+function renderFlashcard(M){
+  let deck=buildFCDeck();
+  if(deck.length===0){
+    M.innerHTML=`<div style="max-width:560px;margin:0 auto">
+      <div class="nores"><div class="empty-ic">🃏</div>
+        <p>Không có kanji nào để học!</p>
+        <p style="margin-top:8px;font-size:.82rem">Chọn nguồn học khác</p>
+      </div></div>`;
+    return;
+  }
+  if(FC.idx>=deck.length) FC.idx=0;
+  FC.deck=deck;
+  const k=KANJI.find(x=>x.id===deck[FC.idx]);
+  if(!k){M.innerHTML='Lỗi dữ liệu';return;}
+  const pct=Math.round((FC.idx/deck.length)*100);
+  M.innerHTML=`
+    <div class="fc-wrap">
+      <div class="fc-settings">
+        ${['all','known','hard','new'].map(s=>`
+          <button class="fc-opt $${FC.src===s?'act':''}" onclick="fcChangeSrc('$${s}')">
+            ${{all:'🔵 Tất cả',known:'✅ Đã thuộc',hard:'🔴 Khó',new:'⬜ Chưa học'}[s]}
+          </button>`).join('')}
+        <button class="fc-opt" onclick="fcShuffle()" title="Xáo bài">🔀</button>
+      </div>
+      <div class="fc-top">
+        <span>Thẻ <strong>$${FC.idx+1}</strong>/$${deck.length}</span>
+        <span>${k.g?GROUPS.find(x=>x.id===k.g)?.icon||'':''}
+          ${learned[k.id]?'✅':marked[k.id]?'🔴':'⬜'}</span>
+        <span class="fc-counter"><strong>${getKnown().length}</strong> đã thuộc</span>
+      </div>
+      <div class="fc-pb"><div class="fc-pf" style="width:${pct}%"></div></div>
+      <div class="fc-scene">
+        <div class="fc-card ${FC.flipped?'flipped':''}" id="fccard" onclick="flipCard()">
+          <div class="fc-front">
+            <div class="fc-big jp">${k.k}</div>
+            <div class="fc-sub">Bộ: $${k.rad} ($${k.rn}) · ${k.st} nét</div>
+            <span class="fc-hint">Nhấn để lật 👆</span>
+          </div>
+          <div class="fc-back">
+            <div class="fc-b-char jp">${k.k}</div>
+            <div class="fc-b-vi">${k.vi}</div>
+            <div class="fc-readings">
+              $${k.on?`<span class="fon">音: $${k.on}</span>`:''}
+              $${k.kun?`<span class="fkn">訓: $${k.kun.replace(/-/g,'')}</span>`:''}
+            </div>
+            ${k.w[0]?`<div class="fc-ex">
+              <div class="fex-w jp">${k.w[0][0]}</div>
+              <div class="fex-r jp">${k.w[0][1]}</div>
+              <div class="fex-v">${k.w[0][2]}</div>
+            </div>`:''}
+            $${k.tip?`<div class="fc-tip">💡 $${k.tip}</div>`:''}
+            <span class="fc-hint">Nhấn để lật lại ↩️</span>
+          </div>
+        </div>
+      </div>
+      <div class="fc-ctrls">
+        <button class="fcc fcc-p" onclick="fcPrev()">⬅️ Trước</button>
+        <button class="fcc fcc-hd" onclick="fcMark('hard')">🔴 Khó</button>
+        <button class="fcc fcc-kn" onclick="fcMark('known')">✅ Thuộc</button>
+        <button class="fcc fcc-nx" onclick="fcNext()">Tiếp ➡️</button>
+      </div>
+      <div class="fc-sc">Phím tắt: <kbd>Space</kbd> lật · <kbd>←</kbd><kbd>→</kbd> chuyển · <kbd>K</kbd> thuộc · <kbd>H</kbd> khó</div>
+    </div>`;
+}
+
+function buildFCDeck(){
+  let ids;
+  if(FC.src==='known') ids=getKnown();
+  else if(FC.src==='hard') ids=getHard();
+  else if(FC.src==='new') ids=KANJI.filter(k=>!learned[k.id]&&!marked[k.id]).map(k=>k.id);
+  else ids=KANJI.map(k=>k.id);
+  if(FC.grpFilter.length) ids=ids.filter(id=>{
+    const k=KANJI.find(x=>x.id===id);
+    return k&&FC.grpFilter.includes(k.g);
+  });
+  return ids;
+}
+
+function flipCard(){
+  FC.flipped=!FC.flipped;
+  const c=document.getElementById('fccard');
+  if(c) c.classList.toggle('flipped',FC.flipped);
+}
+
+function fcNext(){
+  FC.flipped=false;
+  FC.idx=Math.min(FC.idx+1,FC.deck.length-1);
+  renderFlashcard(document.getElementById('main'));
+}
+
+function fcPrev(){
+  FC.flipped=false;
+  FC.idx=Math.max(FC.idx-1,0);
+  renderFlashcard(document.getElementById('main'));
+}
+
+function fcMark(type){
+  const id=FC.deck[FC.idx];
+  if(type==='known'){learned[id]=true;marked[id]=false;}
+  else if(type==='hard'){marked[id]=true;learned[id]=false;}
+  localStorage.setItem('kn3_learned',JSON.stringify(learned));
+  localStorage.setItem('kn3_marked',JSON.stringify(marked));
+  updateHeader();
+  fcNext();
+}
+
+function fcChangeSrc(src){
+  FC.src=src;
+  FC.idx=0;
+  FC.flipped=false;
+  FC.deck=buildFCDeck();
+  renderFlashcard(document.getElementById('main'));
+}
+
+function fcShuffle(){
+  FC.deck=shuffle(FC.deck);
+  FC.idx=0;
+  FC.flipped=false;
+  renderFlashcard(document.getElementById('main'));
+}
+
+// ═══════════════════════════════════════════════════════
+// 🎯 QUIZ SETUP
+// ═══════════════════════════════════════════════════════
+function renderQuizSetup(M){
+  const allC=KANJI.length;
+  const knC=getKnown().length;
+  const hdC=getHard().length;
+  const nwC=allC-knC-hdC;
+  const canStart=buildQuizPool().length>=4;
+  M.innerHTML=`
+    <div class="qz-wrap">
+      <div class="qz-head">
+        <div style="font-size:2rem">🎯</div>
+        <h2>Quiz Kanji N3</h2>
+        <p>Kiểm tra kiến thức Kanji của bạn</p>
+      </div>
+      <div class="qz-stats">
+        <div class="qzs sa"><strong>${allC}</strong><span>Tổng</span></div>
+        <div class="qzs sk"><strong>${knC}</strong><span>✅ Thuộc</span></div>
+        <div class="qzs sh"><strong>${hdC}</strong><span>🔴 Khó</span></div>
+        <div class="qzs su"><strong>${nwC}</strong><span>⬜ Mới</span></div>
+      </div>
+      ${!canStart?`<div class="qz-warn">
+        ⚠️ Cần ít nhất <strong>4 kanji</strong> từ nguồn đã chọn để bắt đầu quiz.<br>
+        Hãy <strong>đánh dấu</strong> thêm kanji đã học hoặc chọn nguồn khác.
+      </div>`:''}
+
+      <!-- Nguồn học -->
+      <div class="setup-box">
+        <h3>📚 Nguồn kanji</h3>
+        <div class="sopts">
+          ${[
+            {v:'all',l:`🔵 Tất cả (${allC})`},
+            {v:'known',l:`✅ Đã thuộc (${knC})`},
+            {v:'hard',l:`🔴 Khó (${hdC})`},
+            {v:'new',l:`⬜ Chưa học (${nwC})`},
+            {v:'mixed',l:'🎲 Hỗn hợp'}
+          ].map(s=>`<button class="sopt ${QZ.src===s.v?'act':''}"
+            onclick="qzSetSrc('${s.v}')">${s.l}</button>`).join('')}
+        </div>
+      </div>
+
+      <!-- Loại câu hỏi -->
+      <div class="setup-box">
+        <h3>❓ Loại câu hỏi</h3>
+        <div class="sopts" style="margin-bottom:8px">
+          ${[
+            {v:'k2vi',l:'漢字 → Nghĩa VN'},
+            {v:'vi2k',l:'Nghĩa → 漢字'},
+            {v:'read2k',l:'Cách đọc → 漢字'},
+            {v:'k2read',l:'漢字 → Cách đọc'},
+            {v:'word',l:'📝 Từ vựng'}
+          ].map(t=>`<button class="sopt ${QZ.qTypes.includes(t.v)?'act':''}"
+            onclick="qzToggleType('${t.v}')">${t.l}</button>`).join('')}
+        </div>
+        <div style="font-size:.74rem;color:var(--muted);background:var(--bg3);padding:8px 10px;border-radius:6px;line-height:1.9">
+          ${QZ.qTypes.includes('k2vi')?'• <strong>漢字 → Nghĩa</strong>: Nhìn chữ Hán đoán nghĩa VN<br>':''}
+          ${QZ.qTypes.includes('vi2k')?'• <strong>Nghĩa → 漢字</strong>: Đọc nghĩa VN chọn chữ Hán<br>':''}
+          ${QZ.qTypes.includes('read2k')?'• <strong>Đọc → 漢字</strong>: Thấy cách đọc romaji chọn chữ<br>':''}
+          ${QZ.qTypes.includes('k2read')?'• <strong>漢字 → Đọc</strong>: Nhìn chữ chọn cách đọc<br>':''}
+          ${QZ.qTypes.includes('word')?'• <strong>Từ vựng</strong>: Nhìn từ ghép đoán nghĩa':''}
+        </div>
+      </div>
+
+      <!-- Số câu -->
+      <div class="setup-box">
+        <h3>🔢 Số câu hỏi</h3>
+        <div class="sopts">
+          ${[10,20,30,50,0].map(n=>`
+            <button class="sopt ${QZ.count===n||(!QZ.count&&n===20)?'act':''}"
+              onclick="qzSetCount(${n})">${n===0?'Tất cả':`${n} câu`}</button>`).join('')}
+        </div>
+      </div>
+
+      <!-- Hẹn giờ -->
+      <div class="setup-box">
+        <h3>⏱️ Hẹn giờ mỗi câu</h3>
+        <div class="sopts">
+          ${[0,10,15,20,30].map(t=>`
+            <button class="sopt ${QZ.timePerQ===t?'act':''}"
+              onclick="qzSetTime(${t})">${t===0?'Không giới hạn':`${t} giây`}</button>`).join('')}
+        </div>
+      </div>
+
+      <!-- Lọc nhóm -->
+      <div class="setup-box">
+        <h3>🗂️ Lọc theo nhóm <span style="color:var(--muted);font-weight:400">(tùy chọn)</span></h3>
+        <div class="sa-row">
+          <button class="sabtn" onclick="qzSelectAllGrp(true)">✓ Chọn tất cả</button>
+          <button class="sabtn" onclick="qzSelectAllGrp(false)">✗ Bỏ chọn</button>
+        </div>
+        <div class="grp-checks">
+          ${GROUPS.map(g=>{
+            const cnt=getKanjiByGroup(g.id).length;
+            const on=QZ.grpFilter.length===0||QZ.grpFilter.includes(g.id);
+            return `<div class="gcc ${on?'on':''}" onclick="qzToggleGrp('${g.id}')">
+              <span>${g.icon}</span>
+              <span>${g.name}</span>
+              <span class="gsc">${cnt}</span>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>
+
+      <!-- Lịch sử -->
+      ${QZ_HISTORY.length?`
+      <div class="setup-box">
+        <h3>📜 Lịch sử gần đây</h3>
+        ${QZ_HISTORY.slice(-5).reverse().map(h=>`
+          <div class="history-item" style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--bg3);font-size:.74rem">
+            <span style="color:var(--muted);flex:1">${new Date(h.time).toLocaleDateString('vi')}</span>
+            <span style="background:var(--bg3);padding:2px 7px;border-radius:4px;font-size:.65rem">${h.src}</span>
+            <span style="font-weight:700;color:${h.pct>=70?'var(--green)':h.pct>=50?'var(--yellow)':'var(--red)'}">${h.correct}/${h.total} (${h.pct}%)</span>
+            <span style="color:var(--muted)">${Math.floor(h.duration/60)}p${h.duration%60}s</span>
+          </div>`).join('')}
+        <button style="background:none;border:none;color:var(--muted);font-size:.7rem;text-decoration:underline;cursor:pointer;margin-top:6px"
+          onclick="QZ_HISTORY=[];localStorage.removeItem('kn3_qhist');renderQuizSetup(document.getElementById('main'))">
+          🗑️ Xóa lịch sử
+        </button>
+      </div>`:''}
+
+      <button class="start-btn" onclick="startQuiz()" ${!canStart?'disabled':''}>
+        🚀 Bắt đầu Quiz
+      </button>
+    </div>`;
+}
+
+// Quiz config setters
+if(!QZ.count) QZ.count=20;
+if(!QZ.timePerQ) QZ.timePerQ=0;
+
+function qzSetSrc(src){QZ.src=src;renderQuizSetup(document.getElementById('main'));}
+function qzToggleType(t){
+  const i=QZ.qTypes.indexOf(t);
+  if(i>=0){if(QZ.qTypes.length>1)QZ.qTypes.splice(i,1);}
+  else QZ.qTypes.push(t);
+  renderQuizSetup(document.getElementById('main'));
+}
+function qzSetCount(n){QZ.count=n;renderQuizSetup(document.getElementById('main'));}
+function qzSetTime(t){QZ.timePerQ=t;renderQuizSetup(document.getElementById('main'));}
+function qzToggleGrp(gid){
+  if(QZ.grpFilter.length===0) QZ.grpFilter=GROUPS.map(g=>g.id);
+  const i=QZ.grpFilter.indexOf(gid);
+  if(i>=0){if(QZ.grpFilter.length>1)QZ.grpFilter.splice(i,1);}
+  else QZ.grpFilter.push(gid);
+  renderQuizSetup(document.getElementById('main'));
+}
+function qzSelectAllGrp(all){
+  QZ.grpFilter=all?[]:[];
+  renderQuizSetup(document.getElementById('main'));
+}
+
+function buildQuizPool(){
+  let pool;
+  if(QZ.src==='known') pool=KANJI.filter(k=>learned[k.id]);
+  else if(QZ.src==='hard') pool=KANJI.filter(k=>marked[k.id]);
+  else if(QZ.src==='new') pool=KANJI.filter(k=>!learned[k.id]&&!marked[k.id]);
+  else if(QZ.src==='mixed'){
+    const kn=KANJI.filter(k=>learned[k.id]);
+    const hd=KANJI.filter(k=>marked[k.id]);
+    const nw=KANJI.filter(k=>!learned[k.id]&&!marked[k.id]);
+    const take=(arr,n)=>shuffle(arr).slice(0,n);
+    pool=[...take(kn,Math.ceil(kn.length*.5)),...take(hd,hd.length),...take(nw,Math.ceil(nw.length*.3))];
+  }
+  else pool=[...KANJI];
+  if(QZ.grpFilter.length>0) pool=pool.filter(k=>QZ.grpFilter.includes(k.g));
+  return pool;
+}
+
+// ═══════════════════════════════════════════════════════
+// 🎯 BUILD QUESTIONS
+// ═══════════════════════════════════════════════════════
+function buildQuestion(k, allKanji, type){
+  // Get 3 wrong choices (different from correct)
+  const wrongs=shuffle(allKanji.filter(x=>x.id!==k.id));
+  const q={k, type, choices:[], correctIdx:0};
+
+  if(type==='k2vi'){
+    // Show kanji → choose Vietnamese meaning
+    q.question=k.k;
+    q.questionLabel='Kanji này có nghĩa là?';
+    q.questionClass='jp';
+    const correct=k.vi;
+    const wrongChoices=wrongs.slice(0,3).map(x=>x.vi);
+    const allChoices=shuffle([correct,...wrongChoices]);
+    q.choices=allChoices;
+    q.correctIdx=allChoices.indexOf(correct);
+    q.choiceClass='';
+  }
+  else if(type==='vi2k'){
+    // Show Vietnamese → choose kanji
+    q.question=k.vi;
+    q.questionLabel='Chữ Hán nào có nghĩa này?';
+    q.questionClass='';
+    const correct=k.k;
+    const wrongChoices=wrongs.slice(0,3).map(x=>x.k);
+    const allChoices=shuffle([correct,...wrongChoices]);
+    q.choices=allChoices;
+    q.correctIdx=allChoices.indexOf(correct);
+    q.choiceClass='jp';
+  }
+  else if(type==='read2k'){
+    // Show reading → choose kanji
+    const reading=(k.on||k.kun||'').replace(/-/g,'');
+    q.question=reading;
+    q.questionLabel='Cách đọc này là của chữ nào?';
+    q.questionClass='jp';
+    const correct=k.k;
+    const wrongChoices=wrongs.slice(0,3).map(x=>x.k);
+    const allChoices=shuffle([correct,...wrongChoices]);
+    q.choices=allChoices;
+    q.correctIdx=allChoices.indexOf(correct);
+    q.choiceClass='jp';
+  }
+  else if(type==='k2read'){
+    // Show kanji → choose reading
+    q.question=k.k;
+    q.questionLabel='Chữ này đọc là?';
+    q.questionClass='jp';
+    const correct=(k.on||k.kun||'').replace(/-/g,'');
+    const wrongChoices=wrongs.slice(0,3).map(x=>(x.on||x.kun||'').replace(/-/g,''));
+    const allChoices=shuffle([correct,...wrongChoices]);
+    q.choices=allChoices;
+    q.correctIdx=allChoices.indexOf(correct);
+    q.choiceClass='jp';
+    q.questionSub=k.vi;
+  }
+  else if(type==='word'){
+    // Show compound word → choose meaning
+    if(!k.w||!k.w.length) return buildQuestion(k,allKanji,'k2vi');
+    const word=rand(k.w);
+    q.question=word[0];
+    q.questionLabel=`${k.k} → từ này nghĩa là?`;
+    q.questionClass='jp';
+    q.questionSub=`(${word[1]})`;
+    const correct=word[2];
+    const wrongChoices=shuffle(
+      wrongs.flatMap(x=>x.w||[]).filter(w=>w[2]!==correct)
+    ).slice(0,3).map(w=>w[2]);
+    if(wrongChoices.length<3) return buildQuestion(k,allKanji,'k2vi');
+    const allChoices=shuffle([correct,...wrongChoices]);
+    q.choices=allChoices;
+    q.correctIdx=allChoices.indexOf(correct);
+    q.choiceClass='';
+  }
+  return q;
+}
+
+function startQuiz(){
+  const pool=buildQuizPool();
+  if(pool.length<4){alert('Cần ít nhất 4 kanji!');return;}
+  const shuffled=shuffle(pool);
+  const count=QZ.count===0?shuffled.length:Math.min(QZ.count,shuffled.length);
+  const selected=shuffled.slice(0,count);
+  QZ.questions=selected.map(k=>{
+    const type=rand(QZ.qTypes);
+    return buildQuestion(k,pool,type);
+  });
+  QZ.qIdx=0;
+  QZ.score=0;
+  QZ.streak=0;
+  QZ.wrong=[];
+  QZ.skipped=[];
+  QZ.phase='play';
+  QZ.startTime=Date.now();
+  QZ.answered=false;
+  renderContent();
+}
+
+// ═══════════════════════════════════════════════════════
+// 🎯 QUIZ PLAY
+// ═══════════════════════════════════════════════════════
+function renderQuizPlay(M){
+  if(QZ.qIdx>=QZ.questions.length){endQuiz();return;}
+  const q=QZ.questions[QZ.qIdx];
+  const pct=Math.round((QZ.qIdx/QZ.questions.length)*100);
+  const typeLabels={k2vi:'漢→意',vi2k:'意→漢',read2k:'読→漢',k2read:'漢→読',word:'単語'};
+  const g=GROUPS.find(x=>x.id===q.k.g)||{color:'#8b5cf6',icon:''};
+
+  M.innerHTML=`
+    <div class="qq-wrap">
+      <div class="qq-top">
+        <button class="qq-exit" onclick="exitQuiz()">✕ Thoát</button>
+        <div class="qq-ptxt">Câu <strong>${QZ.qIdx+1}</strong>/${QZ.questions.length}</div>
+        <div class="qq-meta">
+          <span class="qq-sc">✅ ${QZ.score}</span>
+          <span class="qq-str">${QZ.streak>1?`🔥${QZ.streak}`:''}</span>
+          ${QZ.timePerQ?`<span class="qq-tim" id="qtimer">${QZ.timePerQ}s</span>`:''}
+        </div>
+      </div>
+      <div class="qq-pb"><div class="qq-pf" style="width:${pct}%"></div></div>
+      <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap">
+        <span class="kbadge" style="border-color:${g.color};color:${g.color}">${g.icon} ${q.k.g?GROUPS.find(x=>x.id===q.k.g)?.name||'':''}
+        </span>
+        <span style="background:var(--bg3);padding:2px 9px;border-radius:4px;font-size:.68rem;color:var(--muted)">${typeLabels[q.type]||''}</span>
+      </div>
+      <div class="qq-qcard">
+        <div class="qq-ql">${q.questionLabel}</div>
+        <div class="qq-qm ${q.questionClass==='jp'?'jp':''}">${q.question}</div>
+        ${q.questionSub?`<div class="qq-qs">${q.questionSub}</div>`:''}
+      </div>
+      <div class="qq-choices" id="choices">
+        ${q.choices.map((c,i)=>`
+          <button class="qch" id="qch${i}" onclick="answerQuiz(${i})">
+            <span class="ql">${['A','B','C','D'][i]}</span>
+            <span class="qt ${q.choiceClass==='jp'?'jp':''}">${c}</span>
+          </button>`).join('')}
+      </div>
+      <button class="qq-skip" onclick="skipQuestion()">⏭ Bỏ qua câu này</button>
+      <div id="qfb"></div>
+    </div>`;
+
+  // Start timer if set
+  if(QZ.timePerQ>0){
+    let t=QZ.timePerQ;
+    QZ.timer=setInterval(()=>{
+      t--;
+      const el=document.getElementById('qtimer');
+      if(el){
+        el.textContent=t+'s';
+        if(t<=5) el.style.color='var(--red)';
+      }
+      if(t<=0){clearInterval(QZ.timer);autoSkip();}
+    },1000);
+  }
+}
+
+function autoSkip(){
+  if(QZ.answered) return;
+  clearInterval(QZ.timer);
+  const q=QZ.questions[QZ.qIdx];
+  QZ.skipped.push(q.k.id);
+  QZ.streak=0;
+  showFeedback('skip', null, q);
+}
+
+function answerQuiz(idx){
+  if(QZ.answered) return;
+  QZ.answered=true;
+  clearInterval(QZ.timer);
+  const q=QZ.questions[QZ.qIdx];
+  const correct=idx===q.correctIdx;
+  // Disable all buttons
+  ['A','B','C','D'].forEach((_,i)=>{
+    const b=document.getElementById(`qch${i}`);
+    if(b) b.disabled=true;
+  });
+  // Mark correct/wrong
+  const cb=document.getElementById(`qch${q.correctIdx}`);
+  if(cb) cb.classList.add('correct');
+  if(!correct){
+    const wb=document.getElementById(`qch${idx}`);
+    if(wb) wb.classList.add('wrong');
+    QZ.wrong.push(q.k.id);
+    QZ.streak=0;
+  } else {
+    QZ.score++;
+    QZ.streak++;
+    // Auto-mark as known if answered correctly 2+ times
+  }
+  showFeedback(correct?'ok':'ng', idx, q);
+}
+
+function skipQuestion(){
+  if(QZ.answered) return;
+  clearInterval(QZ.timer);
+  QZ.answered=true;
+  const q=QZ.questions[QZ.qIdx];
+  QZ.skipped.push(q.k.id);
+  QZ.streak=0;
+  // Show correct answer
+  const cb=document.getElementById(`qch${q.correctIdx}`);
+  if(cb) cb.classList.add('correct');
+  ['A','B','C','D'].forEach((_,i)=>{
+    const b=document.getElementById(`qch${i}`);
+    if(b) b.disabled=true;
+  });
+  showFeedback('skip', null, q);
+}
+
+function showFeedback(result, chosenIdx, q){
+  const fb=document.getElementById('qfb');
+  if(!fb) return;
+  const g=GROUPS.find(x=>x.id===q.k.g)||{};
+  const skipBtn=document.querySelector('.qq-skip');
+  if(skipBtn) skipBtn.style.display='none';
+
+  let title, cls;
+  if(result==='ok'){title=`✅ Chính xác! ${QZ.streak>2?'🔥 +'+QZ.streak+' streak!':''}`;cls='ok';}
+  else if(result==='ng'){title='❌ Sai rồi!';cls='ng';}
+  else{title='⏭ Đã bỏ qua';cls='sk';}
+
+  const correctAns=result!=='ok'?`<div class="fb-a">
+    <strong>Đáp án đúng:</strong>
+    <span class="${q.choiceClass==='jp'?'jp':''}" style="${q.choiceClass==='jp'?'font-family:\'Noto Sans JP\',sans-serif':''}">${q.choices[q.correctIdx]}</span>
+  </div>`:'';
+
+  fb.innerHTML=`<div class="qq-fb ${cls}">
+    <div class="fb-t">${title}</div>
+    ${correctAns}
+    <div class="fb-box">
+      <span class="fb-kch jp">${q.k.k}</span>
+      <span class="fb-kvi">${q.k.vi}</span>
+      <div class="fb-krd">
+        ${q.k.on?`<span class="fon2">音: ${q.k.on}</span> `:''}
+        ${q.k.kun?`<span class="fkn2">訓: ${q.k.kun.replace(/-/g,'')}</span>`:''}
+      </div>
+      ${q.k.tip?`<div class="fb-ktip">💡 ${q.k.tip}</div>`:''}
+      ${q.k.w&&q.k.w[0]?`<div class="fb-kex">
+        <span class="fej jp">${q.k.w[0][0]}</span>
+        <span class="fej jp" style="color:var(--blue);margin:0 5px">${q.k.w[0][1]}</span>
+        <span class="fev">${q.k.w[0][2]}</span>
+      </div>`:''}
+    </div>
+    <button class="fb-nx" onclick="nextQuestion()">
+      ${QZ.qIdx+1<QZ.questions.length?'Câu tiếp theo →':'🏁 Xem kết quả'}
+    </button>
+  </div>`;
+}
+
+function nextQuestion(){
+  QZ.qIdx++;
+  QZ.answered=false;
+  clearInterval(QZ.timer);
+  if(QZ.qIdx>=QZ.questions.length){endQuiz();}
+  else{renderQuizPlay(document.getElementById('main'));}
+}
+
+function exitQuiz(){
+  clearInterval(QZ.timer);
+  QZ.phase='setup';
+  QZ.answered=false;
+  renderContent();
+}
+
+function endQuiz(){
+  clearInterval(QZ.timer);
+  QZ.phase='result';
+  const duration=Math.round((Date.now()-QZ.startTime)/1000);
+  const total=QZ.questions.length;
+  const pct=total?Math.round(QZ.score/total*100):0;
+  // Save to history
+  QZ_HISTORY.push({
+    time:Date.now(),
+    src:QZ.src,
+    correct:QZ.score,
+    total,
+    pct,
+    duration,
+    wrong:QZ.wrong.length,
+    skipped:QZ.skipped.length
+  });
+  if(QZ_HISTORY.length>20) QZ_HISTORY=QZ_HISTORY.slice(-20);
+  localStorage.setItem('kn3_qhist',JSON.stringify(QZ_HISTORY));
+  renderContent();
+}
+
+// ═══════════════════════════════════════════════════════
+// 🏆 QUIZ RESULT
+// ═══════════════════════════════════════════════════════
+function renderQuizResult(M){
+  const total=QZ.questions.length;
+  const pct=total?Math.round(QZ.score/total*100):0;
+  const duration=Math.round((Date.now()-QZ.startTime)/1000);
+  const {medal,grade,color}=gradeInfo(pct);
+  const wrongKanji=[...new Set(QZ.wrong)].map(id=>KANJI.find(k=>k.id===id)).filter(Boolean);
+  const skipKanji=[...new Set(QZ.skipped)].map(id=>KANJI.find(k=>k.id===id)).filter(Boolean);
+
+  // Count question types
+  const typeCounts={};
+  const typeCorrects={};
+  QZ.questions.forEach((q,i)=>{
+    typeCounts[q.type]=(typeCounts[q.type]||0)+1;
+    if(!QZ.wrong.includes(q.k.id)&&!QZ.skipped.includes(q.k.id)){
+      typeCorrects[q.type]=(typeCorrects[q.type]||0)+1;
+    }
+  });
+
+  M.innerHTML=`
+    <div class="res-wrap">
+      <div class="res-hero">
+        <span class="res-m">${medal}</span>
+        <div class="res-g" style="color:${color}">${grade}</div>
+        <div class="res-big" style="color:${color}">${QZ.score}<span style="font-size:1.5rem;color:var(--muted)">/${total}</span></div>
+        <div class="res-pct">${pct}% chính xác</div>
+        <div class="res-bw"><div class="res-bf" style="width:${pct}%;background:${color}"></div></div>
+        <div class="res-metas">
+          <span>⏱ ${Math.floor(duration/60)}p ${duration%60}s</span>
+          <span>❌ ${QZ.wrong.length} sai</span>
+          <span>⏭ ${QZ.skipped.length} bỏ qua</span>
+          <span>🔥 Streak tối đa: ${QZ.streak}</span>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+          ${Object.entries(typeCounts).map(([t,cnt])=>{
+            const cl=typeCorrects[t]||0;
+            const tp={k2vi:'漢→意',vi2k:'意→漢',read2k:'読→漢',k2read:'漢→読',word:'単語'}[t]||t;
+            return `<span style="background:var(--bg3);padding:2px 9px;border-radius:5px;font-size:.68rem;color:var(--muted)">
+              ${tp}: ${cl}/${cnt}
+            </span>`;
+          }).join('')}
+        </div>
+      </div>
+
+      <div class="res-btns">
+        <button class="rb pri" onclick="retryQuiz()">🔄 Làm lại</button>
+        <button class="rb" onclick="retryWrong()" ${wrongKanji.length<4?'disabled title="Cần ít nhất 4 câu sai"':''}>
+          ❌ Ôn sai (${wrongKanji.length})
+        </button>
+        <button class="rb" onclick="QZ.phase='setup';renderContent()">⚙️ Cài lại</button>
+      </div>
+
+      <!-- Đánh dấu sai là khó -->
+      ${wrongKanji.length?`
+      <div class="res-section">
+        <div class="rs-hd" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'block':'none'">
+          ❌ Trả lời sai (${wrongKanji.length})
+          <div style="display:flex;gap:7px;align-items:center">
+            <button onclick="event.stopPropagation();markAllHard()" 
+              style="font-size:.68rem;padding:3px 9px;border-radius:4px;border:1px solid var(--red);background:rgba(239,68,68,.12);color:var(--red);cursor:pointer">
+              🔴 Đánh dấu tất cả là khó
+            </button>
+            <span>▼</span>
+          </div>
+        </div>
+        <div class="rs-bd">
+          ${wrongKanji.map(k=>`
+            <div class="ri">
+              <div class="ri-ch jp">${k.k}</div>
+              <div class="ri-in">
+                <div class="ri-vi">${k.vi}</div>
+                <div class="ri-rd">${k.on||''}${k.kun?'·'+k.kun.replace(/-/g,''):''}</div>
+              </div>
+              <button onclick="toggleLearned('hard','${k.id}',this)"
+                style="font-size:.67rem;padding:2px 7px;border-radius:4px;
+                  border:1px solid ${marked[k.id]?'var(--red)':'var(--bg3)'};
+                  background:${marked[k.id]?'rgba(239,68,68,.12)':'var(--bg3)'};
+                  color:${marked[k.id]?'var(--red)':'var(--muted)'};cursor:pointer">
+                ${marked[k.id]?'🔴 Khó':'⚐ Khó'}
+              </button>
+            </div>`).join('')}
+        </div>
+      </div>`:''}
+
+      <!-- Bỏ qua -->
+      ${skipKanji.length?`
+      <div class="res-section">
+        <div class="rs-hd" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'block':'none'">
+          ⏭ Đã bỏ qua (${skipKanji.length}) <span>▼</span>
+        </div>
+        <div class="rs-bd">
+          ${skipKanji.map(k=>`
+            <div class="ri">
+              <div class="ri-ch jp">${k.k}</div>
+              <div class="ri-in">
+                <div class="ri-vi">${k.vi}</div>
+                <div class="ri-rd">${k.on||''}${k.kun?'·'+k.kun.replace(/-/g,''):''}</div>
+              </div>
+            </div>`).join('')}
+        </div>
+      </div>`:''}
+
+      <!-- Đúng hết -->
+      ${pct===100?`<div style="text-align:center;padding:20px;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);border-radius:10px;margin-top:10px">
+        <div style="font-size:2rem">🎉</div>
+        <div style="font-weight:700;color:var(--green);margin-top:5px">Hoàn hảo! Tất cả đều đúng!</div>
+      </div>`:''}
+    </div>`;
+  // Animate progress bar
+  setTimeout(()=>{
+    const bf=document.querySelector('.res-bf');
+    if(bf) bf.style.width=pct+'%';
+  },100);
+}
+
+function retryQuiz(){
+  QZ.qIdx=0;
+  QZ.score=0;
+  QZ.streak=0;
+  QZ.wrong=[];
+  QZ.skipped=[];
+  QZ.phase='play';
+  QZ.startTime=Date.now();
+  QZ.answered=false;
+  QZ.questions=shuffle(QZ.questions);
+  renderContent();
+}
+
+function retryWrong(){
+  const wrongIds=[...new Set(QZ.wrong)];
+  if(wrongIds.length<4){alert('Cần ít nhất 4 câu sai!');return;}
+  const wrongKanji=wrongIds.map(id=>KANJI.find(k=>k.id===id)).filter(Boolean);
+  const pool=buildQuizPool();
+  QZ.questions=wrongKanji.map(k=>{
+    const type=rand(QZ.qTypes);
+    return buildQuestion(k,pool.length>=4?pool:KANJI,type);
+  });
+  QZ.questions=shuffle(QZ.questions);
+  QZ.qIdx=0;
+  QZ.score=0;
+  QZ.streak=0;
+  QZ.wrong=[];
+  QZ.skipped=[];
+  QZ.phase='play';
+  QZ.startTime=Date.now();
+  QZ.answered=false;
+  renderContent();
+}
+
+function markAllHard(){
+  QZ.wrong.forEach(id=>{marked[id]=true;learned[id]=false;});
+  localStorage.setItem('kn3_marked',JSON.stringify(marked));
+  localStorage.setItem('kn3_learned',JSON.stringify(learned));
+  updateHeader();
+  renderQuizResult(document.getElementById('main'));
+}
+
+function toggleLearned(type, id, btn){
+  if(type==='hard'){
+    marked[id]=!marked[id];
+    if(marked[id]) learned[id]=false;
+    btn.style.borderColor=marked[id]?'var(--red)':'var(--bg3)';
+    btn.style.background=marked[id]?'rgba(239,68,68,.12)':'var(--bg3)';
+    btn.style.color=marked[id]?'var(--red)':'var(--muted)';
+    btn.textContent=marked[id]?'🔴 Khó':'⚐ Khó';
+  }
+  localStorage.setItem('kn3_marked',JSON.stringify(marked));
+  localStorage.setItem('kn3_learned',JSON.stringify(learned));
+  updateHeader();
+}
+
+// ═══════════════════════════════════════════════════════
+// 📊 STATS
+// ═══════════════════════════════════════════════════════
+function renderStats(M){
+  const total=KANJI.length;
+  const knownList=getKnown();
+  const hardList=getHard();
+  const newList=KANJI.filter(k=>!learned[k.id]&&!marked[k.id]).map(k=>k.id);
+  const knPct=Math.round(knownList.length/total*100);
+  const hdPct=Math.round(hardList.length/total*100);
+  const qHistory=QZ_HISTORY;
+  const avgScore=qHistory.length?
+    Math.round(qHistory.reduce((s,h)=>s+h.pct,0)/qHistory.length):0;
+
+  M.innerHTML=`
+    <div class="sec-title">📊 Thống kê học tập</div>
+
+    <!-- Overview -->
+    <div class="st-grid">
+      <div class="stc c1"><strong>${total}</strong><span>Tổng Kanji N3</span></div>
+      <div class="stc c2"><strong>${knownList.length}</strong><span>✅ Đã thuộc (${knPct}%)</span></div>
+      <div class="stc c3"><strong>${hardList.length}</strong><span>🔴 Đang khó (${hdPct}%)</span></div>
+      <div class="stc c4"><strong>${newList.length}</strong><span>⬜ Chưa học</span></div>
+      <div class="stc c5"><strong>${qHistory.length}</strong><span>Lần quiz</span></div>
+      <div class="stc c1"><strong>${avgScore}%</strong><span>Điểm TB quiz</span></div>
+    </div>
+
+    <!-- Overall Progress Bar -->
+    <div style="background:var(--bg2);border:1px solid var(--bg3);border-radius:10px;padding:14px;margin-bottom:16px">
+      <div style="display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted);margin-bottom:8px">
+        <span>Tiến độ tổng thể</span><span>${knownList.length}/${total}</span>
+      </div>
+      <div style="height:10px;background:var(--bg3);border-radius:99px;overflow:hidden;display:flex">
+        <div style="width:${knPct}%;background:var(--green);height:100%;transition:width .8s"></div>
+        <div style="width:${hdPct}%;background:var(--red);height:100%;transition:width .8s"></div>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:7px;font-size:.68rem;color:var(--muted)">
+        <span>🟢 Thuộc ${knPct}%</span>
+        <span>🔴 Khó ${hdPct}%</span>
+        <span>⬜ Chưa học ${100-knPct-hdPct}%</span>
+      </div>
+    </div>
+
+    <!-- Progress by group -->
+    <div class="sec-title" style="font-size:.9rem">Tiến độ theo nhóm</div>
+    <div class="gpl">
+      ${GROUPS.map(g=>{
+        const {count,total:t,pct}=getGroupProgress(g.id);
+        return `<div class="gpl-i">
+          <span class="gpl-ic">${g.icon}</span>
+          <span class="gpl-n">${g.name}</span>
+          <div class="gpl-b"><div class="gpl-f" style="width:${pct}%;background:${g.color}"></div></div>
+          <span class="gpl-p" style="color:${g.color}">${pct}%</span>
+          <span style="font-size:.66rem;color:var(--muted);min-width:40px;text-align:right">${count}/${t}</span>
+        </div>`;
+      }).join('')}
+    </div>
+
+    <!-- Quiz History Chart -->
+    ${qHistory.length>=2?`
+    <div class="sec-title" style="font-size:.9rem">Lịch sử Quiz (${qHistory.length} lần)</div>
+    <div style="background:var(--bg2);border:1px solid var(--bg3);border-radius:10px;padding:14px;margin-bottom:16px">
+      <div style="display:flex;align-items:flex-end;gap:4px;height:80px;margin-bottom:8px">
+        ${qHistory.slice(-15).map(h=>{
+          const barH=Math.max(4,Math.round(h.pct*0.8));
+          const c=h.pct>=70?'var(--green)':h.pct>=50?'var(--yellow)':'var(--red)';
+          return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:2px">
+            <div style="width:100%;height:${barH}px;background:${c};border-radius:3px 3px 0 0;
+              cursor:pointer" title="${h.pct}% · ${h.correct}/${h.total}"></div>
+          </div>`;
+        }).join('')}
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:.65rem;color:var(--muted)">
+        <span>← Cũ hơn</span><span>Mới nhất →</span>
+      </div>
+    </div>`:''}
+
+    <!-- Known Kanji List -->
+    ${knownList.length?`
+    <div class="res-section">
+      <div class="rs-hd" onclick="toggleSection(this)">
+        ✅ Kanji đã thuộc (${knownList.length}) <span>▼</span>
+      </div>
+      <div class="rs-bd" style="display:none">
+        <div style="display:flex;flex-wrap:wrap;gap:5px;padding:5px 3px">
+          ${knownList.map(id=>{
+            const k=KANJI.find(x=>x.id===id);
+            return k?`<span class="jp" style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.3);
+              padding:3px 8px;border-radius:6px;cursor:pointer;font-size:1rem;font-weight:700"
+              onclick="viewKanji('${id}');switchTab('browse')" title="${k.vi}">${k.k}</span>`:'';
+          }).join('')}
+        </div>
+      </div>
+    </div>`:''}
+
+    <!-- Hard Kanji -->
+    ${hardList.length?`
+    <div class="res-section">
+      <div class="rs-hd" onclick="toggleSection(this)">
+        🔴 Kanji đang khó (${hardList.length}) <span>▼</span>
+      </div>
+      <div class="rs-bd" style="display:none">
+        <div style="display:flex;flex-wrap:wrap;gap:5px;padding:5px 3px">
+          ${hardList.map(id=>{
+            const k=KANJI.find(x=>x.id===id);
+            return k?`<span class="jp" style="background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.3);
+              padding:3px 8px;border-radius:6px;cursor:pointer;font-size:1rem;font-weight:700"
+              onclick="viewKanji('${id}');switchTab('browse')" title="${k.vi}">${k.k}</span>`:'';
+          }).join('')}
+        </div>
+        <button onclick="startHardDrill()"
+          style="margin-top:10px;padding:7px 14px;background:rgba(239,68,68,.15);color:var(--red);
+            border:1px solid var(--red);border-radius:7px;font-size:.78rem;font-weight:600;cursor:pointer">
+          🔴 Ôn kanji khó ngay
+        </button>
+      </div>
+    </div>`:''}
+
+    <!-- Reset All -->
+    <div style="margin-top:20px;padding:14px;background:rgba(239,68,68,.06);
+      border:1px solid rgba(239,68,68,.2);border-radius:10px;text-align:center">
+      <div style="font-size:.82rem;color:var(--muted);margin-bottom:10px">⚠️ Vùng nguy hiểm</div>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+        <button onclick="resetAll('known')"
+          style="padding:6px 12px;border:1px solid rgba(239,68,68,.4);border-radius:6px;
+            background:transparent;color:var(--red);font-size:.75rem;cursor:pointer">
+          ↺ Reset tiến độ "Thuộc"
+        </button>
+        <button onclick="resetAll('hard')"
+          style="padding:6px 12px;border:1px solid rgba(239,68,68,.4);border-radius:6px;
+            background:transparent;color:var(--red);font-size:.75rem;cursor:pointer">
+          ↺ Reset "Khó"
+        </button>
+        <button onclick="resetAll('all')"
+          style="padding:6px 12px;border:1px solid rgba(239,68,68,.6);border-radius:6px;
+            background:rgba(239,68,68,.1);color:var(--red);font-size:.75rem;font-weight:700;cursor:pointer">
+          💥 Reset tất cả
+        </button>
+      </div>
+    </div>`;
+
+  // Animate bars
+  setTimeout(()=>{
+    document.querySelectorAll('.gpl-f').forEach(el=>{
+      const w=el.style.width;
+      el.style.width='0';
+      setTimeout(()=>el.style.width=w, 100);
+    });
+  },50);
+}
+
+function toggleSection(hd){
+  const bd=hd.nextElementSibling;
+  if(bd) bd.style.display=bd.style.display==='none'?'block':'none';
+}
+
+function startHardDrill(){
+  QZ.src='hard';
+  QZ.phase='setup';
+  switchTab('quiz');
+}
+
+function resetAll(type){
+  const msg={
+    known:'Reset tất cả kanji "Đã thuộc"?',
+    hard:'Reset tất cả kanji "Khó"?',
+    all:'Reset toàn bộ tiến độ học? Không thể hoàn tác!'
+  }[type];
+  if(!confirm(msg)) return;
+  if(type==='known'||type==='all'){
+    learned={};
+    localStorage.setItem('kn3_learned','{}');
+  }
+  if(type==='hard'||type==='all'){
+    marked={};
+    localStorage.setItem('kn3_marked','{}');
+  }
+  updateHeader();
+  renderStats(document.getElementById('main'));
+}
+
+// ═══════════════════════════════════════════════════════
+// 🚀 START APP
+// ═══════════════════════════════════════════════════════
+init();
+</script>
+</body>
+</html>

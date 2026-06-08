@@ -1,0 +1,3146 @@
+{
+  "level": "N3",
+  "topic": "place",
+  "topic_name_vi": "Địa điểm",
+  "total_vocab": 22,
+  "total_questions": 44,
+  "vocab_list": [
+    {
+      "word": "駅前",
+      "topic": "place",
+      "reading": "えきまえ",
+      "all_readings": [
+        "えきまえ"
+      ],
+      "meaning_vi": "trước nhà ga",
+      "meaning_en": "in front of a station",
+      "example": {
+        "jp": "駅前で会いましょう。",
+        "vi": "Hẹn gặp ở trước nhà ga.",
+        "furigana": [
+          {
+            "text": "駅前",
+            "reading": "えきまえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "空港",
+      "topic": "place",
+      "reading": "くうこう",
+      "all_readings": [
+        "くうこう"
+      ],
+      "meaning_vi": "sân bay",
+      "meaning_en": "airport",
+      "example": {
+        "jp": "空港まで送ります。",
+        "vi": "Tôi sẽ đưa bạn ra sân bay.",
+        "furigana": [
+          {
+            "text": "空港",
+            "reading": "くうこう"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "港",
+      "topic": "place",
+      "reading": "みなと",
+      "all_readings": [
+        "みなと"
+      ],
+      "meaning_vi": "cảng",
+      "meaning_en": "harbour, harbor, port",
+      "example": {
+        "jp": "船は港に着きました。",
+        "vi": "Tàu đã cập cảng.",
+        "furigana": [
+          {
+            "text": "船",
+            "reading": "ふね"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "港",
+            "reading": "みなと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "着き",
+            "reading": "つき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "山道",
+      "topic": "place",
+      "reading": "やまみち",
+      "all_readings": [
+        "やまみち",
+        "さんどう",
+        "せんどう"
+      ],
+      "meaning_vi": "đường núi",
+      "meaning_en": "mountain road, mountain trail",
+      "example": {
+        "jp": "山道を歩きました。",
+        "vi": "Tôi đã đi bộ trên đường núi.",
+        "furigana": [
+          {
+            "text": "山道",
+            "reading": "さんどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩き",
+            "reading": "あるき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "海岸",
+      "topic": "place",
+      "reading": "かいがん",
+      "all_readings": [
+        "かいがん"
+      ],
+      "meaning_vi": "bờ biển",
+      "meaning_en": "coast, beach",
+      "example": {
+        "jp": "海岸を散歩します。",
+        "vi": "Tôi đi dạo bờ biển.",
+        "furigana": [
+          {
+            "text": "海岸",
+            "reading": "かいがん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "受付",
+      "topic": "place",
+      "reading": "うけつけ",
+      "all_readings": [
+        "うけつけ"
+      ],
+      "meaning_vi": "tiếp tân, tiếp nhận",
+      "meaning_en": "reception (desk), information desk",
+      "example": {
+        "jp": "受付で名前を書いてください。",
+        "vi": "Hãy viết tên ở quầy tiếp tân.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "旅館",
+      "topic": "place",
+      "reading": "りょかん",
+      "all_readings": [
+        "りょかん"
+      ],
+      "meaning_vi": "nhà trọ truyền thống",
+      "meaning_en": "ryokan, traditional inn, Japanese-style lodging, usu. professionally-run",
+      "example": {
+        "jp": "古い旅館に泊まりました。",
+        "vi": "Tôi ở một nhà trọ cổ.",
+        "furigana": [
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "旅館",
+            "reading": "りょかん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "場所",
+      "topic": "place",
+      "reading": "ばしょ",
+      "all_readings": [
+        "ばしょ"
+      ],
+      "meaning_vi": "địa điểm",
+      "meaning_en": "place, location, spot",
+      "example": {
+        "jp": "待ち合わせ場所はどこですか。",
+        "vi": "Địa điểm gặp mặt ở đâu?",
+        "furigana": [
+          {
+            "text": "待ち合わせ",
+            "reading": "まちあわせ"
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "どこ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "内側",
+      "topic": "place",
+      "reading": "うちがわ",
+      "all_readings": [
+        "うちがわ",
+        "ないそく"
+      ],
+      "meaning_vi": "phía trong",
+      "meaning_en": "inside, interior, inner part",
+      "example": {
+        "jp": "内側にポケットがあります。",
+        "vi": "Bên trong có túi.",
+        "furigana": [
+          {
+            "text": "内側",
+            "reading": "うちがわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "ポケット",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "外側",
+      "topic": "place",
+      "reading": "そとがわ",
+      "all_readings": [
+        "そとがわ",
+        "がいそく"
+      ],
+      "meaning_vi": "phía ngoài",
+      "meaning_en": "exterior, outside, outer",
+      "example": {
+        "jp": "外側を塗り直しました。",
+        "vi": "Tôi sơn lại bên ngoài.",
+        "furigana": [
+          {
+            "text": "外側",
+            "reading": "そとがわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "塗り直し",
+            "reading": "ぬりなおし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "設備",
+      "topic": "place",
+      "reading": "せつび",
+      "all_readings": [
+        "せつび"
+      ],
+      "meaning_vi": "trang thiết bị",
+      "meaning_en": "equipment, facilities, installation",
+      "example": {
+        "jp": "設備が整っています。",
+        "vi": "Trang thiết bị đầy đủ.",
+        "furigana": [
+          {
+            "text": "設備",
+            "reading": "せつび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "整っ",
+            "reading": "ととのっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "建物",
+      "topic": "place",
+      "reading": "たてもの",
+      "all_readings": [
+        "たてもの"
+      ],
+      "meaning_vi": "tòa nhà",
+      "meaning_en": "building",
+      "example": {
+        "jp": "あの建物は古いです。",
+        "vi": "Tòa nhà đó cổ.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地方",
+      "topic": "place",
+      "reading": "ちほう",
+      "all_readings": [
+        "ちほう"
+      ],
+      "meaning_vi": "địa phương",
+      "meaning_en": "district, region, area",
+      "example": {
+        "jp": "地方の文化を学びます。",
+        "vi": "Tôi học văn hóa địa phương.",
+        "furigana": [
+          {
+            "text": "地方",
+            "reading": "ちほう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地域",
+      "topic": "place",
+      "reading": "ちいき",
+      "all_readings": [
+        "ちいき"
+      ],
+      "meaning_vi": "khu vực",
+      "meaning_en": "area, region",
+      "example": {
+        "jp": "この地域は安全です。",
+        "vi": "Khu vực này an toàn.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "地域",
+            "reading": "ちいき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "安全",
+            "reading": "あんぜん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "通路",
+      "topic": "place",
+      "reading": "つうろ",
+      "all_readings": [
+        "つうろ"
+      ],
+      "meaning_vi": "lối đi",
+      "meaning_en": "passage, pathway, roadway",
+      "example": {
+        "jp": "通路を空けてください。",
+        "vi": "Hãy mở lối đi.",
+        "furigana": [
+          {
+            "text": "通路",
+            "reading": "つうろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "空け",
+            "reading": "あけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "交差",
+      "topic": "place",
+      "reading": "こうさ",
+      "all_readings": [
+        "こうさ"
+      ],
+      "meaning_vi": "giao nhau",
+      "meaning_en": "crossing, intersection",
+      "example": {
+        "jp": "交差点で右に曲がります。",
+        "vi": "Rẽ phải tại ngã tư.",
+        "furigana": [
+          {
+            "text": "交差",
+            "reading": "こうさ"
+          },
+          {
+            "text": "点",
+            "reading": "てん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "右",
+            "reading": "みぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "曲がり",
+            "reading": "まがり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "入口",
+      "topic": "place",
+      "reading": "いりぐち",
+      "all_readings": [
+        "いりぐち",
+        "いりくち",
+        "はいりぐち",
+        "はいりくち"
+      ],
+      "meaning_vi": "lối vào",
+      "meaning_en": "entrance, entry, gate",
+      "example": {
+        "jp": "入口はこちらです。",
+        "vi": "Lối vào ở phía này.",
+        "furigana": [
+          {
+            "text": "入口",
+            "reading": "いりぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "こちら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出口",
+      "topic": "place",
+      "reading": "でぐち",
+      "all_readings": [
+        "でぐち"
+      ],
+      "meaning_vi": "lối ra",
+      "meaning_en": "exit, gateway, way out",
+      "example": {
+        "jp": "出口を探しています。",
+        "vi": "Tôi đang tìm lối ra.",
+        "furigana": [
+          {
+            "text": "出口",
+            "reading": "でぐち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "探し",
+            "reading": "さがし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "非常口",
+      "topic": "place",
+      "reading": "ひじょうぐち",
+      "all_readings": [
+        "ひじょうぐち"
+      ],
+      "meaning_vi": "lối thoát hiểm",
+      "meaning_en": "emergency exit",
+      "example": {
+        "jp": "非常口を確認してください。",
+        "vi": "Hãy xác nhận lối thoát hiểm.",
+        "furigana": [
+          {
+            "text": "非常",
+            "reading": "ひじょう"
+          },
+          {
+            "text": "口",
+            "reading": "くち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "窓口",
+      "topic": "place",
+      "reading": "まどぐち",
+      "all_readings": [
+        "まどぐち"
+      ],
+      "meaning_vi": "quầy",
+      "meaning_en": "counter, window, teller window",
+      "example": {
+        "jp": "受付窓口は2階です。",
+        "vi": "Quầy tiếp nhận ở tầng 2.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "窓口",
+            "reading": "まどぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "2",
+            "reading": ""
+          },
+          {
+            "text": "階",
+            "reading": "かい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "郵便局",
+      "topic": "place",
+      "reading": "ゆうびんきょく",
+      "all_readings": [
+        "ゆうびんきょく"
+      ],
+      "meaning_vi": "bưu cục",
+      "meaning_en": "post office",
+      "example": {
+        "jp": "郵便局で切手を買います。",
+        "vi": "Mua tem ở bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "局",
+            "reading": "きょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "切手",
+            "reading": "きって"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "自宅",
+      "topic": "place",
+      "reading": "じたく",
+      "all_readings": [
+        "じたく"
+      ],
+      "meaning_vi": "nhà riêng",
+      "meaning_en": "one's home, one's house",
+      "example": {
+        "jp": "自宅で仕事をします。",
+        "vi": "Tôi làm việc ở nhà.",
+        "furigana": [
+          {
+            "text": "自宅",
+            "reading": "じたく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 947,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「駅前」đọc là gì?",
+      "prompt": "駅前",
+      "options": [
+        "そうしん",
+        "うんめい",
+        "そふ",
+        "えきまえ"
+      ],
+      "answer": "えきまえ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trước nhà ga",
+      "example": {
+        "jp": "駅前で会いましょう。",
+        "vi": "Hẹn gặp ở trước nhà ga.",
+        "furigana": [
+          {
+            "text": "駅前",
+            "reading": "えきまえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 948,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「駅前」có nghĩa là gì?",
+      "prompt": "駅前",
+      "options": [
+        "lối thoát hiểm",
+        "lối vào",
+        "trước nhà ga",
+        "đường núi"
+      ],
+      "answer": "trước nhà ga",
+      "answer_index": 2,
+      "explanation": "Cách đọc: えきまえ",
+      "example": {
+        "jp": "駅前で会いましょう。",
+        "vi": "Hẹn gặp ở trước nhà ga.",
+        "furigana": [
+          {
+            "text": "駅前",
+            "reading": "えきまえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 949,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「空港」đọc là gì?",
+      "prompt": "空港",
+      "options": [
+        "みらい",
+        "くうこう",
+        "けっこん",
+        "はんばい"
+      ],
+      "answer": "くうこう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: sân bay",
+      "example": {
+        "jp": "空港まで送ります。",
+        "vi": "Tôi sẽ đưa bạn ra sân bay.",
+        "furigana": [
+          {
+            "text": "空港",
+            "reading": "くうこう"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 950,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「空港」có nghĩa là gì?",
+      "prompt": "空港",
+      "options": [
+        "sân bay",
+        "trang thiết bị",
+        "phía trong",
+        "bưu cục"
+      ],
+      "answer": "sân bay",
+      "answer_index": 0,
+      "explanation": "Cách đọc: くうこう",
+      "example": {
+        "jp": "空港まで送ります。",
+        "vi": "Tôi sẽ đưa bạn ra sân bay.",
+        "furigana": [
+          {
+            "text": "空港",
+            "reading": "くうこう"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "送り",
+            "reading": "おくり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 951,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「港」đọc là gì?",
+      "prompt": "港",
+      "options": [
+        "みなと",
+        "しんめんもく",
+        "きょねん",
+        "びょういん"
+      ],
+      "answer": "みなと",
+      "answer_index": 0,
+      "explanation": "Nghĩa: cảng",
+      "example": {
+        "jp": "船は港に着きました。",
+        "vi": "Tàu đã cập cảng.",
+        "furigana": [
+          {
+            "text": "船",
+            "reading": "ふね"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "港",
+            "reading": "みなと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "着き",
+            "reading": "つき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 952,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「港」có nghĩa là gì?",
+      "prompt": "港",
+      "options": [
+        "tòa nhà",
+        "lối vào",
+        "cảng",
+        "giao nhau"
+      ],
+      "answer": "cảng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: みなと",
+      "example": {
+        "jp": "船は港に着きました。",
+        "vi": "Tàu đã cập cảng.",
+        "furigana": [
+          {
+            "text": "船",
+            "reading": "ふね"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "港",
+            "reading": "みなと"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "着き",
+            "reading": "つき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1173,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「山道」đọc là gì?",
+      "prompt": "山道",
+      "options": [
+        "やまみち",
+        "うんてん",
+        "ふくしゅう",
+        "りょうしゅう"
+      ],
+      "answer": "やまみち",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đường núi",
+      "example": {
+        "jp": "山道を歩きました。",
+        "vi": "Tôi đã đi bộ trên đường núi.",
+        "furigana": [
+          {
+            "text": "山道",
+            "reading": "さんどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩き",
+            "reading": "あるき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1174,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「山道」có nghĩa là gì?",
+      "prompt": "山道",
+      "options": [
+        "đường núi",
+        "giao nhau",
+        "lối vào",
+        "trước nhà ga"
+      ],
+      "answer": "đường núi",
+      "answer_index": 0,
+      "explanation": "Cách đọc: やまみち",
+      "example": {
+        "jp": "山道を歩きました。",
+        "vi": "Tôi đã đi bộ trên đường núi.",
+        "furigana": [
+          {
+            "text": "山道",
+            "reading": "さんどう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "歩き",
+            "reading": "あるき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1175,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「海岸」đọc là gì?",
+      "prompt": "海岸",
+      "options": [
+        "しゅっぱつ",
+        "かいがん",
+        "いじょう",
+        "こうどう"
+      ],
+      "answer": "かいがん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bờ biển",
+      "example": {
+        "jp": "海岸を散歩します。",
+        "vi": "Tôi đi dạo bờ biển.",
+        "furigana": [
+          {
+            "text": "海岸",
+            "reading": "かいがん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1176,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「海岸」có nghĩa là gì?",
+      "prompt": "海岸",
+      "options": [
+        "khu vực",
+        "trước nhà ga",
+        "quầy",
+        "bờ biển"
+      ],
+      "answer": "bờ biển",
+      "answer_index": 3,
+      "explanation": "Cách đọc: かいがん",
+      "example": {
+        "jp": "海岸を散歩します。",
+        "vi": "Tôi đi dạo bờ biển.",
+        "furigana": [
+          {
+            "text": "海岸",
+            "reading": "かいがん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1289,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「受付」đọc là gì?",
+      "prompt": "受付",
+      "options": [
+        "きげん",
+        "ちゅうしょく",
+        "うけつけ",
+        "しょるい"
+      ],
+      "answer": "うけつけ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tiếp tân, tiếp nhận",
+      "example": {
+        "jp": "受付で名前を書いてください。",
+        "vi": "Hãy viết tên ở quầy tiếp tân.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1290,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「受付」có nghĩa là gì?",
+      "prompt": "受付",
+      "options": [
+        "tiếp tân, tiếp nhận",
+        "trước nhà ga",
+        "bưu cục",
+        "đường núi"
+      ],
+      "answer": "tiếp tân, tiếp nhận",
+      "answer_index": 0,
+      "explanation": "Cách đọc: うけつけ",
+      "example": {
+        "jp": "受付で名前を書いてください。",
+        "vi": "Hãy viết tên ở quầy tiếp tân.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "名前",
+            "reading": "なまえ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1355,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「旅館」đọc là gì?",
+      "prompt": "旅館",
+      "options": [
+        "たいせつ",
+        "さいきん",
+        "りょかん",
+        "じんせい"
+      ],
+      "answer": "りょかん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhà trọ truyền thống",
+      "example": {
+        "jp": "古い旅館に泊まりました。",
+        "vi": "Tôi ở một nhà trọ cổ.",
+        "furigana": [
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "旅館",
+            "reading": "りょかん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1356,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「旅館」có nghĩa là gì?",
+      "prompt": "旅館",
+      "options": [
+        "địa điểm",
+        "tiếp tân, tiếp nhận",
+        "nhà trọ truyền thống",
+        "giao nhau"
+      ],
+      "answer": "nhà trọ truyền thống",
+      "answer_index": 2,
+      "explanation": "Cách đọc: りょかん",
+      "example": {
+        "jp": "古い旅館に泊まりました。",
+        "vi": "Tôi ở một nhà trọ cổ.",
+        "furigana": [
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "旅館",
+            "reading": "りょかん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1445,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「場所」đọc là gì?",
+      "prompt": "場所",
+      "options": [
+        "せいぞう",
+        "りょうり",
+        "ばしょ",
+        "けが"
+      ],
+      "answer": "ばしょ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: địa điểm",
+      "example": {
+        "jp": "待ち合わせ場所はどこですか。",
+        "vi": "Địa điểm gặp mặt ở đâu?",
+        "furigana": [
+          {
+            "text": "待ち合わせ",
+            "reading": "まちあわせ"
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "どこ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1446,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「場所」có nghĩa là gì?",
+      "prompt": "場所",
+      "options": [
+        "địa điểm",
+        "trước nhà ga",
+        "phía trong",
+        "lối vào"
+      ],
+      "answer": "địa điểm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ばしょ",
+      "example": {
+        "jp": "待ち合わせ場所はどこですか。",
+        "vi": "Địa điểm gặp mặt ở đâu?",
+        "furigana": [
+          {
+            "text": "待ち合わせ",
+            "reading": "まちあわせ"
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "どこ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1459,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「内側」đọc là gì?",
+      "prompt": "内側",
+      "options": [
+        "しゃしん",
+        "さいご",
+        "ふべん",
+        "うちがわ"
+      ],
+      "answer": "うちがわ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phía trong",
+      "example": {
+        "jp": "内側にポケットがあります。",
+        "vi": "Bên trong có túi.",
+        "furigana": [
+          {
+            "text": "内側",
+            "reading": "うちがわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "ポケット",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1460,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「内側」có nghĩa là gì?",
+      "prompt": "内側",
+      "options": [
+        "địa phương",
+        "phía trong",
+        "sân bay",
+        "phía ngoài"
+      ],
+      "answer": "phía trong",
+      "answer_index": 1,
+      "explanation": "Cách đọc: うちがわ",
+      "example": {
+        "jp": "内側にポケットがあります。",
+        "vi": "Bên trong có túi.",
+        "furigana": [
+          {
+            "text": "内側",
+            "reading": "うちがわ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "ポケット",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1461,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「外側」đọc là gì?",
+      "prompt": "外側",
+      "options": [
+        "そとがわ",
+        "ひっし",
+        "ぶんめい",
+        "ようしょく"
+      ],
+      "answer": "そとがわ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: phía ngoài",
+      "example": {
+        "jp": "外側を塗り直しました。",
+        "vi": "Tôi sơn lại bên ngoài.",
+        "furigana": [
+          {
+            "text": "外側",
+            "reading": "そとがわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "塗り直し",
+            "reading": "ぬりなおし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1462,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「外側」có nghĩa là gì?",
+      "prompt": "外側",
+      "options": [
+        "địa điểm",
+        "bưu cục",
+        "phía ngoài",
+        "quầy"
+      ],
+      "answer": "phía ngoài",
+      "answer_index": 2,
+      "explanation": "Cách đọc: そとがわ",
+      "example": {
+        "jp": "外側を塗り直しました。",
+        "vi": "Tôi sơn lại bên ngoài.",
+        "furigana": [
+          {
+            "text": "外側",
+            "reading": "そとがわ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "塗り直し",
+            "reading": "ぬりなおし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1551,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「設備」đọc là gì?",
+      "prompt": "設備",
+      "options": [
+        "せつび",
+        "えんりょ",
+        "くふう",
+        "りょかん"
+      ],
+      "answer": "せつび",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trang thiết bị",
+      "example": {
+        "jp": "設備が整っています。",
+        "vi": "Trang thiết bị đầy đủ.",
+        "furigana": [
+          {
+            "text": "設備",
+            "reading": "せつび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "整っ",
+            "reading": "ととのっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1552,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「設備」có nghĩa là gì?",
+      "prompt": "設備",
+      "options": [
+        "trước nhà ga",
+        "phía trong",
+        "trang thiết bị",
+        "đường núi"
+      ],
+      "answer": "trang thiết bị",
+      "answer_index": 2,
+      "explanation": "Cách đọc: せつび",
+      "example": {
+        "jp": "設備が整っています。",
+        "vi": "Trang thiết bị đầy đủ.",
+        "furigana": [
+          {
+            "text": "設備",
+            "reading": "せつび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "整っ",
+            "reading": "ととのっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1553,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「建物」đọc là gì?",
+      "prompt": "建物",
+      "options": [
+        "ふべん",
+        "へんしん",
+        "こうじ",
+        "たてもの"
+      ],
+      "answer": "たてもの",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tòa nhà",
+      "example": {
+        "jp": "あの建物は古いです。",
+        "vi": "Tòa nhà đó cổ.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1554,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「建物」có nghĩa là gì?",
+      "prompt": "建物",
+      "options": [
+        "tiếp tân, tiếp nhận",
+        "địa phương",
+        "lối ra",
+        "tòa nhà"
+      ],
+      "answer": "tòa nhà",
+      "answer_index": 3,
+      "explanation": "Cách đọc: たてもの",
+      "example": {
+        "jp": "あの建物は古いです。",
+        "vi": "Tòa nhà đó cổ.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "古い",
+            "reading": "ふるい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1589,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「地方」đọc là gì?",
+      "prompt": "地方",
+      "options": [
+        "どりょく",
+        "へいわ",
+        "とうろん",
+        "ちほう"
+      ],
+      "answer": "ちほう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: địa phương",
+      "example": {
+        "jp": "地方の文化を学びます。",
+        "vi": "Tôi học văn hóa địa phương.",
+        "furigana": [
+          {
+            "text": "地方",
+            "reading": "ちほう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1590,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「地方」có nghĩa là gì?",
+      "prompt": "地方",
+      "options": [
+        "lối ra",
+        "quầy",
+        "nhà trọ truyền thống",
+        "địa phương"
+      ],
+      "answer": "địa phương",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちほう",
+      "example": {
+        "jp": "地方の文化を学びます。",
+        "vi": "Tôi học văn hóa địa phương.",
+        "furigana": [
+          {
+            "text": "地方",
+            "reading": "ちほう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "文化",
+            "reading": "ぶんか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1591,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「地域」đọc là gì?",
+      "prompt": "地域",
+      "options": [
+        "はつおん",
+        "ちいき",
+        "よぼう",
+        "かいぎ"
+      ],
+      "answer": "ちいき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: khu vực",
+      "example": {
+        "jp": "この地域は安全です。",
+        "vi": "Khu vực này an toàn.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "地域",
+            "reading": "ちいき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "安全",
+            "reading": "あんぜん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1592,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「地域」có nghĩa là gì?",
+      "prompt": "地域",
+      "options": [
+        "lối ra",
+        "quầy",
+        "trang thiết bị",
+        "khu vực"
+      ],
+      "answer": "khu vực",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちいき",
+      "example": {
+        "jp": "この地域は安全です。",
+        "vi": "Khu vực này an toàn.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "地域",
+            "reading": "ちいき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "安全",
+            "reading": "あんぜん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1697,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「通路」đọc là gì?",
+      "prompt": "通路",
+      "options": [
+        "ぎんこう",
+        "がいこく",
+        "がっこう",
+        "つうろ"
+      ],
+      "answer": "つうろ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: lối đi",
+      "example": {
+        "jp": "通路を空けてください。",
+        "vi": "Hãy mở lối đi.",
+        "furigana": [
+          {
+            "text": "通路",
+            "reading": "つうろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "空け",
+            "reading": "あけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1698,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「通路」có nghĩa là gì?",
+      "prompt": "通路",
+      "options": [
+        "trang thiết bị",
+        "lối ra",
+        "đường núi",
+        "lối đi"
+      ],
+      "answer": "lối đi",
+      "answer_index": 3,
+      "explanation": "Cách đọc: つうろ",
+      "example": {
+        "jp": "通路を空けてください。",
+        "vi": "Hãy mở lối đi.",
+        "furigana": [
+          {
+            "text": "通路",
+            "reading": "つうろ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "空け",
+            "reading": "あけ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1757,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「交差」đọc là gì?",
+      "prompt": "交差",
+      "options": [
+        "せいひん",
+        "しなもの",
+        "こうさ",
+        "びょうき"
+      ],
+      "answer": "こうさ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giao nhau",
+      "example": {
+        "jp": "交差点で右に曲がります。",
+        "vi": "Rẽ phải tại ngã tư.",
+        "furigana": [
+          {
+            "text": "交差",
+            "reading": "こうさ"
+          },
+          {
+            "text": "点",
+            "reading": "てん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "右",
+            "reading": "みぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "曲がり",
+            "reading": "まがり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1758,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「交差」có nghĩa là gì?",
+      "prompt": "交差",
+      "options": [
+        "trước nhà ga",
+        "giao nhau",
+        "tòa nhà",
+        "lối ra"
+      ],
+      "answer": "giao nhau",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こうさ",
+      "example": {
+        "jp": "交差点で右に曲がります。",
+        "vi": "Rẽ phải tại ngã tư.",
+        "furigana": [
+          {
+            "text": "交差",
+            "reading": "こうさ"
+          },
+          {
+            "text": "点",
+            "reading": "てん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "右",
+            "reading": "みぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "曲がり",
+            "reading": "まがり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1791,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「入口」đọc là gì?",
+      "prompt": "入口",
+      "options": [
+        "いりぐち",
+        "がいこく",
+        "しゃちょう",
+        "しょうかい"
+      ],
+      "answer": "いりぐち",
+      "answer_index": 0,
+      "explanation": "Nghĩa: lối vào",
+      "example": {
+        "jp": "入口はこちらです。",
+        "vi": "Lối vào ở phía này.",
+        "furigana": [
+          {
+            "text": "入口",
+            "reading": "いりぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "こちら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1792,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「入口」có nghĩa là gì?",
+      "prompt": "入口",
+      "options": [
+        "lối vào",
+        "lối thoát hiểm",
+        "quầy",
+        "trước nhà ga"
+      ],
+      "answer": "lối vào",
+      "answer_index": 0,
+      "explanation": "Cách đọc: いりぐち",
+      "example": {
+        "jp": "入口はこちらです。",
+        "vi": "Lối vào ở phía này.",
+        "furigana": [
+          {
+            "text": "入口",
+            "reading": "いりぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "こちら",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1793,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「出口」đọc là gì?",
+      "prompt": "出口",
+      "options": [
+        "さいしょ",
+        "こうさ",
+        "でぐち",
+        "そうだん"
+      ],
+      "answer": "でぐち",
+      "answer_index": 2,
+      "explanation": "Nghĩa: lối ra",
+      "example": {
+        "jp": "出口を探しています。",
+        "vi": "Tôi đang tìm lối ra.",
+        "furigana": [
+          {
+            "text": "出口",
+            "reading": "でぐち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "探し",
+            "reading": "さがし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1794,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「出口」có nghĩa là gì?",
+      "prompt": "出口",
+      "options": [
+        "địa phương",
+        "nhà trọ truyền thống",
+        "lối ra",
+        "quầy"
+      ],
+      "answer": "lối ra",
+      "answer_index": 2,
+      "explanation": "Cách đọc: でぐち",
+      "example": {
+        "jp": "出口を探しています。",
+        "vi": "Tôi đang tìm lối ra.",
+        "furigana": [
+          {
+            "text": "出口",
+            "reading": "でぐち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "探し",
+            "reading": "さがし"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1795,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「非常口」đọc là gì?",
+      "prompt": "非常口",
+      "options": [
+        "きおん",
+        "しょうねん",
+        "きょうりょくしゃ",
+        "ひじょうぐち"
+      ],
+      "answer": "ひじょうぐち",
+      "answer_index": 3,
+      "explanation": "Nghĩa: lối thoát hiểm",
+      "example": {
+        "jp": "非常口を確認してください。",
+        "vi": "Hãy xác nhận lối thoát hiểm.",
+        "furigana": [
+          {
+            "text": "非常",
+            "reading": "ひじょう"
+          },
+          {
+            "text": "口",
+            "reading": "くち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1796,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「非常口」có nghĩa là gì?",
+      "prompt": "非常口",
+      "options": [
+        "nhà riêng",
+        "lối thoát hiểm",
+        "tiếp tân, tiếp nhận",
+        "lối đi"
+      ],
+      "answer": "lối thoát hiểm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ひじょうぐち",
+      "example": {
+        "jp": "非常口を確認してください。",
+        "vi": "Hãy xác nhận lối thoát hiểm.",
+        "furigana": [
+          {
+            "text": "非常",
+            "reading": "ひじょう"
+          },
+          {
+            "text": "口",
+            "reading": "くち"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1797,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「窓口」đọc là gì?",
+      "prompt": "窓口",
+      "options": [
+        "かいけつ",
+        "まどぐち",
+        "ちゅうい",
+        "きのう"
+      ],
+      "answer": "まどぐち",
+      "answer_index": 1,
+      "explanation": "Nghĩa: quầy",
+      "example": {
+        "jp": "受付窓口は2階です。",
+        "vi": "Quầy tiếp nhận ở tầng 2.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "窓口",
+            "reading": "まどぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "2",
+            "reading": ""
+          },
+          {
+            "text": "階",
+            "reading": "かい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1798,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「窓口」có nghĩa là gì?",
+      "prompt": "窓口",
+      "options": [
+        "bưu cục",
+        "nhà trọ truyền thống",
+        "quầy",
+        "địa phương"
+      ],
+      "answer": "quầy",
+      "answer_index": 2,
+      "explanation": "Cách đọc: まどぐち",
+      "example": {
+        "jp": "受付窓口は2階です。",
+        "vi": "Quầy tiếp nhận ở tầng 2.",
+        "furigana": [
+          {
+            "text": "受付",
+            "reading": "うけつけ"
+          },
+          {
+            "text": "窓口",
+            "reading": "まどぐち"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "2",
+            "reading": ""
+          },
+          {
+            "text": "階",
+            "reading": "かい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1809,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「郵便局」đọc là gì?",
+      "prompt": "郵便局",
+      "options": [
+        "はかせ",
+        "しんせつ",
+        "ゆうびんきょく",
+        "はんがく"
+      ],
+      "answer": "ゆうびんきょく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: bưu cục",
+      "example": {
+        "jp": "郵便局で切手を買います。",
+        "vi": "Mua tem ở bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "局",
+            "reading": "きょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "切手",
+            "reading": "きって"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1810,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「郵便局」có nghĩa là gì?",
+      "prompt": "郵便局",
+      "options": [
+        "bưu cục",
+        "tòa nhà",
+        "phía ngoài",
+        "cảng"
+      ],
+      "answer": "bưu cục",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ゆうびんきょく",
+      "example": {
+        "jp": "郵便局で切手を買います。",
+        "vi": "Mua tem ở bưu điện.",
+        "furigana": [
+          {
+            "text": "郵便",
+            "reading": "ゆうびん"
+          },
+          {
+            "text": "局",
+            "reading": "きょく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "切手",
+            "reading": "きって"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1877,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "place",
+      "question": "「自宅」đọc là gì?",
+      "prompt": "自宅",
+      "options": [
+        "しゅっちょう",
+        "いりぐち",
+        "じたく",
+        "たいふう"
+      ],
+      "answer": "じたく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhà riêng",
+      "example": {
+        "jp": "自宅で仕事をします。",
+        "vi": "Tôi làm việc ở nhà.",
+        "furigana": [
+          {
+            "text": "自宅",
+            "reading": "じたく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1878,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "place",
+      "question": "「自宅」có nghĩa là gì?",
+      "prompt": "自宅",
+      "options": [
+        "phía trong",
+        "nhà riêng",
+        "khu vực",
+        "đường núi"
+      ],
+      "answer": "nhà riêng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じたく",
+      "example": {
+        "jp": "自宅で仕事をします。",
+        "vi": "Tôi làm việc ở nhà.",
+        "furigana": [
+          {
+            "text": "自宅",
+            "reading": "じたく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "仕事",
+            "reading": "しごと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4195 @@
+{
+  "level": "N5",
+  "name_vi": "Sơ cấp N5",
+  "stats": {
+    "grammar": 30,
+    "quiz": 90
+  },
+  "grammar": [
+    {
+      "id": "n5-001",
+      "title": "は (wa)",
+      "romaji": "wa",
+      "meaning_vi": "Trợ từ chủ đề (thì, là)",
+      "structure": "[Danh từ] + は + [vị ngữ]",
+      "explanation_vi": "Trợ từ「は」(đọc là 'wa') dùng để đánh dấu chủ đề của câu — tức là cái mà câu nói đang nói VỀ. Nó giới thiệu thông tin đã biết, sau đó phần còn lại của câu sẽ bình luận về chủ đề đó.",
+      "examples": [
+        {
+          "jp": "私は学生です。",
+          "romaji": "Watashi wa gakusei desu.",
+          "vi": "Tôi là học sinh.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これは本です。",
+          "romaji": "Kore wa hon desu.",
+          "vi": "Đây là quyển sách.",
+          "furigana": [
+            {
+              "text": "これは",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "田中さんは先生です。",
+          "romaji": "Tanaka-san wa sensei desu.",
+          "vi": "Anh Tanaka là giáo viên.",
+          "furigana": [
+            {
+              "text": "田中",
+              "reading": "たなか"
+            },
+            {
+              "text": "さんは",
+              "reading": ""
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Viết bằng chữ「は」nhưng đọc là 'wa', không phải 'ha'. Khác với「が」(ga): は nhấn mạnh vào vị ngữ (phần sau), が nhấn mạnh vào chủ ngữ (phần trước).",
+      "related": [
+        "n5-002"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-002",
+      "title": "が (ga)",
+      "romaji": "ga",
+      "meaning_vi": "Trợ từ chủ ngữ (nhấn mạnh chủ thể)",
+      "structure": "[Danh từ] + が + [vị ngữ]",
+      "explanation_vi": "Trợ từ「が」đánh dấu chủ ngữ ngữ pháp của câu, thường dùng khi giới thiệu thông tin MỚI, hoặc nhấn mạnh chính chủ thể đó (chứ không phải ai khác). Cũng dùng với các động từ như ある/いる (có, tồn tại), và các tính từ chỉ sở thích như 好き (thích).",
+      "examples": [
+        {
+          "jp": "猫がいます。",
+          "romaji": "Neko ga imasu.",
+          "vi": "Có một con mèo.",
+          "furigana": [
+            {
+              "text": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "text": "がいます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "誰が来ましたか。",
+          "romaji": "Dare ga kimashita ka.",
+          "vi": "Ai đã đến vậy?",
+          "furigana": [
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ましたか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "私は犬が好きです。",
+          "romaji": "Watashi wa inu ga suki desu.",
+          "vi": "Tôi thích chó.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "犬",
+              "reading": "いぬ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "好き",
+              "reading": "すき"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Dùng が khi trả lời cho câu hỏi 'Ai?', 'Cái gì?'. Dùng は khi chủ đề đã được biết đến.",
+      "related": [
+        "n5-001"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-003",
+      "title": "を (wo)",
+      "romaji": "wo / o",
+      "meaning_vi": "Trợ từ tân ngữ (đánh dấu đối tượng)",
+      "structure": "[Danh từ] + を + [động từ tha động]",
+      "explanation_vi": "Trợ từ「を」(đọc là 'o') đánh dấu tân ngữ trực tiếp của động từ — tức là đối tượng chịu tác động của hành động.",
+      "examples": [
+        {
+          "jp": "ご飯を食べます。",
+          "romaji": "Gohan wo tabemasu.",
+          "vi": "Tôi ăn cơm.",
+          "furigana": [
+            {
+              "text": "ご飯",
+              "reading": "ごはん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "本を読みます。",
+          "romaji": "Hon wo yomimasu.",
+          "vi": "Tôi đọc sách.",
+          "furigana": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "読み",
+              "reading": "よみ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "水を飲みます。",
+          "romaji": "Mizu wo nomimasu.",
+          "vi": "Tôi uống nước.",
+          "furigana": [
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Viết là「を」nhưng đọc là 'o'. Đây là chữ kana duy nhất hầu như chỉ dùng làm trợ từ này.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-004",
+      "title": "に (ni) - thời gian / đích đến",
+      "romaji": "ni",
+      "meaning_vi": "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+      "structure": "[Thời gian / Nơi chốn] + に",
+      "explanation_vi": "Trợ từ「に」có nhiều cách dùng: (1) chỉ thời điểm cụ thể (lúc mấy giờ, ngày nào); (2) chỉ đích đến của di chuyển; (3) chỉ nơi tồn tại của vật/người (với ある/いる).",
+      "examples": [
+        {
+          "jp": "7時に起きます。",
+          "romaji": "Shichi-ji ni okimasu.",
+          "vi": "Tôi thức dậy lúc 7 giờ.",
+          "furigana": [
+            {
+              "text": "7",
+              "reading": ""
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "起き",
+              "reading": "おき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "学校に行きます。",
+          "romaji": "Gakkou ni ikimasu.",
+          "vi": "Tôi đi đến trường.",
+          "furigana": [
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "机の上に本があります。",
+          "romaji": "Tsukue no ue ni hon ga arimasu.",
+          "vi": "Có quyển sách ở trên bàn.",
+          "furigana": [
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "があります。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Với thời gian, chỉ dùng に cho thời điểm cụ thể (giờ, ngày, tháng). Không dùng với 今日 (hôm nay), 明日 (ngày mai), 毎日 (hàng ngày).",
+      "related": [
+        "n5-005",
+        "n5-006"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-005",
+      "title": "で (de) - nơi chốn / phương tiện",
+      "romaji": "de",
+      "meaning_vi": "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+      "structure": "[Nơi chốn / Phương tiện] + で",
+      "explanation_vi": "Trợ từ「で」chỉ (1) nơi chốn mà hành động diễn ra; (2) phương tiện, công cụ để thực hiện hành động (đi bằng gì, làm bằng gì).",
+      "examples": [
+        {
+          "jp": "図書館で勉強します。",
+          "romaji": "Toshokan de benkyou shimasu.",
+          "vi": "Tôi học ở thư viện.",
+          "furigana": [
+            {
+              "text": "図書",
+              "reading": "としょ"
+            },
+            {
+              "text": "館",
+              "reading": "かん"
+            },
+            {
+              "text": "で",
+              "reading": ""
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "します。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "バスで行きます。",
+          "romaji": "Basu de ikimasu.",
+          "vi": "Tôi đi bằng xe buýt.",
+          "furigana": [
+            {
+              "text": "バスで",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "箸で食べます。",
+          "romaji": "Hashi de tabemasu.",
+          "vi": "Tôi ăn bằng đũa.",
+          "furigana": [
+            {
+              "text": "箸",
+              "reading": "はし"
+            },
+            {
+              "text": "で",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Phân biệt với に: で chỉ nơi DIỄN RA hành động (động); に chỉ nơi TỒN TẠI (tĩnh).",
+      "related": [
+        "n5-004"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-006",
+      "title": "へ (e) - hướng đến",
+      "romaji": "e",
+      "meaning_vi": "Trợ từ chỉ phương hướng di chuyển",
+      "structure": "[Nơi chốn] + へ + [động từ di chuyển]",
+      "explanation_vi": "Trợ từ「へ」(đọc là 'e') chỉ phương hướng của sự di chuyển. Gần giống với に khi dùng cho đích đến, nhưng へ nhấn mạnh vào HƯỚNG ĐI hơn là điểm đến cụ thể.",
+      "examples": [
+        {
+          "jp": "日本へ行きます。",
+          "romaji": "Nihon e ikimasu.",
+          "vi": "Tôi đi đến Nhật Bản.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "家へ帰ります。",
+          "romaji": "Ie e kaerimasu.",
+          "vi": "Tôi về nhà.",
+          "furigana": [
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "帰り",
+              "reading": "かえり"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "どこへ行きますか。",
+          "romaji": "Doko e ikimasu ka.",
+          "vi": "Bạn đi đâu vậy?",
+          "furigana": [
+            {
+              "text": "どこへ",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ますか。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Viết là「へ」nhưng đọc là 'e'. Trong nhiều trường hợp có thể thay thế bằng に.",
+      "related": [
+        "n5-004"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-007",
+      "title": "と (to) - và / với",
+      "romaji": "to",
+      "meaning_vi": "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+      "structure": "[Danh từ] + と + [Danh từ]  /  [Người] + と",
+      "explanation_vi": "Trợ từ「と」dùng để (1) liệt kê đầy đủ các danh từ (A và B); (2) chỉ người cùng thực hiện hành động (làm cùng với ai).",
+      "examples": [
+        {
+          "jp": "パンと牛乳を買います。",
+          "romaji": "Pan to gyuunyuu wo kaimasu.",
+          "vi": "Tôi mua bánh mì và sữa.",
+          "furigana": [
+            {
+              "text": "パンと",
+              "reading": ""
+            },
+            {
+              "text": "牛乳",
+              "reading": "ぎゅうにゅう"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "友達と映画を見ます。",
+          "romaji": "Tomodachi to eiga wo mimasu.",
+          "vi": "Tôi xem phim với bạn.",
+          "furigana": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "家族と住んでいます。",
+          "romaji": "Kazoku to sunde imasu.",
+          "vi": "Tôi sống cùng gia đình.",
+          "furigana": [
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "と",
+              "reading": ""
+            },
+            {
+              "text": "住ん",
+              "reading": "すん"
+            },
+            {
+              "text": "でいます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "と liệt kê đầy đủ (chỉ A và B, không có gì khác). Khác với や chỉ liệt kê ví dụ.",
+      "related": [
+        "n5-024"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-008",
+      "title": "も (mo) - cũng",
+      "romaji": "mo",
+      "meaning_vi": "Trợ từ 'cũng', 'cả'",
+      "structure": "[Danh từ] + も",
+      "explanation_vi": "Trợ từ「も」mang nghĩa 'cũng', dùng khi điều gì đó áp dụng cho cả đối tượng này giống như đối tượng khác. Thay thế cho は, が, を.",
+      "examples": [
+        {
+          "jp": "私も学生です。",
+          "romaji": "Watashi mo gakusei desu.",
+          "vi": "Tôi cũng là học sinh.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "も",
+              "reading": ""
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これもください。",
+          "romaji": "Kore mo kudasai.",
+          "vi": "Cho tôi cả cái này nữa.",
+          "furigana": [
+            {
+              "text": "これもください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は英語も日本語も話せます。",
+          "romaji": "Kare wa eigo mo nihongo mo hanasemasu.",
+          "vi": "Anh ấy nói được cả tiếng Anh lẫn tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "英語",
+              "reading": "えいご"
+            },
+            {
+              "text": "も",
+              "reading": ""
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "も",
+              "reading": ""
+            },
+            {
+              "text": "話せ",
+              "reading": "はなせ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khi dùng も...も... nghĩa là 'cả ... lẫn ...'.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-009",
+      "title": "の (no) - sở hữu / nối danh từ",
+      "romaji": "no",
+      "meaning_vi": "Trợ từ sở hữu (của), nối hai danh từ",
+      "structure": "[Danh từ A] + の + [Danh từ B]",
+      "explanation_vi": "Trợ từ「の」nối hai danh từ, thường chỉ quan hệ sở hữu (B của A) hoặc bổ nghĩa (A bổ nghĩa cho B).",
+      "examples": [
+        {
+          "jp": "私の本です。",
+          "romaji": "Watashi no hon desu.",
+          "vi": "Đây là sách của tôi.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "日本語の先生です。",
+          "romaji": "Nihongo no sensei desu.",
+          "vi": "Là giáo viên tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これは誰の傘ですか。",
+          "romaji": "Kore wa dare no kasa desu ka.",
+          "vi": "Đây là ô của ai vậy?",
+          "furigana": [
+            {
+              "text": "これは",
+              "reading": ""
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "傘",
+              "reading": "かさ"
+            },
+            {
+              "text": "ですか。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Thứ tự ngược với tiếng Việt: 私の本 = 'tôi + của + sách' = 'sách của tôi'.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-010",
+      "title": "か (ka) - câu hỏi",
+      "romaji": "ka",
+      "meaning_vi": "Trợ từ kết thúc câu hỏi (không, à, hả)",
+      "structure": "[Câu] + か",
+      "explanation_vi": "Thêm「か」vào cuối câu để biến câu trần thuật thành câu hỏi. Không cần đảo trật tự từ như tiếng Anh.",
+      "examples": [
+        {
+          "jp": "学生ですか。",
+          "romaji": "Gakusei desu ka.",
+          "vi": "Bạn là học sinh à?",
+          "furigana": [
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "ですか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "コーヒーを飲みますか。",
+          "romaji": "Koohii wo nomimasu ka.",
+          "vi": "Bạn có uống cà phê không?",
+          "furigana": [
+            {
+              "text": "コーヒーを",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "ますか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これは何ですか。",
+          "romaji": "Kore wa nan desu ka.",
+          "vi": "Đây là cái gì vậy?",
+          "furigana": [
+            {
+              "text": "これは",
+              "reading": ""
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "ですか。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Trong văn nói thân mật, có thể bỏ か và lên giọng cuối câu để hỏi.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-011",
+      "title": "です (desu)",
+      "romaji": "desu",
+      "meaning_vi": "Hệ từ lịch sự (là, thì, ở)",
+      "structure": "[Danh từ / Tính từ] + です",
+      "explanation_vi": "「です」là hệ từ (copula) lịch sự, dùng để khẳng định ở thể lịch sự. Nối chủ ngữ với danh từ hoặc tính từ làm vị ngữ. Tương đương 'là/thì' trong tiếng Việt.",
+      "examples": [
+        {
+          "jp": "私は田中です。",
+          "romaji": "Watashi wa Tanaka desu.",
+          "vi": "Tôi là Tanaka.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "田中",
+              "reading": "たなか"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "天気がいいです。",
+          "romaji": "Tenki ga ii desu.",
+          "vi": "Thời tiết đẹp.",
+          "furigana": [
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "がいいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "それは私のです。",
+          "romaji": "Sore wa watashi no desu.",
+          "vi": "Cái đó là của tôi.",
+          "furigana": [
+            {
+              "text": "それは",
+              "reading": ""
+            },
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "のです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Thể thường (suồng sã) của です là だ (da). Thể quá khứ là でした (deshita).",
+      "related": [
+        "n5-012"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-012",
+      "title": "ではありません / じゃありません",
+      "romaji": "dewa arimasen / ja arimasen",
+      "meaning_vi": "Không phải là (phủ định của です)",
+      "structure": "[Danh từ] + ではありません / じゃありません",
+      "explanation_vi": "Thể phủ định lịch sự của です. 「じゃありません」là cách nói thân mật hơn của「ではありません」(dùng nhiều trong hội thoại).",
+      "examples": [
+        {
+          "jp": "学生ではありません。",
+          "romaji": "Gakusei dewa arimasen.",
+          "vi": "Tôi không phải là học sinh.",
+          "furigana": [
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "ではありません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "これは私のじゃありません。",
+          "romaji": "Kore wa watashi no ja arimasen.",
+          "vi": "Cái này không phải của tôi.",
+          "furigana": [
+            {
+              "text": "これは",
+              "reading": ""
+            },
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "のじゃありません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は日本人じゃありません。",
+          "romaji": "Kare wa nihonjin ja arimasen.",
+          "vi": "Anh ấy không phải người Nhật.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
+            },
+            {
+              "text": "じゃありません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Quá khứ phủ định: ではありませんでした / じゃありませんでした (đã không phải là).",
+      "related": [
+        "n5-011"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-013",
+      "title": "Động từ thể ます (masu)",
+      "romaji": "masu-form",
+      "meaning_vi": "Thể lịch sự của động từ (hiện tại/tương lai)",
+      "structure": "[Động từ thể ます]",
+      "explanation_vi": "Thể「ます」là dạng lịch sự của động từ, dùng cho hiện tại và tương lai khẳng định. Đây là thể chuẩn để học người mới bắt đầu.",
+      "examples": [
+        {
+          "jp": "毎日勉強します。",
+          "romaji": "Mainichi benkyou shimasu.",
+          "vi": "Tôi học mỗi ngày.",
+          "furigana": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "します。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "明日東京へ行きます。",
+          "romaji": "Ashita Toukyou e ikimasu.",
+          "vi": "Ngày mai tôi đi Tokyo.",
+          "furigana": [
+            {
+              "text": "明日",
+              "reading": "あす"
+            },
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "テレビを見ます。",
+          "romaji": "Terebi wo mimasu.",
+          "vi": "Tôi xem tivi.",
+          "furigana": [
+            {
+              "text": "テレビを",
+              "reading": ""
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Các biến thể: ます (khẳng định), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định).",
+      "related": [
+        "n5-014",
+        "n5-015"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-014",
+      "title": "Động từ thể ません (masen)",
+      "romaji": "masen",
+      "meaning_vi": "Phủ định lịch sự của động từ",
+      "structure": "[Động từ thể ます bỏ ます] + ません",
+      "explanation_vi": "Thể「ません」là phủ định lịch sự của động từ — diễn tả 'không làm gì đó' ở hiện tại/tương lai.",
+      "examples": [
+        {
+          "jp": "お酒を飲みません。",
+          "romaji": "Osake wo nomimasen.",
+          "vi": "Tôi không uống rượu.",
+          "furigana": [
+            {
+              "text": "お",
+              "reading": ""
+            },
+            {
+              "text": "酒",
+              "reading": "さけ"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "ません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "今日は行きません。",
+          "romaji": "Kyou wa ikimasen.",
+          "vi": "Hôm nay tôi không đi.",
+          "furigana": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ません。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "肉を食べません。",
+          "romaji": "Niku wo tabemasen.",
+          "vi": "Tôi không ăn thịt.",
+          "furigana": [
+            {
+              "text": "肉",
+              "reading": "にく"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ません cũng dùng để mời lịch sự: 一緒に行きませんか (Bạn đi cùng tôi không?).",
+      "related": [
+        "n5-013"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-015",
+      "title": "Động từ thể ました (mashita)",
+      "romaji": "mashita",
+      "meaning_vi": "Quá khứ lịch sự của động từ (đã làm)",
+      "structure": "[Động từ thể ます bỏ ます] + ました",
+      "explanation_vi": "Thể「ました」là quá khứ khẳng định lịch sự — diễn tả hành động đã xảy ra/đã hoàn thành.",
+      "examples": [
+        {
+          "jp": "昨日映画を見ました。",
+          "romaji": "Kinou eiga wo mimashita.",
+          "vi": "Hôm qua tôi đã xem phim.",
+          "furigana": [
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "もう食べました。",
+          "romaji": "Mou tabemashita.",
+          "vi": "Tôi đã ăn rồi.",
+          "furigana": [
+            {
+              "text": "もう",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "先週日本に来ました。",
+          "romaji": "Senshuu nihon ni kimashita.",
+          "vi": "Tuần trước tôi đã đến Nhật.",
+          "furigana": [
+            {
+              "text": "先週",
+              "reading": "せんしゅう"
+            },
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Quá khứ phủ định là ませんでした (đã không làm).",
+      "related": [
+        "n5-013"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-016",
+      "title": "い-Adjective (Tính từ đuôi い)",
+      "romaji": "i-adjective",
+      "meaning_vi": "Tính từ đuôi い và cách chia",
+      "structure": "[Tính từ-い] + Danh từ  /  [Tính từ-い] + です",
+      "explanation_vi": "Tính từ đuôi「い」bổ nghĩa trực tiếp cho danh từ hoặc làm vị ngữ. Khi chia phủ định, bỏ い thêm くない. Khi chia quá khứ, bỏ い thêm かった.",
+      "examples": [
+        {
+          "jp": "高い山です。",
+          "romaji": "Takai yama desu.",
+          "vi": "Là ngọn núi cao.",
+          "furigana": [
+            {
+              "text": "高い",
+              "reading": "たかい"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この本は面白いです。",
+          "romaji": "Kono hon wa omoshiroi desu.",
+          "vi": "Quyển sách này thú vị.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "面白い",
+              "reading": "おもしろい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "天気がよくないです。",
+          "romaji": "Tenki ga yokunai desu.",
+          "vi": "Thời tiết không tốt.",
+          "furigana": [
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "がよくないです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Ngoại lệ: いい (tốt) chia bất quy tắc → よくない, よかった (không dùng いくない).",
+      "related": [
+        "n5-017"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-017",
+      "title": "な-Adjective (Tính từ đuôi な)",
+      "romaji": "na-adjective",
+      "meaning_vi": "Tính từ đuôi な và cách chia",
+      "structure": "[Tính từ-な] + な + Danh từ  /  [Tính từ-な] + です",
+      "explanation_vi": "Tính từ đuôi「な」cần thêm な khi đứng trước danh từ. Khi làm vị ngữ thì dùng như danh từ (+ です / ではありません).",
+      "examples": [
+        {
+          "jp": "きれいな花です。",
+          "romaji": "Kirei na hana desu.",
+          "vi": "Là bông hoa đẹp.",
+          "furigana": [
+            {
+              "text": "きれいな",
+              "reading": ""
+            },
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "この町は静かです。",
+          "romaji": "Kono machi wa shizuka desu.",
+          "vi": "Thị trấn này yên tĩnh.",
+          "furigana": [
+            {
+              "text": "この",
+              "reading": ""
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "静か",
+              "reading": "しずか"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は親切ではありません。",
+          "romaji": "Kare wa shinsetsu dewa arimasen.",
+          "vi": "Anh ấy không tử tế.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "親切",
+              "reading": "しんせつ"
+            },
+            {
+              "text": "ではありません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Chia giống danh từ: phủ định ではありません, quá khứ でした.",
+      "related": [
+        "n5-016"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-018",
+      "title": "Động từ thể て (te-form)",
+      "romaji": "te-form",
+      "meaning_vi": "Thể て - nối câu, yêu cầu, tiếp diễn",
+      "structure": "[Động từ thể て]",
+      "explanation_vi": "Thể「て」là một trong những thể quan trọng nhất, dùng để: nối các hành động liên tiếp, tạo câu yêu cầu (てください), diễn tả hành động đang tiếp diễn (ています).",
+      "examples": [
+        {
+          "jp": "朝起きて、顔を洗います。",
+          "romaji": "Asa okite, kao wo araimasu.",
+          "vi": "Buổi sáng thức dậy rồi rửa mặt.",
+          "furigana": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "起き",
+              "reading": "おき"
+            },
+            {
+              "text": "て、",
+              "reading": ""
+            },
+            {
+              "text": "顔",
+              "reading": "かお"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "洗い",
+              "reading": "あらい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "ちょっと待ってください。",
+          "romaji": "Chotto matte kudasai.",
+          "vi": "Xin đợi một chút.",
+          "furigana": [
+            {
+              "text": "ちょっと",
+              "reading": ""
+            },
+            {
+              "text": "待っ",
+              "reading": "まっ"
+            },
+            {
+              "text": "てください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "今、本を読んでいます。",
+          "romaji": "Ima, hon wo yonde imasu.",
+          "vi": "Bây giờ tôi đang đọc sách.",
+          "furigana": [
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "、",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "読ん",
+              "reading": "よん"
+            },
+            {
+              "text": "でいます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Quy tắc chia thể て phụ thuộc đuôi động từ (う→って, む/ぶ/ぬ→んで, く→いて, ぐ→いで, す→して).",
+      "related": [
+        "n5-019",
+        "n5-020"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-019",
+      "title": "〜てください",
+      "romaji": "~te kudasai",
+      "meaning_vi": "Hãy ... (yêu cầu lịch sự)",
+      "structure": "[Động từ thể て] + ください",
+      "explanation_vi": "Mẫu「〜てください」dùng để yêu cầu hoặc đề nghị ai đó làm gì một cách lịch sự. Tương đương 'Hãy ...' / 'Làm ơn ...'.",
+      "examples": [
+        {
+          "jp": "名前を書いてください。",
+          "romaji": "Namae wo kaite kudasai.",
+          "vi": "Hãy viết tên vào.",
+          "furigana": [
+            {
+              "text": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "書い",
+              "reading": "かい"
+            },
+            {
+              "text": "てください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "もう一度言ってください。",
+          "romaji": "Mou ichido itte kudasai.",
+          "vi": "Hãy nói lại một lần nữa.",
+          "furigana": [
+            {
+              "text": "もう",
+              "reading": ""
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "度",
+              "reading": "ど"
+            },
+            {
+              "text": "言っ",
+              "reading": "いっ"
+            },
+            {
+              "text": "てください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "ここに座ってください。",
+          "romaji": "Koko ni suwatte kudasai.",
+          "vi": "Hãy ngồi ở đây.",
+          "furigana": [
+            {
+              "text": "ここに",
+              "reading": ""
+            },
+            {
+              "text": "座っ",
+              "reading": "すわっ"
+            },
+            {
+              "text": "てください。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Để yêu cầu KHÔNG làm gì, dùng 〜ないでください (Đừng ...).",
+      "related": [
+        "n5-018"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-020",
+      "title": "〜ています",
+      "romaji": "~te imasu",
+      "meaning_vi": "Đang ... / Trạng thái duy trì",
+      "structure": "[Động từ thể て] + います",
+      "explanation_vi": "Mẫu「〜ています」diễn tả (1) hành động đang diễn ra ngay lúc nói; (2) trạng thái duy trì kết quả của hành động; (3) thói quen lặp lại.",
+      "examples": [
+        {
+          "jp": "雨が降っています。",
+          "romaji": "Ame ga futte imasu.",
+          "vi": "Trời đang mưa.",
+          "furigana": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "降っ",
+              "reading": "ふっ"
+            },
+            {
+              "text": "ています。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "結婚しています。",
+          "romaji": "Kekkon shite imasu.",
+          "vi": "Tôi đã kết hôn (trạng thái).",
+          "furigana": [
+            {
+              "text": "結婚",
+              "reading": "けっこん"
+            },
+            {
+              "text": "しています。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "毎日ジョギングをしています。",
+          "romaji": "Mainichi jogingu wo shite imasu.",
+          "vi": "Tôi chạy bộ hàng ngày.",
+          "furigana": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "ジョギングをしています。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Với động từ chỉ trạng thái như 結婚する, 住む, 知る → ています chỉ trạng thái, không phải đang diễn ra.",
+      "related": [
+        "n5-018"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-021",
+      "title": "〜たい",
+      "romaji": "~tai",
+      "meaning_vi": "Muốn làm gì (nguyện vọng người nói)",
+      "structure": "[Động từ thể ます bỏ ます] + たい",
+      "explanation_vi": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+      "examples": [
+        {
+          "jp": "日本へ行きたいです。",
+          "romaji": "Nihon e ikitai desu.",
+          "vi": "Tôi muốn đi Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "へ",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "たいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "水が飲みたいです。",
+          "romaji": "Mizu ga nomitai desu.",
+          "vi": "Tôi muốn uống nước.",
+          "furigana": [
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "が",
+              "reading": ""
+            },
+            {
+              "text": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "text": "たいです。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "何も食べたくないです。",
+          "romaji": "Nani mo tabetakunai desu.",
+          "vi": "Tôi không muốn ăn gì cả.",
+          "furigana": [
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "も",
+              "reading": ""
+            },
+            {
+              "text": "食べ",
+              "reading": "たべ"
+            },
+            {
+              "text": "たくないです。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Không dùng たい cho người thứ ba; với ngôi thứ ba dùng たがる. Tân ngữ có thể dùng が thay を.",
+      "related": [
+        "n5-022"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-022",
+      "title": "〜ましょう / 〜ましょうか",
+      "romaji": "~mashou / ~mashou ka",
+      "meaning_vi": "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+      "structure": "[Động từ thể ます bỏ ます] + ましょう(か)",
+      "explanation_vi": "「ましょう」rủ rê cùng làm gì ('Cùng ... nào'). 「ましょうか」đề nghị giúp đỡ hoặc hỏi ý kiến ('Tôi ... nhé?').",
+      "examples": [
+        {
+          "jp": "一緒に行きましょう。",
+          "romaji": "Issho ni ikimashou.",
+          "vi": "Chúng ta cùng đi nào.",
+          "furigana": [
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ましょう。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "窓を開けましょうか。",
+          "romaji": "Mado wo akemashou ka.",
+          "vi": "Tôi mở cửa sổ nhé?",
+          "furigana": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "開け",
+              "reading": "あけ"
+            },
+            {
+              "text": "ましょうか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "そろそろ始めましょう。",
+          "romaji": "Sorosoro hajimemashou.",
+          "vi": "Chúng ta bắt đầu thôi nào.",
+          "furigana": [
+            {
+              "text": "そろそろ",
+              "reading": ""
+            },
+            {
+              "text": "始め",
+              "reading": "はじめ"
+            },
+            {
+              "text": "ましょう。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "ませんか cũng dùng để rủ rê nhưng lịch sự/nhẹ nhàng hơn ましょう.",
+      "related": [
+        "n5-021"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-023",
+      "title": "〜から (kara) - vì / từ",
+      "romaji": "kara",
+      "meaning_vi": "Vì (lý do) / Từ (điểm bắt đầu)",
+      "structure": "[Câu/lý do] + から  /  [Thời gian/Nơi chốn] + から",
+      "explanation_vi": "「から」có hai nghĩa chính: (1) chỉ nguyên nhân, lý do ('vì'); (2) chỉ điểm bắt đầu về thời gian/không gian ('từ').",
+      "examples": [
+        {
+          "jp": "寒いから、窓を閉めます。",
+          "romaji": "Samui kara, mado wo shimemasu.",
+          "vi": "Vì lạnh nên tôi đóng cửa sổ.",
+          "furigana": [
+            {
+              "text": "寒い",
+              "reading": "さむい"
+            },
+            {
+              "text": "から、",
+              "reading": ""
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "閉め",
+              "reading": "しめ"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "9時から働きます。",
+          "romaji": "Kuji kara hatarakimasu.",
+          "vi": "Tôi làm việc từ 9 giờ.",
+          "furigana": [
+            {
+              "text": "9",
+              "reading": ""
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "から",
+              "reading": ""
+            },
+            {
+              "text": "働き",
+              "reading": "はたらき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "東京から大阪まで行きます。",
+          "romaji": "Toukyou kara Oosaka made ikimasu.",
+          "vi": "Tôi đi từ Tokyo đến Osaka.",
+          "furigana": [
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "から",
+              "reading": ""
+            },
+            {
+              "text": "大阪",
+              "reading": "おおさか"
+            },
+            {
+              "text": "まで",
+              "reading": ""
+            },
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Khi chỉ lý do, から đặt sau mệnh đề lý do. Cặp から〜まで = từ ... đến ...",
+      "related": [
+        "n5-027"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-024",
+      "title": "や (ya) - và (liệt kê ví dụ)",
+      "romaji": "ya",
+      "meaning_vi": "Và (liệt kê chưa đầy đủ, ví dụ)",
+      "structure": "[Danh từ A] + や + [Danh từ B]（など）",
+      "explanation_vi": "「や」liệt kê các ví dụ tiêu biểu (không liệt kê hết). Khác với と liệt kê đầy đủ. Thường đi với など ('vân vân').",
+      "examples": [
+        {
+          "jp": "机の上に本やペンがあります。",
+          "romaji": "Tsukue no ue ni hon ya pen ga arimasu.",
+          "vi": "Trên bàn có sách, bút,... (và những thứ khác).",
+          "furigana": [
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "やペンがあります。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "週末は掃除や洗濯をします。",
+          "romaji": "Shuumatsu wa souji ya sentaku wo shimasu.",
+          "vi": "Cuối tuần tôi dọn dẹp, giặt giũ,...",
+          "furigana": [
+            {
+              "text": "週末",
+              "reading": "しゅうまつ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "掃除",
+              "reading": "そうじ"
+            },
+            {
+              "text": "や",
+              "reading": ""
+            },
+            {
+              "text": "洗濯",
+              "reading": "せんたく"
+            },
+            {
+              "text": "をします。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "りんごやみかんを買いました。",
+          "romaji": "Ringo ya mikan wo kaimashita.",
+          "vi": "Tôi mua táo, quýt,...",
+          "furigana": [
+            {
+              "text": "りんごやみかんを",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ました。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "や ngụ ý còn những thứ khác chưa kể. と nghĩa là CHỈ những thứ được kể.",
+      "related": [
+        "n5-007"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-025",
+      "title": "〜ないでください",
+      "romaji": "~naide kudasai",
+      "meaning_vi": "Xin đừng ... (yêu cầu phủ định)",
+      "structure": "[Động từ thể ない] + でください",
+      "explanation_vi": "Mẫu「〜ないでください」yêu cầu lịch sự ai đó ĐỪNG làm gì. Là dạng phủ định của てください.",
+      "examples": [
+        {
+          "jp": "ここでタバコを吸わないでください。",
+          "romaji": "Koko de tabako wo suwanaide kudasai.",
+          "vi": "Xin đừng hút thuốc ở đây.",
+          "furigana": [
+            {
+              "text": "ここでタバコを",
+              "reading": ""
+            },
+            {
+              "text": "吸わ",
+              "reading": "すわ"
+            },
+            {
+              "text": "ないでください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "心配しないでください。",
+          "romaji": "Shinpai shinaide kudasai.",
+          "vi": "Xin đừng lo lắng.",
+          "furigana": [
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "しないでください。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "写真を撮らないでください。",
+          "romaji": "Shashin wo toranaide kudasai.",
+          "vi": "Xin đừng chụp ảnh.",
+          "furigana": [
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "撮ら",
+              "reading": "とら"
+            },
+            {
+              "text": "ないでください。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Cần chia động từ về thể ない trước khi thêm でください.",
+      "related": [
+        "n5-019"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-026",
+      "title": "〜が、〜 (ga - nhưng)",
+      "romaji": "ga",
+      "meaning_vi": "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+      "structure": "[Mệnh đề 1] + が、+ [Mệnh đề 2]",
+      "explanation_vi": "「が」ở giữa câu nối hai mệnh đề mang ý trái ngược nhau ('nhưng'). Lịch sự hơn けど.",
+      "examples": [
+        {
+          "jp": "高いですが、買います。",
+          "romaji": "Takai desu ga, kaimasu.",
+          "vi": "Đắt nhưng tôi vẫn mua.",
+          "furigana": [
+            {
+              "text": "高い",
+              "reading": "たかい"
+            },
+            {
+              "text": "ですが、",
+              "reading": ""
+            },
+            {
+              "text": "買い",
+              "reading": "かい"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "日本語は難しいですが、面白いです。",
+          "romaji": "Nihongo wa muzukashii desu ga, omoshiroi desu.",
+          "vi": "Tiếng Nhật khó nhưng thú vị.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "難しい",
+              "reading": "むずかしい"
+            },
+            {
+              "text": "ですが、",
+              "reading": ""
+            },
+            {
+              "text": "面白い",
+              "reading": "おもしろい"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "行きたいですが、時間がありません。",
+          "romaji": "Ikitai desu ga, jikan ga arimasen.",
+          "vi": "Tôi muốn đi nhưng không có thời gian.",
+          "furigana": [
+            {
+              "text": "行き",
+              "reading": "いき"
+            },
+            {
+              "text": "たいですが、",
+              "reading": ""
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "がありません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "が (nhưng) khác với が (trợ từ chủ ngữ). けど/けれども là cách nói thân mật.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-027",
+      "title": "〜まで (made) - đến / cho đến",
+      "romaji": "made",
+      "meaning_vi": "Đến (điểm kết thúc thời gian/không gian)",
+      "structure": "[Thời gian/Nơi chốn] + まで",
+      "explanation_vi": "「まで」chỉ điểm kết thúc về thời gian hoặc không gian ('đến tận', 'cho đến'). Thường đi cặp với から.",
+      "examples": [
+        {
+          "jp": "5時まで働きます。",
+          "romaji": "Goji made hatarakimasu.",
+          "vi": "Tôi làm việc đến 5 giờ.",
+          "furigana": [
+            {
+              "text": "5",
+              "reading": ""
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "まで",
+              "reading": ""
+            },
+            {
+              "text": "働き",
+              "reading": "はたらき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "駅まで歩きます。",
+          "romaji": "Eki made arukimasu.",
+          "vi": "Tôi đi bộ đến nhà ga.",
+          "furigana": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "まで",
+              "reading": ""
+            },
+            {
+              "text": "歩き",
+              "reading": "あるき"
+            },
+            {
+              "text": "ます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "月曜日から金曜日まで学校があります。",
+          "romaji": "Getsuyoubi kara kinyoubi made gakkou ga arimasu.",
+          "vi": "Có học từ thứ Hai đến thứ Sáu.",
+          "furigana": [
+            {
+              "text": "月曜",
+              "reading": "げつよう"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "から",
+              "reading": ""
+            },
+            {
+              "text": "金曜",
+              "reading": "きんよう"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "まで",
+              "reading": ""
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "があります。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Phân biệt với までに ('trước khi', hạn chót) - đó là ngữ pháp N4.",
+      "related": [
+        "n5-023"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-028",
+      "title": "〜ことができる",
+      "romaji": "~koto ga dekiru",
+      "meaning_vi": "Có thể làm gì (khả năng)",
+      "structure": "[Động từ thể từ điển] + ことができる/できます",
+      "explanation_vi": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5.",
+      "examples": [
+        {
+          "jp": "日本語を話すことができます。",
+          "romaji": "Nihongo wo hanasu koto ga dekimasu.",
+          "vi": "Tôi có thể nói tiếng Nhật.",
+          "furigana": [
+            {
+              "text": "日本",
+              "reading": "にっぽん"
+            },
+            {
+              "text": "語",
+              "reading": "ご"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "話す",
+              "reading": "はなす"
+            },
+            {
+              "text": "ことができます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "ここで泳ぐことができますか。",
+          "romaji": "Koko de oyogu koto ga dekimasu ka.",
+          "vi": "Có thể bơi ở đây không?",
+          "furigana": [
+            {
+              "text": "ここで",
+              "reading": ""
+            },
+            {
+              "text": "泳ぐ",
+              "reading": "およぐ"
+            },
+            {
+              "text": "ことができますか。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "車を運転することができません。",
+          "romaji": "Kuruma wo unten suru koto ga dekimasen.",
+          "vi": "Tôi không thể lái xe.",
+          "furigana": [
+            {
+              "text": "車",
+              "reading": "くるま"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "運転",
+              "reading": "うんてん"
+            },
+            {
+              "text": "することができません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "Ở N4 sẽ học thể khả năng (可能形) ngắn gọn hơn, ví dụ 話せる.",
+      "related": [],
+      "level": "N5"
+    },
+    {
+      "id": "n5-029",
+      "title": "〜のがすき / じょうず / へた",
+      "romaji": "~no ga suki / jouzu / heta",
+      "meaning_vi": "Thích / Giỏi / Dở việc làm gì",
+      "structure": "[Động từ thể từ điển] + のが + 好き/上手/下手 + です",
+      "explanation_vi": "Danh từ hóa động từ bằng の, sau đó dùng với các tính từ 好き (thích), 上手 (giỏi), 下手 (dở) để nói về sở thích/khả năng.",
+      "examples": [
+        {
+          "jp": "歌を歌うのが好きです。",
+          "romaji": "Uta wo utau no ga suki desu.",
+          "vi": "Tôi thích hát.",
+          "furigana": [
+            {
+              "text": "歌",
+              "reading": "うた"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "歌う",
+              "reading": "うたう"
+            },
+            {
+              "text": "のが",
+              "reading": ""
+            },
+            {
+              "text": "好き",
+              "reading": "すき"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "彼は料理を作るのが上手です。",
+          "romaji": "Kare wa ryouri wo tsukuru no ga jouzu desu.",
+          "vi": "Anh ấy nấu ăn giỏi.",
+          "furigana": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "作る",
+              "reading": "つくる"
+            },
+            {
+              "text": "のが",
+              "reading": ""
+            },
+            {
+              "text": "上手",
+              "reading": "じょうず"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "私は絵を描くのが下手です。",
+          "romaji": "Watashi wa e wo kaku no ga heta desu.",
+          "vi": "Tôi vẽ dở.",
+          "furigana": [
+            {
+              "text": "私",
+              "reading": "わたくし"
+            },
+            {
+              "text": "は",
+              "reading": ""
+            },
+            {
+              "text": "絵",
+              "reading": "え"
+            },
+            {
+              "text": "を",
+              "reading": ""
+            },
+            {
+              "text": "描く",
+              "reading": "えがく"
+            },
+            {
+              "text": "のが",
+              "reading": ""
+            },
+            {
+              "text": "下手",
+              "reading": "へた"
+            },
+            {
+              "text": "です。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "の ở đây là danh từ hóa động từ. Có thể thay bằng こと trong nhiều trường hợp.",
+      "related": [
+        "n5-028"
+      ],
+      "level": "N5"
+    },
+    {
+      "id": "n5-030",
+      "title": "あります / います",
+      "romaji": "arimasu / imasu",
+      "meaning_vi": "Có, tồn tại (vật vô tri / sinh vật)",
+      "structure": "[Nơi chốn] に [Danh từ] が あります/います",
+      "explanation_vi": "「あります」dùng cho vật vô tri, vô sinh (đồ vật, cây cối). 「います」dùng cho sinh vật có sự sống và di chuyển (người, động vật).",
+      "examples": [
+        {
+          "jp": "机の上に本があります。",
+          "romaji": "Tsukue no ue ni hon ga arimasu.",
+          "vi": "Có quyển sách trên bàn.",
+          "furigana": [
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "の",
+              "reading": ""
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "があります。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "公園に子供がいます。",
+          "romaji": "Kouen ni kodomo ga imasu.",
+          "vi": "Có trẻ con ở công viên.",
+          "furigana": [
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "に",
+              "reading": ""
+            },
+            {
+              "text": "子供",
+              "reading": "こども"
+            },
+            {
+              "text": "がいます。",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "jp": "お金がありません。",
+          "romaji": "Okane ga arimasen.",
+          "vi": "Tôi không có tiền.",
+          "furigana": [
+            {
+              "text": "お",
+              "reading": ""
+            },
+            {
+              "text": "金",
+              "reading": "かね"
+            },
+            {
+              "text": "がありません。",
+              "reading": ""
+            }
+          ]
+        }
+      ],
+      "notes": "あります cũng dùng cho sự kiện (試験があります - có kỳ thi). います cho người/động vật.",
+      "related": [],
+      "level": "N5"
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-001",
+      "question": "Mẫu ngữ pháp 「は (wa)」 có nghĩa là gì?",
+      "prompt": "は (wa)",
+      "options": [
+        "Đang ... / Trạng thái duy trì",
+        "Không phải là (phủ định của です)",
+        "Trợ từ chủ đề (thì, là)",
+        "Tính từ đuôi い và cách chia"
+      ],
+      "answer": "Trợ từ chủ đề (thì, là)",
+      "answer_index": 2,
+      "explanation": "Trợ từ「は」(đọc là 'wa') dùng để đánh dấu chủ đề của câu — tức là cái mà câu nói đang nói VỀ. Nó giới thiệu thông tin đã biết, sau đó phần còn lại của câu sẽ bình luận về chủ đề đó."
+    },
+    {
+      "id": 2,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-001",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ chủ đề (thì, là)\"?",
+      "prompt": "Trợ từ chủ đề (thì, là)",
+      "options": [
+        "い-Adjective (Tính từ đuôi い)",
+        "〜のがすき / じょうず / へた",
+        "〜ています",
+        "は (wa)"
+      ],
+      "answer": "は (wa)",
+      "answer_index": 3,
+      "explanation": "「は (wa)」: Trợ từ「は」(đọc là 'wa') dùng để đánh dấu chủ đề của câu — tức là cái mà câu nói đang nói VỀ. Nó giới thiệu thông tin đã biết, sau đó phần còn lại của câu sẽ bình luận về chủ đề đó."
+    },
+    {
+      "id": 3,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-001",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "私は学生です。",
+      "sentence_vi": "Tôi là học sinh.",
+      "prompt": "Tôi là học sinh.",
+      "options": [
+        "な-Adjective (Tính từ đuôi な)",
+        "Động từ thể ました (mashita)",
+        "は (wa)",
+        "が (ga)"
+      ],
+      "answer": "は (wa)",
+      "answer_index": 2,
+      "explanation": "「は (wa)」(wa): Trợ từ chủ đề (thì, là). Cấu trúc: [Danh từ] + は + [vị ngữ]"
+    },
+    {
+      "id": 4,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-002",
+      "question": "Mẫu ngữ pháp 「が (ga)」 có nghĩa là gì?",
+      "prompt": "が (ga)",
+      "options": [
+        "Trợ từ sở hữu (của), nối hai danh từ",
+        "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+        "Trợ từ chủ đề (thì, là)",
+        "Trợ từ chủ ngữ (nhấn mạnh chủ thể)"
+      ],
+      "answer": "Trợ từ chủ ngữ (nhấn mạnh chủ thể)",
+      "answer_index": 3,
+      "explanation": "Trợ từ「が」đánh dấu chủ ngữ ngữ pháp của câu, thường dùng khi giới thiệu thông tin MỚI, hoặc nhấn mạnh chính chủ thể đó (chứ không phải ai khác). Cũng dùng với các động từ như ある/いる (có, tồn tại), và các tính từ chỉ sở thích như 好き (thích)."
+    },
+    {
+      "id": 5,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-002",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ chủ ngữ (nhấn mạnh chủ thể)\"?",
+      "prompt": "Trợ từ chủ ngữ (nhấn mạnh chủ thể)",
+      "options": [
+        "な-Adjective (Tính từ đuôi な)",
+        "が (ga)",
+        "です (desu)",
+        "も (mo) - cũng"
+      ],
+      "answer": "が (ga)",
+      "answer_index": 1,
+      "explanation": "「が (ga)」: Trợ từ「が」đánh dấu chủ ngữ ngữ pháp của câu, thường dùng khi giới thiệu thông tin MỚI, hoặc nhấn mạnh chính chủ thể đó (chứ không phải ai khác). Cũng dùng với các động từ như ある/いる (có, tồn tại), và các tính từ chỉ sở thích như 好き (thích)."
+    },
+    {
+      "id": 6,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-002",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "猫がいます。",
+      "sentence_vi": "Có một con mèo.",
+      "prompt": "Có một con mèo.",
+      "options": [
+        "が (ga)",
+        "や (ya) - và (liệt kê ví dụ)",
+        "に (ni) - thời gian / đích đến",
+        "Động từ thể ません (masen)"
+      ],
+      "answer": "が (ga)",
+      "answer_index": 0,
+      "explanation": "「が (ga)」(ga): Trợ từ chủ ngữ (nhấn mạnh chủ thể). Cấu trúc: [Danh từ] + が + [vị ngữ]"
+    },
+    {
+      "id": 7,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-003",
+      "question": "Mẫu ngữ pháp 「を (wo)」 có nghĩa là gì?",
+      "prompt": "を (wo)",
+      "options": [
+        "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+        "Trợ từ sở hữu (của), nối hai danh từ",
+        "Trợ từ tân ngữ (đánh dấu đối tượng)",
+        "Không phải là (phủ định của です)"
+      ],
+      "answer": "Trợ từ tân ngữ (đánh dấu đối tượng)",
+      "answer_index": 2,
+      "explanation": "Trợ từ「を」(đọc là 'o') đánh dấu tân ngữ trực tiếp của động từ — tức là đối tượng chịu tác động của hành động."
+    },
+    {
+      "id": 8,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-003",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ tân ngữ (đánh dấu đối tượng)\"?",
+      "prompt": "Trợ từ tân ngữ (đánh dấu đối tượng)",
+      "options": [
+        "〜ことができる",
+        "〜ないでください",
+        "を (wo)",
+        "あります / います"
+      ],
+      "answer": "を (wo)",
+      "answer_index": 2,
+      "explanation": "「を (wo)」: Trợ từ「を」(đọc là 'o') đánh dấu tân ngữ trực tiếp của động từ — tức là đối tượng chịu tác động của hành động."
+    },
+    {
+      "id": 9,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-003",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "ご飯を食べます。",
+      "sentence_vi": "Tôi ăn cơm.",
+      "prompt": "Tôi ăn cơm.",
+      "options": [
+        "〜が、〜 (ga - nhưng)",
+        "や (ya) - và (liệt kê ví dụ)",
+        "です (desu)",
+        "を (wo)"
+      ],
+      "answer": "を (wo)",
+      "answer_index": 3,
+      "explanation": "「を (wo)」(wo / o): Trợ từ tân ngữ (đánh dấu đối tượng). Cấu trúc: [Danh từ] + を + [động từ tha động]"
+    },
+    {
+      "id": 10,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-004",
+      "question": "Mẫu ngữ pháp 「に (ni) - thời gian / đích đến」 có nghĩa là gì?",
+      "prompt": "に (ni) - thời gian / đích đến",
+      "options": [
+        "Trợ từ tân ngữ (đánh dấu đối tượng)",
+        "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+        "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+        "Không phải là (phủ định của です)"
+      ],
+      "answer": "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+      "answer_index": 2,
+      "explanation": "Trợ từ「に」có nhiều cách dùng: (1) chỉ thời điểm cụ thể (lúc mấy giờ, ngày nào); (2) chỉ đích đến của di chuyển; (3) chỉ nơi tồn tại của vật/người (với ある/いる)."
+    },
+    {
+      "id": 11,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-004",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ chỉ thời điểm, đích đến, nơi tồn tại\"?",
+      "prompt": "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+      "options": [
+        "は (wa)",
+        "や (ya) - và (liệt kê ví dụ)",
+        "か (ka) - câu hỏi",
+        "に (ni) - thời gian / đích đến"
+      ],
+      "answer": "に (ni) - thời gian / đích đến",
+      "answer_index": 3,
+      "explanation": "「に (ni) - thời gian / đích đến」: Trợ từ「に」có nhiều cách dùng: (1) chỉ thời điểm cụ thể (lúc mấy giờ, ngày nào); (2) chỉ đích đến của di chuyển; (3) chỉ nơi tồn tại của vật/người (với ある/いる)."
+    },
+    {
+      "id": 12,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-004",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "7時に起きます。",
+      "sentence_vi": "Tôi thức dậy lúc 7 giờ.",
+      "prompt": "Tôi thức dậy lúc 7 giờ.",
+      "options": [
+        "〜のがすき / じょうず / へた",
+        "に (ni) - thời gian / đích đến",
+        "〜ことができる",
+        "で (de) - nơi chốn / phương tiện"
+      ],
+      "answer": "に (ni) - thời gian / đích đến",
+      "answer_index": 1,
+      "explanation": "「に (ni) - thời gian / đích đến」(ni): Trợ từ chỉ thời điểm, đích đến, nơi tồn tại. Cấu trúc: [Thời gian / Nơi chốn] + に"
+    },
+    {
+      "id": 13,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-005",
+      "question": "Mẫu ngữ pháp 「で (de) - nơi chốn / phương tiện」 có nghĩa là gì?",
+      "prompt": "で (de) - nơi chốn / phương tiện",
+      "options": [
+        "Có thể làm gì (khả năng)",
+        "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+        "Có, tồn tại (vật vô tri / sinh vật)",
+        "Đến (điểm kết thúc thời gian/không gian)"
+      ],
+      "answer": "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+      "answer_index": 1,
+      "explanation": "Trợ từ「で」chỉ (1) nơi chốn mà hành động diễn ra; (2) phương tiện, công cụ để thực hiện hành động (đi bằng gì, làm bằng gì)."
+    },
+    {
+      "id": 14,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-005",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ\"?",
+      "prompt": "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+      "options": [
+        "は (wa)",
+        "で (de) - nơi chốn / phương tiện",
+        "や (ya) - và (liệt kê ví dụ)",
+        "〜まで (made) - đến / cho đến"
+      ],
+      "answer": "で (de) - nơi chốn / phương tiện",
+      "answer_index": 1,
+      "explanation": "「で (de) - nơi chốn / phương tiện」: Trợ từ「で」chỉ (1) nơi chốn mà hành động diễn ra; (2) phương tiện, công cụ để thực hiện hành động (đi bằng gì, làm bằng gì)."
+    },
+    {
+      "id": 15,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-005",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "図書館で勉強します。",
+      "sentence_vi": "Tôi học ở thư viện.",
+      "prompt": "Tôi học ở thư viện.",
+      "options": [
+        "〜から (kara) - vì / từ",
+        "Động từ thể ました (mashita)",
+        "あります / います",
+        "で (de) - nơi chốn / phương tiện"
+      ],
+      "answer": "で (de) - nơi chốn / phương tiện",
+      "answer_index": 3,
+      "explanation": "「で (de) - nơi chốn / phương tiện」(de): Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ. Cấu trúc: [Nơi chốn / Phương tiện] + で"
+    },
+    {
+      "id": 16,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-006",
+      "question": "Mẫu ngữ pháp 「へ (e) - hướng đến」 có nghĩa là gì?",
+      "prompt": "へ (e) - hướng đến",
+      "options": [
+        "Có, tồn tại (vật vô tri / sinh vật)",
+        "Tính từ đuôi い và cách chia",
+        "Đến (điểm kết thúc thời gian/không gian)",
+        "Trợ từ chỉ phương hướng di chuyển"
+      ],
+      "answer": "Trợ từ chỉ phương hướng di chuyển",
+      "answer_index": 3,
+      "explanation": "Trợ từ「へ」(đọc là 'e') chỉ phương hướng của sự di chuyển. Gần giống với に khi dùng cho đích đến, nhưng へ nhấn mạnh vào HƯỚNG ĐI hơn là điểm đến cụ thể."
+    },
+    {
+      "id": 17,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-006",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ chỉ phương hướng di chuyển\"?",
+      "prompt": "Trợ từ chỉ phương hướng di chuyển",
+      "options": [
+        "〜ましょう / 〜ましょうか",
+        "へ (e) - hướng đến",
+        "な-Adjective (Tính từ đuôi な)",
+        "Động từ thể ます (masu)"
+      ],
+      "answer": "へ (e) - hướng đến",
+      "answer_index": 1,
+      "explanation": "「へ (e) - hướng đến」: Trợ từ「へ」(đọc là 'e') chỉ phương hướng của sự di chuyển. Gần giống với に khi dùng cho đích đến, nhưng へ nhấn mạnh vào HƯỚNG ĐI hơn là điểm đến cụ thể."
+    },
+    {
+      "id": 18,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-006",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本へ行きます。",
+      "sentence_vi": "Tôi đi đến Nhật Bản.",
+      "prompt": "Tôi đi đến Nhật Bản.",
+      "options": [
+        "へ (e) - hướng đến",
+        "〜が、〜 (ga - nhưng)",
+        "が (ga)",
+        "Động từ thể ます (masu)"
+      ],
+      "answer": "へ (e) - hướng đến",
+      "answer_index": 0,
+      "explanation": "「へ (e) - hướng đến」(e): Trợ từ chỉ phương hướng di chuyển. Cấu trúc: [Nơi chốn] + へ + [động từ di chuyển]"
+    },
+    {
+      "id": 19,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-007",
+      "question": "Mẫu ngữ pháp 「と (to) - và / với」 có nghĩa là gì?",
+      "prompt": "と (to) - và / với",
+      "options": [
+        "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+        "Đến (điểm kết thúc thời gian/không gian)",
+        "Hãy ... (yêu cầu lịch sự)",
+        "Nhưng, mặc dù (nối hai mệnh đề trái ý)"
+      ],
+      "answer": "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+      "answer_index": 0,
+      "explanation": "Trợ từ「と」dùng để (1) liệt kê đầy đủ các danh từ (A và B); (2) chỉ người cùng thực hiện hành động (làm cùng với ai)."
+    },
+    {
+      "id": 20,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-007",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)\"?",
+      "prompt": "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+      "options": [
+        "と (to) - và / với",
+        "Động từ thể ます (masu)",
+        "〜たい",
+        "は (wa)"
+      ],
+      "answer": "と (to) - và / với",
+      "answer_index": 0,
+      "explanation": "「と (to) - và / với」: Trợ từ「と」dùng để (1) liệt kê đầy đủ các danh từ (A và B); (2) chỉ người cùng thực hiện hành động (làm cùng với ai)."
+    },
+    {
+      "id": 21,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-007",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "パンと牛乳を買います。",
+      "sentence_vi": "Tôi mua bánh mì và sữa.",
+      "prompt": "Tôi mua bánh mì và sữa.",
+      "options": [
+        "と (to) - và / với",
+        "へ (e) - hướng đến",
+        "〜てください",
+        "い-Adjective (Tính từ đuôi い)"
+      ],
+      "answer": "と (to) - và / với",
+      "answer_index": 0,
+      "explanation": "「と (to) - và / với」(to): Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với). Cấu trúc: [Danh từ] + と + [Danh từ]  /  [Người] + と"
+    },
+    {
+      "id": 22,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-008",
+      "question": "Mẫu ngữ pháp 「も (mo) - cũng」 có nghĩa là gì?",
+      "prompt": "も (mo) - cũng",
+      "options": [
+        "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+        "Trợ từ 'cũng', 'cả'",
+        "Không phải là (phủ định của です)",
+        "Trợ từ kết thúc câu hỏi (không, à, hả)"
+      ],
+      "answer": "Trợ từ 'cũng', 'cả'",
+      "answer_index": 1,
+      "explanation": "Trợ từ「も」mang nghĩa 'cũng', dùng khi điều gì đó áp dụng cho cả đối tượng này giống như đối tượng khác. Thay thế cho は, が, を."
+    },
+    {
+      "id": 23,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-008",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ 'cũng', 'cả'\"?",
+      "prompt": "Trợ từ 'cũng', 'cả'",
+      "options": [
+        "あります / います",
+        "も (mo) - cũng",
+        "で (de) - nơi chốn / phương tiện",
+        "か (ka) - câu hỏi"
+      ],
+      "answer": "も (mo) - cũng",
+      "answer_index": 1,
+      "explanation": "「も (mo) - cũng」: Trợ từ「も」mang nghĩa 'cũng', dùng khi điều gì đó áp dụng cho cả đối tượng này giống như đối tượng khác. Thay thế cho は, が, を."
+    },
+    {
+      "id": 24,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-008",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "私も学生です。",
+      "sentence_vi": "Tôi cũng là học sinh.",
+      "prompt": "Tôi cũng là học sinh.",
+      "options": [
+        "が (ga)",
+        "〜たい",
+        "な-Adjective (Tính từ đuôi な)",
+        "も (mo) - cũng"
+      ],
+      "answer": "も (mo) - cũng",
+      "answer_index": 3,
+      "explanation": "「も (mo) - cũng」(mo): Trợ từ 'cũng', 'cả'. Cấu trúc: [Danh từ] + も"
+    },
+    {
+      "id": 25,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-009",
+      "question": "Mẫu ngữ pháp 「の (no) - sở hữu / nối danh từ」 có nghĩa là gì?",
+      "prompt": "の (no) - sở hữu / nối danh từ",
+      "options": [
+        "Trợ từ chủ đề (thì, là)",
+        "Trợ từ sở hữu (của), nối hai danh từ",
+        "Trợ từ tân ngữ (đánh dấu đối tượng)",
+        "Không phải là (phủ định của です)"
+      ],
+      "answer": "Trợ từ sở hữu (của), nối hai danh từ",
+      "answer_index": 1,
+      "explanation": "Trợ từ「の」nối hai danh từ, thường chỉ quan hệ sở hữu (B của A) hoặc bổ nghĩa (A bổ nghĩa cho B)."
+    },
+    {
+      "id": 26,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-009",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ sở hữu (của), nối hai danh từ\"?",
+      "prompt": "Trợ từ sở hữu (của), nối hai danh từ",
+      "options": [
+        "の (no) - sở hữu / nối danh từ",
+        "が (ga)",
+        "で (de) - nơi chốn / phương tiện",
+        "Động từ thể ません (masen)"
+      ],
+      "answer": "の (no) - sở hữu / nối danh từ",
+      "answer_index": 0,
+      "explanation": "「の (no) - sở hữu / nối danh từ」: Trợ từ「の」nối hai danh từ, thường chỉ quan hệ sở hữu (B của A) hoặc bổ nghĩa (A bổ nghĩa cho B)."
+    },
+    {
+      "id": 27,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-009",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "私の本です。",
+      "sentence_vi": "Đây là sách của tôi.",
+      "prompt": "Đây là sách của tôi.",
+      "options": [
+        "と (to) - và / với",
+        "は (wa)",
+        "で (de) - nơi chốn / phương tiện",
+        "の (no) - sở hữu / nối danh từ"
+      ],
+      "answer": "の (no) - sở hữu / nối danh từ",
+      "answer_index": 3,
+      "explanation": "「の (no) - sở hữu / nối danh từ」(no): Trợ từ sở hữu (của), nối hai danh từ. Cấu trúc: [Danh từ A] + の + [Danh từ B]"
+    },
+    {
+      "id": 28,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-010",
+      "question": "Mẫu ngữ pháp 「か (ka) - câu hỏi」 có nghĩa là gì?",
+      "prompt": "か (ka) - câu hỏi",
+      "options": [
+        "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+        "Có thể làm gì (khả năng)",
+        "Trợ từ kết thúc câu hỏi (không, à, hả)",
+        "Thể て - nối câu, yêu cầu, tiếp diễn"
+      ],
+      "answer": "Trợ từ kết thúc câu hỏi (không, à, hả)",
+      "answer_index": 2,
+      "explanation": "Thêm「か」vào cuối câu để biến câu trần thuật thành câu hỏi. Không cần đảo trật tự từ như tiếng Anh."
+    },
+    {
+      "id": 29,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-010",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Trợ từ kết thúc câu hỏi (không, à, hả)\"?",
+      "prompt": "Trợ từ kết thúc câu hỏi (không, à, hả)",
+      "options": [
+        "〜が、〜 (ga - nhưng)",
+        "は (wa)",
+        "や (ya) - và (liệt kê ví dụ)",
+        "か (ka) - câu hỏi"
+      ],
+      "answer": "か (ka) - câu hỏi",
+      "answer_index": 3,
+      "explanation": "「か (ka) - câu hỏi」: Thêm「か」vào cuối câu để biến câu trần thuật thành câu hỏi. Không cần đảo trật tự từ như tiếng Anh."
+    },
+    {
+      "id": 30,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-010",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "学生ですか。",
+      "sentence_vi": "Bạn là học sinh à?",
+      "prompt": "Bạn là học sinh à?",
+      "options": [
+        "Động từ thể て (te-form)",
+        "か (ka) - câu hỏi",
+        "や (ya) - và (liệt kê ví dụ)",
+        "と (to) - và / với"
+      ],
+      "answer": "か (ka) - câu hỏi",
+      "answer_index": 1,
+      "explanation": "「か (ka) - câu hỏi」(ka): Trợ từ kết thúc câu hỏi (không, à, hả). Cấu trúc: [Câu] + か"
+    },
+    {
+      "id": 31,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-011",
+      "question": "Mẫu ngữ pháp 「です (desu)」 có nghĩa là gì?",
+      "prompt": "です (desu)",
+      "options": [
+        "Xin đừng ... (yêu cầu phủ định)",
+        "Không phải là (phủ định của です)",
+        "Quá khứ lịch sự của động từ (đã làm)",
+        "Hệ từ lịch sự (là, thì, ở)"
+      ],
+      "answer": "Hệ từ lịch sự (là, thì, ở)",
+      "answer_index": 3,
+      "explanation": "「です」là hệ từ (copula) lịch sự, dùng để khẳng định ở thể lịch sự. Nối chủ ngữ với danh từ hoặc tính từ làm vị ngữ. Tương đương 'là/thì' trong tiếng Việt."
+    },
+    {
+      "id": 32,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-011",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Hệ từ lịch sự (là, thì, ở)\"?",
+      "prompt": "Hệ từ lịch sự (là, thì, ở)",
+      "options": [
+        "です (desu)",
+        "で (de) - nơi chốn / phương tiện",
+        "Động từ thể ました (mashita)",
+        "Động từ thể ません (masen)"
+      ],
+      "answer": "です (desu)",
+      "answer_index": 0,
+      "explanation": "「です (desu)」: 「です」là hệ từ (copula) lịch sự, dùng để khẳng định ở thể lịch sự. Nối chủ ngữ với danh từ hoặc tính từ làm vị ngữ. Tương đương 'là/thì' trong tiếng Việt."
+    },
+    {
+      "id": 33,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-011",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "私は田中です。",
+      "sentence_vi": "Tôi là Tanaka.",
+      "prompt": "Tôi là Tanaka.",
+      "options": [
+        "です (desu)",
+        "〜ないでください",
+        "や (ya) - và (liệt kê ví dụ)",
+        "〜のがすき / じょうず / へた"
+      ],
+      "answer": "です (desu)",
+      "answer_index": 0,
+      "explanation": "「です (desu)」(desu): Hệ từ lịch sự (là, thì, ở). Cấu trúc: [Danh từ / Tính từ] + です"
+    },
+    {
+      "id": 34,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-012",
+      "question": "Mẫu ngữ pháp 「ではありません / じゃありません」 có nghĩa là gì?",
+      "prompt": "ではありません / じゃありません",
+      "options": [
+        "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)",
+        "Không phải là (phủ định của です)",
+        "Hệ từ lịch sự (là, thì, ở)",
+        "Đang ... / Trạng thái duy trì"
+      ],
+      "answer": "Không phải là (phủ định của です)",
+      "answer_index": 1,
+      "explanation": "Thể phủ định lịch sự của です. 「じゃありません」là cách nói thân mật hơn của「ではありません」(dùng nhiều trong hội thoại)."
+    },
+    {
+      "id": 35,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-012",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Không phải là (phủ định của です)\"?",
+      "prompt": "Không phải là (phủ định của です)",
+      "options": [
+        "が (ga)",
+        "ではありません / じゃありません",
+        "〜ています",
+        "へ (e) - hướng đến"
+      ],
+      "answer": "ではありません / じゃありません",
+      "answer_index": 1,
+      "explanation": "「ではありません / じゃありません」: Thể phủ định lịch sự của です. 「じゃありません」là cách nói thân mật hơn của「ではありません」(dùng nhiều trong hội thoại)."
+    },
+    {
+      "id": 36,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-012",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "学生ではありません。",
+      "sentence_vi": "Tôi không phải là học sinh.",
+      "prompt": "Tôi không phải là học sinh.",
+      "options": [
+        "い-Adjective (Tính từ đuôi い)",
+        "と (to) - và / với",
+        "〜てください",
+        "ではありません / じゃありません"
+      ],
+      "answer": "ではありません / じゃありません",
+      "answer_index": 3,
+      "explanation": "「ではありません / じゃありません」(dewa arimasen / ja arimasen): Không phải là (phủ định của です). Cấu trúc: [Danh từ] + ではありません / じゃありません"
+    },
+    {
+      "id": 37,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-013",
+      "question": "Mẫu ngữ pháp 「Động từ thể ます (masu)」 có nghĩa là gì?",
+      "prompt": "Động từ thể ます (masu)",
+      "options": [
+        "Trợ từ 'cũng', 'cả'",
+        "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+        "Không phải là (phủ định của です)",
+        "Thể lịch sự của động từ (hiện tại/tương lai)"
+      ],
+      "answer": "Thể lịch sự của động từ (hiện tại/tương lai)",
+      "answer_index": 3,
+      "explanation": "Thể「ます」là dạng lịch sự của động từ, dùng cho hiện tại và tương lai khẳng định. Đây là thể chuẩn để học người mới bắt đầu."
+    },
+    {
+      "id": 38,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-013",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Thể lịch sự của động từ (hiện tại/tương lai)\"?",
+      "prompt": "Thể lịch sự của động từ (hiện tại/tương lai)",
+      "options": [
+        "は (wa)",
+        "Động từ thể ます (masu)",
+        "や (ya) - và (liệt kê ví dụ)",
+        "Động từ thể ません (masen)"
+      ],
+      "answer": "Động từ thể ます (masu)",
+      "answer_index": 1,
+      "explanation": "「Động từ thể ます (masu)」: Thể「ます」là dạng lịch sự của động từ, dùng cho hiện tại và tương lai khẳng định. Đây là thể chuẩn để học người mới bắt đầu."
+    },
+    {
+      "id": 39,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-013",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "毎日勉強します。",
+      "sentence_vi": "Tôi học mỗi ngày.",
+      "prompt": "Tôi học mỗi ngày.",
+      "options": [
+        "〜から (kara) - vì / từ",
+        "Động từ thể ます (masu)",
+        "が (ga)",
+        "も (mo) - cũng"
+      ],
+      "answer": "Động từ thể ます (masu)",
+      "answer_index": 1,
+      "explanation": "「Động từ thể ます (masu)」(masu-form): Thể lịch sự của động từ (hiện tại/tương lai). Cấu trúc: [Động từ thể ます]"
+    },
+    {
+      "id": 40,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-014",
+      "question": "Mẫu ngữ pháp 「Động từ thể ません (masen)」 có nghĩa là gì?",
+      "prompt": "Động từ thể ません (masen)",
+      "options": [
+        "Phủ định lịch sự của động từ",
+        "Thể て - nối câu, yêu cầu, tiếp diễn",
+        "Và (liệt kê chưa đầy đủ, ví dụ)",
+        "Trợ từ chủ đề (thì, là)"
+      ],
+      "answer": "Phủ định lịch sự của động từ",
+      "answer_index": 0,
+      "explanation": "Thể「ません」là phủ định lịch sự của động từ — diễn tả 'không làm gì đó' ở hiện tại/tương lai."
+    },
+    {
+      "id": 41,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-014",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Phủ định lịch sự của động từ\"?",
+      "prompt": "Phủ định lịch sự của động từ",
+      "options": [
+        "〜が、〜 (ga - nhưng)",
+        "〜ています",
+        "Động từ thể ません (masen)",
+        "な-Adjective (Tính từ đuôi な)"
+      ],
+      "answer": "Động từ thể ません (masen)",
+      "answer_index": 2,
+      "explanation": "「Động từ thể ません (masen)」: Thể「ません」là phủ định lịch sự của động từ — diễn tả 'không làm gì đó' ở hiện tại/tương lai."
+    },
+    {
+      "id": 42,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-014",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "お酒を飲みません。",
+      "sentence_vi": "Tôi không uống rượu.",
+      "prompt": "Tôi không uống rượu.",
+      "options": [
+        "ではありません / じゃありません",
+        "Động từ thể ません (masen)",
+        "は (wa)",
+        "へ (e) - hướng đến"
+      ],
+      "answer": "Động từ thể ません (masen)",
+      "answer_index": 1,
+      "explanation": "「Động từ thể ません (masen)」(masen): Phủ định lịch sự của động từ. Cấu trúc: [Động từ thể ます bỏ ます] + ません"
+    },
+    {
+      "id": 43,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-015",
+      "question": "Mẫu ngữ pháp 「Động từ thể ました (mashita)」 có nghĩa là gì?",
+      "prompt": "Động từ thể ました (mashita)",
+      "options": [
+        "Hãy ... (yêu cầu lịch sự)",
+        "Thể lịch sự của động từ (hiện tại/tương lai)",
+        "Trợ từ tân ngữ (đánh dấu đối tượng)",
+        "Quá khứ lịch sự của động từ (đã làm)"
+      ],
+      "answer": "Quá khứ lịch sự của động từ (đã làm)",
+      "answer_index": 3,
+      "explanation": "Thể「ました」là quá khứ khẳng định lịch sự — diễn tả hành động đã xảy ra/đã hoàn thành."
+    },
+    {
+      "id": 44,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-015",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Quá khứ lịch sự của động từ (đã làm)\"?",
+      "prompt": "Quá khứ lịch sự của động từ (đã làm)",
+      "options": [
+        "や (ya) - và (liệt kê ví dụ)",
+        "か (ka) - câu hỏi",
+        "Động từ thể ました (mashita)",
+        "に (ni) - thời gian / đích đến"
+      ],
+      "answer": "Động từ thể ました (mashita)",
+      "answer_index": 2,
+      "explanation": "「Động từ thể ました (mashita)」: Thể「ました」là quá khứ khẳng định lịch sự — diễn tả hành động đã xảy ra/đã hoàn thành."
+    },
+    {
+      "id": 45,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-015",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "昨日映画を見ました。",
+      "sentence_vi": "Hôm qua tôi đã xem phim.",
+      "prompt": "Hôm qua tôi đã xem phim.",
+      "options": [
+        "〜のがすき / じょうず / へた",
+        "〜から (kara) - vì / từ",
+        "Động từ thể ます (masu)",
+        "Động từ thể ました (mashita)"
+      ],
+      "answer": "Động từ thể ました (mashita)",
+      "answer_index": 3,
+      "explanation": "「Động từ thể ました (mashita)」(mashita): Quá khứ lịch sự của động từ (đã làm). Cấu trúc: [Động từ thể ます bỏ ます] + ました"
+    },
+    {
+      "id": 46,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-016",
+      "question": "Mẫu ngữ pháp 「い-Adjective (Tính từ đuôi い)」 có nghĩa là gì?",
+      "prompt": "い-Adjective (Tính từ đuôi い)",
+      "options": [
+        "Xin đừng ... (yêu cầu phủ định)",
+        "Tính từ đuôi い và cách chia",
+        "Trợ từ chủ đề (thì, là)",
+        "Và (liệt kê chưa đầy đủ, ví dụ)"
+      ],
+      "answer": "Tính từ đuôi い và cách chia",
+      "answer_index": 1,
+      "explanation": "Tính từ đuôi「い」bổ nghĩa trực tiếp cho danh từ hoặc làm vị ngữ. Khi chia phủ định, bỏ い thêm くない. Khi chia quá khứ, bỏ い thêm かった."
+    },
+    {
+      "id": 47,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-016",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Tính từ đuôi い và cách chia\"?",
+      "prompt": "Tính từ đuôi い và cách chia",
+      "options": [
+        "や (ya) - và (liệt kê ví dụ)",
+        "Động từ thể ました (mashita)",
+        "と (to) - và / với",
+        "い-Adjective (Tính từ đuôi い)"
+      ],
+      "answer": "い-Adjective (Tính từ đuôi い)",
+      "answer_index": 3,
+      "explanation": "「い-Adjective (Tính từ đuôi い)」: Tính từ đuôi「い」bổ nghĩa trực tiếp cho danh từ hoặc làm vị ngữ. Khi chia phủ định, bỏ い thêm くない. Khi chia quá khứ, bỏ い thêm かった."
+    },
+    {
+      "id": 48,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-016",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "高い山です。",
+      "sentence_vi": "Là ngọn núi cao.",
+      "prompt": "Là ngọn núi cao.",
+      "options": [
+        "い-Adjective (Tính từ đuôi い)",
+        "〜まで (made) - đến / cho đến",
+        "です (desu)",
+        "が (ga)"
+      ],
+      "answer": "い-Adjective (Tính từ đuôi い)",
+      "answer_index": 0,
+      "explanation": "「い-Adjective (Tính từ đuôi い)」(i-adjective): Tính từ đuôi い và cách chia. Cấu trúc: [Tính từ-い] + Danh từ  /  [Tính từ-い] + です"
+    },
+    {
+      "id": 49,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-017",
+      "question": "Mẫu ngữ pháp 「な-Adjective (Tính từ đuôi な)」 có nghĩa là gì?",
+      "prompt": "な-Adjective (Tính từ đuôi な)",
+      "options": [
+        "Tính từ đuôi な và cách chia",
+        "Không phải là (phủ định của です)",
+        "Trợ từ kết thúc câu hỏi (không, à, hả)",
+        "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại"
+      ],
+      "answer": "Tính từ đuôi な và cách chia",
+      "answer_index": 0,
+      "explanation": "Tính từ đuôi「な」cần thêm な khi đứng trước danh từ. Khi làm vị ngữ thì dùng như danh từ (+ です / ではありません)."
+    },
+    {
+      "id": 50,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-017",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Tính từ đuôi な và cách chia\"?",
+      "prompt": "Tính từ đuôi な và cách chia",
+      "options": [
+        "へ (e) - hướng đến",
+        "〜ましょう / 〜ましょうか",
+        "〜が、〜 (ga - nhưng)",
+        "な-Adjective (Tính từ đuôi な)"
+      ],
+      "answer": "な-Adjective (Tính từ đuôi な)",
+      "answer_index": 3,
+      "explanation": "「な-Adjective (Tính từ đuôi な)」: Tính từ đuôi「な」cần thêm な khi đứng trước danh từ. Khi làm vị ngữ thì dùng như danh từ (+ です / ではありません)."
+    },
+    {
+      "id": 51,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-017",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "きれいな花です。",
+      "sentence_vi": "Là bông hoa đẹp.",
+      "prompt": "Là bông hoa đẹp.",
+      "options": [
+        "な-Adjective (Tính từ đuôi な)",
+        "Động từ thể ました (mashita)",
+        "〜のがすき / じょうず / へた",
+        "〜が、〜 (ga - nhưng)"
+      ],
+      "answer": "な-Adjective (Tính từ đuôi な)",
+      "answer_index": 0,
+      "explanation": "「な-Adjective (Tính từ đuôi な)」(na-adjective): Tính từ đuôi な và cách chia. Cấu trúc: [Tính từ-な] + な + Danh từ  /  [Tính từ-な] + です"
+    },
+    {
+      "id": 52,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-018",
+      "question": "Mẫu ngữ pháp 「Động từ thể て (te-form)」 có nghĩa là gì?",
+      "prompt": "Động từ thể て (te-form)",
+      "options": [
+        "Trợ từ chỉ nơi diễn ra hành động, phương tiện, công cụ",
+        "Thể て - nối câu, yêu cầu, tiếp diễn",
+        "Trợ từ chủ đề (thì, là)",
+        "Vì (lý do) / Từ (điểm bắt đầu)"
+      ],
+      "answer": "Thể て - nối câu, yêu cầu, tiếp diễn",
+      "answer_index": 1,
+      "explanation": "Thể「て」là một trong những thể quan trọng nhất, dùng để: nối các hành động liên tiếp, tạo câu yêu cầu (てください), diễn tả hành động đang tiếp diễn (ています)."
+    },
+    {
+      "id": 53,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-018",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Thể て - nối câu, yêu cầu, tiếp diễn\"?",
+      "prompt": "Thể て - nối câu, yêu cầu, tiếp diễn",
+      "options": [
+        "に (ni) - thời gian / đích đến",
+        "〜から (kara) - vì / từ",
+        "Động từ thể ます (masu)",
+        "Động từ thể て (te-form)"
+      ],
+      "answer": "Động từ thể て (te-form)",
+      "answer_index": 3,
+      "explanation": "「Động từ thể て (te-form)」: Thể「て」là một trong những thể quan trọng nhất, dùng để: nối các hành động liên tiếp, tạo câu yêu cầu (てください), diễn tả hành động đang tiếp diễn (ています)."
+    },
+    {
+      "id": 54,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-018",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "朝起きて、顔を洗います。",
+      "sentence_vi": "Buổi sáng thức dậy rồi rửa mặt.",
+      "prompt": "Buổi sáng thức dậy rồi rửa mặt.",
+      "options": [
+        "Động từ thể ません (masen)",
+        "で (de) - nơi chốn / phương tiện",
+        "Động từ thể て (te-form)",
+        "〜から (kara) - vì / từ"
+      ],
+      "answer": "Động từ thể て (te-form)",
+      "answer_index": 2,
+      "explanation": "「Động từ thể て (te-form)」(te-form): Thể て - nối câu, yêu cầu, tiếp diễn. Cấu trúc: [Động từ thể て]"
+    },
+    {
+      "id": 55,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-019",
+      "question": "Mẫu ngữ pháp 「〜てください」 có nghĩa là gì?",
+      "prompt": "〜てください",
+      "options": [
+        "Hãy ... (yêu cầu lịch sự)",
+        "Trợ từ chủ đề (thì, là)",
+        "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+        "Xin đừng ... (yêu cầu phủ định)"
+      ],
+      "answer": "Hãy ... (yêu cầu lịch sự)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜てください」dùng để yêu cầu hoặc đề nghị ai đó làm gì một cách lịch sự. Tương đương 'Hãy ...' / 'Làm ơn ...'."
+    },
+    {
+      "id": 56,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-019",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Hãy ... (yêu cầu lịch sự)\"?",
+      "prompt": "Hãy ... (yêu cầu lịch sự)",
+      "options": [
+        "あります / います",
+        "も (mo) - cũng",
+        "〜てください",
+        "ではありません / じゃありません"
+      ],
+      "answer": "〜てください",
+      "answer_index": 2,
+      "explanation": "「〜てください」: Mẫu「〜てください」dùng để yêu cầu hoặc đề nghị ai đó làm gì một cách lịch sự. Tương đương 'Hãy ...' / 'Làm ơn ...'."
+    },
+    {
+      "id": 57,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-019",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "名前を書いてください。",
+      "sentence_vi": "Hãy viết tên vào.",
+      "prompt": "Hãy viết tên vào.",
+      "options": [
+        "の (no) - sở hữu / nối danh từ",
+        "や (ya) - và (liệt kê ví dụ)",
+        "〜てください",
+        "〜ないでください"
+      ],
+      "answer": "〜てください",
+      "answer_index": 2,
+      "explanation": "「〜てください」(~te kudasai): Hãy ... (yêu cầu lịch sự). Cấu trúc: [Động từ thể て] + ください"
+    },
+    {
+      "id": 58,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-020",
+      "question": "Mẫu ngữ pháp 「〜ています」 có nghĩa là gì?",
+      "prompt": "〜ています",
+      "options": [
+        "Trợ từ chủ ngữ (nhấn mạnh chủ thể)",
+        "Trợ từ chỉ phương hướng di chuyển",
+        "Đang ... / Trạng thái duy trì",
+        "Thể て - nối câu, yêu cầu, tiếp diễn"
+      ],
+      "answer": "Đang ... / Trạng thái duy trì",
+      "answer_index": 2,
+      "explanation": "Mẫu「〜ています」diễn tả (1) hành động đang diễn ra ngay lúc nói; (2) trạng thái duy trì kết quả của hành động; (3) thói quen lặp lại."
+    },
+    {
+      "id": 59,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-020",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Đang ... / Trạng thái duy trì\"?",
+      "prompt": "Đang ... / Trạng thái duy trì",
+      "options": [
+        "か (ka) - câu hỏi",
+        "〜ています",
+        "です (desu)",
+        "〜まで (made) - đến / cho đến"
+      ],
+      "answer": "〜ています",
+      "answer_index": 1,
+      "explanation": "「〜ています」: Mẫu「〜ています」diễn tả (1) hành động đang diễn ra ngay lúc nói; (2) trạng thái duy trì kết quả của hành động; (3) thói quen lặp lại."
+    },
+    {
+      "id": 60,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-020",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "雨が降っています。",
+      "sentence_vi": "Trời đang mưa.",
+      "prompt": "Trời đang mưa.",
+      "options": [
+        "か (ka) - câu hỏi",
+        "〜ています",
+        "〜のがすき / じょうず / へた",
+        "〜ましょう / 〜ましょうか"
+      ],
+      "answer": "〜ています",
+      "answer_index": 1,
+      "explanation": "「〜ています」(~te imasu): Đang ... / Trạng thái duy trì. Cấu trúc: [Động từ thể て] + います"
+    },
+    {
+      "id": 61,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-021",
+      "question": "Mẫu ngữ pháp 「〜たい」 có nghĩa là gì?",
+      "prompt": "〜たい",
+      "options": [
+        "Trợ từ tân ngữ (đánh dấu đối tượng)",
+        "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+        "Xin đừng ... (yêu cầu phủ định)",
+        "Muốn làm gì (nguyện vọng người nói)"
+      ],
+      "answer": "Muốn làm gì (nguyện vọng người nói)",
+      "answer_index": 3,
+      "explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い."
+    },
+    {
+      "id": 62,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-021",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Muốn làm gì (nguyện vọng người nói)\"?",
+      "prompt": "Muốn làm gì (nguyện vọng người nói)",
+      "options": [
+        "と (to) - và / với",
+        "〜が、〜 (ga - nhưng)",
+        "〜たい",
+        "Động từ thể ました (mashita)"
+      ],
+      "answer": "〜たい",
+      "answer_index": 2,
+      "explanation": "「〜たい」: Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い."
+    },
+    {
+      "id": 63,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-021",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本へ行きたいです。",
+      "sentence_vi": "Tôi muốn đi Nhật.",
+      "prompt": "Tôi muốn đi Nhật.",
+      "options": [
+        "で (de) - nơi chốn / phương tiện",
+        "は (wa)",
+        "〜が、〜 (ga - nhưng)",
+        "〜たい"
+      ],
+      "answer": "〜たい",
+      "answer_index": 3,
+      "explanation": "「〜たい」(~tai): Muốn làm gì (nguyện vọng người nói). Cấu trúc: [Động từ thể ます bỏ ます] + たい"
+    },
+    {
+      "id": 64,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-022",
+      "question": "Mẫu ngữ pháp 「〜ましょう / 〜ましょうか」 có nghĩa là gì?",
+      "prompt": "〜ましょう / 〜ましょうか",
+      "options": [
+        "Vì (lý do) / Từ (điểm bắt đầu)",
+        "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+        "Có thể làm gì (khả năng)",
+        "Trợ từ chủ ngữ (nhấn mạnh chủ thể)"
+      ],
+      "answer": "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+      "answer_index": 1,
+      "explanation": "「ましょう」rủ rê cùng làm gì ('Cùng ... nào'). 「ましょうか」đề nghị giúp đỡ hoặc hỏi ý kiến ('Tôi ... nhé?')."
+    },
+    {
+      "id": 65,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-022",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)\"?",
+      "prompt": "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+      "options": [
+        "〜ましょう / 〜ましょうか",
+        "い-Adjective (Tính từ đuôi い)",
+        "あります / います",
+        "と (to) - và / với"
+      ],
+      "answer": "〜ましょう / 〜ましょうか",
+      "answer_index": 0,
+      "explanation": "「〜ましょう / 〜ましょうか」: 「ましょう」rủ rê cùng làm gì ('Cùng ... nào'). 「ましょうか」đề nghị giúp đỡ hoặc hỏi ý kiến ('Tôi ... nhé?')."
+    },
+    {
+      "id": 66,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-022",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "一緒に行きましょう。",
+      "sentence_vi": "Chúng ta cùng đi nào.",
+      "prompt": "Chúng ta cùng đi nào.",
+      "options": [
+        "あります / います",
+        "〜ましょう / 〜ましょうか",
+        "〜たい",
+        "な-Adjective (Tính từ đuôi な)"
+      ],
+      "answer": "〜ましょう / 〜ましょうか",
+      "answer_index": 1,
+      "explanation": "「〜ましょう / 〜ましょうか」(~mashou / ~mashou ka): Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị). Cấu trúc: [Động từ thể ます bỏ ます] + ましょう(か)"
+    },
+    {
+      "id": 67,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-023",
+      "question": "Mẫu ngữ pháp 「〜から (kara) - vì / từ」 có nghĩa là gì?",
+      "prompt": "〜から (kara) - vì / từ",
+      "options": [
+        "Vì (lý do) / Từ (điểm bắt đầu)",
+        "Trợ từ chỉ phương hướng di chuyển",
+        "Xin đừng ... (yêu cầu phủ định)",
+        "Có, tồn tại (vật vô tri / sinh vật)"
+      ],
+      "answer": "Vì (lý do) / Từ (điểm bắt đầu)",
+      "answer_index": 0,
+      "explanation": "「から」có hai nghĩa chính: (1) chỉ nguyên nhân, lý do ('vì'); (2) chỉ điểm bắt đầu về thời gian/không gian ('từ')."
+    },
+    {
+      "id": 68,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-023",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Vì (lý do) / Từ (điểm bắt đầu)\"?",
+      "prompt": "Vì (lý do) / Từ (điểm bắt đầu)",
+      "options": [
+        "〜から (kara) - vì / từ",
+        "も (mo) - cũng",
+        "です (desu)",
+        "か (ka) - câu hỏi"
+      ],
+      "answer": "〜から (kara) - vì / từ",
+      "answer_index": 0,
+      "explanation": "「〜から (kara) - vì / từ」: 「から」có hai nghĩa chính: (1) chỉ nguyên nhân, lý do ('vì'); (2) chỉ điểm bắt đầu về thời gian/không gian ('từ')."
+    },
+    {
+      "id": 69,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-023",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "寒いから、窓を閉めます。",
+      "sentence_vi": "Vì lạnh nên tôi đóng cửa sổ.",
+      "prompt": "Vì lạnh nên tôi đóng cửa sổ.",
+      "options": [
+        "〜のがすき / じょうず / へた",
+        "も (mo) - cũng",
+        "〜から (kara) - vì / từ",
+        "の (no) - sở hữu / nối danh từ"
+      ],
+      "answer": "〜から (kara) - vì / từ",
+      "answer_index": 2,
+      "explanation": "「〜から (kara) - vì / từ」(kara): Vì (lý do) / Từ (điểm bắt đầu). Cấu trúc: [Câu/lý do] + から  /  [Thời gian/Nơi chốn] + から"
+    },
+    {
+      "id": 70,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-024",
+      "question": "Mẫu ngữ pháp 「や (ya) - và (liệt kê ví dụ)」 có nghĩa là gì?",
+      "prompt": "や (ya) - và (liệt kê ví dụ)",
+      "options": [
+        "Trợ từ 'cũng', 'cả'",
+        "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+        "Trợ từ chỉ thời điểm, đích đến, nơi tồn tại",
+        "Và (liệt kê chưa đầy đủ, ví dụ)"
+      ],
+      "answer": "Và (liệt kê chưa đầy đủ, ví dụ)",
+      "answer_index": 3,
+      "explanation": "「や」liệt kê các ví dụ tiêu biểu (không liệt kê hết). Khác với と liệt kê đầy đủ. Thường đi với など ('vân vân')."
+    },
+    {
+      "id": 71,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-024",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Và (liệt kê chưa đầy đủ, ví dụ)\"?",
+      "prompt": "Và (liệt kê chưa đầy đủ, ví dụ)",
+      "options": [
+        "い-Adjective (Tính từ đuôi い)",
+        "を (wo)",
+        "〜ましょう / 〜ましょうか",
+        "や (ya) - và (liệt kê ví dụ)"
+      ],
+      "answer": "や (ya) - và (liệt kê ví dụ)",
+      "answer_index": 3,
+      "explanation": "「や (ya) - và (liệt kê ví dụ)」: 「や」liệt kê các ví dụ tiêu biểu (không liệt kê hết). Khác với と liệt kê đầy đủ. Thường đi với など ('vân vân')."
+    },
+    {
+      "id": 72,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-024",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "机の上に本やペンがあります。",
+      "sentence_vi": "Trên bàn có sách, bút,... (và những thứ khác).",
+      "prompt": "Trên bàn có sách, bút,... (và những thứ khác).",
+      "options": [
+        "も (mo) - cũng",
+        "や (ya) - và (liệt kê ví dụ)",
+        "が (ga)",
+        "Động từ thể ました (mashita)"
+      ],
+      "answer": "や (ya) - và (liệt kê ví dụ)",
+      "answer_index": 1,
+      "explanation": "「や (ya) - và (liệt kê ví dụ)」(ya): Và (liệt kê chưa đầy đủ, ví dụ). Cấu trúc: [Danh từ A] + や + [Danh từ B]（など）"
+    },
+    {
+      "id": 73,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-025",
+      "question": "Mẫu ngữ pháp 「〜ないでください」 có nghĩa là gì?",
+      "prompt": "〜ないでください",
+      "options": [
+        "Xin đừng ... (yêu cầu phủ định)",
+        "Và (liệt kê chưa đầy đủ, ví dụ)",
+        "Thích / Giỏi / Dở việc làm gì",
+        "Phủ định lịch sự của động từ"
+      ],
+      "answer": "Xin đừng ... (yêu cầu phủ định)",
+      "answer_index": 0,
+      "explanation": "Mẫu「〜ないでください」yêu cầu lịch sự ai đó ĐỪNG làm gì. Là dạng phủ định của てください."
+    },
+    {
+      "id": 74,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-025",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Xin đừng ... (yêu cầu phủ định)\"?",
+      "prompt": "Xin đừng ... (yêu cầu phủ định)",
+      "options": [
+        "Động từ thể ません (masen)",
+        "〜ています",
+        "〜ないでください",
+        "を (wo)"
+      ],
+      "answer": "〜ないでください",
+      "answer_index": 2,
+      "explanation": "「〜ないでください」: Mẫu「〜ないでください」yêu cầu lịch sự ai đó ĐỪNG làm gì. Là dạng phủ định của てください."
+    },
+    {
+      "id": 75,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-025",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "ここでタバコを吸わないでください。",
+      "sentence_vi": "Xin đừng hút thuốc ở đây.",
+      "prompt": "Xin đừng hút thuốc ở đây.",
+      "options": [
+        "〜ないでください",
+        "Động từ thể て (te-form)",
+        "Động từ thể ます (masu)",
+        "を (wo)"
+      ],
+      "answer": "〜ないでください",
+      "answer_index": 0,
+      "explanation": "「〜ないでください」(~naide kudasai): Xin đừng ... (yêu cầu phủ định). Cấu trúc: [Động từ thể ない] + でください"
+    },
+    {
+      "id": 76,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-026",
+      "question": "Mẫu ngữ pháp 「〜が、〜 (ga - nhưng)」 có nghĩa là gì?",
+      "prompt": "〜が、〜 (ga - nhưng)",
+      "options": [
+        "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+        "Trợ từ chủ đề (thì, là)",
+        "Và (liệt kê chưa đầy đủ, ví dụ)",
+        "Trợ từ chủ ngữ (nhấn mạnh chủ thể)"
+      ],
+      "answer": "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+      "answer_index": 0,
+      "explanation": "「が」ở giữa câu nối hai mệnh đề mang ý trái ngược nhau ('nhưng'). Lịch sự hơn けど."
+    },
+    {
+      "id": 77,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-026",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Nhưng, mặc dù (nối hai mệnh đề trái ý)\"?",
+      "prompt": "Nhưng, mặc dù (nối hai mệnh đề trái ý)",
+      "options": [
+        "へ (e) - hướng đến",
+        "も (mo) - cũng",
+        "や (ya) - và (liệt kê ví dụ)",
+        "〜が、〜 (ga - nhưng)"
+      ],
+      "answer": "〜が、〜 (ga - nhưng)",
+      "answer_index": 3,
+      "explanation": "「〜が、〜 (ga - nhưng)」: 「が」ở giữa câu nối hai mệnh đề mang ý trái ngược nhau ('nhưng'). Lịch sự hơn けど."
+    },
+    {
+      "id": 78,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-026",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "高いですが、買います。",
+      "sentence_vi": "Đắt nhưng tôi vẫn mua.",
+      "prompt": "Đắt nhưng tôi vẫn mua.",
+      "options": [
+        "〜が、〜 (ga - nhưng)",
+        "〜ています",
+        "を (wo)",
+        "Động từ thể ました (mashita)"
+      ],
+      "answer": "〜が、〜 (ga - nhưng)",
+      "answer_index": 0,
+      "explanation": "「〜が、〜 (ga - nhưng)」(ga): Nhưng, mặc dù (nối hai mệnh đề trái ý). Cấu trúc: [Mệnh đề 1] + が、+ [Mệnh đề 2]"
+    },
+    {
+      "id": 79,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-027",
+      "question": "Mẫu ngữ pháp 「〜まで (made) - đến / cho đến」 có nghĩa là gì?",
+      "prompt": "〜まで (made) - đến / cho đến",
+      "options": [
+        "Không phải là (phủ định của です)",
+        "Đến (điểm kết thúc thời gian/không gian)",
+        "Có thể làm gì (khả năng)",
+        "Trợ từ nối danh từ (và), hoặc chỉ đối tượng cùng làm (với)"
+      ],
+      "answer": "Đến (điểm kết thúc thời gian/không gian)",
+      "answer_index": 1,
+      "explanation": "「まで」chỉ điểm kết thúc về thời gian hoặc không gian ('đến tận', 'cho đến'). Thường đi cặp với から."
+    },
+    {
+      "id": 80,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-027",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Đến (điểm kết thúc thời gian/không gian)\"?",
+      "prompt": "Đến (điểm kết thúc thời gian/không gian)",
+      "options": [
+        "が (ga)",
+        "〜てください",
+        "〜まで (made) - đến / cho đến",
+        "か (ka) - câu hỏi"
+      ],
+      "answer": "〜まで (made) - đến / cho đến",
+      "answer_index": 2,
+      "explanation": "「〜まで (made) - đến / cho đến」: 「まで」chỉ điểm kết thúc về thời gian hoặc không gian ('đến tận', 'cho đến'). Thường đi cặp với から."
+    },
+    {
+      "id": 81,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-027",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "5時まで働きます。",
+      "sentence_vi": "Tôi làm việc đến 5 giờ.",
+      "prompt": "Tôi làm việc đến 5 giờ.",
+      "options": [
+        "〜まで (made) - đến / cho đến",
+        "〜たい",
+        "は (wa)",
+        "Động từ thể ません (masen)"
+      ],
+      "answer": "〜まで (made) - đến / cho đến",
+      "answer_index": 0,
+      "explanation": "「〜まで (made) - đến / cho đến」(made): Đến (điểm kết thúc thời gian/không gian). Cấu trúc: [Thời gian/Nơi chốn] + まで"
+    },
+    {
+      "id": 82,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-028",
+      "question": "Mẫu ngữ pháp 「〜ことができる」 có nghĩa là gì?",
+      "prompt": "〜ことができる",
+      "options": [
+        "Hãy cùng ... / Tôi ... nhé? (rủ rê, đề nghị)",
+        "Có thể làm gì (khả năng)",
+        "Đang ... / Trạng thái duy trì",
+        "Có, tồn tại (vật vô tri / sinh vật)"
+      ],
+      "answer": "Có thể làm gì (khả năng)",
+      "answer_index": 1,
+      "explanation": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5."
+    },
+    {
+      "id": 83,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-028",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Có thể làm gì (khả năng)\"?",
+      "prompt": "Có thể làm gì (khả năng)",
+      "options": [
+        "〜ことができる",
+        "〜てください",
+        "い-Adjective (Tính từ đuôi い)",
+        "〜のがすき / じょうず / へた"
+      ],
+      "answer": "〜ことができる",
+      "answer_index": 0,
+      "explanation": "「〜ことができる」: Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5."
+    },
+    {
+      "id": 84,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-028",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "日本語を話すことができます。",
+      "sentence_vi": "Tôi có thể nói tiếng Nhật.",
+      "prompt": "Tôi có thể nói tiếng Nhật.",
+      "options": [
+        "〜が、〜 (ga - nhưng)",
+        "〜ことができる",
+        "〜から (kara) - vì / từ",
+        "Động từ thể ました (mashita)"
+      ],
+      "answer": "〜ことができる",
+      "answer_index": 1,
+      "explanation": "「〜ことができる」(~koto ga dekiru): Có thể làm gì (khả năng). Cấu trúc: [Động từ thể từ điển] + ことができる/できます"
+    },
+    {
+      "id": 85,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-029",
+      "question": "Mẫu ngữ pháp 「〜のがすき / じょうず / へた」 có nghĩa là gì?",
+      "prompt": "〜のがすき / じょうず / へた",
+      "options": [
+        "Trợ từ sở hữu (của), nối hai danh từ",
+        "Quá khứ lịch sự của động từ (đã làm)",
+        "Thích / Giỏi / Dở việc làm gì",
+        "Thể て - nối câu, yêu cầu, tiếp diễn"
+      ],
+      "answer": "Thích / Giỏi / Dở việc làm gì",
+      "answer_index": 2,
+      "explanation": "Danh từ hóa động từ bằng の, sau đó dùng với các tính từ 好き (thích), 上手 (giỏi), 下手 (dở) để nói về sở thích/khả năng."
+    },
+    {
+      "id": 86,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-029",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Thích / Giỏi / Dở việc làm gì\"?",
+      "prompt": "Thích / Giỏi / Dở việc làm gì",
+      "options": [
+        "い-Adjective (Tính từ đuôi い)",
+        "あります / います",
+        "〜のがすき / じょうず / へた",
+        "〜が、〜 (ga - nhưng)"
+      ],
+      "answer": "〜のがすき / じょうず / へた",
+      "answer_index": 2,
+      "explanation": "「〜のがすき / じょうず / へた」: Danh từ hóa động từ bằng の, sau đó dùng với các tính từ 好き (thích), 上手 (giỏi), 下手 (dở) để nói về sở thích/khả năng."
+    },
+    {
+      "id": 87,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-029",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "歌を歌うのが好きです。",
+      "sentence_vi": "Tôi thích hát.",
+      "prompt": "Tôi thích hát.",
+      "options": [
+        "ではありません / じゃありません",
+        "〜ましょう / 〜ましょうか",
+        "〜てください",
+        "〜のがすき / じょうず / へた"
+      ],
+      "answer": "〜のがすき / じょうず / へた",
+      "answer_index": 3,
+      "explanation": "「〜のがすき / じょうず / へた」(~no ga suki / jouzu / heta): Thích / Giỏi / Dở việc làm gì. Cấu trúc: [Động từ thể từ điển] + のが + 好き/上手/下手 + です"
+    },
+    {
+      "id": 88,
+      "type": "meaning",
+      "level": "N5",
+      "grammar_id": "n5-030",
+      "question": "Mẫu ngữ pháp 「あります / います」 có nghĩa là gì?",
+      "prompt": "あります / います",
+      "options": [
+        "Có, tồn tại (vật vô tri / sinh vật)",
+        "Phủ định lịch sự của động từ",
+        "Muốn làm gì (nguyện vọng người nói)",
+        "Trợ từ chỉ phương hướng di chuyển"
+      ],
+      "answer": "Có, tồn tại (vật vô tri / sinh vật)",
+      "answer_index": 0,
+      "explanation": "「あります」dùng cho vật vô tri, vô sinh (đồ vật, cây cối). 「います」dùng cho sinh vật có sự sống và di chuyển (người, động vật)."
+    },
+    {
+      "id": 89,
+      "type": "pattern",
+      "level": "N5",
+      "grammar_id": "n5-030",
+      "question": "Mẫu ngữ pháp nào mang nghĩa: \"Có, tồn tại (vật vô tri / sinh vật)\"?",
+      "prompt": "Có, tồn tại (vật vô tri / sinh vật)",
+      "options": [
+        "あります / います",
+        "〜ことができる",
+        "や (ya) - và (liệt kê ví dụ)",
+        "Động từ thể ます (masu)"
+      ],
+      "answer": "あります / います",
+      "answer_index": 0,
+      "explanation": "「あります / います」: 「あります」dùng cho vật vô tri, vô sinh (đồ vật, cây cối). 「います」dùng cho sinh vật có sự sống và di chuyển (người, động vật)."
+    },
+    {
+      "id": 90,
+      "type": "fill",
+      "level": "N5",
+      "grammar_id": "n5-030",
+      "question": "Chọn mẫu ngữ pháp phù hợp để hoàn thành câu sau:",
+      "sentence_jp": "机の上に本があります。",
+      "sentence_vi": "Có quyển sách trên bàn.",
+      "prompt": "Có quyển sách trên bàn.",
+      "options": [
+        "Động từ thể て (te-form)",
+        "を (wo)",
+        "な-Adjective (Tính từ đuôi な)",
+        "あります / います"
+      ],
+      "answer": "あります / います",
+      "answer_index": 3,
+      "explanation": "「あります / います」(arimasu / imasu): Có, tồn tại (vật vô tri / sinh vật). Cấu trúc: [Nơi chốn] に [Danh từ] が あります/います"
+    }
+  ]
+}

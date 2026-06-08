@@ -1,0 +1,163 @@
+import React from 'react';
+import { Link, useRouterState } from '@tanstack/react-router';
+import { cn } from '@/lib/utils';
+import { getItemsByLevel, getLevelMeta } from '@/data/grammar';
+import { urlToLevel } from '@/types';
+import { KANJI_LIST } from '@/data/kanji';
+import { useAppStore } from '@/store/useAppStore';
+
+const levelColors: Record<string, string> = {
+  n5: 'text-green-400 border-green-500',
+  n4: 'text-blue-400 border-blue-500',
+  n3: 'text-rose-400 border-rose-500',
+};
+
+export function TabNav() {
+  const router = useRouterState();
+  const pathname = router.location.pathname;
+  const learnedItems = useAppStore(s => s.learnedItems);
+
+  const isKanji = pathname.startsWith('/kanji');
+  const isGrammar = pathname.startsWith('/grammar');
+  const isQuiz = pathname.startsWith('/quiz');
+  const isReading = pathname.startsWith('/reading');
+  const isTest = pathname.startsWith('/test');
+  const isMinna = pathname.startsWith('/minna');
+
+  const kanjiLearned = KANJI_LIST.filter(k => learnedItems.includes(k.id)).length;
+
+  return (
+    <div className="sticky top-16 z-40 border-b border-slate-700 bg-slate-900/95 backdrop-blur">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <nav className="flex gap-0.5 overflow-x-auto" style={{ scrollbarWidth: 'none' }}>
+          {/* Grammar tabs */}
+          {(['n5', 'n4', 'n3'] as const).map(level => {
+            const isActive = pathname === `/grammar/${level}`;
+            const dataLevel = urlToLevel(level);
+            const items = getItemsByLevel(dataLevel);
+            const meta = getLevelMeta(dataLevel);
+            const learned = items.filter(i => learnedItems.includes(i.id)).length;
+            return (
+              <Link
+                key={level}
+                to={'/grammar/$level' as any}
+                params={{ level }}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+                  isActive
+                    ? `${levelColors[level]} bg-slate-800/50`
+                    : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                )}
+              >
+                <span>{meta.badge}</span>
+                <span>{meta.label}</span>
+                <span className="text-xs text-slate-500">{learned}/{items.length}</span>
+              </Link>
+            );
+          })}
+
+          {/* Divider */}
+          <div className="w-px bg-slate-700 my-2 mx-1" />
+
+          {/* Kanji tab */}
+          <Link
+            to={'/kanji/' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isKanji
+                ? 'text-yellow-400 border-yellow-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>🈳</span>
+            <span>Kanji</span>
+            <span className="text-xs text-slate-500">{kanjiLearned}/{KANJI_LIST.length}</span>
+          </Link>
+
+          {isKanji && (
+            <>
+              <Link
+                to={'/kanji/flashcard' as any}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                  pathname === '/kanji/flashcard'
+                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                )}
+              >
+                🃏 Flashcard
+              </Link>
+              <Link
+                to={'/kanji/quiz' as any}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                  pathname === '/kanji/quiz'
+                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                )}
+              >
+                ⚡ Quiz Kanji
+              </Link>
+            </>
+          )}
+
+          {/* Minna tab */}
+          <Link
+            to={'/minna' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all ml-auto',
+              isMinna
+                ? 'text-orange-400 border-orange-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>📚</span>
+            <span>Minna</span>
+          </Link>
+
+          {/* Test tab */}
+          <Link
+            to={'/test' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isTest
+                ? 'text-rose-400 border-rose-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>📝</span>
+            <span>Test N3</span>
+          </Link>
+
+          {/* Reading tab */}
+          <Link
+            to={'/reading' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isReading
+                ? 'text-cyan-400 border-cyan-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>📖</span>
+            <span>Đọc hiểu</span>
+          </Link>
+
+          {/* Quiz tab */}
+          <Link
+            to={'/quiz' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isQuiz
+                ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>⚡</span>
+            <span>Quiz</span>
+          </Link>
+        </nav>
+      </div>
+    </div>
+  );
+}

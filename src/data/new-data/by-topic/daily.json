@@ -1,0 +1,5796 @@
+{
+  "level": "N3",
+  "topic": "daily",
+  "topic_name_vi": "Đời sống hàng ngày",
+  "total_vocab": 40,
+  "total_questions": 80,
+  "vocab_list": [
+    {
+      "word": "無休",
+      "topic": "daily",
+      "reading": "むきゅう",
+      "all_readings": [
+        "むきゅう"
+      ],
+      "meaning_vi": "không nghỉ, mở mọi ngày",
+      "meaning_en": "without a holiday, nonstop",
+      "example": {
+        "jp": "この店は年中無休です。",
+        "vi": "Cửa hàng này mở cửa quanh năm không nghỉ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "年中",
+            "reading": "ねんじゅう"
+          },
+          {
+            "text": "無休",
+            "reading": "むきゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "案内",
+      "topic": "daily",
+      "reading": "あんない",
+      "all_readings": [
+        "あんない",
+        "あない"
+      ],
+      "meaning_vi": "hướng dẫn",
+      "meaning_en": "guidance, leading (the way), showing around",
+      "example": {
+        "jp": "駅まで案内してください。",
+        "vi": "Xin hãy hướng dẫn tôi đến nhà ga.",
+        "furigana": [
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "案内",
+            "reading": "あんない"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "住所",
+      "topic": "daily",
+      "reading": "じゅうしょ",
+      "all_readings": [
+        "じゅうしょ"
+      ],
+      "meaning_vi": "địa chỉ",
+      "meaning_en": "address (e.g. of house), residence, domicile",
+      "example": {
+        "jp": "ここに住所を書いてください。",
+        "vi": "Vui lòng viết địa chỉ vào đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住所",
+            "reading": "じゅうしょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "電話",
+      "topic": "daily",
+      "reading": "でんわ",
+      "all_readings": [
+        "でんわ"
+      ],
+      "meaning_vi": "điện thoại",
+      "meaning_en": "telephone call, phone call",
+      "example": {
+        "jp": "後で電話します。",
+        "vi": "Tôi sẽ gọi điện sau.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "休日",
+      "topic": "daily",
+      "reading": "きゅうじつ",
+      "all_readings": [
+        "きゅうじつ"
+      ],
+      "meaning_vi": "ngày nghỉ",
+      "meaning_en": "holiday, day off",
+      "example": {
+        "jp": "休日は家でゆっくりします。",
+        "vi": "Ngày nghỉ tôi thư giãn ở nhà.",
+        "furigana": [
+          {
+            "text": "休日",
+            "reading": "きゅうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "ゆっくり",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "祝日",
+      "topic": "daily",
+      "reading": "しゅくじつ",
+      "all_readings": [
+        "しゅくじつ"
+      ],
+      "meaning_vi": "ngày lễ",
+      "meaning_en": "national holiday, public holiday",
+      "example": {
+        "jp": "明日は祝日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祝日",
+            "reading": "しゅくじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "平日",
+      "topic": "daily",
+      "reading": "へいじつ",
+      "all_readings": [
+        "へいじつ",
+        "ひらび"
+      ],
+      "meaning_vi": "ngày thường",
+      "meaning_en": "weekday, ordinary days (i.e. non-holiday)",
+      "example": {
+        "jp": "平日は忙しいです。",
+        "vi": "Ngày thường tôi rất bận.",
+        "furigana": [
+          {
+            "text": "平日",
+            "reading": "へいじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "週末",
+      "topic": "daily",
+      "reading": "しゅうまつ",
+      "all_readings": [
+        "しゅうまつ"
+      ],
+      "meaning_vi": "cuối tuần",
+      "meaning_en": "weekend",
+      "example": {
+        "jp": "週末は何をしますか。",
+        "vi": "Cuối tuần bạn làm gì?",
+        "furigana": [
+          {
+            "text": "週末",
+            "reading": "しゅうまつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "当日",
+      "topic": "daily",
+      "reading": "とうじつ",
+      "all_readings": [
+        "とうじつ"
+      ],
+      "meaning_vi": "đúng ngày, ngày đó",
+      "meaning_en": "day in question, appointed day, that very day",
+      "example": {
+        "jp": "当日は雨でした。",
+        "vi": "Ngày hôm đó trời mưa.",
+        "furigana": [
+          {
+            "text": "当日",
+            "reading": "とうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予約",
+      "topic": "daily",
+      "reading": "よやく",
+      "all_readings": [
+        "よやく"
+      ],
+      "meaning_vi": "đặt trước",
+      "meaning_en": "reservation, appointment, booking",
+      "example": {
+        "jp": "ホテルを予約しました。",
+        "vi": "Tôi đã đặt khách sạn.",
+        "furigana": [
+          {
+            "text": "ホテル",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予約",
+            "reading": "よやく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "音楽",
+      "topic": "daily",
+      "reading": "おんがく",
+      "all_readings": [
+        "おんがく"
+      ],
+      "meaning_vi": "âm nhạc",
+      "meaning_en": "music",
+      "example": {
+        "jp": "音楽を聞くのが好きです。",
+        "vi": "Tôi thích nghe nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞く",
+            "reading": "きく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "映画",
+      "topic": "daily",
+      "reading": "えいが",
+      "all_readings": [
+        "えいが"
+      ],
+      "meaning_vi": "phim",
+      "meaning_en": "movie, film",
+      "example": {
+        "jp": "映画を見に行きました。",
+        "vi": "Tôi đã đi xem phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "演劇",
+      "topic": "daily",
+      "reading": "えんげき",
+      "all_readings": [
+        "えんげき"
+      ],
+      "meaning_vi": "kịch",
+      "meaning_en": "drama, theatre, theater",
+      "example": {
+        "jp": "演劇を見ました。",
+        "vi": "Tôi đã xem kịch.",
+        "furigana": [
+          {
+            "text": "演劇",
+            "reading": "えんげき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "美術",
+      "topic": "daily",
+      "reading": "びじゅつ",
+      "all_readings": [
+        "びじゅつ"
+      ],
+      "meaning_vi": "mỹ thuật",
+      "meaning_en": "art, fine arts",
+      "example": {
+        "jp": "美術館へ行きました。",
+        "vi": "Tôi đã đến bảo tàng mỹ thuật.",
+        "furigana": [
+          {
+            "text": "美術",
+            "reading": "びじゅつ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "芸術",
+      "topic": "daily",
+      "reading": "げいじゅつ",
+      "all_readings": [
+        "げいじゅつ"
+      ],
+      "meaning_vi": "nghệ thuật",
+      "meaning_en": "(fine) art, the arts",
+      "example": {
+        "jp": "芸術が好きです。",
+        "vi": "Tôi thích nghệ thuật.",
+        "furigana": [
+          {
+            "text": "芸術",
+            "reading": "げいじゅつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "作品",
+      "topic": "daily",
+      "reading": "さくひん",
+      "all_readings": [
+        "さくひん"
+      ],
+      "meaning_vi": "tác phẩm",
+      "meaning_en": "work (e.g. book, film, composition, etc.), opus, performance",
+      "example": {
+        "jp": "彼の作品は有名です。",
+        "vi": "Tác phẩm của anh ấy nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作品",
+            "reading": "さくひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "作家",
+      "topic": "daily",
+      "reading": "さっか",
+      "all_readings": [
+        "さっか"
+      ],
+      "meaning_vi": "nhà văn",
+      "meaning_en": "author, writer, novelist",
+      "example": {
+        "jp": "好きな作家は誰ですか。",
+        "vi": "Nhà văn yêu thích của bạn là ai?",
+        "furigana": [
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "作家",
+            "reading": "さっか"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "誰",
+            "reading": "だれ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "作者",
+      "topic": "daily",
+      "reading": "さくしゃ",
+      "all_readings": [
+        "さくしゃ"
+      ],
+      "meaning_vi": "tác giả",
+      "meaning_en": "creator (of a work), author, writer",
+      "example": {
+        "jp": "この本の作者は若い。",
+        "vi": "Tác giả cuốn sách này còn trẻ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作者",
+            "reading": "さくしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "若い",
+            "reading": "わかい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "小説",
+      "topic": "daily",
+      "reading": "しょうせつ",
+      "all_readings": [
+        "しょうせつ"
+      ],
+      "meaning_vi": "tiểu thuyết",
+      "meaning_en": "novel, (short) story",
+      "example": {
+        "jp": "小説を読むのが趣味です。",
+        "vi": "Sở thích của tôi là đọc tiểu thuyết.",
+        "furigana": [
+          {
+            "text": "小説",
+            "reading": "しょうせつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "趣味",
+            "reading": "しゅみ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新聞",
+      "topic": "daily",
+      "reading": "しんぶん",
+      "all_readings": [
+        "しんぶん"
+      ],
+      "meaning_vi": "báo",
+      "meaning_en": "newspaper",
+      "example": {
+        "jp": "毎朝新聞を読みます。",
+        "vi": "Mỗi sáng tôi đọc báo.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "新聞",
+            "reading": "しんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "雑誌",
+      "topic": "daily",
+      "reading": "ざっし",
+      "all_readings": [
+        "ざっし"
+      ],
+      "meaning_vi": "tạp chí",
+      "meaning_en": "journal, magazine, periodical",
+      "example": {
+        "jp": "雑誌を買いました。",
+        "vi": "Tôi đã mua tạp chí.",
+        "furigana": [
+          {
+            "text": "雑誌",
+            "reading": "ざっし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "記事",
+      "topic": "daily",
+      "reading": "きじ",
+      "all_readings": [
+        "きじ"
+      ],
+      "meaning_vi": "bài báo",
+      "meaning_en": "article, news story, report",
+      "example": {
+        "jp": "面白い記事を読みました。",
+        "vi": "Tôi đã đọc bài báo thú vị.",
+        "furigana": [
+          {
+            "text": "面白い",
+            "reading": "おもしろい"
+          },
+          {
+            "text": "記事",
+            "reading": "きじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "記念",
+      "topic": "daily",
+      "reading": "きねん",
+      "all_readings": [
+        "きねん"
+      ],
+      "meaning_vi": "kỷ niệm",
+      "meaning_en": "commemoration, celebration, honoring the memory of something",
+      "example": {
+        "jp": "結婚記念日です。",
+        "vi": "Hôm nay là kỷ niệm ngày cưới.",
+        "furigana": [
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "記念",
+            "reading": "きねん"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "写真",
+      "topic": "daily",
+      "reading": "しゃしん",
+      "all_readings": [
+        "しゃしん"
+      ],
+      "meaning_vi": "ảnh chụp",
+      "meaning_en": "photograph, photo, picture",
+      "example": {
+        "jp": "写真を撮ってください。",
+        "vi": "Hãy chụp ảnh giúp tôi.",
+        "furigana": [
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "撮っ",
+            "reading": "とっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "絵画",
+      "topic": "daily",
+      "reading": "かいが",
+      "all_readings": [
+        "かいが"
+      ],
+      "meaning_vi": "hội họa",
+      "meaning_en": "painting, picture",
+      "example": {
+        "jp": "絵画教室に通っています。",
+        "vi": "Tôi đang học vẽ.",
+        "furigana": [
+          {
+            "text": "絵画",
+            "reading": "かいが"
+          },
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "漫画",
+      "topic": "daily",
+      "reading": "まんが",
+      "all_readings": [
+        "まんが",
+        "マンガ"
+      ],
+      "meaning_vi": "truyện tranh",
+      "meaning_en": "cartoon, comic, comic strip",
+      "example": {
+        "jp": "漫画を読むのが好きです。",
+        "vi": "Tôi thích đọc truyện tranh.",
+        "furigana": [
+          {
+            "text": "漫画",
+            "reading": "まんが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "旅行",
+      "topic": "daily",
+      "reading": "りょこう",
+      "all_readings": [
+        "りょこう"
+      ],
+      "meaning_vi": "du lịch",
+      "meaning_en": "travel, trip, journey",
+      "example": {
+        "jp": "夏休みに旅行します。",
+        "vi": "Nghỉ hè tôi sẽ đi du lịch.",
+        "furigana": [
+          {
+            "text": "夏休み",
+            "reading": "なつやすみ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "観光",
+      "topic": "daily",
+      "reading": "かんこう",
+      "all_readings": [
+        "かんこう"
+      ],
+      "meaning_vi": "tham quan",
+      "meaning_en": "sightseeing, tourism",
+      "example": {
+        "jp": "京都を観光しました。",
+        "vi": "Tôi đã tham quan Kyoto.",
+        "furigana": [
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観光",
+            "reading": "かんこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "観客",
+      "topic": "daily",
+      "reading": "かんきゃく",
+      "all_readings": [
+        "かんきゃく"
+      ],
+      "meaning_vi": "khán giả",
+      "meaning_en": "audience, spectator, spectators",
+      "example": {
+        "jp": "観客が多いです。",
+        "vi": "Khán giả rất đông.",
+        "furigana": [
+          {
+            "text": "観客",
+            "reading": "かんきゃく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "祭日",
+      "topic": "daily",
+      "reading": "さいじつ",
+      "all_readings": [
+        "さいじつ"
+      ],
+      "meaning_vi": "ngày lễ",
+      "meaning_en": "national holiday, festival day",
+      "example": {
+        "jp": "明日は祭日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祭日",
+            "reading": "さいじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "年齢",
+      "topic": "daily",
+      "reading": "ねんれい",
+      "all_readings": [
+        "ねんれい"
+      ],
+      "meaning_vi": "tuổi",
+      "meaning_en": "age, years",
+      "example": {
+        "jp": "年齢を聞いてもいいですか。",
+        "vi": "Tôi có thể hỏi tuổi không?",
+        "furigana": [
+          {
+            "text": "年齢",
+            "reading": "ねんれい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞い",
+            "reading": "きい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "美人",
+      "topic": "daily",
+      "reading": "びじん",
+      "all_readings": [
+        "びじん"
+      ],
+      "meaning_vi": "người đẹp",
+      "meaning_en": "beautiful woman",
+      "example": {
+        "jp": "彼女は本当に美人ですね。",
+        "vi": "Cô ấy thật sự xinh đẹp.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "本当",
+            "reading": "ほんとう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "美人",
+            "reading": "びじん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "美容",
+      "topic": "daily",
+      "reading": "びよう",
+      "all_readings": [
+        "びよう"
+      ],
+      "meaning_vi": "làm đẹp",
+      "meaning_en": "beauty, good figure, (beautiful) appearance",
+      "example": {
+        "jp": "美容院に行きました。",
+        "vi": "Tôi đã đến tiệm làm đẹp.",
+        "furigana": [
+          {
+            "text": "美容",
+            "reading": "びよう"
+          },
+          {
+            "text": "院",
+            "reading": "いん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "古本",
+      "topic": "daily",
+      "reading": "ふるほん",
+      "all_readings": [
+        "ふるほん",
+        "ふるぼん",
+        "こほん"
+      ],
+      "meaning_vi": "sách cũ",
+      "meaning_en": "secondhand book",
+      "example": {
+        "jp": "古本屋で本を買いました。",
+        "vi": "Tôi mua sách ở tiệm sách cũ.",
+        "furigana": [
+          {
+            "text": "古本",
+            "reading": "ふるほん"
+          },
+          {
+            "text": "屋",
+            "reading": "や"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "運動",
+      "topic": "daily",
+      "reading": "うんどう",
+      "all_readings": [
+        "うんどう"
+      ],
+      "meaning_vi": "vận động, thể dục",
+      "meaning_en": "exercise, physical training, work-out",
+      "example": {
+        "jp": "毎朝運動しています。",
+        "vi": "Tôi tập thể dục mỗi sáng.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "生活",
+      "topic": "daily",
+      "reading": "せいかつ",
+      "all_readings": [
+        "せいかつ"
+      ],
+      "meaning_vi": "sinh hoạt, cuộc sống",
+      "meaning_en": "living, life (one's daily existence), livelihood",
+      "example": {
+        "jp": "東京の生活は便利です。",
+        "vi": "Cuộc sống ở Tokyo tiện lợi.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "生活",
+            "reading": "せいかつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "便利",
+            "reading": "べんり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "性別",
+      "topic": "daily",
+      "reading": "せいべつ",
+      "all_readings": [
+        "せいべつ"
+      ],
+      "meaning_vi": "giới tính",
+      "meaning_en": "gender, distinction of sex, sex",
+      "example": {
+        "jp": "性別を記入してください。",
+        "vi": "Vui lòng điền giới tính.",
+        "furigana": [
+          {
+            "text": "性別",
+            "reading": "せいべつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "記入",
+            "reading": "きにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "写真家",
+      "topic": "daily",
+      "reading": "しゃしんか",
+      "all_readings": [
+        "しゃしんか"
+      ],
+      "meaning_vi": "nhiếp ảnh gia",
+      "meaning_en": "photographer",
+      "example": {
+        "jp": "彼女は有名な写真家です。",
+        "vi": "Cô ấy là nhiếp ảnh gia nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "家",
+            "reading": "か"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "芸能人",
+      "topic": "daily",
+      "reading": "げいのうじん",
+      "all_readings": [
+        "げいのうじん"
+      ],
+      "meaning_vi": "nghệ sĩ",
+      "meaning_en": "performer, entertainer, celebrity",
+      "example": {
+        "jp": "あの芸能人が好きです。",
+        "vi": "Tôi thích nghệ sĩ đó.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "芸能",
+            "reading": "げいのう"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "選手",
+      "topic": "daily",
+      "reading": "せんしゅ",
+      "all_readings": [
+        "せんしゅ"
+      ],
+      "meaning_vi": "vận động viên",
+      "meaning_en": "player (sports), athlete, team member",
+      "example": {
+        "jp": "サッカー選手になりたい。",
+        "vi": "Tôi muốn thành cầu thủ bóng đá.",
+        "furigana": [
+          {
+            "text": "サッカー",
+            "reading": ""
+          },
+          {
+            "text": "選手",
+            "reading": "せんしゅ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 855,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「無休」đọc là gì?",
+      "prompt": "無休",
+      "options": [
+        "じょうきょう",
+        "むきゅう",
+        "よしゅう",
+        "としょかん"
+      ],
+      "answer": "むきゅう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: không nghỉ, mở mọi ngày",
+      "example": {
+        "jp": "この店は年中無休です。",
+        "vi": "Cửa hàng này mở cửa quanh năm không nghỉ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "年中",
+            "reading": "ねんじゅう"
+          },
+          {
+            "text": "無休",
+            "reading": "むきゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 856,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「無休」có nghĩa là gì?",
+      "prompt": "無休",
+      "options": [
+        "làm đẹp",
+        "không nghỉ, mở mọi ngày",
+        "nghệ sĩ",
+        "kỷ niệm"
+      ],
+      "answer": "không nghỉ, mở mọi ngày",
+      "answer_index": 1,
+      "explanation": "Cách đọc: むきゅう",
+      "example": {
+        "jp": "この店は年中無休です。",
+        "vi": "Cửa hàng này mở cửa quanh năm không nghỉ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "店",
+            "reading": "みせ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "年中",
+            "reading": "ねんじゅう"
+          },
+          {
+            "text": "無休",
+            "reading": "むきゅう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 859,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「案内」đọc là gì?",
+      "prompt": "案内",
+      "options": [
+        "おもいで",
+        "あんない",
+        "だんせい",
+        "さんぎょう"
+      ],
+      "answer": "あんない",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hướng dẫn",
+      "example": {
+        "jp": "駅まで案内してください。",
+        "vi": "Xin hãy hướng dẫn tôi đến nhà ga.",
+        "furigana": [
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "案内",
+            "reading": "あんない"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 860,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「案内」có nghĩa là gì?",
+      "prompt": "案内",
+      "options": [
+        "hướng dẫn",
+        "nhà văn",
+        "tác phẩm",
+        "khán giả"
+      ],
+      "answer": "hướng dẫn",
+      "answer_index": 0,
+      "explanation": "Cách đọc: あんない",
+      "example": {
+        "jp": "駅まで案内してください。",
+        "vi": "Xin hãy hướng dẫn tôi đến nhà ga.",
+        "furigana": [
+          {
+            "text": "駅",
+            "reading": "えき"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "案内",
+            "reading": "あんない"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 863,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「住所」đọc là gì?",
+      "prompt": "住所",
+      "options": [
+        "しゅじゅつ",
+        "かいけつ",
+        "じゅうしょ",
+        "しゅっぱん"
+      ],
+      "answer": "じゅうしょ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: địa chỉ",
+      "example": {
+        "jp": "ここに住所を書いてください。",
+        "vi": "Vui lòng viết địa chỉ vào đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住所",
+            "reading": "じゅうしょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 864,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「住所」có nghĩa là gì?",
+      "prompt": "住所",
+      "options": [
+        "địa chỉ",
+        "hướng dẫn",
+        "sách cũ",
+        "ngày lễ"
+      ],
+      "answer": "địa chỉ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: じゅうしょ",
+      "example": {
+        "jp": "ここに住所を書いてください。",
+        "vi": "Vui lòng viết địa chỉ vào đây.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住所",
+            "reading": "じゅうしょ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "書い",
+            "reading": "かい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 865,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「電話」đọc là gì?",
+      "prompt": "電話",
+      "options": [
+        "しゅっぱつ",
+        "うけつけ",
+        "げんざい",
+        "でんわ"
+      ],
+      "answer": "でんわ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: điện thoại",
+      "example": {
+        "jp": "後で電話します。",
+        "vi": "Tôi sẽ gọi điện sau.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 866,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「電話」có nghĩa là gì?",
+      "prompt": "電話",
+      "options": [
+        "điện thoại",
+        "du lịch",
+        "hội họa",
+        "tác phẩm"
+      ],
+      "answer": "điện thoại",
+      "answer_index": 0,
+      "explanation": "Cách đọc: でんわ",
+      "example": {
+        "jp": "後で電話します。",
+        "vi": "Tôi sẽ gọi điện sau.",
+        "furigana": [
+          {
+            "text": "後",
+            "reading": "あと"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 883,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「休日」đọc là gì?",
+      "prompt": "休日",
+      "options": [
+        "だいがく",
+        "きゅうじつ",
+        "とちゅう",
+        "うんめい"
+      ],
+      "answer": "きゅうじつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: ngày nghỉ",
+      "example": {
+        "jp": "休日は家でゆっくりします。",
+        "vi": "Ngày nghỉ tôi thư giãn ở nhà.",
+        "furigana": [
+          {
+            "text": "休日",
+            "reading": "きゅうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "ゆっくり",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 884,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「休日」có nghĩa là gì?",
+      "prompt": "休日",
+      "options": [
+        "nhiếp ảnh gia",
+        "ngày nghỉ",
+        "vận động viên",
+        "hướng dẫn"
+      ],
+      "answer": "ngày nghỉ",
+      "answer_index": 1,
+      "explanation": "Cách đọc: きゅうじつ",
+      "example": {
+        "jp": "休日は家でゆっくりします。",
+        "vi": "Ngày nghỉ tôi thư giãn ở nhà.",
+        "furigana": [
+          {
+            "text": "休日",
+            "reading": "きゅうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "ゆっくり",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 885,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「祝日」đọc là gì?",
+      "prompt": "祝日",
+      "options": [
+        "きょり",
+        "しゅくじつ",
+        "ぶんめい",
+        "めんきょ"
+      ],
+      "answer": "しゅくじつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: ngày lễ",
+      "example": {
+        "jp": "明日は祝日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祝日",
+            "reading": "しゅくじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 886,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「祝日」có nghĩa là gì?",
+      "prompt": "祝日",
+      "options": [
+        "ngày lễ",
+        "vận động viên",
+        "âm nhạc",
+        "kịch"
+      ],
+      "answer": "ngày lễ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しゅくじつ",
+      "example": {
+        "jp": "明日は祝日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祝日",
+            "reading": "しゅくじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 887,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「平日」đọc là gì?",
+      "prompt": "平日",
+      "options": [
+        "びじゅつ",
+        "かんじ",
+        "そつぎょう",
+        "へいじつ"
+      ],
+      "answer": "へいじつ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngày thường",
+      "example": {
+        "jp": "平日は忙しいです。",
+        "vi": "Ngày thường tôi rất bận.",
+        "furigana": [
+          {
+            "text": "平日",
+            "reading": "へいじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 888,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「平日」có nghĩa là gì?",
+      "prompt": "平日",
+      "options": [
+        "hướng dẫn",
+        "mỹ thuật",
+        "cuối tuần",
+        "ngày thường"
+      ],
+      "answer": "ngày thường",
+      "answer_index": 3,
+      "explanation": "Cách đọc: へいじつ",
+      "example": {
+        "jp": "平日は忙しいです。",
+        "vi": "Ngày thường tôi rất bận.",
+        "furigana": [
+          {
+            "text": "平日",
+            "reading": "へいじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 889,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「週末」đọc là gì?",
+      "prompt": "週末",
+      "options": [
+        "よやく",
+        "ぜいこみ",
+        "しゅうまつ",
+        "えんりょ"
+      ],
+      "answer": "しゅうまつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: cuối tuần",
+      "example": {
+        "jp": "週末は何をしますか。",
+        "vi": "Cuối tuần bạn làm gì?",
+        "furigana": [
+          {
+            "text": "週末",
+            "reading": "しゅうまつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 890,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「週末」có nghĩa là gì?",
+      "prompt": "週末",
+      "options": [
+        "cuối tuần",
+        "vận động viên",
+        "sinh hoạt, cuộc sống",
+        "đặt trước"
+      ],
+      "answer": "cuối tuần",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しゅうまつ",
+      "example": {
+        "jp": "週末は何をしますか。",
+        "vi": "Cuối tuần bạn làm gì?",
+        "furigana": [
+          {
+            "text": "週末",
+            "reading": "しゅうまつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 891,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「当日」đọc là gì?",
+      "prompt": "当日",
+      "options": [
+        "のりかえ",
+        "ろうじん",
+        "みょうばん",
+        "とうじつ"
+      ],
+      "answer": "とうじつ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: đúng ngày, ngày đó",
+      "example": {
+        "jp": "当日は雨でした。",
+        "vi": "Ngày hôm đó trời mưa.",
+        "furigana": [
+          {
+            "text": "当日",
+            "reading": "とうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 892,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「当日」có nghĩa là gì?",
+      "prompt": "当日",
+      "options": [
+        "nghệ sĩ",
+        "đúng ngày, ngày đó",
+        "ảnh chụp",
+        "truyện tranh"
+      ],
+      "answer": "đúng ngày, ngày đó",
+      "answer_index": 1,
+      "explanation": "Cách đọc: とうじつ",
+      "example": {
+        "jp": "当日は雨でした。",
+        "vi": "Ngày hôm đó trời mưa.",
+        "furigana": [
+          {
+            "text": "当日",
+            "reading": "とうじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 933,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「予約」đọc là gì?",
+      "prompt": "予約",
+      "options": [
+        "よやく",
+        "ふるほん",
+        "しんぶん",
+        "どりょく"
+      ],
+      "answer": "よやく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đặt trước",
+      "example": {
+        "jp": "ホテルを予約しました。",
+        "vi": "Tôi đã đặt khách sạn.",
+        "furigana": [
+          {
+            "text": "ホテル",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予約",
+            "reading": "よやく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 934,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「予約」có nghĩa là gì?",
+      "prompt": "予約",
+      "options": [
+        "kịch",
+        "người đẹp",
+        "không nghỉ, mở mọi ngày",
+        "đặt trước"
+      ],
+      "answer": "đặt trước",
+      "answer_index": 3,
+      "explanation": "Cách đọc: よやく",
+      "example": {
+        "jp": "ホテルを予約しました。",
+        "vi": "Tôi đã đặt khách sạn.",
+        "furigana": [
+          {
+            "text": "ホテル",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予約",
+            "reading": "よやく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1319,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「音楽」đọc là gì?",
+      "prompt": "音楽",
+      "options": [
+        "じぎょう",
+        "おんがく",
+        "きょうしつ",
+        "ごかい"
+      ],
+      "answer": "おんがく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: âm nhạc",
+      "example": {
+        "jp": "音楽を聞くのが好きです。",
+        "vi": "Tôi thích nghe nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞く",
+            "reading": "きく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1320,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「音楽」có nghĩa là gì?",
+      "prompt": "音楽",
+      "options": [
+        "âm nhạc",
+        "hội họa",
+        "ảnh chụp",
+        "đúng ngày, ngày đó"
+      ],
+      "answer": "âm nhạc",
+      "answer_index": 0,
+      "explanation": "Cách đọc: おんがく",
+      "example": {
+        "jp": "音楽を聞くのが好きです。",
+        "vi": "Tôi thích nghe nhạc.",
+        "furigana": [
+          {
+            "text": "音楽",
+            "reading": "おんがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞く",
+            "reading": "きく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1321,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「映画」đọc là gì?",
+      "prompt": "映画",
+      "options": [
+        "こてん",
+        "えいが",
+        "よきん",
+        "おもいで"
+      ],
+      "answer": "えいが",
+      "answer_index": 1,
+      "explanation": "Nghĩa: phim",
+      "example": {
+        "jp": "映画を見に行きました。",
+        "vi": "Tôi đã đi xem phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1322,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「映画」có nghĩa là gì?",
+      "prompt": "映画",
+      "options": [
+        "nhà văn",
+        "phim",
+        "ảnh chụp",
+        "điện thoại"
+      ],
+      "answer": "phim",
+      "answer_index": 1,
+      "explanation": "Cách đọc: えいが",
+      "example": {
+        "jp": "映画を見に行きました。",
+        "vi": "Tôi đã đi xem phim.",
+        "furigana": [
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1323,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「演劇」đọc là gì?",
+      "prompt": "演劇",
+      "options": [
+        "かんたん",
+        "えんげき",
+        "けんきゅう",
+        "けっこん"
+      ],
+      "answer": "えんげき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: kịch",
+      "example": {
+        "jp": "演劇を見ました。",
+        "vi": "Tôi đã xem kịch.",
+        "furigana": [
+          {
+            "text": "演劇",
+            "reading": "えんげき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1324,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「演劇」có nghĩa là gì?",
+      "prompt": "演劇",
+      "options": [
+        "kịch",
+        "bài báo",
+        "sinh hoạt, cuộc sống",
+        "hướng dẫn"
+      ],
+      "answer": "kịch",
+      "answer_index": 0,
+      "explanation": "Cách đọc: えんげき",
+      "example": {
+        "jp": "演劇を見ました。",
+        "vi": "Tôi đã xem kịch.",
+        "furigana": [
+          {
+            "text": "演劇",
+            "reading": "えんげき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1325,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「美術」đọc là gì?",
+      "prompt": "美術",
+      "options": [
+        "いか",
+        "せんしゅう",
+        "よくじつ",
+        "びじゅつ"
+      ],
+      "answer": "びじゅつ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: mỹ thuật",
+      "example": {
+        "jp": "美術館へ行きました。",
+        "vi": "Tôi đã đến bảo tàng mỹ thuật.",
+        "furigana": [
+          {
+            "text": "美術",
+            "reading": "びじゅつ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1326,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「美術」có nghĩa là gì?",
+      "prompt": "美術",
+      "options": [
+        "nhiếp ảnh gia",
+        "bài báo",
+        "truyện tranh",
+        "mỹ thuật"
+      ],
+      "answer": "mỹ thuật",
+      "answer_index": 3,
+      "explanation": "Cách đọc: びじゅつ",
+      "example": {
+        "jp": "美術館へ行きました。",
+        "vi": "Tôi đã đến bảo tàng mỹ thuật.",
+        "furigana": [
+          {
+            "text": "美術",
+            "reading": "びじゅつ"
+          },
+          {
+            "text": "館",
+            "reading": "かん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1327,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「芸術」đọc là gì?",
+      "prompt": "芸術",
+      "options": [
+        "きせい",
+        "げいじゅつ",
+        "ひよう",
+        "とうろん"
+      ],
+      "answer": "げいじゅつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nghệ thuật",
+      "example": {
+        "jp": "芸術が好きです。",
+        "vi": "Tôi thích nghệ thuật.",
+        "furigana": [
+          {
+            "text": "芸術",
+            "reading": "げいじゅつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1328,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「芸術」có nghĩa là gì?",
+      "prompt": "芸術",
+      "options": [
+        "hội họa",
+        "tạp chí",
+        "âm nhạc",
+        "nghệ thuật"
+      ],
+      "answer": "nghệ thuật",
+      "answer_index": 3,
+      "explanation": "Cách đọc: げいじゅつ",
+      "example": {
+        "jp": "芸術が好きです。",
+        "vi": "Tôi thích nghệ thuật.",
+        "furigana": [
+          {
+            "text": "芸術",
+            "reading": "げいじゅつ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1329,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「作品」đọc là gì?",
+      "prompt": "作品",
+      "options": [
+        "さくひん",
+        "じゅこう",
+        "りょうしん",
+        "ばあい"
+      ],
+      "answer": "さくひん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tác phẩm",
+      "example": {
+        "jp": "彼の作品は有名です。",
+        "vi": "Tác phẩm của anh ấy nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作品",
+            "reading": "さくひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1330,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「作品」có nghĩa là gì?",
+      "prompt": "作品",
+      "options": [
+        "du lịch",
+        "tác phẩm",
+        "nghệ thuật",
+        "nhiếp ảnh gia"
+      ],
+      "answer": "tác phẩm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さくひん",
+      "example": {
+        "jp": "彼の作品は有名です。",
+        "vi": "Tác phẩm của anh ấy nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作品",
+            "reading": "さくひん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1331,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「作家」đọc là gì?",
+      "prompt": "作家",
+      "options": [
+        "としょ",
+        "こうじょう",
+        "いし",
+        "さっか"
+      ],
+      "answer": "さっか",
+      "answer_index": 3,
+      "explanation": "Nghĩa: nhà văn",
+      "example": {
+        "jp": "好きな作家は誰ですか。",
+        "vi": "Nhà văn yêu thích của bạn là ai?",
+        "furigana": [
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "作家",
+            "reading": "さっか"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "誰",
+            "reading": "だれ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1332,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「作家」có nghĩa là gì?",
+      "prompt": "作家",
+      "options": [
+        "ảnh chụp",
+        "nhà văn",
+        "ngày nghỉ",
+        "tạp chí"
+      ],
+      "answer": "nhà văn",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さっか",
+      "example": {
+        "jp": "好きな作家は誰ですか。",
+        "vi": "Nhà văn yêu thích của bạn là ai?",
+        "furigana": [
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "作家",
+            "reading": "さっか"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "誰",
+            "reading": "だれ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1333,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「作者」đọc là gì?",
+      "prompt": "作者",
+      "options": [
+        "さんか",
+        "そうちょう",
+        "さくしゃ",
+        "せんしゅ"
+      ],
+      "answer": "さくしゃ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tác giả",
+      "example": {
+        "jp": "この本の作者は若い。",
+        "vi": "Tác giả cuốn sách này còn trẻ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作者",
+            "reading": "さくしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "若い",
+            "reading": "わかい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1334,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「作者」có nghĩa là gì?",
+      "prompt": "作者",
+      "options": [
+        "giới tính",
+        "tác giả",
+        "hướng dẫn",
+        "phim"
+      ],
+      "answer": "tác giả",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さくしゃ",
+      "example": {
+        "jp": "この本の作者は若い。",
+        "vi": "Tác giả cuốn sách này còn trẻ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "作者",
+            "reading": "さくしゃ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "若い",
+            "reading": "わかい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1335,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「小説」đọc là gì?",
+      "prompt": "小説",
+      "options": [
+        "じょうほう",
+        "うけつけ",
+        "いない",
+        "しょうせつ"
+      ],
+      "answer": "しょうせつ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tiểu thuyết",
+      "example": {
+        "jp": "小説を読むのが趣味です。",
+        "vi": "Sở thích của tôi là đọc tiểu thuyết.",
+        "furigana": [
+          {
+            "text": "小説",
+            "reading": "しょうせつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "趣味",
+            "reading": "しゅみ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1336,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「小説」có nghĩa là gì?",
+      "prompt": "小説",
+      "options": [
+        "kịch",
+        "hội họa",
+        "vận động, thể dục",
+        "tiểu thuyết"
+      ],
+      "answer": "tiểu thuyết",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しょうせつ",
+      "example": {
+        "jp": "小説を読むのが趣味です。",
+        "vi": "Sở thích của tôi là đọc tiểu thuyết.",
+        "furigana": [
+          {
+            "text": "小説",
+            "reading": "しょうせつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "趣味",
+            "reading": "しゅみ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1337,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「新聞」đọc là gì?",
+      "prompt": "新聞",
+      "options": [
+        "ぎむ",
+        "たいふう",
+        "じゅうだい",
+        "しんぶん"
+      ],
+      "answer": "しんぶん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: báo",
+      "example": {
+        "jp": "毎朝新聞を読みます。",
+        "vi": "Mỗi sáng tôi đọc báo.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "新聞",
+            "reading": "しんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1338,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「新聞」có nghĩa là gì?",
+      "prompt": "新聞",
+      "options": [
+        "tham quan",
+        "mỹ thuật",
+        "báo",
+        "tác giả"
+      ],
+      "answer": "báo",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しんぶん",
+      "example": {
+        "jp": "毎朝新聞を読みます。",
+        "vi": "Mỗi sáng tôi đọc báo.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "新聞",
+            "reading": "しんぶん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1339,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「雑誌」đọc là gì?",
+      "prompt": "雑誌",
+      "options": [
+        "ざっし",
+        "こうつう",
+        "さいしょ",
+        "しょうせつ"
+      ],
+      "answer": "ざっし",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tạp chí",
+      "example": {
+        "jp": "雑誌を買いました。",
+        "vi": "Tôi đã mua tạp chí.",
+        "furigana": [
+          {
+            "text": "雑誌",
+            "reading": "ざっし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1340,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「雑誌」có nghĩa là gì?",
+      "prompt": "雑誌",
+      "options": [
+        "kịch",
+        "tạp chí",
+        "hướng dẫn",
+        "tác phẩm"
+      ],
+      "answer": "tạp chí",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ざっし",
+      "example": {
+        "jp": "雑誌を買いました。",
+        "vi": "Tôi đã mua tạp chí.",
+        "furigana": [
+          {
+            "text": "雑誌",
+            "reading": "ざっし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1341,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「記事」đọc là gì?",
+      "prompt": "記事",
+      "options": [
+        "つうがく",
+        "きじ",
+        "けんり",
+        "せんげつ"
+      ],
+      "answer": "きじ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bài báo",
+      "example": {
+        "jp": "面白い記事を読みました。",
+        "vi": "Tôi đã đọc bài báo thú vị.",
+        "furigana": [
+          {
+            "text": "面白い",
+            "reading": "おもしろい"
+          },
+          {
+            "text": "記事",
+            "reading": "きじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1342,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「記事」có nghĩa là gì?",
+      "prompt": "記事",
+      "options": [
+        "hướng dẫn",
+        "đúng ngày, ngày đó",
+        "bài báo",
+        "nhà văn"
+      ],
+      "answer": "bài báo",
+      "answer_index": 2,
+      "explanation": "Cách đọc: きじ",
+      "example": {
+        "jp": "面白い記事を読みました。",
+        "vi": "Tôi đã đọc bài báo thú vị.",
+        "furigana": [
+          {
+            "text": "面白い",
+            "reading": "おもしろい"
+          },
+          {
+            "text": "記事",
+            "reading": "きじ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1345,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「記念」đọc là gì?",
+      "prompt": "記念",
+      "options": [
+        "たいいん",
+        "きねん",
+        "しょうせつ",
+        "じんぶつ"
+      ],
+      "answer": "きねん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: kỷ niệm",
+      "example": {
+        "jp": "結婚記念日です。",
+        "vi": "Hôm nay là kỷ niệm ngày cưới.",
+        "furigana": [
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "記念",
+            "reading": "きねん"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1346,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「記念」có nghĩa là gì?",
+      "prompt": "記念",
+      "options": [
+        "nghệ sĩ",
+        "nhà văn",
+        "vận động, thể dục",
+        "kỷ niệm"
+      ],
+      "answer": "kỷ niệm",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きねん",
+      "example": {
+        "jp": "結婚記念日です。",
+        "vi": "Hôm nay là kỷ niệm ngày cưới.",
+        "furigana": [
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "記念",
+            "reading": "きねん"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1347,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「写真」đọc là gì?",
+      "prompt": "写真",
+      "options": [
+        "けいざい",
+        "りょうり",
+        "ざんぎょう",
+        "しゃしん"
+      ],
+      "answer": "しゃしん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ảnh chụp",
+      "example": {
+        "jp": "写真を撮ってください。",
+        "vi": "Hãy chụp ảnh giúp tôi.",
+        "furigana": [
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "撮っ",
+            "reading": "とっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1348,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「写真」có nghĩa là gì?",
+      "prompt": "写真",
+      "options": [
+        "mỹ thuật",
+        "đặt trước",
+        "ảnh chụp",
+        "khán giả"
+      ],
+      "answer": "ảnh chụp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しゃしん",
+      "example": {
+        "jp": "写真を撮ってください。",
+        "vi": "Hãy chụp ảnh giúp tôi.",
+        "furigana": [
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "撮っ",
+            "reading": "とっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1349,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「絵画」đọc là gì?",
+      "prompt": "絵画",
+      "options": [
+        "こうかん",
+        "めじるし",
+        "かいが",
+        "ほどう"
+      ],
+      "answer": "かいが",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hội họa",
+      "example": {
+        "jp": "絵画教室に通っています。",
+        "vi": "Tôi đang học vẽ.",
+        "furigana": [
+          {
+            "text": "絵画",
+            "reading": "かいが"
+          },
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1350,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「絵画」có nghĩa là gì?",
+      "prompt": "絵画",
+      "options": [
+        "hội họa",
+        "ảnh chụp",
+        "sinh hoạt, cuộc sống",
+        "làm đẹp"
+      ],
+      "answer": "hội họa",
+      "answer_index": 0,
+      "explanation": "Cách đọc: かいが",
+      "example": {
+        "jp": "絵画教室に通っています。",
+        "vi": "Tôi đang học vẽ.",
+        "furigana": [
+          {
+            "text": "絵画",
+            "reading": "かいが"
+          },
+          {
+            "text": "教室",
+            "reading": "きょうしつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "通っ",
+            "reading": "かよっ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1351,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「漫画」đọc là gì?",
+      "prompt": "漫画",
+      "options": [
+        "やちん",
+        "げんいん",
+        "まんが",
+        "かんきゃく"
+      ],
+      "answer": "まんが",
+      "answer_index": 2,
+      "explanation": "Nghĩa: truyện tranh",
+      "example": {
+        "jp": "漫画を読むのが好きです。",
+        "vi": "Tôi thích đọc truyện tranh.",
+        "furigana": [
+          {
+            "text": "漫画",
+            "reading": "まんが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1352,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「漫画」có nghĩa là gì?",
+      "prompt": "漫画",
+      "options": [
+        "báo",
+        "truyện tranh",
+        "hướng dẫn",
+        "ảnh chụp"
+      ],
+      "answer": "truyện tranh",
+      "answer_index": 1,
+      "explanation": "Cách đọc: まんが",
+      "example": {
+        "jp": "漫画を読むのが好きです。",
+        "vi": "Tôi thích đọc truyện tranh.",
+        "furigana": [
+          {
+            "text": "漫画",
+            "reading": "まんが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "読む",
+            "reading": "よむ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1353,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「旅行」đọc là gì?",
+      "prompt": "旅行",
+      "options": [
+        "きろく",
+        "きげん",
+        "りょこう",
+        "じじつ"
+      ],
+      "answer": "りょこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: du lịch",
+      "example": {
+        "jp": "夏休みに旅行します。",
+        "vi": "Nghỉ hè tôi sẽ đi du lịch.",
+        "furigana": [
+          {
+            "text": "夏休み",
+            "reading": "なつやすみ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1354,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「旅行」có nghĩa là gì?",
+      "prompt": "旅行",
+      "options": [
+        "tác phẩm",
+        "cuối tuần",
+        "sinh hoạt, cuộc sống",
+        "du lịch"
+      ],
+      "answer": "du lịch",
+      "answer_index": 3,
+      "explanation": "Cách đọc: りょこう",
+      "example": {
+        "jp": "夏休みに旅行します。",
+        "vi": "Nghỉ hè tôi sẽ đi du lịch.",
+        "furigana": [
+          {
+            "text": "夏休み",
+            "reading": "なつやすみ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1357,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「観光」đọc là gì?",
+      "prompt": "観光",
+      "options": [
+        "ちかてつ",
+        "そふ",
+        "もくてき",
+        "かんこう"
+      ],
+      "answer": "かんこう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tham quan",
+      "example": {
+        "jp": "京都を観光しました。",
+        "vi": "Tôi đã tham quan Kyoto.",
+        "furigana": [
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観光",
+            "reading": "かんこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1358,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「観光」có nghĩa là gì?",
+      "prompt": "観光",
+      "options": [
+        "bài báo",
+        "tham quan",
+        "ngày thường",
+        "khán giả"
+      ],
+      "answer": "tham quan",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かんこう",
+      "example": {
+        "jp": "京都を観光しました。",
+        "vi": "Tôi đã tham quan Kyoto.",
+        "furigana": [
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観光",
+            "reading": "かんこう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1359,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「観客」đọc là gì?",
+      "prompt": "観客",
+      "options": [
+        "ひょうじゅん",
+        "けんきゅう",
+        "こくさい",
+        "かんきゃく"
+      ],
+      "answer": "かんきゃく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: khán giả",
+      "example": {
+        "jp": "観客が多いです。",
+        "vi": "Khán giả rất đông.",
+        "furigana": [
+          {
+            "text": "観客",
+            "reading": "かんきゃく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1360,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「観客」có nghĩa là gì?",
+      "prompt": "観客",
+      "options": [
+        "tuổi",
+        "khán giả",
+        "điện thoại",
+        "hướng dẫn"
+      ],
+      "answer": "khán giả",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かんきゃく",
+      "example": {
+        "jp": "観客が多いです。",
+        "vi": "Khán giả rất đông.",
+        "furigana": [
+          {
+            "text": "観客",
+            "reading": "かんきゃく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1533,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「祭日」đọc là gì?",
+      "prompt": "祭日",
+      "options": [
+        "おもいで",
+        "はいたつ",
+        "さいじつ",
+        "かいけい"
+      ],
+      "answer": "さいじつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: ngày lễ",
+      "example": {
+        "jp": "明日は祭日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祭日",
+            "reading": "さいじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1534,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「祭日」có nghĩa là gì?",
+      "prompt": "祭日",
+      "options": [
+        "ngày lễ",
+        "kỷ niệm",
+        "người đẹp",
+        "sinh hoạt, cuộc sống"
+      ],
+      "answer": "ngày lễ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: さいじつ",
+      "example": {
+        "jp": "明日は祭日です。",
+        "vi": "Ngày mai là ngày lễ.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "祭日",
+            "reading": "さいじつ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1599,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「年齢」đọc là gì?",
+      "prompt": "年齢",
+      "options": [
+        "ほうこく",
+        "ねんれい",
+        "ねんだい",
+        "こうふく"
+      ],
+      "answer": "ねんれい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tuổi",
+      "example": {
+        "jp": "年齢を聞いてもいいですか。",
+        "vi": "Tôi có thể hỏi tuổi không?",
+        "furigana": [
+          {
+            "text": "年齢",
+            "reading": "ねんれい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞い",
+            "reading": "きい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1600,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「年齢」có nghĩa là gì?",
+      "prompt": "年齢",
+      "options": [
+        "ngày nghỉ",
+        "ngày lễ",
+        "tuổi",
+        "hội họa"
+      ],
+      "answer": "tuổi",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ねんれい",
+      "example": {
+        "jp": "年齢を聞いてもいいですか。",
+        "vi": "Tôi có thể hỏi tuổi không?",
+        "furigana": [
+          {
+            "text": "年齢",
+            "reading": "ねんれい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "聞い",
+            "reading": "きい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1617,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「美人」đọc là gì?",
+      "prompt": "美人",
+      "options": [
+        "けいさん",
+        "じゅうだい",
+        "びじん",
+        "じたく"
+      ],
+      "answer": "びじん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: người đẹp",
+      "example": {
+        "jp": "彼女は本当に美人ですね。",
+        "vi": "Cô ấy thật sự xinh đẹp.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "本当",
+            "reading": "ほんとう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "美人",
+            "reading": "びじん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1618,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「美人」có nghĩa là gì?",
+      "prompt": "美人",
+      "options": [
+        "hội họa",
+        "vận động viên",
+        "người đẹp",
+        "tạp chí"
+      ],
+      "answer": "người đẹp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: びじん",
+      "example": {
+        "jp": "彼女は本当に美人ですね。",
+        "vi": "Cô ấy thật sự xinh đẹp.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "本当",
+            "reading": "ほんとう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "美人",
+            "reading": "びじん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1619,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「美容」đọc là gì?",
+      "prompt": "美容",
+      "options": [
+        "びよう",
+        "きょり",
+        "こうぎょう",
+        "としょかん"
+      ],
+      "answer": "びよう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: làm đẹp",
+      "example": {
+        "jp": "美容院に行きました。",
+        "vi": "Tôi đã đến tiệm làm đẹp.",
+        "furigana": [
+          {
+            "text": "美容",
+            "reading": "びよう"
+          },
+          {
+            "text": "院",
+            "reading": "いん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1620,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「美容」có nghĩa là gì?",
+      "prompt": "美容",
+      "options": [
+        "sách cũ",
+        "nghệ thuật",
+        "làm đẹp",
+        "hội họa"
+      ],
+      "answer": "làm đẹp",
+      "answer_index": 2,
+      "explanation": "Cách đọc: びよう",
+      "example": {
+        "jp": "美容院に行きました。",
+        "vi": "Tôi đã đến tiệm làm đẹp.",
+        "furigana": [
+          {
+            "text": "美容",
+            "reading": "びよう"
+          },
+          {
+            "text": "院",
+            "reading": "いん"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1635,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「古本」đọc là gì?",
+      "prompt": "古本",
+      "options": [
+        "よくじつ",
+        "けしき",
+        "きょり",
+        "ふるほん"
+      ],
+      "answer": "ふるほん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: sách cũ",
+      "example": {
+        "jp": "古本屋で本を買いました。",
+        "vi": "Tôi mua sách ở tiệm sách cũ.",
+        "furigana": [
+          {
+            "text": "古本",
+            "reading": "ふるほん"
+          },
+          {
+            "text": "屋",
+            "reading": "や"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1636,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「古本」có nghĩa là gì?",
+      "prompt": "古本",
+      "options": [
+        "sách cũ",
+        "báo",
+        "sinh hoạt, cuộc sống",
+        "vận động viên"
+      ],
+      "answer": "sách cũ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ふるほん",
+      "example": {
+        "jp": "古本屋で本を買いました。",
+        "vi": "Tôi mua sách ở tiệm sách cũ.",
+        "furigana": [
+          {
+            "text": "古本",
+            "reading": "ふるほん"
+          },
+          {
+            "text": "屋",
+            "reading": "や"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1649,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「運動」đọc là gì?",
+      "prompt": "運動",
+      "options": [
+        "ようい",
+        "ふこう",
+        "さらいねん",
+        "うんどう"
+      ],
+      "answer": "うんどう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: vận động, thể dục",
+      "example": {
+        "jp": "毎朝運動しています。",
+        "vi": "Tôi tập thể dục mỗi sáng.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1650,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「運動」có nghĩa là gì?",
+      "prompt": "運動",
+      "options": [
+        "làm đẹp",
+        "sinh hoạt, cuộc sống",
+        "vận động, thể dục",
+        "hội họa"
+      ],
+      "answer": "vận động, thể dục",
+      "answer_index": 2,
+      "explanation": "Cách đọc: うんどう",
+      "example": {
+        "jp": "毎朝運動しています。",
+        "vi": "Tôi tập thể dục mỗi sáng.",
+        "furigana": [
+          {
+            "text": "毎朝",
+            "reading": "まいあさ"
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1655,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「生活」đọc là gì?",
+      "prompt": "生活",
+      "options": [
+        "せいかつ",
+        "しょうじき",
+        "びよう",
+        "ゆうき"
+      ],
+      "answer": "せいかつ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: sinh hoạt, cuộc sống",
+      "example": {
+        "jp": "東京の生活は便利です。",
+        "vi": "Cuộc sống ở Tokyo tiện lợi.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "生活",
+            "reading": "せいかつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "便利",
+            "reading": "べんり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1656,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「生活」có nghĩa là gì?",
+      "prompt": "生活",
+      "options": [
+        "phim",
+        "sinh hoạt, cuộc sống",
+        "người đẹp",
+        "kịch"
+      ],
+      "answer": "sinh hoạt, cuộc sống",
+      "answer_index": 1,
+      "explanation": "Cách đọc: せいかつ",
+      "example": {
+        "jp": "東京の生活は便利です。",
+        "vi": "Cuộc sống ở Tokyo tiện lợi.",
+        "furigana": [
+          {
+            "text": "東京",
+            "reading": "とうきょう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "生活",
+            "reading": "せいかつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "便利",
+            "reading": "べんり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1669,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「性別」đọc là gì?",
+      "prompt": "性別",
+      "options": [
+        "へいじつ",
+        "ちほう",
+        "せいべつ",
+        "ちこく"
+      ],
+      "answer": "せいべつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giới tính",
+      "example": {
+        "jp": "性別を記入してください。",
+        "vi": "Vui lòng điền giới tính.",
+        "furigana": [
+          {
+            "text": "性別",
+            "reading": "せいべつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "記入",
+            "reading": "きにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1670,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「性別」có nghĩa là gì?",
+      "prompt": "性別",
+      "options": [
+        "vận động viên",
+        "nghệ thuật",
+        "người đẹp",
+        "giới tính"
+      ],
+      "answer": "giới tính",
+      "answer_index": 3,
+      "explanation": "Cách đọc: せいべつ",
+      "example": {
+        "jp": "性別を記入してください。",
+        "vi": "Vui lòng điền giới tính.",
+        "furigana": [
+          {
+            "text": "性別",
+            "reading": "せいべつ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "記入",
+            "reading": "きにゅう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1673,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「写真家」đọc là gì?",
+      "prompt": "写真家",
+      "options": [
+        "いんしょく",
+        "じこ",
+        "しゃしんか",
+        "しんこん"
+      ],
+      "answer": "しゃしんか",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nhiếp ảnh gia",
+      "example": {
+        "jp": "彼女は有名な写真家です。",
+        "vi": "Cô ấy là nhiếp ảnh gia nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "家",
+            "reading": "か"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1674,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「写真家」có nghĩa là gì?",
+      "prompt": "写真家",
+      "options": [
+        "khán giả",
+        "âm nhạc",
+        "cuối tuần",
+        "nhiếp ảnh gia"
+      ],
+      "answer": "nhiếp ảnh gia",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しゃしんか",
+      "example": {
+        "jp": "彼女は有名な写真家です。",
+        "vi": "Cô ấy là nhiếp ảnh gia nổi tiếng.",
+        "furigana": [
+          {
+            "text": "彼女",
+            "reading": "かのじょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "有名",
+            "reading": "ゆうめい"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "写真",
+            "reading": "しゃしん"
+          },
+          {
+            "text": "家",
+            "reading": "か"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1675,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「芸能人」đọc là gì?",
+      "prompt": "芸能人",
+      "options": [
+        "しょうじき",
+        "そうしん",
+        "げいのうじん",
+        "まんが"
+      ],
+      "answer": "げいのうじん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: nghệ sĩ",
+      "example": {
+        "jp": "あの芸能人が好きです。",
+        "vi": "Tôi thích nghệ sĩ đó.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "芸能",
+            "reading": "げいのう"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1676,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「芸能人」có nghĩa là gì?",
+      "prompt": "芸能人",
+      "options": [
+        "tạp chí",
+        "hướng dẫn",
+        "âm nhạc",
+        "nghệ sĩ"
+      ],
+      "answer": "nghệ sĩ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: げいのうじん",
+      "example": {
+        "jp": "あの芸能人が好きです。",
+        "vi": "Tôi thích nghệ sĩ đó.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "芸能",
+            "reading": "げいのう"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "好き",
+            "reading": "すき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1677,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "daily",
+      "question": "「選手」đọc là gì?",
+      "prompt": "選手",
+      "options": [
+        "さいしょ",
+        "せんしゅ",
+        "わしょく",
+        "ぜいこみ"
+      ],
+      "answer": "せんしゅ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: vận động viên",
+      "example": {
+        "jp": "サッカー選手になりたい。",
+        "vi": "Tôi muốn thành cầu thủ bóng đá.",
+        "furigana": [
+          {
+            "text": "サッカー",
+            "reading": ""
+          },
+          {
+            "text": "選手",
+            "reading": "せんしゅ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1678,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "daily",
+      "question": "「選手」có nghĩa là gì?",
+      "prompt": "選手",
+      "options": [
+        "vận động viên",
+        "bài báo",
+        "nghệ thuật",
+        "ngày lễ"
+      ],
+      "answer": "vận động viên",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せんしゅ",
+      "example": {
+        "jp": "サッカー選手になりたい。",
+        "vi": "Tôi muốn thành cầu thủ bóng đá.",
+        "furigana": [
+          {
+            "text": "サッカー",
+            "reading": ""
+          },
+          {
+            "text": "選手",
+            "reading": "せんしゅ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "なり",
+            "reading": ""
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2618 @@
+{
+  "level": "N3",
+  "topic": "family",
+  "topic_name_vi": "Gia đình",
+  "total_vocab": 18,
+  "total_questions": 36,
+  "vocab_list": [
+    {
+      "word": "家族",
+      "topic": "family",
+      "reading": "かぞく",
+      "all_readings": [
+        "かぞく"
+      ],
+      "meaning_vi": "gia đình",
+      "meaning_en": "family, members of a family",
+      "example": {
+        "jp": "家族は四人います。",
+        "vi": "Gia đình tôi có 4 người.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "両親",
+      "topic": "family",
+      "reading": "りょうしん",
+      "all_readings": [
+        "りょうしん",
+        "ふたおや"
+      ],
+      "meaning_vi": "bố mẹ",
+      "meaning_en": "parents, both parents",
+      "example": {
+        "jp": "両親は田舎に住んでいます。",
+        "vi": "Bố mẹ tôi sống ở quê.",
+        "furigana": [
+          {
+            "text": "両親",
+            "reading": "りょうしん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "田舎",
+            "reading": "いなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "父親",
+      "topic": "family",
+      "reading": "ちちおや",
+      "all_readings": [
+        "ちちおや"
+      ],
+      "meaning_vi": "cha",
+      "meaning_en": "father",
+      "example": {
+        "jp": "父親は医者です。",
+        "vi": "Bố tôi là bác sĩ.",
+        "furigana": [
+          {
+            "text": "父親",
+            "reading": "ちちおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "母親",
+      "topic": "family",
+      "reading": "ははおや",
+      "all_readings": [
+        "ははおや"
+      ],
+      "meaning_vi": "mẹ",
+      "meaning_en": "mother",
+      "example": {
+        "jp": "母親は料理が上手です。",
+        "vi": "Mẹ tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "母親",
+            "reading": "ははおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上手",
+            "reading": "じょうず"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "兄弟",
+      "topic": "family",
+      "reading": "きょうだい",
+      "all_readings": [
+        "きょうだい",
+        "けいてい"
+      ],
+      "meaning_vi": "anh em",
+      "meaning_en": "siblings, brothers and sisters",
+      "example": {
+        "jp": "兄弟が三人います。",
+        "vi": "Tôi có 3 anh em.",
+        "furigana": [
+          {
+            "text": "兄弟",
+            "reading": "きょうだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "姉妹",
+      "topic": "family",
+      "reading": "しまい",
+      "all_readings": [
+        "しまい",
+        "きょうだい"
+      ],
+      "meaning_vi": "chị em",
+      "meaning_en": "sisters",
+      "example": {
+        "jp": "姉妹はみんな結婚しました。",
+        "vi": "Chị em chúng tôi đều đã kết hôn.",
+        "furigana": [
+          {
+            "text": "姉妹",
+            "reading": "しまい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "みんな",
+            "reading": ""
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "祖父",
+      "topic": "family",
+      "reading": "そふ",
+      "all_readings": [
+        "そふ",
+        "じじ",
+        "じい",
+        "おおじ",
+        "おじ",
+        "そぶ"
+      ],
+      "meaning_vi": "ông",
+      "meaning_en": "grandfather",
+      "example": {
+        "jp": "祖父は90歳です。",
+        "vi": "Ông tôi 90 tuổi.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "90",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "祖母",
+      "topic": "family",
+      "reading": "そぼ",
+      "all_readings": [
+        "そぼ",
+        "ばば",
+        "おおば",
+        "おば",
+        "うば"
+      ],
+      "meaning_vi": "bà",
+      "meaning_en": "grandmother",
+      "example": {
+        "jp": "祖母は料理が得意です。",
+        "vi": "Bà tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "祖母",
+            "reading": "そぼ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "得意",
+            "reading": "とくい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "親戚",
+      "topic": "family",
+      "reading": "しんせき",
+      "all_readings": [
+        "しんせき"
+      ],
+      "meaning_vi": "họ hàng",
+      "meaning_en": "relative, relation, kin",
+      "example": {
+        "jp": "親戚の家に泊まりました。",
+        "vi": "Tôi đã trọ ở nhà họ hàng.",
+        "furigana": [
+          {
+            "text": "親戚",
+            "reading": "しんせき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "家庭",
+      "topic": "family",
+      "reading": "かてい",
+      "all_readings": [
+        "かてい"
+      ],
+      "meaning_vi": "gia đình, nhà",
+      "meaning_en": "home, family, household",
+      "example": {
+        "jp": "幸せな家庭を作りたい。",
+        "vi": "Tôi muốn tạo nên một gia đình hạnh phúc.",
+        "furigana": [
+          {
+            "text": "幸せ",
+            "reading": "しあわせ"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "家庭",
+            "reading": "かてい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "作り",
+            "reading": "つくり"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "結婚",
+      "topic": "family",
+      "reading": "けっこん",
+      "all_readings": [
+        "けっこん"
+      ],
+      "meaning_vi": "kết hôn",
+      "meaning_en": "marriage",
+      "example": {
+        "jp": "来年結婚します。",
+        "vi": "Năm sau tôi sẽ kết hôn.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "離婚",
+      "topic": "family",
+      "reading": "りこん",
+      "all_readings": [
+        "りこん"
+      ],
+      "meaning_vi": "ly hôn",
+      "meaning_en": "divorce",
+      "example": {
+        "jp": "残念ながら離婚しました。",
+        "vi": "Tiếc là chúng tôi đã ly hôn.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "離婚",
+            "reading": "りこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "独身",
+      "topic": "family",
+      "reading": "どくしん",
+      "all_readings": [
+        "どくしん"
+      ],
+      "meaning_vi": "độc thân",
+      "meaning_en": "bachelorhood, single, unmarried",
+      "example": {
+        "jp": "彼はまだ独身です。",
+        "vi": "Anh ấy vẫn còn độc thân.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "独身",
+            "reading": "どくしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新婚",
+      "topic": "family",
+      "reading": "しんこん",
+      "all_readings": [
+        "しんこん"
+      ],
+      "meaning_vi": "mới cưới",
+      "meaning_en": "newly-wed, newly married",
+      "example": {
+        "jp": "新婚旅行はハワイです。",
+        "vi": "Tuần trăng mật ở Hawaii.",
+        "furigana": [
+          {
+            "text": "新婚",
+            "reading": "しんこん"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ハワイ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "夫婦",
+      "topic": "family",
+      "reading": "ふうふ",
+      "all_readings": [
+        "ふうふ",
+        "めおと",
+        "みょうと"
+      ],
+      "meaning_vi": "vợ chồng",
+      "meaning_en": "married couple, husband and wife, man and wife",
+      "example": {
+        "jp": "夫婦で旅行に行きます。",
+        "vi": "Hai vợ chồng đi du lịch.",
+        "furigana": [
+          {
+            "text": "夫婦",
+            "reading": "ふうふ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "親子",
+      "topic": "family",
+      "reading": "おやこ",
+      "all_readings": [
+        "おやこ",
+        "しんし"
+      ],
+      "meaning_vi": "cha mẹ và con",
+      "meaning_en": "parent and child",
+      "example": {
+        "jp": "親子で公園を散歩します。",
+        "vi": "Cha mẹ và con đi dạo công viên.",
+        "furigana": [
+          {
+            "text": "親子",
+            "reading": "おやこ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "公園",
+            "reading": "こうえん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "子供",
+      "topic": "family",
+      "reading": "こども",
+      "all_readings": [
+        "こども"
+      ],
+      "meaning_vi": "trẻ con",
+      "meaning_en": "child",
+      "example": {
+        "jp": "子供が二人います。",
+        "vi": "Tôi có 2 đứa con.",
+        "furigana": [
+          {
+            "text": "子供",
+            "reading": "こども"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "二人",
+            "reading": "ふたり"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "赤ちゃん",
+      "topic": "family",
+      "reading": "あかちゃん",
+      "all_readings": [
+        "あかちゃん"
+      ],
+      "meaning_vi": "em bé sơ sinh",
+      "meaning_en": "baby, infant",
+      "example": {
+        "jp": "赤ちゃんが泣いています。",
+        "vi": "Em bé đang khóc.",
+        "furigana": [
+          {
+            "text": "赤ちゃん",
+            "reading": "あかちゃん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1005,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「家族」đọc là gì?",
+      "prompt": "家族",
+      "options": [
+        "もじ",
+        "ぶんか",
+        "ちいき",
+        "かぞく"
+      ],
+      "answer": "かぞく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: gia đình",
+      "example": {
+        "jp": "家族は四人います。",
+        "vi": "Gia đình tôi có 4 người.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1006,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「家族」có nghĩa là gì?",
+      "prompt": "家族",
+      "options": [
+        "gia đình, nhà",
+        "kết hôn",
+        "gia đình",
+        "bố mẹ"
+      ],
+      "answer": "gia đình",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かぞく",
+      "example": {
+        "jp": "家族は四人います。",
+        "vi": "Gia đình tôi có 4 người.",
+        "furigana": [
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四",
+            "reading": "よん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1007,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「両親」đọc là gì?",
+      "prompt": "両親",
+      "options": [
+        "りょうしん",
+        "めんせつ",
+        "じゅうだい",
+        "かいわ"
+      ],
+      "answer": "りょうしん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: bố mẹ",
+      "example": {
+        "jp": "両親は田舎に住んでいます。",
+        "vi": "Bố mẹ tôi sống ở quê.",
+        "furigana": [
+          {
+            "text": "両親",
+            "reading": "りょうしん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "田舎",
+            "reading": "いなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1008,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「両親」có nghĩa là gì?",
+      "prompt": "両親",
+      "options": [
+        "bố mẹ",
+        "cha",
+        "chị em",
+        "em bé sơ sinh"
+      ],
+      "answer": "bố mẹ",
+      "answer_index": 0,
+      "explanation": "Cách đọc: りょうしん",
+      "example": {
+        "jp": "両親は田舎に住んでいます。",
+        "vi": "Bố mẹ tôi sống ở quê.",
+        "furigana": [
+          {
+            "text": "両親",
+            "reading": "りょうしん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "田舎",
+            "reading": "いなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1009,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「父親」đọc là gì?",
+      "prompt": "父親",
+      "options": [
+        "にゅういん",
+        "やまみち",
+        "ちちおや",
+        "いご"
+      ],
+      "answer": "ちちおや",
+      "answer_index": 2,
+      "explanation": "Nghĩa: cha",
+      "example": {
+        "jp": "父親は医者です。",
+        "vi": "Bố tôi là bác sĩ.",
+        "furigana": [
+          {
+            "text": "父親",
+            "reading": "ちちおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1010,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「父親」có nghĩa là gì?",
+      "prompt": "父親",
+      "options": [
+        "cha",
+        "gia đình, nhà",
+        "họ hàng",
+        "mới cưới"
+      ],
+      "answer": "cha",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ちちおや",
+      "example": {
+        "jp": "父親は医者です。",
+        "vi": "Bố tôi là bác sĩ.",
+        "furigana": [
+          {
+            "text": "父親",
+            "reading": "ちちおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1011,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「母親」đọc là gì?",
+      "prompt": "母親",
+      "options": [
+        "たいしょく",
+        "きょうだい",
+        "うわさ",
+        "ははおや"
+      ],
+      "answer": "ははおや",
+      "answer_index": 3,
+      "explanation": "Nghĩa: mẹ",
+      "example": {
+        "jp": "母親は料理が上手です。",
+        "vi": "Mẹ tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "母親",
+            "reading": "ははおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上手",
+            "reading": "じょうず"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1012,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「母親」có nghĩa là gì?",
+      "prompt": "母親",
+      "options": [
+        "kết hôn",
+        "gia đình",
+        "anh em",
+        "mẹ"
+      ],
+      "answer": "mẹ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ははおや",
+      "example": {
+        "jp": "母親は料理が上手です。",
+        "vi": "Mẹ tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "母親",
+            "reading": "ははおや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "上手",
+            "reading": "じょうず"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1013,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「兄弟」đọc là gì?",
+      "prompt": "兄弟",
+      "options": [
+        "ぶひん",
+        "せきにん",
+        "せいぞう",
+        "きょうだい"
+      ],
+      "answer": "きょうだい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: anh em",
+      "example": {
+        "jp": "兄弟が三人います。",
+        "vi": "Tôi có 3 anh em.",
+        "furigana": [
+          {
+            "text": "兄弟",
+            "reading": "きょうだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1014,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「兄弟」có nghĩa là gì?",
+      "prompt": "兄弟",
+      "options": [
+        "mới cưới",
+        "gia đình",
+        "anh em",
+        "em bé sơ sinh"
+      ],
+      "answer": "anh em",
+      "answer_index": 2,
+      "explanation": "Cách đọc: きょうだい",
+      "example": {
+        "jp": "兄弟が三人います。",
+        "vi": "Tôi có 3 anh em.",
+        "furigana": [
+          {
+            "text": "兄弟",
+            "reading": "きょうだい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1015,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「姉妹」đọc là gì?",
+      "prompt": "姉妹",
+      "options": [
+        "しまい",
+        "きんべん",
+        "ぎょぎょう",
+        "たいふう"
+      ],
+      "answer": "しまい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: chị em",
+      "example": {
+        "jp": "姉妹はみんな結婚しました。",
+        "vi": "Chị em chúng tôi đều đã kết hôn.",
+        "furigana": [
+          {
+            "text": "姉妹",
+            "reading": "しまい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "みんな",
+            "reading": ""
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1016,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「姉妹」có nghĩa là gì?",
+      "prompt": "姉妹",
+      "options": [
+        "em bé sơ sinh",
+        "cha mẹ và con",
+        "chị em",
+        "mới cưới"
+      ],
+      "answer": "chị em",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しまい",
+      "example": {
+        "jp": "姉妹はみんな結婚しました。",
+        "vi": "Chị em chúng tôi đều đã kết hôn.",
+        "furigana": [
+          {
+            "text": "姉妹",
+            "reading": "しまい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "みんな",
+            "reading": ""
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1017,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「祖父」đọc là gì?",
+      "prompt": "祖父",
+      "options": [
+        "きこう",
+        "じょうたい",
+        "そふ",
+        "にんげん"
+      ],
+      "answer": "そふ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: ông",
+      "example": {
+        "jp": "祖父は90歳です。",
+        "vi": "Ông tôi 90 tuổi.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "90",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1018,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「祖父」có nghĩa là gì?",
+      "prompt": "祖父",
+      "options": [
+        "gia đình, nhà",
+        "trẻ con",
+        "bố mẹ",
+        "ông"
+      ],
+      "answer": "ông",
+      "answer_index": 3,
+      "explanation": "Cách đọc: そふ",
+      "example": {
+        "jp": "祖父は90歳です。",
+        "vi": "Ông tôi 90 tuổi.",
+        "furigana": [
+          {
+            "text": "祖父",
+            "reading": "そふ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "90",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1019,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「祖母」đọc là gì?",
+      "prompt": "祖母",
+      "options": [
+        "せきにん",
+        "そぼ",
+        "ねんれいせいげん",
+        "かてい"
+      ],
+      "answer": "そぼ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bà",
+      "example": {
+        "jp": "祖母は料理が得意です。",
+        "vi": "Bà tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "祖母",
+            "reading": "そぼ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "得意",
+            "reading": "とくい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1020,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「祖母」có nghĩa là gì?",
+      "prompt": "祖母",
+      "options": [
+        "bà",
+        "ông",
+        "em bé sơ sinh",
+        "trẻ con"
+      ],
+      "answer": "bà",
+      "answer_index": 0,
+      "explanation": "Cách đọc: そぼ",
+      "example": {
+        "jp": "祖母は料理が得意です。",
+        "vi": "Bà tôi nấu ăn giỏi.",
+        "furigana": [
+          {
+            "text": "祖母",
+            "reading": "そぼ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "得意",
+            "reading": "とくい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1021,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「親戚」đọc là gì?",
+      "prompt": "親戚",
+      "options": [
+        "いじょう",
+        "まんが",
+        "れんしゅう",
+        "しんせき"
+      ],
+      "answer": "しんせき",
+      "answer_index": 3,
+      "explanation": "Nghĩa: họ hàng",
+      "example": {
+        "jp": "親戚の家に泊まりました。",
+        "vi": "Tôi đã trọ ở nhà họ hàng.",
+        "furigana": [
+          {
+            "text": "親戚",
+            "reading": "しんせき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1022,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「親戚」có nghĩa là gì?",
+      "prompt": "親戚",
+      "options": [
+        "họ hàng",
+        "mẹ",
+        "vợ chồng",
+        "ông"
+      ],
+      "answer": "họ hàng",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しんせき",
+      "example": {
+        "jp": "親戚の家に泊まりました。",
+        "vi": "Tôi đã trọ ở nhà họ hàng.",
+        "furigana": [
+          {
+            "text": "親戚",
+            "reading": "しんせき"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "泊まり",
+            "reading": "とまり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1023,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「家庭」đọc là gì?",
+      "prompt": "家庭",
+      "options": [
+        "かてい",
+        "こうぞう",
+        "じぎょう",
+        "まいしゅう"
+      ],
+      "answer": "かてい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: gia đình, nhà",
+      "example": {
+        "jp": "幸せな家庭を作りたい。",
+        "vi": "Tôi muốn tạo nên một gia đình hạnh phúc.",
+        "furigana": [
+          {
+            "text": "幸せ",
+            "reading": "しあわせ"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "家庭",
+            "reading": "かてい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "作り",
+            "reading": "つくり"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1024,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「家庭」có nghĩa là gì?",
+      "prompt": "家庭",
+      "options": [
+        "anh em",
+        "bà",
+        "gia đình, nhà",
+        "cha mẹ và con"
+      ],
+      "answer": "gia đình, nhà",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かてい",
+      "example": {
+        "jp": "幸せな家庭を作りたい。",
+        "vi": "Tôi muốn tạo nên một gia đình hạnh phúc.",
+        "furigana": [
+          {
+            "text": "幸せ",
+            "reading": "しあわせ"
+          },
+          {
+            "text": "な",
+            "reading": ""
+          },
+          {
+            "text": "家庭",
+            "reading": "かてい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "作り",
+            "reading": "つくり"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1025,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「結婚」đọc là gì?",
+      "prompt": "結婚",
+      "options": [
+        "やまみち",
+        "けっこん",
+        "どくしん",
+        "びよう"
+      ],
+      "answer": "けっこん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: kết hôn",
+      "example": {
+        "jp": "来年結婚します。",
+        "vi": "Năm sau tôi sẽ kết hôn.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1026,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「結婚」có nghĩa là gì?",
+      "prompt": "結婚",
+      "options": [
+        "kết hôn",
+        "anh em",
+        "bà",
+        "vợ chồng"
+      ],
+      "answer": "kết hôn",
+      "answer_index": 0,
+      "explanation": "Cách đọc: けっこん",
+      "example": {
+        "jp": "来年結婚します。",
+        "vi": "Năm sau tôi sẽ kết hôn.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1027,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「離婚」đọc là gì?",
+      "prompt": "離婚",
+      "options": [
+        "ぶんがく",
+        "かんたん",
+        "ちゅうこ",
+        "りこん"
+      ],
+      "answer": "りこん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ly hôn",
+      "example": {
+        "jp": "残念ながら離婚しました。",
+        "vi": "Tiếc là chúng tôi đã ly hôn.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "離婚",
+            "reading": "りこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1028,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「離婚」có nghĩa là gì?",
+      "prompt": "離婚",
+      "options": [
+        "ông",
+        "em bé sơ sinh",
+        "ly hôn",
+        "mẹ"
+      ],
+      "answer": "ly hôn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: りこん",
+      "example": {
+        "jp": "残念ながら離婚しました。",
+        "vi": "Tiếc là chúng tôi đã ly hôn.",
+        "furigana": [
+          {
+            "text": "残念",
+            "reading": "ざんねん"
+          },
+          {
+            "text": "ながら",
+            "reading": ""
+          },
+          {
+            "text": "離婚",
+            "reading": "りこん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1029,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「独身」đọc là gì?",
+      "prompt": "独身",
+      "options": [
+        "しんがた",
+        "どくしん",
+        "しゅうまつ",
+        "けんさ"
+      ],
+      "answer": "どくしん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: độc thân",
+      "example": {
+        "jp": "彼はまだ独身です。",
+        "vi": "Anh ấy vẫn còn độc thân.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "独身",
+            "reading": "どくしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1030,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「独身」có nghĩa là gì?",
+      "prompt": "独身",
+      "options": [
+        "độc thân",
+        "gia đình, nhà",
+        "bố mẹ",
+        "mẹ"
+      ],
+      "answer": "độc thân",
+      "answer_index": 0,
+      "explanation": "Cách đọc: どくしん",
+      "example": {
+        "jp": "彼はまだ独身です。",
+        "vi": "Anh ấy vẫn còn độc thân.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "独身",
+            "reading": "どくしん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1031,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「新婚」đọc là gì?",
+      "prompt": "新婚",
+      "options": [
+        "かいしゃ",
+        "としょ",
+        "しんこん",
+        "うんどう"
+      ],
+      "answer": "しんこん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: mới cưới",
+      "example": {
+        "jp": "新婚旅行はハワイです。",
+        "vi": "Tuần trăng mật ở Hawaii.",
+        "furigana": [
+          {
+            "text": "新婚",
+            "reading": "しんこん"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ハワイ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1032,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「新婚」có nghĩa là gì?",
+      "prompt": "新婚",
+      "options": [
+        "anh em",
+        "gia đình",
+        "mẹ",
+        "mới cưới"
+      ],
+      "answer": "mới cưới",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しんこん",
+      "example": {
+        "jp": "新婚旅行はハワイです。",
+        "vi": "Tuần trăng mật ở Hawaii.",
+        "furigana": [
+          {
+            "text": "新婚",
+            "reading": "しんこん"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ハワイ",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1033,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「夫婦」đọc là gì?",
+      "prompt": "夫婦",
+      "options": [
+        "ひよう",
+        "ていど",
+        "さんぎょう",
+        "ふうふ"
+      ],
+      "answer": "ふうふ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: vợ chồng",
+      "example": {
+        "jp": "夫婦で旅行に行きます。",
+        "vi": "Hai vợ chồng đi du lịch.",
+        "furigana": [
+          {
+            "text": "夫婦",
+            "reading": "ふうふ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1034,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「夫婦」có nghĩa là gì?",
+      "prompt": "夫婦",
+      "options": [
+        "ông",
+        "chị em",
+        "họ hàng",
+        "vợ chồng"
+      ],
+      "answer": "vợ chồng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ふうふ",
+      "example": {
+        "jp": "夫婦で旅行に行きます。",
+        "vi": "Hai vợ chồng đi du lịch.",
+        "furigana": [
+          {
+            "text": "夫婦",
+            "reading": "ふうふ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1035,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「親子」đọc là gì?",
+      "prompt": "親子",
+      "options": [
+        "よやく",
+        "おやこ",
+        "かんさつ",
+        "かんたん"
+      ],
+      "answer": "おやこ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: cha mẹ và con",
+      "example": {
+        "jp": "親子で公園を散歩します。",
+        "vi": "Cha mẹ và con đi dạo công viên.",
+        "furigana": [
+          {
+            "text": "親子",
+            "reading": "おやこ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "公園",
+            "reading": "こうえん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1036,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「親子」có nghĩa là gì?",
+      "prompt": "親子",
+      "options": [
+        "chị em",
+        "cha mẹ và con",
+        "gia đình",
+        "em bé sơ sinh"
+      ],
+      "answer": "cha mẹ và con",
+      "answer_index": 1,
+      "explanation": "Cách đọc: おやこ",
+      "example": {
+        "jp": "親子で公園を散歩します。",
+        "vi": "Cha mẹ và con đi dạo công viên.",
+        "furigana": [
+          {
+            "text": "親子",
+            "reading": "おやこ"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "公園",
+            "reading": "こうえん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1037,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「子供」đọc là gì?",
+      "prompt": "子供",
+      "options": [
+        "こども",
+        "かてい",
+        "けっか",
+        "しんぶん"
+      ],
+      "answer": "こども",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trẻ con",
+      "example": {
+        "jp": "子供が二人います。",
+        "vi": "Tôi có 2 đứa con.",
+        "furigana": [
+          {
+            "text": "子供",
+            "reading": "こども"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "二人",
+            "reading": "ふたり"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1038,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「子供」có nghĩa là gì?",
+      "prompt": "子供",
+      "options": [
+        "gia đình",
+        "trẻ con",
+        "độc thân",
+        "họ hàng"
+      ],
+      "answer": "trẻ con",
+      "answer_index": 1,
+      "explanation": "Cách đọc: こども",
+      "example": {
+        "jp": "子供が二人います。",
+        "vi": "Tôi có 2 đứa con.",
+        "furigana": [
+          {
+            "text": "子供",
+            "reading": "こども"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "二人",
+            "reading": "ふたり"
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1039,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "family",
+      "question": "「赤ちゃん」đọc là gì?",
+      "prompt": "赤ちゃん",
+      "options": [
+        "あかちゃん",
+        "じんせい",
+        "けが",
+        "たてもの"
+      ],
+      "answer": "あかちゃん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: em bé sơ sinh",
+      "example": {
+        "jp": "赤ちゃんが泣いています。",
+        "vi": "Em bé đang khóc.",
+        "furigana": [
+          {
+            "text": "赤ちゃん",
+            "reading": "あかちゃん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1040,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "family",
+      "question": "「赤ちゃん」có nghĩa là gì?",
+      "prompt": "赤ちゃん",
+      "options": [
+        "em bé sơ sinh",
+        "trẻ con",
+        "ông",
+        "bà"
+      ],
+      "answer": "em bé sơ sinh",
+      "answer_index": 0,
+      "explanation": "Cách đọc: あかちゃん",
+      "example": {
+        "jp": "赤ちゃんが泣いています。",
+        "vi": "Em bé đang khóc.",
+        "furigana": [
+          {
+            "text": "赤ちゃん",
+            "reading": "あかちゃん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "泣い",
+            "reading": "ない"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

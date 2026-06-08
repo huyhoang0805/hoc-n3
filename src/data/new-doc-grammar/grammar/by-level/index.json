@@ -1,0 +1,25 @@
+{
+  "levels": [
+    {
+      "level": "N5",
+      "name_vi": "Sơ cấp N5",
+      "file": "N5.json",
+      "grammar": 30,
+      "quiz": 90
+    },
+    {
+      "level": "N4",
+      "name_vi": "Sơ trung cấp N4",
+      "file": "N4.json",
+      "grammar": 35,
+      "quiz": 105
+    },
+    {
+      "level": "N3",
+      "name_vi": "Trung cấp N3",
+      "file": "N3.json",
+      "grammar": 60,
+      "quiz": 180
+    }
+  ]
+}

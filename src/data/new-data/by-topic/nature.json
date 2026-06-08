@@ -1,0 +1,2072 @@
+{
+  "level": "N3",
+  "topic": "nature",
+  "topic_name_vi": "Thiên nhiên & thời tiết",
+  "total_vocab": 14,
+  "total_questions": 28,
+  "vocab_list": [
+    {
+      "word": "天気",
+      "topic": "nature",
+      "reading": "てんき",
+      "all_readings": [
+        "てんき"
+      ],
+      "meaning_vi": "thời tiết",
+      "meaning_en": "weather, the elements",
+      "example": {
+        "jp": "今日は天気がいいですね。",
+        "vi": "Hôm nay thời tiết đẹp nhỉ.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "気温",
+      "topic": "nature",
+      "reading": "きおん",
+      "all_readings": [
+        "きおん"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "meaning_en": "air temperature",
+      "example": {
+        "jp": "気温が下がりました。",
+        "vi": "Nhiệt độ đã giảm.",
+        "furigana": [
+          {
+            "text": "気温",
+            "reading": "きおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "下がり",
+            "reading": "さがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "気候",
+      "topic": "nature",
+      "reading": "きこう",
+      "all_readings": [
+        "きこう"
+      ],
+      "meaning_vi": "khí hậu",
+      "meaning_en": "climate",
+      "example": {
+        "jp": "日本の気候は四季があります。",
+        "vi": "Khí hậu Nhật Bản có 4 mùa.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "気候",
+            "reading": "きこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四季",
+            "reading": "しき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "梅雨",
+      "topic": "nature",
+      "reading": "つゆ",
+      "all_readings": [
+        "つゆ",
+        "ばいう"
+      ],
+      "meaning_vi": "mùa mưa",
+      "meaning_en": "rainy season (in Japan usu. from early June to mid-July)",
+      "example": {
+        "jp": "梅雨はじめじめしています。",
+        "vi": "Mùa mưa thì ẩm ướt.",
+        "furigana": [
+          {
+            "text": "梅雨",
+            "reading": "つゆ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "じめじめ",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "台風",
+      "topic": "nature",
+      "reading": "たいふう",
+      "all_readings": [
+        "たいふう"
+      ],
+      "meaning_vi": "bão",
+      "meaning_en": "typhoon, hurricane",
+      "example": {
+        "jp": "台風が近づいています。",
+        "vi": "Bão đang đến gần.",
+        "furigana": [
+          {
+            "text": "台風",
+            "reading": "たいふう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "近づい",
+            "reading": "ちかづい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地震",
+      "topic": "nature",
+      "reading": "じしん",
+      "all_readings": [
+        "じしん",
+        "ない",
+        "なえ",
+        "じぶるい"
+      ],
+      "meaning_vi": "động đất",
+      "meaning_en": "earthquake",
+      "example": {
+        "jp": "地震が起きました。",
+        "vi": "Đã xảy ra động đất.",
+        "furigana": [
+          {
+            "text": "地震",
+            "reading": "じしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "起き",
+            "reading": "おき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "災害",
+      "topic": "nature",
+      "reading": "さいがい",
+      "all_readings": [
+        "さいがい"
+      ],
+      "meaning_vi": "tai họa, thiên tai",
+      "meaning_en": "calamity, disaster, misfortune",
+      "example": {
+        "jp": "自然災害に備える。",
+        "vi": "Chuẩn bị cho thiên tai.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "災害",
+            "reading": "さいがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "備える",
+            "reading": "そなえる"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "自然",
+      "topic": "nature",
+      "reading": "しぜん",
+      "all_readings": [
+        "しぜん"
+      ],
+      "meaning_vi": "tự nhiên",
+      "meaning_en": "nature",
+      "example": {
+        "jp": "自然を大切にしましょう。",
+        "vi": "Hãy trân trọng thiên nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "環境",
+      "topic": "nature",
+      "reading": "かんきょう",
+      "all_readings": [
+        "かんきょう"
+      ],
+      "meaning_vi": "môi trường",
+      "meaning_en": "environment, circumstance",
+      "example": {
+        "jp": "環境問題を考えましょう。",
+        "vi": "Hãy suy nghĩ về vấn đề môi trường.",
+        "furigana": [
+          {
+            "text": "環境",
+            "reading": "かんきょう"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "景色",
+      "topic": "nature",
+      "reading": "けしき",
+      "all_readings": [
+        "けしき",
+        "けいしょく"
+      ],
+      "meaning_vi": "phong cảnh",
+      "meaning_en": "scenery, scene, landscape",
+      "example": {
+        "jp": "ここからの景色は素晴らしい。",
+        "vi": "Phong cảnh từ đây thật tuyệt vời.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "景色",
+            "reading": "けしき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素晴らしい",
+            "reading": "すばらしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "河川",
+      "topic": "nature",
+      "reading": "かせん",
+      "all_readings": [
+        "かせん"
+      ],
+      "meaning_vi": "sông ngòi",
+      "meaning_en": "rivers",
+      "example": {
+        "jp": "河川の水が増えました。",
+        "vi": "Nước sông dâng cao.",
+        "furigana": [
+          {
+            "text": "河川",
+            "reading": "かせん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "水",
+            "reading": "みず"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "木材",
+      "topic": "nature",
+      "reading": "もくざい",
+      "all_readings": [
+        "もくざい"
+      ],
+      "meaning_vi": "gỗ",
+      "meaning_en": "lumber, timber, wood",
+      "example": {
+        "jp": "この家は木材でできています。",
+        "vi": "Ngôi nhà này làm bằng gỗ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "木材",
+            "reading": "もくざい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "地球",
+      "topic": "nature",
+      "reading": "ちきゅう",
+      "all_readings": [
+        "ちきゅう"
+      ],
+      "meaning_vi": "trái đất",
+      "meaning_en": "Earth, the globe",
+      "example": {
+        "jp": "地球を大切にしましょう。",
+        "vi": "Hãy bảo vệ trái đất.",
+        "furigana": [
+          {
+            "text": "地球",
+            "reading": "ちきゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "自然界",
+      "topic": "nature",
+      "reading": "しぜんかい",
+      "all_readings": [
+        "しぜんかい"
+      ],
+      "meaning_vi": "thế giới tự nhiên",
+      "meaning_en": "nature, the natural world, realm of nature",
+      "example": {
+        "jp": "自然界の不思議。",
+        "vi": "Sự kỳ diệu của thế giới tự nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "界",
+            "reading": "かい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "不思議",
+            "reading": "ふしぎ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1153,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「天気」đọc là gì?",
+      "prompt": "天気",
+      "options": [
+        "てんき",
+        "そうしん",
+        "こうせい",
+        "せいかく"
+      ],
+      "answer": "てんき",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thời tiết",
+      "example": {
+        "jp": "今日は天気がいいですね。",
+        "vi": "Hôm nay thời tiết đẹp nhỉ.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1154,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「天気」có nghĩa là gì?",
+      "prompt": "天気",
+      "options": [
+        "thế giới tự nhiên",
+        "nhiệt độ",
+        "thời tiết",
+        "khí hậu"
+      ],
+      "answer": "thời tiết",
+      "answer_index": 2,
+      "explanation": "Cách đọc: てんき",
+      "example": {
+        "jp": "今日は天気がいいですね。",
+        "vi": "Hôm nay thời tiết đẹp nhỉ.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "いい",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "ね",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1155,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「気温」đọc là gì?",
+      "prompt": "気温",
+      "options": [
+        "ぜいこみ",
+        "たいせつ",
+        "さくしゃ",
+        "きおん"
+      ],
+      "answer": "きおん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: nhiệt độ",
+      "example": {
+        "jp": "気温が下がりました。",
+        "vi": "Nhiệt độ đã giảm.",
+        "furigana": [
+          {
+            "text": "気温",
+            "reading": "きおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "下がり",
+            "reading": "さがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1156,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「気温」có nghĩa là gì?",
+      "prompt": "気温",
+      "options": [
+        "mùa mưa",
+        "động đất",
+        "môi trường",
+        "nhiệt độ"
+      ],
+      "answer": "nhiệt độ",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きおん",
+      "example": {
+        "jp": "気温が下がりました。",
+        "vi": "Nhiệt độ đã giảm.",
+        "furigana": [
+          {
+            "text": "気温",
+            "reading": "きおん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "下がり",
+            "reading": "さがり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1157,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「気候」đọc là gì?",
+      "prompt": "気候",
+      "options": [
+        "さんぎょう",
+        "げんだい",
+        "きこう",
+        "ぶんめい"
+      ],
+      "answer": "きこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: khí hậu",
+      "example": {
+        "jp": "日本の気候は四季があります。",
+        "vi": "Khí hậu Nhật Bản có 4 mùa.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "気候",
+            "reading": "きこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四季",
+            "reading": "しき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1158,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「気候」có nghĩa là gì?",
+      "prompt": "気候",
+      "options": [
+        "tự nhiên",
+        "khí hậu",
+        "sông ngòi",
+        "gỗ"
+      ],
+      "answer": "khí hậu",
+      "answer_index": 1,
+      "explanation": "Cách đọc: きこう",
+      "example": {
+        "jp": "日本の気候は四季があります。",
+        "vi": "Khí hậu Nhật Bản có 4 mùa.",
+        "furigana": [
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "気候",
+            "reading": "きこう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "四季",
+            "reading": "しき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1159,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「梅雨」đọc là gì?",
+      "prompt": "梅雨",
+      "options": [
+        "さいきん",
+        "いか",
+        "ちょきん",
+        "つゆ"
+      ],
+      "answer": "つゆ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: mùa mưa",
+      "example": {
+        "jp": "梅雨はじめじめしています。",
+        "vi": "Mùa mưa thì ẩm ướt.",
+        "furigana": [
+          {
+            "text": "梅雨",
+            "reading": "つゆ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "じめじめ",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1160,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「梅雨」có nghĩa là gì?",
+      "prompt": "梅雨",
+      "options": [
+        "trái đất",
+        "mùa mưa",
+        "sông ngòi",
+        "gỗ"
+      ],
+      "answer": "mùa mưa",
+      "answer_index": 1,
+      "explanation": "Cách đọc: つゆ",
+      "example": {
+        "jp": "梅雨はじめじめしています。",
+        "vi": "Mùa mưa thì ẩm ướt.",
+        "furigana": [
+          {
+            "text": "梅雨",
+            "reading": "つゆ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "じめじめ",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1161,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「台風」đọc là gì?",
+      "prompt": "台風",
+      "options": [
+        "けいざい",
+        "しゃちょう",
+        "たいふう",
+        "ちゅうもく"
+      ],
+      "answer": "たいふう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: bão",
+      "example": {
+        "jp": "台風が近づいています。",
+        "vi": "Bão đang đến gần.",
+        "furigana": [
+          {
+            "text": "台風",
+            "reading": "たいふう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "近づい",
+            "reading": "ちかづい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1162,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「台風」có nghĩa là gì?",
+      "prompt": "台風",
+      "options": [
+        "bão",
+        "nhiệt độ",
+        "phong cảnh",
+        "tự nhiên"
+      ],
+      "answer": "bão",
+      "answer_index": 0,
+      "explanation": "Cách đọc: たいふう",
+      "example": {
+        "jp": "台風が近づいています。",
+        "vi": "Bão đang đến gần.",
+        "furigana": [
+          {
+            "text": "台風",
+            "reading": "たいふう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "近づい",
+            "reading": "ちかづい"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1163,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「地震」đọc là gì?",
+      "prompt": "地震",
+      "options": [
+        "しょうたい",
+        "じしん",
+        "こっか",
+        "せいかい"
+      ],
+      "answer": "じしん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: động đất",
+      "example": {
+        "jp": "地震が起きました。",
+        "vi": "Đã xảy ra động đất.",
+        "furigana": [
+          {
+            "text": "地震",
+            "reading": "じしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "起き",
+            "reading": "おき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1164,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「地震」có nghĩa là gì?",
+      "prompt": "地震",
+      "options": [
+        "sông ngòi",
+        "động đất",
+        "nhiệt độ",
+        "thời tiết"
+      ],
+      "answer": "động đất",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じしん",
+      "example": {
+        "jp": "地震が起きました。",
+        "vi": "Đã xảy ra động đất.",
+        "furigana": [
+          {
+            "text": "地震",
+            "reading": "じしん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "起き",
+            "reading": "おき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1165,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「災害」đọc là gì?",
+      "prompt": "災害",
+      "options": [
+        "どくしん",
+        "しょくたく",
+        "さいがい",
+        "ゆうしょく"
+      ],
+      "answer": "さいがい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tai họa, thiên tai",
+      "example": {
+        "jp": "自然災害に備える。",
+        "vi": "Chuẩn bị cho thiên tai.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "災害",
+            "reading": "さいがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "備える",
+            "reading": "そなえる"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1166,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「災害」có nghĩa là gì?",
+      "prompt": "災害",
+      "options": [
+        "nhiệt độ",
+        "tai họa, thiên tai",
+        "trái đất",
+        "khí hậu"
+      ],
+      "answer": "tai họa, thiên tai",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さいがい",
+      "example": {
+        "jp": "自然災害に備える。",
+        "vi": "Chuẩn bị cho thiên tai.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "災害",
+            "reading": "さいがい"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "備える",
+            "reading": "そなえる"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1167,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「自然」đọc là gì?",
+      "prompt": "自然",
+      "options": [
+        "りょうしん",
+        "かんじ",
+        "けつろん",
+        "しぜん"
+      ],
+      "answer": "しぜん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tự nhiên",
+      "example": {
+        "jp": "自然を大切にしましょう。",
+        "vi": "Hãy trân trọng thiên nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1168,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「自然」có nghĩa là gì?",
+      "prompt": "自然",
+      "options": [
+        "tự nhiên",
+        "khí hậu",
+        "bão",
+        "nhiệt độ"
+      ],
+      "answer": "tự nhiên",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しぜん",
+      "example": {
+        "jp": "自然を大切にしましょう。",
+        "vi": "Hãy trân trọng thiên nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1169,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「環境」đọc là gì?",
+      "prompt": "環境",
+      "options": [
+        "かんきょう",
+        "うんどう",
+        "せきゆ",
+        "こうこう"
+      ],
+      "answer": "かんきょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: môi trường",
+      "example": {
+        "jp": "環境問題を考えましょう。",
+        "vi": "Hãy suy nghĩ về vấn đề môi trường.",
+        "furigana": [
+          {
+            "text": "環境",
+            "reading": "かんきょう"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1170,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「環境」có nghĩa là gì?",
+      "prompt": "環境",
+      "options": [
+        "tự nhiên",
+        "môi trường",
+        "thế giới tự nhiên",
+        "nhiệt độ"
+      ],
+      "answer": "môi trường",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かんきょう",
+      "example": {
+        "jp": "環境問題を考えましょう。",
+        "vi": "Hãy suy nghĩ về vấn đề môi trường.",
+        "furigana": [
+          {
+            "text": "環境",
+            "reading": "かんきょう"
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "考え",
+            "reading": "かんがえ"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1171,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「景色」đọc là gì?",
+      "prompt": "景色",
+      "options": [
+        "かくにん",
+        "けしき",
+        "しょくひん",
+        "はかせ"
+      ],
+      "answer": "けしき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: phong cảnh",
+      "example": {
+        "jp": "ここからの景色は素晴らしい。",
+        "vi": "Phong cảnh từ đây thật tuyệt vời.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "景色",
+            "reading": "けしき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素晴らしい",
+            "reading": "すばらしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1172,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「景色」có nghĩa là gì?",
+      "prompt": "景色",
+      "options": [
+        "phong cảnh",
+        "gỗ",
+        "sông ngòi",
+        "mùa mưa"
+      ],
+      "answer": "phong cảnh",
+      "answer_index": 0,
+      "explanation": "Cách đọc: けしき",
+      "example": {
+        "jp": "ここからの景色は素晴らしい。",
+        "vi": "Phong cảnh từ đây thật tuyệt vời.",
+        "furigana": [
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "景色",
+            "reading": "けしき"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素晴らしい",
+            "reading": "すばらしい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1177,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「河川」đọc là gì?",
+      "prompt": "河川",
+      "options": [
+        "かせん",
+        "かいとう",
+        "そつぎょう",
+        "とうせん"
+      ],
+      "answer": "かせん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: sông ngòi",
+      "example": {
+        "jp": "河川の水が増えました。",
+        "vi": "Nước sông dâng cao.",
+        "furigana": [
+          {
+            "text": "河川",
+            "reading": "かせん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "水",
+            "reading": "みず"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1178,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「河川」có nghĩa là gì?",
+      "prompt": "河川",
+      "options": [
+        "nhiệt độ",
+        "sông ngòi",
+        "phong cảnh",
+        "môi trường"
+      ],
+      "answer": "sông ngòi",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かせん",
+      "example": {
+        "jp": "河川の水が増えました。",
+        "vi": "Nước sông dâng cao.",
+        "furigana": [
+          {
+            "text": "河川",
+            "reading": "かせん"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "水",
+            "reading": "みず"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "増え",
+            "reading": "ふえ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1537,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「木材」đọc là gì?",
+      "prompt": "木材",
+      "options": [
+        "けんこう",
+        "こうこう",
+        "もくざい",
+        "のりかえ"
+      ],
+      "answer": "もくざい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: gỗ",
+      "example": {
+        "jp": "この家は木材でできています。",
+        "vi": "Ngôi nhà này làm bằng gỗ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "木材",
+            "reading": "もくざい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1538,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「木材」có nghĩa là gì?",
+      "prompt": "木材",
+      "options": [
+        "sông ngòi",
+        "môi trường",
+        "gỗ",
+        "động đất"
+      ],
+      "answer": "gỗ",
+      "answer_index": 2,
+      "explanation": "Cách đọc: もくざい",
+      "example": {
+        "jp": "この家は木材でできています。",
+        "vi": "Ngôi nhà này làm bằng gỗ.",
+        "furigana": [
+          {
+            "text": "この",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "木材",
+            "reading": "もくざい"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1587,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「地球」đọc là gì?",
+      "prompt": "地球",
+      "options": [
+        "やまみち",
+        "せいかつ",
+        "ちきゅう",
+        "どうろ"
+      ],
+      "answer": "ちきゅう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: trái đất",
+      "example": {
+        "jp": "地球を大切にしましょう。",
+        "vi": "Hãy bảo vệ trái đất.",
+        "furigana": [
+          {
+            "text": "地球",
+            "reading": "ちきゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1588,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「地球」có nghĩa là gì?",
+      "prompt": "地球",
+      "options": [
+        "gỗ",
+        "nhiệt độ",
+        "tự nhiên",
+        "trái đất"
+      ],
+      "answer": "trái đất",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちきゅう",
+      "example": {
+        "jp": "地球を大切にしましょう。",
+        "vi": "Hãy bảo vệ trái đất.",
+        "furigana": [
+          {
+            "text": "地球",
+            "reading": "ちきゅう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "大切",
+            "reading": "たいせつ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1879,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "nature",
+      "question": "「自然界」đọc là gì?",
+      "prompt": "自然界",
+      "options": [
+        "しぜんかい",
+        "ぶんめい",
+        "つうがく",
+        "よきん"
+      ],
+      "answer": "しぜんかい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thế giới tự nhiên",
+      "example": {
+        "jp": "自然界の不思議。",
+        "vi": "Sự kỳ diệu của thế giới tự nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "界",
+            "reading": "かい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "不思議",
+            "reading": "ふしぎ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1880,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "nature",
+      "question": "「自然界」có nghĩa là gì?",
+      "prompt": "自然界",
+      "options": [
+        "tai họa, thiên tai",
+        "thế giới tự nhiên",
+        "môi trường",
+        "gỗ"
+      ],
+      "answer": "thế giới tự nhiên",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しぜんかい",
+      "example": {
+        "jp": "自然界の不思議。",
+        "vi": "Sự kỳ diệu của thế giới tự nhiên.",
+        "furigana": [
+          {
+            "text": "自然",
+            "reading": "しぜん"
+          },
+          {
+            "text": "界",
+            "reading": "かい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "不思議",
+            "reading": "ふしぎ"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

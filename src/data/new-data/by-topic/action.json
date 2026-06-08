@@ -1,0 +1,4428 @@
+{
+  "level": "N3",
+  "topic": "action",
+  "topic_name_vi": "Hành động",
+  "total_vocab": 30,
+  "total_questions": 60,
+  "vocab_list": [
+    {
+      "word": "確認",
+      "topic": "action",
+      "reading": "かくにん",
+      "all_readings": [
+        "かくにん"
+      ],
+      "meaning_vi": "xác nhận",
+      "meaning_en": "confirmation, verification, validation",
+      "example": {
+        "jp": "メールを確認してください。",
+        "vi": "Vui lòng kiểm tra email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "注意",
+      "topic": "action",
+      "reading": "ちゅうい",
+      "all_readings": [
+        "ちゅうい"
+      ],
+      "meaning_vi": "chú ý, cảnh báo",
+      "meaning_en": "caution, being careful, attention (heed)",
+      "example": {
+        "jp": "車に注意してください。",
+        "vi": "Hãy chú ý xe cộ.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "注意",
+            "reading": "ちゅうい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "注目",
+      "topic": "action",
+      "reading": "ちゅうもく",
+      "all_readings": [
+        "ちゅうもく"
+      ],
+      "meaning_vi": "chú ý",
+      "meaning_en": "notice, attention, observation",
+      "example": {
+        "jp": "彼の発言が注目されました。",
+        "vi": "Phát ngôn của anh ấy được chú ý.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "発言",
+            "reading": "はつげん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "注目",
+            "reading": "ちゅうもく"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "注文",
+      "topic": "action",
+      "reading": "ちゅうもん",
+      "all_readings": [
+        "ちゅうもん"
+      ],
+      "meaning_vi": "đặt hàng",
+      "meaning_en": "order (for an item)",
+      "example": {
+        "jp": "ラーメンを注文しました。",
+        "vi": "Tôi đã gọi ramen.",
+        "furigana": [
+          {
+            "text": "ラーメン",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "注文",
+            "reading": "ちゅうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予定",
+      "topic": "action",
+      "reading": "よてい",
+      "all_readings": [
+        "よてい"
+      ],
+      "meaning_vi": "dự định",
+      "meaning_en": "plans, arrangement, schedule",
+      "example": {
+        "jp": "明日の予定は何ですか。",
+        "vi": "Kế hoạch ngày mai là gì?",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予定",
+            "reading": "よてい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予想",
+      "topic": "action",
+      "reading": "よそう",
+      "all_readings": [
+        "よそう"
+      ],
+      "meaning_vi": "dự đoán",
+      "meaning_en": "expectation, anticipation, prediction",
+      "example": {
+        "jp": "結果を予想してください。",
+        "vi": "Hãy dự đoán kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予想",
+            "reading": "よそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "予報",
+      "topic": "action",
+      "reading": "よほう",
+      "all_readings": [
+        "よほう"
+      ],
+      "meaning_vi": "dự báo",
+      "meaning_en": "forecast, prediction",
+      "example": {
+        "jp": "天気予報を見ました。",
+        "vi": "Tôi đã xem dự báo thời tiết.",
+        "furigana": [
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "予報",
+            "reading": "よほう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "想像",
+      "topic": "action",
+      "reading": "そうぞう",
+      "all_readings": [
+        "そうぞう"
+      ],
+      "meaning_vi": "tưởng tượng",
+      "meaning_en": "imagination, guess",
+      "example": {
+        "jp": "想像もできない。",
+        "vi": "Không thể tưởng tượng nổi.",
+        "furigana": [
+          {
+            "text": "想像",
+            "reading": "そうぞう"
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "計画",
+      "topic": "action",
+      "reading": "けいかく",
+      "all_readings": [
+        "けいかく"
+      ],
+      "meaning_vi": "kế hoạch",
+      "meaning_en": "plan, project, schedule",
+      "example": {
+        "jp": "旅行の計画を立てます。",
+        "vi": "Tôi lên kế hoạch đi du lịch.",
+        "furigana": [
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "計画",
+            "reading": "けいかく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "立て",
+            "reading": "たて"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "準備",
+      "topic": "action",
+      "reading": "じゅんび",
+      "all_readings": [
+        "じゅんび"
+      ],
+      "meaning_vi": "chuẩn bị",
+      "meaning_en": "preparation, arrangements, getting ready",
+      "example": {
+        "jp": "準備ができました。",
+        "vi": "Tôi đã chuẩn bị xong.",
+        "furigana": [
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "用意",
+      "topic": "action",
+      "reading": "ようい",
+      "all_readings": [
+        "ようい"
+      ],
+      "meaning_vi": "chuẩn bị sẵn",
+      "meaning_en": "preparation, arrangements, provision",
+      "example": {
+        "jp": "夕食の用意をします。",
+        "vi": "Tôi chuẩn bị bữa tối.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "用意",
+            "reading": "ようい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "完成",
+      "topic": "action",
+      "reading": "かんせい",
+      "all_readings": [
+        "かんせい"
+      ],
+      "meaning_vi": "hoàn thành",
+      "meaning_en": "complete, completion",
+      "example": {
+        "jp": "建物が完成しました。",
+        "vi": "Tòa nhà đã hoàn thành.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完成",
+            "reading": "かんせい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "完了",
+      "topic": "action",
+      "reading": "かんりょう",
+      "all_readings": [
+        "かんりょう"
+      ],
+      "meaning_vi": "kết thúc",
+      "meaning_en": "completion, conclusion",
+      "example": {
+        "jp": "作業が完了しました。",
+        "vi": "Công việc đã hoàn tất.",
+        "furigana": [
+          {
+            "text": "作業",
+            "reading": "さぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完了",
+            "reading": "かんりょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "成功",
+      "topic": "action",
+      "reading": "せいこう",
+      "all_readings": [
+        "せいこう"
+      ],
+      "meaning_vi": "thành công",
+      "meaning_en": "success, hit",
+      "example": {
+        "jp": "成功を祈ります。",
+        "vi": "Chúc thành công.",
+        "furigana": [
+          {
+            "text": "成功",
+            "reading": "せいこう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "失敗",
+      "topic": "action",
+      "reading": "しっぱい",
+      "all_readings": [
+        "しっぱい"
+      ],
+      "meaning_vi": "thất bại",
+      "meaning_en": "failure, mistake, blunder",
+      "example": {
+        "jp": "失敗から学びます。",
+        "vi": "Tôi học từ thất bại.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発見",
+      "topic": "action",
+      "reading": "はっけん",
+      "all_readings": [
+        "はっけん"
+      ],
+      "meaning_vi": "phát hiện",
+      "meaning_en": "discovery, detection, finding",
+      "example": {
+        "jp": "新しい星を発見しました。",
+        "vi": "Đã phát hiện ra ngôi sao mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "星",
+            "reading": "ほし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発見",
+            "reading": "はっけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発明",
+      "topic": "action",
+      "reading": "はつめい",
+      "all_readings": [
+        "はつめい"
+      ],
+      "meaning_vi": "phát minh",
+      "meaning_en": "invention",
+      "example": {
+        "jp": "彼は新しい機械を発明した。",
+        "vi": "Anh ấy đã phát minh máy mới.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "機械",
+            "reading": "きかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発明",
+            "reading": "はつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発表",
+      "topic": "action",
+      "reading": "はっぴょう",
+      "all_readings": [
+        "はっぴょう"
+      ],
+      "meaning_vi": "phát biểu, công bố",
+      "meaning_en": "announcement, publication, presenting",
+      "example": {
+        "jp": "結果を発表します。",
+        "vi": "Tôi sẽ công bố kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "発展",
+      "topic": "action",
+      "reading": "はってん",
+      "all_readings": [
+        "はってん"
+      ],
+      "meaning_vi": "phát triển",
+      "meaning_en": "development, growth, expansion",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "出版",
+      "topic": "action",
+      "reading": "しゅっぱん",
+      "all_readings": [
+        "しゅっぱん"
+      ],
+      "meaning_vi": "xuất bản",
+      "meaning_en": "publication",
+      "example": {
+        "jp": "本を出版しました。",
+        "vi": "Tôi đã xuất bản sách.",
+        "furigana": [
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出版",
+            "reading": "しゅっぱん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "参加",
+      "topic": "action",
+      "reading": "さんか",
+      "all_readings": [
+        "さんか"
+      ],
+      "meaning_vi": "tham gia",
+      "meaning_en": "participation, joining, entry",
+      "example": {
+        "jp": "会議に参加します。",
+        "vi": "Tôi sẽ tham gia cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "協力",
+      "topic": "action",
+      "reading": "きょうりょく",
+      "all_readings": [
+        "きょうりょく"
+      ],
+      "meaning_vi": "hợp tác",
+      "meaning_en": "cooperation, collaboration",
+      "example": {
+        "jp": "ご協力をお願いします。",
+        "vi": "Xin hợp tác giúp.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "協同",
+      "topic": "action",
+      "reading": "きょうどう",
+      "all_readings": [
+        "きょうどう"
+      ],
+      "meaning_vi": "hợp tác chung",
+      "meaning_en": "doing together (as equals), sharing, common (land, etc.)",
+      "example": {
+        "jp": "皆で協同して問題を解決した。",
+        "vi": "Mọi người hợp tác giải quyết vấn đề.",
+        "furigana": [
+          {
+            "text": "皆",
+            "reading": "みな"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "協同",
+            "reading": "きょうどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解決",
+            "reading": "かいけつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "観察",
+      "topic": "action",
+      "reading": "かんさつ",
+      "all_readings": [
+        "かんさつ"
+      ],
+      "meaning_vi": "quan sát",
+      "meaning_en": "observation, survey, watching",
+      "example": {
+        "jp": "鳥を観察しています。",
+        "vi": "Tôi đang quan sát chim.",
+        "furigana": [
+          {
+            "text": "鳥",
+            "reading": "とり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観察",
+            "reading": "かんさつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "活動",
+      "topic": "action",
+      "reading": "かつどう",
+      "all_readings": [
+        "かつどう"
+      ],
+      "meaning_vi": "hoạt động",
+      "meaning_en": "activity (of a person, organization, animal, volcano, etc.), action",
+      "example": {
+        "jp": "クラブ活動に参加します。",
+        "vi": "Tôi tham gia hoạt động câu lạc bộ.",
+        "furigana": [
+          {
+            "text": "クラブ",
+            "reading": ""
+          },
+          {
+            "text": "活動",
+            "reading": "かつどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "行動",
+      "topic": "action",
+      "reading": "こうどう",
+      "all_readings": [
+        "こうどう"
+      ],
+      "meaning_vi": "hành động",
+      "meaning_en": "action, conduct, behaviour",
+      "example": {
+        "jp": "彼の行動は素早い。",
+        "vi": "Hành động của anh ấy nhanh nhẹn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "行動",
+            "reading": "こうどう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素早い",
+            "reading": "すばやい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "努力",
+      "topic": "action",
+      "reading": "どりょく",
+      "all_readings": [
+        "どりょく"
+      ],
+      "meaning_vi": "nỗ lực",
+      "meaning_en": "effort, exertion, endeavour",
+      "example": {
+        "jp": "毎日努力しています。",
+        "vi": "Tôi nỗ lực mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "努力",
+            "reading": "どりょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "交換",
+      "topic": "action",
+      "reading": "こうかん",
+      "all_readings": [
+        "こうかん"
+      ],
+      "meaning_vi": "trao đổi",
+      "meaning_en": "exchange, interchange, switching",
+      "example": {
+        "jp": "席を交換しましょう。",
+        "vi": "Hãy đổi chỗ cho nhau.",
+        "furigana": [
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "移動",
+      "topic": "action",
+      "reading": "いどう",
+      "all_readings": [
+        "いどう"
+      ],
+      "meaning_vi": "di chuyển",
+      "meaning_en": "movement, transfer, migration",
+      "example": {
+        "jp": "次の場所へ移動します。",
+        "vi": "Di chuyển sang nơi tiếp theo.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "移動",
+            "reading": "いどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "配達",
+      "topic": "action",
+      "reading": "はいたつ",
+      "all_readings": [
+        "はいたつ",
+        "はいだつ"
+      ],
+      "meaning_vi": "giao hàng",
+      "meaning_en": "delivery",
+      "example": {
+        "jp": "明日配達されます。",
+        "vi": "Sẽ được giao vào ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "配達",
+            "reading": "はいたつ"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1219,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「確認」đọc là gì?",
+      "prompt": "確認",
+      "options": [
+        "かくにん",
+        "おもいで",
+        "かんきゃく",
+        "かんさつ"
+      ],
+      "answer": "かくにん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: xác nhận",
+      "example": {
+        "jp": "メールを確認してください。",
+        "vi": "Vui lòng kiểm tra email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1220,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「確認」có nghĩa là gì?",
+      "prompt": "確認",
+      "options": [
+        "dự đoán",
+        "xác nhận",
+        "xuất bản",
+        "giao hàng"
+      ],
+      "answer": "xác nhận",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かくにん",
+      "example": {
+        "jp": "メールを確認してください。",
+        "vi": "Vui lòng kiểm tra email.",
+        "furigana": [
+          {
+            "text": "メール",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1221,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「注意」đọc là gì?",
+      "prompt": "注意",
+      "options": [
+        "ちゅうい",
+        "きそ",
+        "しかく",
+        "きっぷ"
+      ],
+      "answer": "ちゅうい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: chú ý, cảnh báo",
+      "example": {
+        "jp": "車に注意してください。",
+        "vi": "Hãy chú ý xe cộ.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "注意",
+            "reading": "ちゅうい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1222,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「注意」có nghĩa là gì?",
+      "prompt": "注意",
+      "options": [
+        "chú ý, cảnh báo",
+        "quan sát",
+        "nỗ lực",
+        "phát minh"
+      ],
+      "answer": "chú ý, cảnh báo",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ちゅうい",
+      "example": {
+        "jp": "車に注意してください。",
+        "vi": "Hãy chú ý xe cộ.",
+        "furigana": [
+          {
+            "text": "車",
+            "reading": "くるま"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "注意",
+            "reading": "ちゅうい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1223,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「注目」đọc là gì?",
+      "prompt": "注目",
+      "options": [
+        "かてい",
+        "かちょう",
+        "しゃしん",
+        "ちゅうもく"
+      ],
+      "answer": "ちゅうもく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: chú ý",
+      "example": {
+        "jp": "彼の発言が注目されました。",
+        "vi": "Phát ngôn của anh ấy được chú ý.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "発言",
+            "reading": "はつげん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "注目",
+            "reading": "ちゅうもく"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1224,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「注目」có nghĩa là gì?",
+      "prompt": "注目",
+      "options": [
+        "kế hoạch",
+        "chuẩn bị sẵn",
+        "chú ý",
+        "kết thúc"
+      ],
+      "answer": "chú ý",
+      "answer_index": 2,
+      "explanation": "Cách đọc: ちゅうもく",
+      "example": {
+        "jp": "彼の発言が注目されました。",
+        "vi": "Phát ngôn của anh ấy được chú ý.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "発言",
+            "reading": "はつげん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "注目",
+            "reading": "ちゅうもく"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1225,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「注文」đọc là gì?",
+      "prompt": "注文",
+      "options": [
+        "ちゅうもん",
+        "ひじょうぐち",
+        "きもち",
+        "かんたん"
+      ],
+      "answer": "ちゅうもん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đặt hàng",
+      "example": {
+        "jp": "ラーメンを注文しました。",
+        "vi": "Tôi đã gọi ramen.",
+        "furigana": [
+          {
+            "text": "ラーメン",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "注文",
+            "reading": "ちゅうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1226,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「注文」có nghĩa là gì?",
+      "prompt": "注文",
+      "options": [
+        "di chuyển",
+        "dự đoán",
+        "hành động",
+        "đặt hàng"
+      ],
+      "answer": "đặt hàng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ちゅうもん",
+      "example": {
+        "jp": "ラーメンを注文しました。",
+        "vi": "Tôi đã gọi ramen.",
+        "furigana": [
+          {
+            "text": "ラーメン",
+            "reading": ""
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "注文",
+            "reading": "ちゅうもん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1227,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「予定」đọc là gì?",
+      "prompt": "予定",
+      "options": [
+        "はいたつ",
+        "むきゅう",
+        "にゅうがく",
+        "よてい"
+      ],
+      "answer": "よてい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: dự định",
+      "example": {
+        "jp": "明日の予定は何ですか。",
+        "vi": "Kế hoạch ngày mai là gì?",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予定",
+            "reading": "よてい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1228,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「予定」có nghĩa là gì?",
+      "prompt": "予定",
+      "options": [
+        "chuẩn bị sẵn",
+        "phát biểu, công bố",
+        "chú ý, cảnh báo",
+        "dự định"
+      ],
+      "answer": "dự định",
+      "answer_index": 3,
+      "explanation": "Cách đọc: よてい",
+      "example": {
+        "jp": "明日の予定は何ですか。",
+        "vi": "Kế hoạch ngày mai là gì?",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "予定",
+            "reading": "よてい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "何",
+            "reading": "なん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "か",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1229,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「予想」đọc là gì?",
+      "prompt": "予想",
+      "options": [
+        "せいさく",
+        "よそう",
+        "そふ",
+        "てんすう"
+      ],
+      "answer": "よそう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: dự đoán",
+      "example": {
+        "jp": "結果を予想してください。",
+        "vi": "Hãy dự đoán kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予想",
+            "reading": "よそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1230,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「予想」có nghĩa là gì?",
+      "prompt": "予想",
+      "options": [
+        "dự đoán",
+        "phát hiện",
+        "kết thúc",
+        "thành công"
+      ],
+      "answer": "dự đoán",
+      "answer_index": 0,
+      "explanation": "Cách đọc: よそう",
+      "example": {
+        "jp": "結果を予想してください。",
+        "vi": "Hãy dự đoán kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "予想",
+            "reading": "よそう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1231,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「予報」đọc là gì?",
+      "prompt": "予報",
+      "options": [
+        "とうろん",
+        "ほんき",
+        "よほう",
+        "としょ"
+      ],
+      "answer": "よほう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: dự báo",
+      "example": {
+        "jp": "天気予報を見ました。",
+        "vi": "Tôi đã xem dự báo thời tiết.",
+        "furigana": [
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "予報",
+            "reading": "よほう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1232,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「予報」có nghĩa là gì?",
+      "prompt": "予報",
+      "options": [
+        "đặt hàng",
+        "phát triển",
+        "hợp tác",
+        "dự báo"
+      ],
+      "answer": "dự báo",
+      "answer_index": 3,
+      "explanation": "Cách đọc: よほう",
+      "example": {
+        "jp": "天気予報を見ました。",
+        "vi": "Tôi đã xem dự báo thời tiết.",
+        "furigana": [
+          {
+            "text": "天気",
+            "reading": "てんき"
+          },
+          {
+            "text": "予報",
+            "reading": "よほう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1233,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「想像」đọc là gì?",
+      "prompt": "想像",
+      "options": [
+        "おうとう",
+        "じぎょう",
+        "そうぞう",
+        "こくない"
+      ],
+      "answer": "そうぞう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tưởng tượng",
+      "example": {
+        "jp": "想像もできない。",
+        "vi": "Không thể tưởng tượng nổi.",
+        "furigana": [
+          {
+            "text": "想像",
+            "reading": "そうぞう"
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1234,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「想像」có nghĩa là gì?",
+      "prompt": "想像",
+      "options": [
+        "chuẩn bị",
+        "tưởng tượng",
+        "chú ý, cảnh báo",
+        "chú ý"
+      ],
+      "answer": "tưởng tượng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: そうぞう",
+      "example": {
+        "jp": "想像もできない。",
+        "vi": "Không thể tưởng tượng nổi.",
+        "furigana": [
+          {
+            "text": "想像",
+            "reading": "そうぞう"
+          },
+          {
+            "text": "も",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "ない",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1235,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「計画」đọc là gì?",
+      "prompt": "計画",
+      "options": [
+        "きそく",
+        "かてい",
+        "りょうり",
+        "けいかく"
+      ],
+      "answer": "けいかく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: kế hoạch",
+      "example": {
+        "jp": "旅行の計画を立てます。",
+        "vi": "Tôi lên kế hoạch đi du lịch.",
+        "furigana": [
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "計画",
+            "reading": "けいかく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "立て",
+            "reading": "たて"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1236,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「計画」có nghĩa là gì?",
+      "prompt": "計画",
+      "options": [
+        "kết thúc",
+        "tham gia",
+        "kế hoạch",
+        "phát hiện"
+      ],
+      "answer": "kế hoạch",
+      "answer_index": 2,
+      "explanation": "Cách đọc: けいかく",
+      "example": {
+        "jp": "旅行の計画を立てます。",
+        "vi": "Tôi lên kế hoạch đi du lịch.",
+        "furigana": [
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "計画",
+            "reading": "けいかく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "立て",
+            "reading": "たて"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1237,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「準備」đọc là gì?",
+      "prompt": "準備",
+      "options": [
+        "せいかつ",
+        "しんこん",
+        "じゅんび",
+        "そふ"
+      ],
+      "answer": "じゅんび",
+      "answer_index": 2,
+      "explanation": "Nghĩa: chuẩn bị",
+      "example": {
+        "jp": "準備ができました。",
+        "vi": "Tôi đã chuẩn bị xong.",
+        "furigana": [
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1238,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「準備」có nghĩa là gì?",
+      "prompt": "準備",
+      "options": [
+        "dự đoán",
+        "chuẩn bị",
+        "kế hoạch",
+        "đặt hàng"
+      ],
+      "answer": "chuẩn bị",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じゅんび",
+      "example": {
+        "jp": "準備ができました。",
+        "vi": "Tôi đã chuẩn bị xong.",
+        "furigana": [
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "でき",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1239,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「用意」đọc là gì?",
+      "prompt": "用意",
+      "options": [
+        "ようい",
+        "とうろん",
+        "たいふう",
+        "じぶん"
+      ],
+      "answer": "ようい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: chuẩn bị sẵn",
+      "example": {
+        "jp": "夕食の用意をします。",
+        "vi": "Tôi chuẩn bị bữa tối.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "用意",
+            "reading": "ようい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1240,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「用意」có nghĩa là gì?",
+      "prompt": "用意",
+      "options": [
+        "hợp tác chung",
+        "dự định",
+        "phát triển",
+        "chuẩn bị sẵn"
+      ],
+      "answer": "chuẩn bị sẵn",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ようい",
+      "example": {
+        "jp": "夕食の用意をします。",
+        "vi": "Tôi chuẩn bị bữa tối.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "用意",
+            "reading": "ようい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1241,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「完成」đọc là gì?",
+      "prompt": "完成",
+      "options": [
+        "かんせい",
+        "かんけい",
+        "ふんべつ",
+        "きのう"
+      ],
+      "answer": "かんせい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: hoàn thành",
+      "example": {
+        "jp": "建物が完成しました。",
+        "vi": "Tòa nhà đã hoàn thành.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完成",
+            "reading": "かんせい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1242,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「完成」có nghĩa là gì?",
+      "prompt": "完成",
+      "options": [
+        "di chuyển",
+        "hoàn thành",
+        "nỗ lực",
+        "tưởng tượng"
+      ],
+      "answer": "hoàn thành",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かんせい",
+      "example": {
+        "jp": "建物が完成しました。",
+        "vi": "Tòa nhà đã hoàn thành.",
+        "furigana": [
+          {
+            "text": "建物",
+            "reading": "たてもの"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完成",
+            "reading": "かんせい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1243,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「完了」đọc là gì?",
+      "prompt": "完了",
+      "options": [
+        "ぶんるい",
+        "きんべん",
+        "きそく",
+        "かんりょう"
+      ],
+      "answer": "かんりょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: kết thúc",
+      "example": {
+        "jp": "作業が完了しました。",
+        "vi": "Công việc đã hoàn tất.",
+        "furigana": [
+          {
+            "text": "作業",
+            "reading": "さぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完了",
+            "reading": "かんりょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1244,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「完了」có nghĩa là gì?",
+      "prompt": "完了",
+      "options": [
+        "chuẩn bị",
+        "giao hàng",
+        "kết thúc",
+        "nỗ lực"
+      ],
+      "answer": "kết thúc",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんりょう",
+      "example": {
+        "jp": "作業が完了しました。",
+        "vi": "Công việc đã hoàn tất.",
+        "furigana": [
+          {
+            "text": "作業",
+            "reading": "さぎょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "完了",
+            "reading": "かんりょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1245,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「成功」đọc là gì?",
+      "prompt": "成功",
+      "options": [
+        "ばしょ",
+        "せいじん",
+        "せいこう",
+        "ほうほう"
+      ],
+      "answer": "せいこう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thành công",
+      "example": {
+        "jp": "成功を祈ります。",
+        "vi": "Chúc thành công.",
+        "furigana": [
+          {
+            "text": "成功",
+            "reading": "せいこう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1246,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「成功」có nghĩa là gì?",
+      "prompt": "成功",
+      "options": [
+        "chuẩn bị",
+        "thành công",
+        "dự đoán",
+        "phát hiện"
+      ],
+      "answer": "thành công",
+      "answer_index": 1,
+      "explanation": "Cách đọc: せいこう",
+      "example": {
+        "jp": "成功を祈ります。",
+        "vi": "Chúc thành công.",
+        "furigana": [
+          {
+            "text": "成功",
+            "reading": "せいこう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "祈り",
+            "reading": "いのり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1247,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「失敗」đọc là gì?",
+      "prompt": "失敗",
+      "options": [
+        "しっぱい",
+        "しぜん",
+        "ちゅうもん",
+        "ほんき"
+      ],
+      "answer": "しっぱい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thất bại",
+      "example": {
+        "jp": "失敗から学びます。",
+        "vi": "Tôi học từ thất bại.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1248,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「失敗」có nghĩa là gì?",
+      "prompt": "失敗",
+      "options": [
+        "chú ý, cảnh báo",
+        "xuất bản",
+        "thất bại",
+        "chuẩn bị sẵn"
+      ],
+      "answer": "thất bại",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しっぱい",
+      "example": {
+        "jp": "失敗から学びます。",
+        "vi": "Tôi học từ thất bại.",
+        "furigana": [
+          {
+            "text": "失敗",
+            "reading": "しっぱい"
+          },
+          {
+            "text": "から",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1249,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「発見」đọc là gì?",
+      "prompt": "発見",
+      "options": [
+        "はっけん",
+        "よそう",
+        "そうだん",
+        "わかもの"
+      ],
+      "answer": "はっけん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: phát hiện",
+      "example": {
+        "jp": "新しい星を発見しました。",
+        "vi": "Đã phát hiện ra ngôi sao mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "星",
+            "reading": "ほし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発見",
+            "reading": "はっけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1250,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「発見」có nghĩa là gì?",
+      "prompt": "発見",
+      "options": [
+        "hoàn thành",
+        "phát hiện",
+        "thất bại",
+        "dự định"
+      ],
+      "answer": "phát hiện",
+      "answer_index": 1,
+      "explanation": "Cách đọc: はっけん",
+      "example": {
+        "jp": "新しい星を発見しました。",
+        "vi": "Đã phát hiện ra ngôi sao mới.",
+        "furigana": [
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "星",
+            "reading": "ほし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発見",
+            "reading": "はっけん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1251,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「発明」đọc là gì?",
+      "prompt": "発明",
+      "options": [
+        "とうひょう",
+        "まいつき",
+        "しょくたく",
+        "はつめい"
+      ],
+      "answer": "はつめい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phát minh",
+      "example": {
+        "jp": "彼は新しい機械を発明した。",
+        "vi": "Anh ấy đã phát minh máy mới.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "機械",
+            "reading": "きかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発明",
+            "reading": "はつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1252,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「発明」có nghĩa là gì?",
+      "prompt": "発明",
+      "options": [
+        "chuẩn bị sẵn",
+        "dự định",
+        "phát minh",
+        "xác nhận"
+      ],
+      "answer": "phát minh",
+      "answer_index": 2,
+      "explanation": "Cách đọc: はつめい",
+      "example": {
+        "jp": "彼は新しい機械を発明した。",
+        "vi": "Anh ấy đã phát minh máy mới.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "新しい",
+            "reading": "あたらしい"
+          },
+          {
+            "text": "機械",
+            "reading": "きかい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発明",
+            "reading": "はつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1253,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「発表」đọc là gì?",
+      "prompt": "発表",
+      "options": [
+        "てんき",
+        "うんちん",
+        "じょうたい",
+        "はっぴょう"
+      ],
+      "answer": "はっぴょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: phát biểu, công bố",
+      "example": {
+        "jp": "結果を発表します。",
+        "vi": "Tôi sẽ công bố kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1254,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「発表」có nghĩa là gì?",
+      "prompt": "発表",
+      "options": [
+        "phát hiện",
+        "giao hàng",
+        "phát biểu, công bố",
+        "hoạt động"
+      ],
+      "answer": "phát biểu, công bố",
+      "answer_index": 2,
+      "explanation": "Cách đọc: はっぴょう",
+      "example": {
+        "jp": "結果を発表します。",
+        "vi": "Tôi sẽ công bố kết quả.",
+        "furigana": [
+          {
+            "text": "結果",
+            "reading": "けっか"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "発表",
+            "reading": "はっぴょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1255,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「発展」đọc là gì?",
+      "prompt": "発展",
+      "options": [
+        "あんぜん",
+        "せんしゅ",
+        "はってん",
+        "まいつき"
+      ],
+      "answer": "はってん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: phát triển",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1256,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「発展」có nghĩa là gì?",
+      "prompt": "発展",
+      "options": [
+        "phát triển",
+        "chú ý",
+        "chú ý, cảnh báo",
+        "chuẩn bị sẵn"
+      ],
+      "answer": "phát triển",
+      "answer_index": 0,
+      "explanation": "Cách đọc: はってん",
+      "example": {
+        "jp": "経済が発展しています。",
+        "vi": "Kinh tế đang phát triển.",
+        "furigana": [
+          {
+            "text": "経済",
+            "reading": "けいざい"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "発展",
+            "reading": "はってん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1257,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「出版」đọc là gì?",
+      "prompt": "出版",
+      "options": [
+        "しゅっぱん",
+        "はっぴょう",
+        "まいにち",
+        "げんいん"
+      ],
+      "answer": "しゅっぱん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: xuất bản",
+      "example": {
+        "jp": "本を出版しました。",
+        "vi": "Tôi đã xuất bản sách.",
+        "furigana": [
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出版",
+            "reading": "しゅっぱん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1258,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「出版」có nghĩa là gì?",
+      "prompt": "出版",
+      "options": [
+        "phát minh",
+        "chú ý",
+        "hợp tác chung",
+        "xuất bản"
+      ],
+      "answer": "xuất bản",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しゅっぱん",
+      "example": {
+        "jp": "本を出版しました。",
+        "vi": "Tôi đã xuất bản sách.",
+        "furigana": [
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "出版",
+            "reading": "しゅっぱん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1261,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「参加」đọc là gì?",
+      "prompt": "参加",
+      "options": [
+        "さんか",
+        "ごかい",
+        "こうせい",
+        "こっか"
+      ],
+      "answer": "さんか",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tham gia",
+      "example": {
+        "jp": "会議に参加します。",
+        "vi": "Tôi sẽ tham gia cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1262,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「参加」có nghĩa là gì?",
+      "prompt": "参加",
+      "options": [
+        "dự báo",
+        "hoạt động",
+        "giao hàng",
+        "tham gia"
+      ],
+      "answer": "tham gia",
+      "answer_index": 3,
+      "explanation": "Cách đọc: さんか",
+      "example": {
+        "jp": "会議に参加します。",
+        "vi": "Tôi sẽ tham gia cuộc họp.",
+        "furigana": [
+          {
+            "text": "会議",
+            "reading": "かいぎ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1265,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「協力」đọc là gì?",
+      "prompt": "協力",
+      "options": [
+        "きょうりょく",
+        "やちん",
+        "せいさく",
+        "べんり"
+      ],
+      "answer": "きょうりょく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: hợp tác",
+      "example": {
+        "jp": "ご協力をお願いします。",
+        "vi": "Xin hợp tác giúp.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1266,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「協力」có nghĩa là gì?",
+      "prompt": "協力",
+      "options": [
+        "hợp tác",
+        "chú ý",
+        "xác nhận",
+        "thành công"
+      ],
+      "answer": "hợp tác",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きょうりょく",
+      "example": {
+        "jp": "ご協力をお願いします。",
+        "vi": "Xin hợp tác giúp.",
+        "furigana": [
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "協力",
+            "reading": "きょうりょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "願い",
+            "reading": "ねがい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1267,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「協同」đọc là gì?",
+      "prompt": "協同",
+      "options": [
+        "いどう",
+        "さんか",
+        "きょうどう",
+        "けんこう"
+      ],
+      "answer": "きょうどう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hợp tác chung",
+      "example": {
+        "jp": "皆で協同して問題を解決した。",
+        "vi": "Mọi người hợp tác giải quyết vấn đề.",
+        "furigana": [
+          {
+            "text": "皆",
+            "reading": "みな"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "協同",
+            "reading": "きょうどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解決",
+            "reading": "かいけつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1268,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「協同」có nghĩa là gì?",
+      "prompt": "協同",
+      "options": [
+        "phát biểu, công bố",
+        "phát hiện",
+        "hợp tác chung",
+        "chú ý, cảnh báo"
+      ],
+      "answer": "hợp tác chung",
+      "answer_index": 2,
+      "explanation": "Cách đọc: きょうどう",
+      "example": {
+        "jp": "皆で協同して問題を解決した。",
+        "vi": "Mọi người hợp tác giải quyết vấn đề.",
+        "furigana": [
+          {
+            "text": "皆",
+            "reading": "みな"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "協同",
+            "reading": "きょうどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "解決",
+            "reading": "かいけつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1361,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「観察」đọc là gì?",
+      "prompt": "観察",
+      "options": [
+        "やっきょく",
+        "かんさつ",
+        "げいのうじん",
+        "あんない"
+      ],
+      "answer": "かんさつ",
+      "answer_index": 1,
+      "explanation": "Nghĩa: quan sát",
+      "example": {
+        "jp": "鳥を観察しています。",
+        "vi": "Tôi đang quan sát chim.",
+        "furigana": [
+          {
+            "text": "鳥",
+            "reading": "とり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観察",
+            "reading": "かんさつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1362,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「観察」có nghĩa là gì?",
+      "prompt": "観察",
+      "options": [
+        "phát triển",
+        "chú ý",
+        "quan sát",
+        "chuẩn bị sẵn"
+      ],
+      "answer": "quan sát",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かんさつ",
+      "example": {
+        "jp": "鳥を観察しています。",
+        "vi": "Tôi đang quan sát chim.",
+        "furigana": [
+          {
+            "text": "鳥",
+            "reading": "とり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "観察",
+            "reading": "かんさつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1651,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「活動」đọc là gì?",
+      "prompt": "活動",
+      "options": [
+        "けんちく",
+        "おやこ",
+        "かつどう",
+        "しょくひん"
+      ],
+      "answer": "かつどう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hoạt động",
+      "example": {
+        "jp": "クラブ活動に参加します。",
+        "vi": "Tôi tham gia hoạt động câu lạc bộ.",
+        "furigana": [
+          {
+            "text": "クラブ",
+            "reading": ""
+          },
+          {
+            "text": "活動",
+            "reading": "かつどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1652,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「活動」có nghĩa là gì?",
+      "prompt": "活動",
+      "options": [
+        "kết thúc",
+        "hoạt động",
+        "quan sát",
+        "hợp tác chung"
+      ],
+      "answer": "hoạt động",
+      "answer_index": 1,
+      "explanation": "Cách đọc: かつどう",
+      "example": {
+        "jp": "クラブ活動に参加します。",
+        "vi": "Tôi tham gia hoạt động câu lạc bộ.",
+        "furigana": [
+          {
+            "text": "クラブ",
+            "reading": ""
+          },
+          {
+            "text": "活動",
+            "reading": "かつどう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "参加",
+            "reading": "さんか"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1653,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「行動」đọc là gì?",
+      "prompt": "行動",
+      "options": [
+        "こうどう",
+        "むきゅう",
+        "よきん",
+        "はかせ"
+      ],
+      "answer": "こうどう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: hành động",
+      "example": {
+        "jp": "彼の行動は素早い。",
+        "vi": "Hành động của anh ấy nhanh nhẹn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "行動",
+            "reading": "こうどう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素早い",
+            "reading": "すばやい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1654,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「行動」có nghĩa là gì?",
+      "prompt": "行動",
+      "options": [
+        "phát minh",
+        "thành công",
+        "hành động",
+        "tham gia"
+      ],
+      "answer": "hành động",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こうどう",
+      "example": {
+        "jp": "彼の行動は素早い。",
+        "vi": "Hành động của anh ấy nhanh nhẹn.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "行動",
+            "reading": "こうどう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "素早い",
+            "reading": "すばやい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1739,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「努力」đọc là gì?",
+      "prompt": "努力",
+      "options": [
+        "へんとう",
+        "どりょく",
+        "ぶんめい",
+        "せいかく"
+      ],
+      "answer": "どりょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: nỗ lực",
+      "example": {
+        "jp": "毎日努力しています。",
+        "vi": "Tôi nỗ lực mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "努力",
+            "reading": "どりょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1740,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「努力」có nghĩa là gì?",
+      "prompt": "努力",
+      "options": [
+        "nỗ lực",
+        "dự định",
+        "trao đổi",
+        "phát minh"
+      ],
+      "answer": "nỗ lực",
+      "answer_index": 0,
+      "explanation": "Cách đọc: どりょく",
+      "example": {
+        "jp": "毎日努力しています。",
+        "vi": "Tôi nỗ lực mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "努力",
+            "reading": "どりょく"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1755,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「交換」đọc là gì?",
+      "prompt": "交換",
+      "options": [
+        "みょうばん",
+        "ちゅうしょく",
+        "きせい",
+        "こうかん"
+      ],
+      "answer": "こうかん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trao đổi",
+      "example": {
+        "jp": "席を交換しましょう。",
+        "vi": "Hãy đổi chỗ cho nhau.",
+        "furigana": [
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1756,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「交換」có nghĩa là gì?",
+      "prompt": "交換",
+      "options": [
+        "chuẩn bị sẵn",
+        "hoạt động",
+        "giao hàng",
+        "trao đổi"
+      ],
+      "answer": "trao đổi",
+      "answer_index": 3,
+      "explanation": "Cách đọc: こうかん",
+      "example": {
+        "jp": "席を交換しましょう。",
+        "vi": "Hãy đổi chỗ cho nhau.",
+        "furigana": [
+          {
+            "text": "席",
+            "reading": "せき"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "交換",
+            "reading": "こうかん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1801,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「移動」đọc là gì?",
+      "prompt": "移動",
+      "options": [
+        "いどう",
+        "げしゃ",
+        "せいひん",
+        "しゅっせき"
+      ],
+      "answer": "いどう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: di chuyển",
+      "example": {
+        "jp": "次の場所へ移動します。",
+        "vi": "Di chuyển sang nơi tiếp theo.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "移動",
+            "reading": "いどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1802,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「移動」có nghĩa là gì?",
+      "prompt": "移動",
+      "options": [
+        "dự định",
+        "tham gia",
+        "di chuyển",
+        "kế hoạch"
+      ],
+      "answer": "di chuyển",
+      "answer_index": 2,
+      "explanation": "Cách đọc: いどう",
+      "example": {
+        "jp": "次の場所へ移動します。",
+        "vi": "Di chuyển sang nơi tiếp theo.",
+        "furigana": [
+          {
+            "text": "次",
+            "reading": "つぎ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "場所",
+            "reading": "ばしょ"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "移動",
+            "reading": "いどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1805,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "action",
+      "question": "「配達」đọc là gì?",
+      "prompt": "配達",
+      "options": [
+        "いじょう",
+        "わしょく",
+        "はいたつ",
+        "がっこう"
+      ],
+      "answer": "はいたつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giao hàng",
+      "example": {
+        "jp": "明日配達されます。",
+        "vi": "Sẽ được giao vào ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "配達",
+            "reading": "はいたつ"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1806,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "action",
+      "question": "「配達」có nghĩa là gì?",
+      "prompt": "配達",
+      "options": [
+        "chuẩn bị",
+        "đặt hàng",
+        "phát biểu, công bố",
+        "giao hàng"
+      ],
+      "answer": "giao hàng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: はいたつ",
+      "example": {
+        "jp": "明日配達されます。",
+        "vi": "Sẽ được giao vào ngày mai.",
+        "furigana": [
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "配達",
+            "reading": "はいたつ"
+          },
+          {
+            "text": "さ",
+            "reading": ""
+          },
+          {
+            "text": "れ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

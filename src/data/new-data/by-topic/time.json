@@ -1,0 +1,6555 @@
+{
+  "level": "N3",
+  "topic": "time",
+  "topic_name_vi": "Thời gian",
+  "total_vocab": 46,
+  "total_questions": 92,
+  "vocab_list": [
+    {
+      "word": "翌日",
+      "topic": "time",
+      "reading": "よくじつ",
+      "all_readings": [
+        "よくじつ"
+      ],
+      "meaning_vi": "ngày hôm sau",
+      "meaning_en": "next day",
+      "example": {
+        "jp": "翌日の朝出発しました。",
+        "vi": "Sáng ngày hôm sau tôi đã khởi hành.",
+        "furigana": [
+          {
+            "text": "翌日",
+            "reading": "よくじつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "昨日",
+      "topic": "time",
+      "reading": "きのう",
+      "all_readings": [
+        "きのう",
+        "さくじつ"
+      ],
+      "meaning_vi": "hôm qua",
+      "meaning_en": "yesterday",
+      "example": {
+        "jp": "昨日映画を見ました。",
+        "vi": "Hôm qua tôi đã xem phim.",
+        "furigana": [
+          {
+            "text": "昨日",
+            "reading": "きのう"
+          },
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "本日",
+      "topic": "time",
+      "reading": "ほんじつ",
+      "all_readings": [
+        "ほんじつ"
+      ],
+      "meaning_vi": "hôm nay",
+      "meaning_en": "today, this day",
+      "example": {
+        "jp": "本日は休業です。",
+        "vi": "Hôm nay nghỉ kinh doanh.",
+        "furigana": [
+          {
+            "text": "本日",
+            "reading": "ほんじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "休業",
+            "reading": "きゅうぎょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "毎日",
+      "topic": "time",
+      "reading": "まいにち",
+      "all_readings": [
+        "まいにち"
+      ],
+      "meaning_vi": "hàng ngày",
+      "meaning_en": "every day",
+      "example": {
+        "jp": "毎日日本語を勉強します。",
+        "vi": "Tôi học tiếng Nhật mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "毎週",
+      "topic": "time",
+      "reading": "まいしゅう",
+      "all_readings": [
+        "まいしゅう"
+      ],
+      "meaning_vi": "hàng tuần",
+      "meaning_en": "every week",
+      "example": {
+        "jp": "毎週日曜日に運動します。",
+        "vi": "Hàng tuần tôi tập thể dục vào Chủ nhật.",
+        "furigana": [
+          {
+            "text": "毎週",
+            "reading": "まいしゅう"
+          },
+          {
+            "text": "日曜",
+            "reading": "にちよう"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "毎月",
+      "topic": "time",
+      "reading": "まいつき",
+      "all_readings": [
+        "まいつき",
+        "まいげつ"
+      ],
+      "meaning_vi": "hàng tháng",
+      "meaning_en": "every month, each month, monthly",
+      "example": {
+        "jp": "毎月本を一冊読みます。",
+        "vi": "Hàng tháng tôi đọc một cuốn sách.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "冊",
+            "reading": "さつ"
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "毎年",
+      "topic": "time",
+      "reading": "まいとし",
+      "all_readings": [
+        "まいとし",
+        "まいねん"
+      ],
+      "meaning_vi": "hàng năm",
+      "meaning_en": "every year, yearly, annually",
+      "example": {
+        "jp": "毎年旅行に行きます。",
+        "vi": "Hàng năm tôi đi du lịch.",
+        "furigana": [
+          {
+            "text": "毎年",
+            "reading": "まいとし"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "今年",
+      "topic": "time",
+      "reading": "ことし",
+      "all_readings": [
+        "ことし",
+        "こんねん"
+      ],
+      "meaning_vi": "năm nay",
+      "meaning_en": "this year",
+      "example": {
+        "jp": "今年は雪が多いです。",
+        "vi": "Năm nay tuyết nhiều.",
+        "furigana": [
+          {
+            "text": "今年",
+            "reading": "ことし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雪",
+            "reading": "ゆき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "来年",
+      "topic": "time",
+      "reading": "らいねん",
+      "all_readings": [
+        "らいねん"
+      ],
+      "meaning_vi": "năm sau",
+      "meaning_en": "next year",
+      "example": {
+        "jp": "来年日本へ行きます。",
+        "vi": "Năm sau tôi sẽ đi Nhật.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "去年",
+      "topic": "time",
+      "reading": "きょねん",
+      "all_readings": [
+        "きょねん",
+        "こぞ"
+      ],
+      "meaning_vi": "năm ngoái",
+      "meaning_en": "last year",
+      "example": {
+        "jp": "去年大学を卒業しました。",
+        "vi": "Năm ngoái tôi đã tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "去年",
+            "reading": "きょねん"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "時間",
+      "topic": "time",
+      "reading": "じかん",
+      "all_readings": [
+        "じかん"
+      ],
+      "meaning_vi": "thời gian",
+      "meaning_en": "time",
+      "example": {
+        "jp": "時間がありません。",
+        "vi": "Tôi không có thời gian.",
+        "furigana": [
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "時刻",
+      "topic": "time",
+      "reading": "じこく",
+      "all_readings": [
+        "じこく"
+      ],
+      "meaning_vi": "thời khắc",
+      "meaning_en": "time, (the) hour",
+      "example": {
+        "jp": "出発時刻を確認します。",
+        "vi": "Tôi xác nhận giờ khởi hành.",
+        "furigana": [
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "時刻",
+            "reading": "じこく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "時代",
+      "topic": "time",
+      "reading": "じだい",
+      "all_readings": [
+        "じだい"
+      ],
+      "meaning_vi": "thời đại",
+      "meaning_en": "period, epoch, era",
+      "example": {
+        "jp": "江戸時代の話です。",
+        "vi": "Đây là chuyện thời Edo.",
+        "furigana": [
+          {
+            "text": "江戸",
+            "reading": "えど"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "話",
+            "reading": "はなし"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "年代",
+      "topic": "time",
+      "reading": "ねんだい",
+      "all_readings": [
+        "ねんだい"
+      ],
+      "meaning_vi": "thập niên",
+      "meaning_en": "age, era, period",
+      "example": {
+        "jp": "あの曲は80年代のものです。",
+        "vi": "Bài hát đó từ thập niên 80.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "曲",
+            "reading": "きょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "80",
+            "reading": ""
+          },
+          {
+            "text": "年代",
+            "reading": "ねんだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "もの",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "期間",
+      "topic": "time",
+      "reading": "きかん",
+      "all_readings": [
+        "きかん"
+      ],
+      "meaning_vi": "giai đoạn",
+      "meaning_en": "period, term, interval",
+      "example": {
+        "jp": "試験期間は一週間です。",
+        "vi": "Kỳ thi kéo dài 1 tuần.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "期間",
+            "reading": "きかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "週間",
+            "reading": "しゅうかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "期限",
+      "topic": "time",
+      "reading": "きげん",
+      "all_readings": [
+        "きげん"
+      ],
+      "meaning_vi": "hạn chót",
+      "meaning_en": "term, period, time frame",
+      "example": {
+        "jp": "申込みの期限は明日です。",
+        "vi": "Hạn nộp đơn là ngày mai.",
+        "furigana": [
+          {
+            "text": "申込み",
+            "reading": "もうしこみ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "期限",
+            "reading": "きげん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "最近",
+      "topic": "time",
+      "reading": "さいきん",
+      "all_readings": [
+        "さいきん"
+      ],
+      "meaning_vi": "gần đây",
+      "meaning_en": "recently, lately, these days",
+      "example": {
+        "jp": "最近忙しいです。",
+        "vi": "Gần đây tôi bận.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "最初",
+      "topic": "time",
+      "reading": "さいしょ",
+      "all_readings": [
+        "さいしょ"
+      ],
+      "meaning_vi": "lúc đầu",
+      "meaning_en": "beginning, outset, first",
+      "example": {
+        "jp": "最初は難しかった。",
+        "vi": "Lúc đầu khó.",
+        "furigana": [
+          {
+            "text": "最初",
+            "reading": "さいしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しかっ",
+            "reading": "むずかしかっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "最後",
+      "topic": "time",
+      "reading": "さいご",
+      "all_readings": [
+        "さいご"
+      ],
+      "meaning_vi": "cuối cùng",
+      "meaning_en": "end, conclusion",
+      "example": {
+        "jp": "最後まで頑張ります。",
+        "vi": "Tôi sẽ cố gắng đến cuối.",
+        "furigana": [
+          {
+            "text": "最後",
+            "reading": "さいご"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "頑張り",
+            "reading": "がんばり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "途中",
+      "topic": "time",
+      "reading": "とちゅう",
+      "all_readings": [
+        "とちゅう"
+      ],
+      "meaning_vi": "giữa đường",
+      "meaning_en": "on the way, en route, halfway",
+      "example": {
+        "jp": "途中で雨が降りました。",
+        "vi": "Giữa đường thì trời mưa.",
+        "furigana": [
+          {
+            "text": "途中",
+            "reading": "とちゅう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "降り",
+            "reading": "ふり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "当時",
+      "topic": "time",
+      "reading": "とうじ",
+      "all_readings": [
+        "とうじ"
+      ],
+      "meaning_vi": "lúc đó",
+      "meaning_en": "at that time, in those days",
+      "example": {
+        "jp": "当時はまだ学生でした。",
+        "vi": "Lúc đó tôi vẫn là sinh viên.",
+        "furigana": [
+          {
+            "text": "当時",
+            "reading": "とうじ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "現在",
+      "topic": "time",
+      "reading": "げんざい",
+      "all_readings": [
+        "げんざい"
+      ],
+      "meaning_vi": "hiện tại",
+      "meaning_en": "now, current, present",
+      "example": {
+        "jp": "現在の状況を説明します。",
+        "vi": "Tôi sẽ giải thích tình hình hiện tại.",
+        "furigana": [
+          {
+            "text": "現在",
+            "reading": "げんざい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "状況",
+            "reading": "じょうきょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "説明",
+            "reading": "せつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "過去",
+      "topic": "time",
+      "reading": "かこ",
+      "all_readings": [
+        "かこ"
+      ],
+      "meaning_vi": "quá khứ",
+      "meaning_en": "the past, bygone days",
+      "example": {
+        "jp": "過去を忘れたい。",
+        "vi": "Tôi muốn quên quá khứ.",
+        "furigana": [
+          {
+            "text": "過去",
+            "reading": "かこ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "未来",
+      "topic": "time",
+      "reading": "みらい",
+      "all_readings": [
+        "みらい"
+      ],
+      "meaning_vi": "tương lai",
+      "meaning_en": "the future (usually distant)",
+      "example": {
+        "jp": "未来は明るい。",
+        "vi": "Tương lai tươi sáng.",
+        "furigana": [
+          {
+            "text": "未来",
+            "reading": "みらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "将来",
+      "topic": "time",
+      "reading": "しょうらい",
+      "all_readings": [
+        "しょうらい"
+      ],
+      "meaning_vi": "tương lai",
+      "meaning_en": "future (usually near), prospects",
+      "example": {
+        "jp": "将来の夢は医者です。",
+        "vi": "Ước mơ tương lai là làm bác sĩ.",
+        "furigana": [
+          {
+            "text": "将来",
+            "reading": "しょうらい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以前",
+      "topic": "time",
+      "reading": "いぜん",
+      "all_readings": [
+        "いぜん"
+      ],
+      "meaning_vi": "trước đây",
+      "meaning_en": "ago, since, before",
+      "example": {
+        "jp": "以前ここに住んでいました。",
+        "vi": "Trước đây tôi sống ở đây.",
+        "furigana": [
+          {
+            "text": "以前",
+            "reading": "いぜん"
+          },
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以後",
+      "topic": "time",
+      "reading": "いご",
+      "all_readings": [
+        "いご"
+      ],
+      "meaning_vi": "sau đó",
+      "meaning_en": "after this, from now on, hereafter",
+      "example": {
+        "jp": "以後気をつけます。",
+        "vi": "Sau này tôi sẽ chú ý.",
+        "furigana": [
+          {
+            "text": "以後",
+            "reading": "いご"
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以上",
+      "topic": "time",
+      "reading": "いじょう",
+      "all_readings": [
+        "いじょう"
+      ],
+      "meaning_vi": "trở lên",
+      "meaning_en": "not less than, ... and over, ... and above",
+      "example": {
+        "jp": "20歳以上が対象です。",
+        "vi": "Đối tượng là từ 20 tuổi trở lên.",
+        "furigana": [
+          {
+            "text": "20",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "以上",
+            "reading": "いじょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "対象",
+            "reading": "たいしょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以下",
+      "topic": "time",
+      "reading": "いか",
+      "all_readings": [
+        "いか",
+        "いげ"
+      ],
+      "meaning_vi": "trở xuống",
+      "meaning_en": "not exceeding, and downward, ... and below",
+      "example": {
+        "jp": "10人以下のグループ。",
+        "vi": "Nhóm từ 10 người trở xuống.",
+        "furigana": [
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "以下",
+            "reading": "いか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "グループ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以内",
+      "topic": "time",
+      "reading": "いない",
+      "all_readings": [
+        "いない"
+      ],
+      "meaning_vi": "trong vòng",
+      "meaning_en": "within, inside of, less than",
+      "example": {
+        "jp": "一時間以内に戻ります。",
+        "vi": "Tôi sẽ về trong vòng 1 tiếng.",
+        "furigana": [
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "以内",
+            "reading": "いない"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "戻り",
+            "reading": "もどり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "以外",
+      "topic": "time",
+      "reading": "いがい",
+      "all_readings": [
+        "いがい"
+      ],
+      "meaning_vi": "ngoài ra",
+      "meaning_en": "with the exception of, excepting",
+      "example": {
+        "jp": "彼以外は知りません。",
+        "vi": "Ngoài anh ấy ra tôi không biết ai.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "以外",
+            "reading": "いがい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "知り",
+            "reading": "しり"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "新年",
+      "topic": "time",
+      "reading": "しんねん",
+      "all_readings": [
+        "しんねん"
+      ],
+      "meaning_vi": "năm mới",
+      "meaning_en": "New Year",
+      "example": {
+        "jp": "新年明けましておめでとう。",
+        "vi": "Chúc mừng năm mới.",
+        "furigana": [
+          {
+            "text": "新年",
+            "reading": "しんねん"
+          },
+          {
+            "text": "明け",
+            "reading": "あけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "めでとう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "古代",
+      "topic": "time",
+      "reading": "こだい",
+      "all_readings": [
+        "こだい"
+      ],
+      "meaning_vi": "thời cổ đại",
+      "meaning_en": "ancient times",
+      "example": {
+        "jp": "古代の歴史を学びます。",
+        "vi": "Tôi học lịch sử cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "歴史",
+            "reading": "れきし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "現代",
+      "topic": "time",
+      "reading": "げんだい",
+      "all_readings": [
+        "げんだい"
+      ],
+      "meaning_vi": "hiện đại",
+      "meaning_en": "nowadays, modern era, modern times",
+      "example": {
+        "jp": "現代社会の問題。",
+        "vi": "Vấn đề của xã hội hiện đại.",
+        "furigana": [
+          {
+            "text": "現代",
+            "reading": "げんだい"
+          },
+          {
+            "text": "社会",
+            "reading": "しゃかい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "夜中",
+      "topic": "time",
+      "reading": "よなか",
+      "all_readings": [
+        "よなか"
+      ],
+      "meaning_vi": "giữa đêm",
+      "meaning_en": "middle of the night, dead of night",
+      "example": {
+        "jp": "夜中に目が覚めました。",
+        "vi": "Tôi tỉnh giấc giữa đêm.",
+        "furigana": [
+          {
+            "text": "夜中",
+            "reading": "よなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "目",
+            "reading": "め"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "覚め",
+            "reading": "さめ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "深夜",
+      "topic": "time",
+      "reading": "しんや",
+      "all_readings": [
+        "しんや"
+      ],
+      "meaning_vi": "đêm khuya",
+      "meaning_en": "late at night",
+      "example": {
+        "jp": "深夜まで働きました。",
+        "vi": "Tôi làm việc đến khuya.",
+        "furigana": [
+          {
+            "text": "深夜",
+            "reading": "しんや"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "早朝",
+      "topic": "time",
+      "reading": "そうちょう",
+      "all_readings": [
+        "そうちょう"
+      ],
+      "meaning_vi": "sáng sớm",
+      "meaning_en": "early morning",
+      "example": {
+        "jp": "早朝に散歩します。",
+        "vi": "Tôi đi bộ vào sáng sớm.",
+        "furigana": [
+          {
+            "text": "早朝",
+            "reading": "そうちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "正午",
+      "topic": "time",
+      "reading": "しょうご",
+      "all_readings": [
+        "しょうご"
+      ],
+      "meaning_vi": "giữa trưa",
+      "meaning_en": "noon, midday",
+      "example": {
+        "jp": "正午に集合します。",
+        "vi": "Tập trung lúc giữa trưa.",
+        "furigana": [
+          {
+            "text": "正午",
+            "reading": "しょうご"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "集合",
+            "reading": "しゅうごう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "午前",
+      "topic": "time",
+      "reading": "ごぜん",
+      "all_readings": [
+        "ごぜん"
+      ],
+      "meaning_vi": "buổi sáng",
+      "meaning_en": "morning, a.m.",
+      "example": {
+        "jp": "午前中に来てください。",
+        "vi": "Hãy đến trong buổi sáng.",
+        "furigana": [
+          {
+            "text": "午前",
+            "reading": "ごぜん"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "来",
+            "reading": "き"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "午後",
+      "topic": "time",
+      "reading": "ごご",
+      "all_readings": [
+        "ごご"
+      ],
+      "meaning_vi": "buổi chiều",
+      "meaning_en": "afternoon, p.m.",
+      "example": {
+        "jp": "午後三時に会いましょう。",
+        "vi": "Hẹn gặp lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "昨夜",
+      "topic": "time",
+      "reading": "ゆうべ",
+      "all_readings": [
+        "ゆうべ",
+        "さくや",
+        "ゆんべ"
+      ],
+      "meaning_vi": "đêm qua",
+      "meaning_en": "evening",
+      "example": {
+        "jp": "昨夜よく眠れませんでした。",
+        "vi": "Đêm qua tôi không ngủ ngon.",
+        "furigana": [
+          {
+            "text": "昨夜",
+            "reading": "さくや"
+          },
+          {
+            "text": "よく",
+            "reading": ""
+          },
+          {
+            "text": "眠れ",
+            "reading": "ねむれ"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "今夜",
+      "topic": "time",
+      "reading": "こんや",
+      "all_readings": [
+        "こんや"
+      ],
+      "meaning_vi": "tối nay",
+      "meaning_en": "this evening, tonight",
+      "example": {
+        "jp": "今夜は家にいます。",
+        "vi": "Tối nay tôi ở nhà.",
+        "furigana": [
+          {
+            "text": "今夜",
+            "reading": "こんや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "明晩",
+      "topic": "time",
+      "reading": "みょうばん",
+      "all_readings": [
+        "みょうばん"
+      ],
+      "meaning_vi": "tối mai",
+      "meaning_en": "tomorrow evening",
+      "example": {
+        "jp": "明晩お電話します。",
+        "vi": "Tối mai tôi gọi điện.",
+        "furigana": [
+          {
+            "text": "明晩",
+            "reading": "みょうばん"
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "先週",
+      "topic": "time",
+      "reading": "せんしゅう",
+      "all_readings": [
+        "せんしゅう"
+      ],
+      "meaning_vi": "tuần trước",
+      "meaning_en": "last week, the week before",
+      "example": {
+        "jp": "先週京都へ行きました。",
+        "vi": "Tuần trước tôi đến Kyoto.",
+        "furigana": [
+          {
+            "text": "先週",
+            "reading": "せんしゅう"
+          },
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "先月",
+      "topic": "time",
+      "reading": "せんげつ",
+      "all_readings": [
+        "せんげつ"
+      ],
+      "meaning_vi": "tháng trước",
+      "meaning_en": "last month",
+      "example": {
+        "jp": "先月引っ越しました。",
+        "vi": "Tháng trước tôi đã chuyển nhà.",
+        "furigana": [
+          {
+            "text": "先月",
+            "reading": "せんげつ"
+          },
+          {
+            "text": "引っ越し",
+            "reading": "ひっこし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "再来年",
+      "topic": "time",
+      "reading": "さらいねん",
+      "all_readings": [
+        "さらいねん"
+      ],
+      "meaning_vi": "hai năm sau",
+      "meaning_en": "year after next",
+      "example": {
+        "jp": "再来年結婚するつもりです。",
+        "vi": "Hai năm nữa tôi định kết hôn.",
+        "furigana": [
+          {
+            "text": "再来",
+            "reading": "さらい"
+          },
+          {
+            "text": "年",
+            "reading": "ねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "する",
+            "reading": ""
+          },
+          {
+            "text": "つもり",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 893,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「翌日」đọc là gì?",
+      "prompt": "翌日",
+      "options": [
+        "よくじつ",
+        "さっか",
+        "りえき",
+        "きたい"
+      ],
+      "answer": "よくじつ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: ngày hôm sau",
+      "example": {
+        "jp": "翌日の朝出発しました。",
+        "vi": "Sáng ngày hôm sau tôi đã khởi hành.",
+        "furigana": [
+          {
+            "text": "翌日",
+            "reading": "よくじつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 894,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「翌日」có nghĩa là gì?",
+      "prompt": "翌日",
+      "options": [
+        "thập niên",
+        "ngày hôm sau",
+        "hôm qua",
+        "lúc đầu"
+      ],
+      "answer": "ngày hôm sau",
+      "answer_index": 1,
+      "explanation": "Cách đọc: よくじつ",
+      "example": {
+        "jp": "翌日の朝出発しました。",
+        "vi": "Sáng ngày hôm sau tôi đã khởi hành.",
+        "furigana": [
+          {
+            "text": "翌日",
+            "reading": "よくじつ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "朝",
+            "reading": "あさ"
+          },
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 895,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「昨日」đọc là gì?",
+      "prompt": "昨日",
+      "options": [
+        "かいぎ",
+        "きのう",
+        "ろうか",
+        "そうだん"
+      ],
+      "answer": "きのう",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hôm qua",
+      "example": {
+        "jp": "昨日映画を見ました。",
+        "vi": "Hôm qua tôi đã xem phim.",
+        "furigana": [
+          {
+            "text": "昨日",
+            "reading": "きのう"
+          },
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 896,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「昨日」có nghĩa là gì?",
+      "prompt": "昨日",
+      "options": [
+        "năm nay",
+        "hôm qua",
+        "thời gian",
+        "trở xuống"
+      ],
+      "answer": "hôm qua",
+      "answer_index": 1,
+      "explanation": "Cách đọc: きのう",
+      "example": {
+        "jp": "昨日映画を見ました。",
+        "vi": "Hôm qua tôi đã xem phim.",
+        "furigana": [
+          {
+            "text": "昨日",
+            "reading": "きのう"
+          },
+          {
+            "text": "映画",
+            "reading": "えいが"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "見",
+            "reading": "み"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 897,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「本日」đọc là gì?",
+      "prompt": "本日",
+      "options": [
+        "じょせい",
+        "じんぶつ",
+        "ほんじつ",
+        "けっか"
+      ],
+      "answer": "ほんじつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hôm nay",
+      "example": {
+        "jp": "本日は休業です。",
+        "vi": "Hôm nay nghỉ kinh doanh.",
+        "furigana": [
+          {
+            "text": "本日",
+            "reading": "ほんじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "休業",
+            "reading": "きゅうぎょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 898,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「本日」có nghĩa là gì?",
+      "prompt": "本日",
+      "options": [
+        "thời đại",
+        "sáng sớm",
+        "tương lai",
+        "hôm nay"
+      ],
+      "answer": "hôm nay",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ほんじつ",
+      "example": {
+        "jp": "本日は休業です。",
+        "vi": "Hôm nay nghỉ kinh doanh.",
+        "furigana": [
+          {
+            "text": "本日",
+            "reading": "ほんじつ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "休業",
+            "reading": "きゅうぎょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 899,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「毎日」đọc là gì?",
+      "prompt": "毎日",
+      "options": [
+        "せいべつ",
+        "まいにち",
+        "にゅういん",
+        "こうぞう"
+      ],
+      "answer": "まいにち",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hàng ngày",
+      "example": {
+        "jp": "毎日日本語を勉強します。",
+        "vi": "Tôi học tiếng Nhật mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 900,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「毎日」có nghĩa là gì?",
+      "prompt": "毎日",
+      "options": [
+        "thời khắc",
+        "hai năm sau",
+        "hàng ngày",
+        "trong vòng"
+      ],
+      "answer": "hàng ngày",
+      "answer_index": 2,
+      "explanation": "Cách đọc: まいにち",
+      "example": {
+        "jp": "毎日日本語を勉強します。",
+        "vi": "Tôi học tiếng Nhật mỗi ngày.",
+        "furigana": [
+          {
+            "text": "毎日",
+            "reading": "まいにち"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "語",
+            "reading": "ご"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "勉強",
+            "reading": "べんきょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 901,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「毎週」đọc là gì?",
+      "prompt": "毎週",
+      "options": [
+        "ふごうかく",
+        "くふう",
+        "きもち",
+        "まいしゅう"
+      ],
+      "answer": "まいしゅう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: hàng tuần",
+      "example": {
+        "jp": "毎週日曜日に運動します。",
+        "vi": "Hàng tuần tôi tập thể dục vào Chủ nhật.",
+        "furigana": [
+          {
+            "text": "毎週",
+            "reading": "まいしゅう"
+          },
+          {
+            "text": "日曜",
+            "reading": "にちよう"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 902,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「毎週」có nghĩa là gì?",
+      "prompt": "毎週",
+      "options": [
+        "thời gian",
+        "năm mới",
+        "hàng năm",
+        "hàng tuần"
+      ],
+      "answer": "hàng tuần",
+      "answer_index": 3,
+      "explanation": "Cách đọc: まいしゅう",
+      "example": {
+        "jp": "毎週日曜日に運動します。",
+        "vi": "Hàng tuần tôi tập thể dục vào Chủ nhật.",
+        "furigana": [
+          {
+            "text": "毎週",
+            "reading": "まいしゅう"
+          },
+          {
+            "text": "日曜",
+            "reading": "にちよう"
+          },
+          {
+            "text": "日",
+            "reading": "ひ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "運動",
+            "reading": "うんどう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 903,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「毎月」đọc là gì?",
+      "prompt": "毎月",
+      "options": [
+        "めんせつ",
+        "まいつき",
+        "ろうじん",
+        "しょうらい"
+      ],
+      "answer": "まいつき",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hàng tháng",
+      "example": {
+        "jp": "毎月本を一冊読みます。",
+        "vi": "Hàng tháng tôi đọc một cuốn sách.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "冊",
+            "reading": "さつ"
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 904,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「毎月」có nghĩa là gì?",
+      "prompt": "毎月",
+      "options": [
+        "sau đó",
+        "trước đây",
+        "hàng tháng",
+        "đêm qua"
+      ],
+      "answer": "hàng tháng",
+      "answer_index": 2,
+      "explanation": "Cách đọc: まいつき",
+      "example": {
+        "jp": "毎月本を一冊読みます。",
+        "vi": "Hàng tháng tôi đọc một cuốn sách.",
+        "furigana": [
+          {
+            "text": "毎月",
+            "reading": "まいつき"
+          },
+          {
+            "text": "本",
+            "reading": "ほん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "冊",
+            "reading": "さつ"
+          },
+          {
+            "text": "読み",
+            "reading": "よみ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 905,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「毎年」đọc là gì?",
+      "prompt": "毎年",
+      "options": [
+        "こうりゅう",
+        "こうえん",
+        "まいとし",
+        "ゆうき"
+      ],
+      "answer": "まいとし",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hàng năm",
+      "example": {
+        "jp": "毎年旅行に行きます。",
+        "vi": "Hàng năm tôi đi du lịch.",
+        "furigana": [
+          {
+            "text": "毎年",
+            "reading": "まいとし"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 906,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「毎年」có nghĩa là gì?",
+      "prompt": "毎年",
+      "options": [
+        "hàng năm",
+        "thập niên",
+        "buổi chiều",
+        "hôm nay"
+      ],
+      "answer": "hàng năm",
+      "answer_index": 0,
+      "explanation": "Cách đọc: まいとし",
+      "example": {
+        "jp": "毎年旅行に行きます。",
+        "vi": "Hàng năm tôi đi du lịch.",
+        "furigana": [
+          {
+            "text": "毎年",
+            "reading": "まいとし"
+          },
+          {
+            "text": "旅行",
+            "reading": "りょこう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 907,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「今年」đọc là gì?",
+      "prompt": "今年",
+      "options": [
+        "ちいき",
+        "きろく",
+        "ことし",
+        "つうがく"
+      ],
+      "answer": "ことし",
+      "answer_index": 2,
+      "explanation": "Nghĩa: năm nay",
+      "example": {
+        "jp": "今年は雪が多いです。",
+        "vi": "Năm nay tuyết nhiều.",
+        "furigana": [
+          {
+            "text": "今年",
+            "reading": "ことし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雪",
+            "reading": "ゆき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 908,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「今年」có nghĩa là gì?",
+      "prompt": "今年",
+      "options": [
+        "tương lai",
+        "cuối cùng",
+        "sau đó",
+        "năm nay"
+      ],
+      "answer": "năm nay",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ことし",
+      "example": {
+        "jp": "今年は雪が多いです。",
+        "vi": "Năm nay tuyết nhiều.",
+        "furigana": [
+          {
+            "text": "今年",
+            "reading": "ことし"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "雪",
+            "reading": "ゆき"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "多い",
+            "reading": "おおい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 909,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「来年」đọc là gì?",
+      "prompt": "来年",
+      "options": [
+        "きゅうじつ",
+        "そつぎょう",
+        "らいねん",
+        "あかちゃん"
+      ],
+      "answer": "らいねん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: năm sau",
+      "example": {
+        "jp": "来年日本へ行きます。",
+        "vi": "Năm sau tôi sẽ đi Nhật.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 910,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「来年」có nghĩa là gì?",
+      "prompt": "来年",
+      "options": [
+        "tương lai",
+        "hạn chót",
+        "năm sau",
+        "cuối cùng"
+      ],
+      "answer": "năm sau",
+      "answer_index": 2,
+      "explanation": "Cách đọc: らいねん",
+      "example": {
+        "jp": "来年日本へ行きます。",
+        "vi": "Năm sau tôi sẽ đi Nhật.",
+        "furigana": [
+          {
+            "text": "来年",
+            "reading": "らいねん"
+          },
+          {
+            "text": "日本",
+            "reading": "にっぽん"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 911,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「去年」đọc là gì?",
+      "prompt": "去年",
+      "options": [
+        "かこ",
+        "えいぎょう",
+        "ゆうき",
+        "きょねん"
+      ],
+      "answer": "きょねん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: năm ngoái",
+      "example": {
+        "jp": "去年大学を卒業しました。",
+        "vi": "Năm ngoái tôi đã tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "去年",
+            "reading": "きょねん"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 912,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「去年」có nghĩa là gì?",
+      "prompt": "去年",
+      "options": [
+        "năm ngoái",
+        "sáng sớm",
+        "hàng tuần",
+        "hiện đại"
+      ],
+      "answer": "năm ngoái",
+      "answer_index": 0,
+      "explanation": "Cách đọc: きょねん",
+      "example": {
+        "jp": "去年大学を卒業しました。",
+        "vi": "Năm ngoái tôi đã tốt nghiệp đại học.",
+        "furigana": [
+          {
+            "text": "去年",
+            "reading": "きょねん"
+          },
+          {
+            "text": "大学",
+            "reading": "だいがく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "卒業",
+            "reading": "そつぎょう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1363,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「時間」đọc là gì?",
+      "prompt": "時間",
+      "options": [
+        "しょうぎょう",
+        "くうふく",
+        "どうろ",
+        "じかん"
+      ],
+      "answer": "じかん",
+      "answer_index": 3,
+      "explanation": "Nghĩa: thời gian",
+      "example": {
+        "jp": "時間がありません。",
+        "vi": "Tôi không có thời gian.",
+        "furigana": [
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1364,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「時間」có nghĩa là gì?",
+      "prompt": "時間",
+      "options": [
+        "thời gian",
+        "lúc đầu",
+        "thời đại",
+        "tháng trước"
+      ],
+      "answer": "thời gian",
+      "answer_index": 0,
+      "explanation": "Cách đọc: じかん",
+      "example": {
+        "jp": "時間がありません。",
+        "vi": "Tôi không có thời gian.",
+        "furigana": [
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1365,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「時刻」đọc là gì?",
+      "prompt": "時刻",
+      "options": [
+        "けっこん",
+        "しょうねん",
+        "じこく",
+        "そうちょう"
+      ],
+      "answer": "じこく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thời khắc",
+      "example": {
+        "jp": "出発時刻を確認します。",
+        "vi": "Tôi xác nhận giờ khởi hành.",
+        "furigana": [
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "時刻",
+            "reading": "じこく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1366,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「時刻」có nghĩa là gì?",
+      "prompt": "時刻",
+      "options": [
+        "hạn chót",
+        "thời khắc",
+        "hôm qua",
+        "giữa trưa"
+      ],
+      "answer": "thời khắc",
+      "answer_index": 1,
+      "explanation": "Cách đọc: じこく",
+      "example": {
+        "jp": "出発時刻を確認します。",
+        "vi": "Tôi xác nhận giờ khởi hành.",
+        "furigana": [
+          {
+            "text": "出発",
+            "reading": "しゅっぱつ"
+          },
+          {
+            "text": "時刻",
+            "reading": "じこく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1367,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「時代」đọc là gì?",
+      "prompt": "時代",
+      "options": [
+        "いどう",
+        "おやこ",
+        "じだい",
+        "けっせき"
+      ],
+      "answer": "じだい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thời đại",
+      "example": {
+        "jp": "江戸時代の話です。",
+        "vi": "Đây là chuyện thời Edo.",
+        "furigana": [
+          {
+            "text": "江戸",
+            "reading": "えど"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "話",
+            "reading": "はなし"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1368,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「時代」có nghĩa là gì?",
+      "prompt": "時代",
+      "options": [
+        "hàng ngày",
+        "sau đó",
+        "đêm qua",
+        "thời đại"
+      ],
+      "answer": "thời đại",
+      "answer_index": 3,
+      "explanation": "Cách đọc: じだい",
+      "example": {
+        "jp": "江戸時代の話です。",
+        "vi": "Đây là chuyện thời Edo.",
+        "furigana": [
+          {
+            "text": "江戸",
+            "reading": "えど"
+          },
+          {
+            "text": "時代",
+            "reading": "じだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "話",
+            "reading": "はなし"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1369,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「年代」đọc là gì?",
+      "prompt": "年代",
+      "options": [
+        "ねんだい",
+        "きこう",
+        "しょうねん",
+        "おやこ"
+      ],
+      "answer": "ねんだい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: thập niên",
+      "example": {
+        "jp": "あの曲は80年代のものです。",
+        "vi": "Bài hát đó từ thập niên 80.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "曲",
+            "reading": "きょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "80",
+            "reading": ""
+          },
+          {
+            "text": "年代",
+            "reading": "ねんだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "もの",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1370,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「年代」có nghĩa là gì?",
+      "prompt": "年代",
+      "options": [
+        "ngày hôm sau",
+        "giữa đêm",
+        "trở xuống",
+        "thập niên"
+      ],
+      "answer": "thập niên",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ねんだい",
+      "example": {
+        "jp": "あの曲は80年代のものです。",
+        "vi": "Bài hát đó từ thập niên 80.",
+        "furigana": [
+          {
+            "text": "あの",
+            "reading": ""
+          },
+          {
+            "text": "曲",
+            "reading": "きょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "80",
+            "reading": ""
+          },
+          {
+            "text": "年代",
+            "reading": "ねんだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "もの",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1371,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「期間」đọc là gì?",
+      "prompt": "期間",
+      "options": [
+        "ちゅうしょく",
+        "きょうぎ",
+        "きかん",
+        "あいさつ"
+      ],
+      "answer": "きかん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giai đoạn",
+      "example": {
+        "jp": "試験期間は一週間です。",
+        "vi": "Kỳ thi kéo dài 1 tuần.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "期間",
+            "reading": "きかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "週間",
+            "reading": "しゅうかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1372,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「期間」có nghĩa là gì?",
+      "prompt": "期間",
+      "options": [
+        "trước đây",
+        "năm sau",
+        "thời cổ đại",
+        "giai đoạn"
+      ],
+      "answer": "giai đoạn",
+      "answer_index": 3,
+      "explanation": "Cách đọc: きかん",
+      "example": {
+        "jp": "試験期間は一週間です。",
+        "vi": "Kỳ thi kéo dài 1 tuần.",
+        "furigana": [
+          {
+            "text": "試験",
+            "reading": "しけん"
+          },
+          {
+            "text": "期間",
+            "reading": "きかん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "週間",
+            "reading": "しゅうかん"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1373,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「期限」đọc là gì?",
+      "prompt": "期限",
+      "options": [
+        "ゆうべ",
+        "とうあん",
+        "きげん",
+        "ようい"
+      ],
+      "answer": "きげん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: hạn chót",
+      "example": {
+        "jp": "申込みの期限は明日です。",
+        "vi": "Hạn nộp đơn là ngày mai.",
+        "furigana": [
+          {
+            "text": "申込み",
+            "reading": "もうしこみ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "期限",
+            "reading": "きげん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1374,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「期限」có nghĩa là gì?",
+      "prompt": "期限",
+      "options": [
+        "hôm qua",
+        "hạn chót",
+        "lúc đầu",
+        "giữa đường"
+      ],
+      "answer": "hạn chót",
+      "answer_index": 1,
+      "explanation": "Cách đọc: きげん",
+      "example": {
+        "jp": "申込みの期限は明日です。",
+        "vi": "Hạn nộp đơn là ngày mai.",
+        "furigana": [
+          {
+            "text": "申込み",
+            "reading": "もうしこみ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "期限",
+            "reading": "きげん"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明日",
+            "reading": "あす"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1377,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「最近」đọc là gì?",
+      "prompt": "最近",
+      "options": [
+        "さらいねん",
+        "さいしょ",
+        "さいきん",
+        "げんじつ"
+      ],
+      "answer": "さいきん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: gần đây",
+      "example": {
+        "jp": "最近忙しいです。",
+        "vi": "Gần đây tôi bận.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1378,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「最近」có nghĩa là gì?",
+      "prompt": "最近",
+      "options": [
+        "hạn chót",
+        "hàng ngày",
+        "quá khứ",
+        "gần đây"
+      ],
+      "answer": "gần đây",
+      "answer_index": 3,
+      "explanation": "Cách đọc: さいきん",
+      "example": {
+        "jp": "最近忙しいです。",
+        "vi": "Gần đây tôi bận.",
+        "furigana": [
+          {
+            "text": "最近",
+            "reading": "さいきん"
+          },
+          {
+            "text": "忙しい",
+            "reading": "いそがしい"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1379,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「最初」đọc là gì?",
+      "prompt": "最初",
+      "options": [
+        "じゅうしょ",
+        "きそ",
+        "きかん",
+        "さいしょ"
+      ],
+      "answer": "さいしょ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: lúc đầu",
+      "example": {
+        "jp": "最初は難しかった。",
+        "vi": "Lúc đầu khó.",
+        "furigana": [
+          {
+            "text": "最初",
+            "reading": "さいしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しかっ",
+            "reading": "むずかしかっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1380,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「最初」có nghĩa là gì?",
+      "prompt": "最初",
+      "options": [
+        "tương lai",
+        "lúc đầu",
+        "năm sau",
+        "tuần trước"
+      ],
+      "answer": "lúc đầu",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さいしょ",
+      "example": {
+        "jp": "最初は難しかった。",
+        "vi": "Lúc đầu khó.",
+        "furigana": [
+          {
+            "text": "最初",
+            "reading": "さいしょ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "難しかっ",
+            "reading": "むずかしかっ"
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1381,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「最後」đọc là gì?",
+      "prompt": "最後",
+      "options": [
+        "げんざい",
+        "きほん",
+        "しんせつ",
+        "さいご"
+      ],
+      "answer": "さいご",
+      "answer_index": 3,
+      "explanation": "Nghĩa: cuối cùng",
+      "example": {
+        "jp": "最後まで頑張ります。",
+        "vi": "Tôi sẽ cố gắng đến cuối.",
+        "furigana": [
+          {
+            "text": "最後",
+            "reading": "さいご"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "頑張り",
+            "reading": "がんばり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1382,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「最後」có nghĩa là gì?",
+      "prompt": "最後",
+      "options": [
+        "hiện tại",
+        "hàng tháng",
+        "năm sau",
+        "cuối cùng"
+      ],
+      "answer": "cuối cùng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: さいご",
+      "example": {
+        "jp": "最後まで頑張ります。",
+        "vi": "Tôi sẽ cố gắng đến cuối.",
+        "furigana": [
+          {
+            "text": "最後",
+            "reading": "さいご"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "頑張り",
+            "reading": "がんばり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1383,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「途中」đọc là gì?",
+      "prompt": "途中",
+      "options": [
+        "しょくじ",
+        "のりかえ",
+        "とちゅう",
+        "けいざい"
+      ],
+      "answer": "とちゅう",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giữa đường",
+      "example": {
+        "jp": "途中で雨が降りました。",
+        "vi": "Giữa đường thì trời mưa.",
+        "furigana": [
+          {
+            "text": "途中",
+            "reading": "とちゅう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "降り",
+            "reading": "ふり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1384,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「途中」có nghĩa là gì?",
+      "prompt": "途中",
+      "options": [
+        "tương lai",
+        "trở xuống",
+        "giữa đường",
+        "cuối cùng"
+      ],
+      "answer": "giữa đường",
+      "answer_index": 2,
+      "explanation": "Cách đọc: とちゅう",
+      "example": {
+        "jp": "途中で雨が降りました。",
+        "vi": "Giữa đường thì trời mưa.",
+        "furigana": [
+          {
+            "text": "途中",
+            "reading": "とちゅう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "雨",
+            "reading": "あめ"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "降り",
+            "reading": "ふり"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1385,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「当時」đọc là gì?",
+      "prompt": "当時",
+      "options": [
+        "けいざい",
+        "けんり",
+        "とうじ",
+        "こうふく"
+      ],
+      "answer": "とうじ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: lúc đó",
+      "example": {
+        "jp": "当時はまだ学生でした。",
+        "vi": "Lúc đó tôi vẫn là sinh viên.",
+        "furigana": [
+          {
+            "text": "当時",
+            "reading": "とうじ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1386,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「当時」có nghĩa là gì?",
+      "prompt": "当時",
+      "options": [
+        "sáng sớm",
+        "tuần trước",
+        "năm ngoái",
+        "lúc đó"
+      ],
+      "answer": "lúc đó",
+      "answer_index": 3,
+      "explanation": "Cách đọc: とうじ",
+      "example": {
+        "jp": "当時はまだ学生でした。",
+        "vi": "Lúc đó tôi vẫn là sinh viên.",
+        "furigana": [
+          {
+            "text": "当時",
+            "reading": "とうじ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "まだ",
+            "reading": ""
+          },
+          {
+            "text": "学生",
+            "reading": "がくせい"
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1387,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「現在」đọc là gì?",
+      "prompt": "現在",
+      "options": [
+        "えんげき",
+        "げんざい",
+        "きこう",
+        "せいせき"
+      ],
+      "answer": "げんざい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hiện tại",
+      "example": {
+        "jp": "現在の状況を説明します。",
+        "vi": "Tôi sẽ giải thích tình hình hiện tại.",
+        "furigana": [
+          {
+            "text": "現在",
+            "reading": "げんざい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "状況",
+            "reading": "じょうきょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "説明",
+            "reading": "せつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1388,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「現在」có nghĩa là gì?",
+      "prompt": "現在",
+      "options": [
+        "ngoài ra",
+        "thời gian",
+        "gần đây",
+        "hiện tại"
+      ],
+      "answer": "hiện tại",
+      "answer_index": 3,
+      "explanation": "Cách đọc: げんざい",
+      "example": {
+        "jp": "現在の状況を説明します。",
+        "vi": "Tôi sẽ giải thích tình hình hiện tại.",
+        "furigana": [
+          {
+            "text": "現在",
+            "reading": "げんざい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "状況",
+            "reading": "じょうきょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "説明",
+            "reading": "せつめい"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1389,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「過去」đọc là gì?",
+      "prompt": "過去",
+      "options": [
+        "きっぷ",
+        "せかい",
+        "さべつ",
+        "かこ"
+      ],
+      "answer": "かこ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: quá khứ",
+      "example": {
+        "jp": "過去を忘れたい。",
+        "vi": "Tôi muốn quên quá khứ.",
+        "furigana": [
+          {
+            "text": "過去",
+            "reading": "かこ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1390,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「過去」có nghĩa là gì?",
+      "prompt": "過去",
+      "options": [
+        "tương lai",
+        "năm ngoái",
+        "quá khứ",
+        "năm nay"
+      ],
+      "answer": "quá khứ",
+      "answer_index": 2,
+      "explanation": "Cách đọc: かこ",
+      "example": {
+        "jp": "過去を忘れたい。",
+        "vi": "Tôi muốn quên quá khứ.",
+        "furigana": [
+          {
+            "text": "過去",
+            "reading": "かこ"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "忘れ",
+            "reading": "わすれ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1391,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「未来」đọc là gì?",
+      "prompt": "未来",
+      "options": [
+        "せいかく",
+        "ちゅうい",
+        "みらい",
+        "ていど"
+      ],
+      "answer": "みらい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tương lai",
+      "example": {
+        "jp": "未来は明るい。",
+        "vi": "Tương lai tươi sáng.",
+        "furigana": [
+          {
+            "text": "未来",
+            "reading": "みらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1392,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「未来」có nghĩa là gì?",
+      "prompt": "未来",
+      "options": [
+        "đêm khuya",
+        "buổi chiều",
+        "tương lai",
+        "ngày hôm sau"
+      ],
+      "answer": "tương lai",
+      "answer_index": 2,
+      "explanation": "Cách đọc: みらい",
+      "example": {
+        "jp": "未来は明るい。",
+        "vi": "Tương lai tươi sáng.",
+        "furigana": [
+          {
+            "text": "未来",
+            "reading": "みらい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "明るい",
+            "reading": "あかるい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1393,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「将来」đọc là gì?",
+      "prompt": "将来",
+      "options": [
+        "しょうらい",
+        "じしん",
+        "かんこう",
+        "ぜいきん"
+      ],
+      "answer": "しょうらい",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tương lai",
+      "example": {
+        "jp": "将来の夢は医者です。",
+        "vi": "Ước mơ tương lai là làm bác sĩ.",
+        "furigana": [
+          {
+            "text": "将来",
+            "reading": "しょうらい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1394,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「将来」có nghĩa là gì?",
+      "prompt": "将来",
+      "options": [
+        "năm nay",
+        "hai năm sau",
+        "tương lai",
+        "trở lên"
+      ],
+      "answer": "tương lai",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しょうらい",
+      "example": {
+        "jp": "将来の夢は医者です。",
+        "vi": "Ước mơ tương lai là làm bác sĩ.",
+        "furigana": [
+          {
+            "text": "将来",
+            "reading": "しょうらい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "夢",
+            "reading": "ゆめ"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "医者",
+            "reading": "いしゃ"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1395,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以前」đọc là gì?",
+      "prompt": "以前",
+      "options": [
+        "いぜん",
+        "きょねん",
+        "しぜん",
+        "しつぎょう"
+      ],
+      "answer": "いぜん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: trước đây",
+      "example": {
+        "jp": "以前ここに住んでいました。",
+        "vi": "Trước đây tôi sống ở đây.",
+        "furigana": [
+          {
+            "text": "以前",
+            "reading": "いぜん"
+          },
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1396,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以前」có nghĩa là gì?",
+      "prompt": "以前",
+      "options": [
+        "lúc đầu",
+        "trước đây",
+        "tối nay",
+        "ngoài ra"
+      ],
+      "answer": "trước đây",
+      "answer_index": 1,
+      "explanation": "Cách đọc: いぜん",
+      "example": {
+        "jp": "以前ここに住んでいました。",
+        "vi": "Trước đây tôi sống ở đây.",
+        "furigana": [
+          {
+            "text": "以前",
+            "reading": "いぜん"
+          },
+          {
+            "text": "ここ",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "住ん",
+            "reading": "すん"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1397,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以後」đọc là gì?",
+      "prompt": "以後",
+      "options": [
+        "まんぷく",
+        "いご",
+        "もじ",
+        "たいしょく"
+      ],
+      "answer": "いご",
+      "answer_index": 1,
+      "explanation": "Nghĩa: sau đó",
+      "example": {
+        "jp": "以後気をつけます。",
+        "vi": "Sau này tôi sẽ chú ý.",
+        "furigana": [
+          {
+            "text": "以後",
+            "reading": "いご"
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1398,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以後」có nghĩa là gì?",
+      "prompt": "以後",
+      "options": [
+        "hàng tuần",
+        "hàng ngày",
+        "lúc đó",
+        "sau đó"
+      ],
+      "answer": "sau đó",
+      "answer_index": 3,
+      "explanation": "Cách đọc: いご",
+      "example": {
+        "jp": "以後気をつけます。",
+        "vi": "Sau này tôi sẽ chú ý.",
+        "furigana": [
+          {
+            "text": "以後",
+            "reading": "いご"
+          },
+          {
+            "text": "気",
+            "reading": "き"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "つけ",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1399,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以上」đọc là gì?",
+      "prompt": "以上",
+      "options": [
+        "えんりょ",
+        "きろく",
+        "きたい",
+        "いじょう"
+      ],
+      "answer": "いじょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trở lên",
+      "example": {
+        "jp": "20歳以上が対象です。",
+        "vi": "Đối tượng là từ 20 tuổi trở lên.",
+        "furigana": [
+          {
+            "text": "20",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "以上",
+            "reading": "いじょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "対象",
+            "reading": "たいしょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1400,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以上」có nghĩa là gì?",
+      "prompt": "以上",
+      "options": [
+        "tương lai",
+        "thập niên",
+        "thời gian",
+        "trở lên"
+      ],
+      "answer": "trở lên",
+      "answer_index": 3,
+      "explanation": "Cách đọc: いじょう",
+      "example": {
+        "jp": "20歳以上が対象です。",
+        "vi": "Đối tượng là từ 20 tuổi trở lên.",
+        "furigana": [
+          {
+            "text": "20",
+            "reading": ""
+          },
+          {
+            "text": "歳",
+            "reading": "さい"
+          },
+          {
+            "text": "以上",
+            "reading": "いじょう"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "対象",
+            "reading": "たいしょう"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1401,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以下」đọc là gì?",
+      "prompt": "以下",
+      "options": [
+        "しょくどう",
+        "ひっし",
+        "がくしゃ",
+        "いか"
+      ],
+      "answer": "いか",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trở xuống",
+      "example": {
+        "jp": "10人以下のグループ。",
+        "vi": "Nhóm từ 10 người trở xuống.",
+        "furigana": [
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "以下",
+            "reading": "いか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "グループ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1402,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以下」có nghĩa là gì?",
+      "prompt": "以下",
+      "options": [
+        "buổi chiều",
+        "tháng trước",
+        "trở xuống",
+        "năm sau"
+      ],
+      "answer": "trở xuống",
+      "answer_index": 2,
+      "explanation": "Cách đọc: いか",
+      "example": {
+        "jp": "10人以下のグループ。",
+        "vi": "Nhóm từ 10 người trở xuống.",
+        "furigana": [
+          {
+            "text": "10",
+            "reading": ""
+          },
+          {
+            "text": "人",
+            "reading": "にん"
+          },
+          {
+            "text": "以下",
+            "reading": "いか"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "グループ",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1403,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以内」đọc là gì?",
+      "prompt": "以内",
+      "options": [
+        "しょうねん",
+        "けんきゅうしゃ",
+        "さんか",
+        "いない"
+      ],
+      "answer": "いない",
+      "answer_index": 3,
+      "explanation": "Nghĩa: trong vòng",
+      "example": {
+        "jp": "一時間以内に戻ります。",
+        "vi": "Tôi sẽ về trong vòng 1 tiếng.",
+        "furigana": [
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "以内",
+            "reading": "いない"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "戻り",
+            "reading": "もどり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1404,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以内」có nghĩa là gì?",
+      "prompt": "以内",
+      "options": [
+        "buổi chiều",
+        "giữa trưa",
+        "lúc đầu",
+        "trong vòng"
+      ],
+      "answer": "trong vòng",
+      "answer_index": 3,
+      "explanation": "Cách đọc: いない",
+      "example": {
+        "jp": "一時間以内に戻ります。",
+        "vi": "Tôi sẽ về trong vòng 1 tiếng.",
+        "furigana": [
+          {
+            "text": "一",
+            "reading": "いち"
+          },
+          {
+            "text": "時間",
+            "reading": "じかん"
+          },
+          {
+            "text": "以内",
+            "reading": "いない"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "戻り",
+            "reading": "もどり"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1405,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「以外」đọc là gì?",
+      "prompt": "以外",
+      "options": [
+        "そうぞう",
+        "せきにん",
+        "しょうじょ",
+        "いがい"
+      ],
+      "answer": "いがい",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngoài ra",
+      "example": {
+        "jp": "彼以外は知りません。",
+        "vi": "Ngoài anh ấy ra tôi không biết ai.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "以外",
+            "reading": "いがい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "知り",
+            "reading": "しり"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1406,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「以外」có nghĩa là gì?",
+      "prompt": "以外",
+      "options": [
+        "ngoài ra",
+        "hiện đại",
+        "trong vòng",
+        "hiện tại"
+      ],
+      "answer": "ngoài ra",
+      "answer_index": 0,
+      "explanation": "Cách đọc: いがい",
+      "example": {
+        "jp": "彼以外は知りません。",
+        "vi": "Ngoài anh ấy ra tôi không biết ai.",
+        "furigana": [
+          {
+            "text": "彼",
+            "reading": "かれ"
+          },
+          {
+            "text": "以外",
+            "reading": "いがい"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "知り",
+            "reading": "しり"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1629,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「新年」đọc là gì?",
+      "prompt": "新年",
+      "options": [
+        "しんねん",
+        "ぎろん",
+        "あかちゃん",
+        "ていしょく"
+      ],
+      "answer": "しんねん",
+      "answer_index": 0,
+      "explanation": "Nghĩa: năm mới",
+      "example": {
+        "jp": "新年明けましておめでとう。",
+        "vi": "Chúc mừng năm mới.",
+        "furigana": [
+          {
+            "text": "新年",
+            "reading": "しんねん"
+          },
+          {
+            "text": "明け",
+            "reading": "あけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "めでとう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1630,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「新年」có nghĩa là gì?",
+      "prompt": "新年",
+      "options": [
+        "hạn chót",
+        "hiện đại",
+        "hàng tháng",
+        "năm mới"
+      ],
+      "answer": "năm mới",
+      "answer_index": 3,
+      "explanation": "Cách đọc: しんねん",
+      "example": {
+        "jp": "新年明けましておめでとう。",
+        "vi": "Chúc mừng năm mới.",
+        "furigana": [
+          {
+            "text": "新年",
+            "reading": "しんねん"
+          },
+          {
+            "text": "明け",
+            "reading": "あけ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "めでとう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1631,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「古代」đọc là gì?",
+      "prompt": "古代",
+      "options": [
+        "しゅっぱん",
+        "せんそう",
+        "こだい",
+        "こうふく"
+      ],
+      "answer": "こだい",
+      "answer_index": 2,
+      "explanation": "Nghĩa: thời cổ đại",
+      "example": {
+        "jp": "古代の歴史を学びます。",
+        "vi": "Tôi học lịch sử cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "歴史",
+            "reading": "れきし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1632,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「古代」có nghĩa là gì?",
+      "prompt": "古代",
+      "options": [
+        "buổi chiều",
+        "hạn chót",
+        "thời cổ đại",
+        "giữa đường"
+      ],
+      "answer": "thời cổ đại",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こだい",
+      "example": {
+        "jp": "古代の歴史を学びます。",
+        "vi": "Tôi học lịch sử cổ đại.",
+        "furigana": [
+          {
+            "text": "古代",
+            "reading": "こだい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "歴史",
+            "reading": "れきし"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "学び",
+            "reading": "まなび"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1637,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「現代」đọc là gì?",
+      "prompt": "現代",
+      "options": [
+        "さいしょ",
+        "げんだい",
+        "こだい",
+        "うんそう"
+      ],
+      "answer": "げんだい",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hiện đại",
+      "example": {
+        "jp": "現代社会の問題。",
+        "vi": "Vấn đề của xã hội hiện đại.",
+        "furigana": [
+          {
+            "text": "現代",
+            "reading": "げんだい"
+          },
+          {
+            "text": "社会",
+            "reading": "しゃかい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1638,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「現代」có nghĩa là gì?",
+      "prompt": "現代",
+      "options": [
+        "buổi chiều",
+        "sáng sớm",
+        "tương lai",
+        "hiện đại"
+      ],
+      "answer": "hiện đại",
+      "answer_index": 3,
+      "explanation": "Cách đọc: げんだい",
+      "example": {
+        "jp": "現代社会の問題。",
+        "vi": "Vấn đề của xã hội hiện đại.",
+        "furigana": [
+          {
+            "text": "現代",
+            "reading": "げんだい"
+          },
+          {
+            "text": "社会",
+            "reading": "しゃかい"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "問題",
+            "reading": "もんだい"
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1699,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「夜中」đọc là gì?",
+      "prompt": "夜中",
+      "options": [
+        "りょこう",
+        "ちゅうしょく",
+        "よなか",
+        "ちかてつ"
+      ],
+      "answer": "よなか",
+      "answer_index": 2,
+      "explanation": "Nghĩa: giữa đêm",
+      "example": {
+        "jp": "夜中に目が覚めました。",
+        "vi": "Tôi tỉnh giấc giữa đêm.",
+        "furigana": [
+          {
+            "text": "夜中",
+            "reading": "よなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "目",
+            "reading": "め"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "覚め",
+            "reading": "さめ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1700,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「夜中」có nghĩa là gì?",
+      "prompt": "夜中",
+      "options": [
+        "giữa đường",
+        "giữa đêm",
+        "buổi chiều",
+        "hai năm sau"
+      ],
+      "answer": "giữa đêm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: よなか",
+      "example": {
+        "jp": "夜中に目が覚めました。",
+        "vi": "Tôi tỉnh giấc giữa đêm.",
+        "furigana": [
+          {
+            "text": "夜中",
+            "reading": "よなか"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "目",
+            "reading": "め"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "覚め",
+            "reading": "さめ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1701,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「深夜」đọc là gì?",
+      "prompt": "深夜",
+      "options": [
+        "おやこ",
+        "うんそう",
+        "しんや",
+        "ふるほん"
+      ],
+      "answer": "しんや",
+      "answer_index": 2,
+      "explanation": "Nghĩa: đêm khuya",
+      "example": {
+        "jp": "深夜まで働きました。",
+        "vi": "Tôi làm việc đến khuya.",
+        "furigana": [
+          {
+            "text": "深夜",
+            "reading": "しんや"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1702,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「深夜」có nghĩa là gì?",
+      "prompt": "深夜",
+      "options": [
+        "ngày hôm sau",
+        "năm nay",
+        "đêm khuya",
+        "tương lai"
+      ],
+      "answer": "đêm khuya",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しんや",
+      "example": {
+        "jp": "深夜まで働きました。",
+        "vi": "Tôi làm việc đến khuya.",
+        "furigana": [
+          {
+            "text": "深夜",
+            "reading": "しんや"
+          },
+          {
+            "text": "まで",
+            "reading": ""
+          },
+          {
+            "text": "働き",
+            "reading": "はたらき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1703,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「早朝」đọc là gì?",
+      "prompt": "早朝",
+      "options": [
+        "そうちょう",
+        "げんど",
+        "へんとう",
+        "きせい"
+      ],
+      "answer": "そうちょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: sáng sớm",
+      "example": {
+        "jp": "早朝に散歩します。",
+        "vi": "Tôi đi bộ vào sáng sớm.",
+        "furigana": [
+          {
+            "text": "早朝",
+            "reading": "そうちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1704,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「早朝」có nghĩa là gì?",
+      "prompt": "早朝",
+      "options": [
+        "lúc đầu",
+        "hàng năm",
+        "sáng sớm",
+        "hai năm sau"
+      ],
+      "answer": "sáng sớm",
+      "answer_index": 2,
+      "explanation": "Cách đọc: そうちょう",
+      "example": {
+        "jp": "早朝に散歩します。",
+        "vi": "Tôi đi bộ vào sáng sớm.",
+        "furigana": [
+          {
+            "text": "早朝",
+            "reading": "そうちょう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "散歩",
+            "reading": "さんぽ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1705,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「正午」đọc là gì?",
+      "prompt": "正午",
+      "options": [
+        "ていしょく",
+        "しょうご",
+        "ひつよう",
+        "せきにん"
+      ],
+      "answer": "しょうご",
+      "answer_index": 1,
+      "explanation": "Nghĩa: giữa trưa",
+      "example": {
+        "jp": "正午に集合します。",
+        "vi": "Tập trung lúc giữa trưa.",
+        "furigana": [
+          {
+            "text": "正午",
+            "reading": "しょうご"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "集合",
+            "reading": "しゅうごう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1706,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「正午」có nghĩa là gì?",
+      "prompt": "正午",
+      "options": [
+        "giữa trưa",
+        "trước đây",
+        "thời khắc",
+        "giữa đêm"
+      ],
+      "answer": "giữa trưa",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しょうご",
+      "example": {
+        "jp": "正午に集合します。",
+        "vi": "Tập trung lúc giữa trưa.",
+        "furigana": [
+          {
+            "text": "正午",
+            "reading": "しょうご"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "集合",
+            "reading": "しゅうごう"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1707,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「午前」đọc là gì?",
+      "prompt": "午前",
+      "options": [
+        "ようしょく",
+        "ほうこく",
+        "ごぜん",
+        "せいと"
+      ],
+      "answer": "ごぜん",
+      "answer_index": 2,
+      "explanation": "Nghĩa: buổi sáng",
+      "example": {
+        "jp": "午前中に来てください。",
+        "vi": "Hãy đến trong buổi sáng.",
+        "furigana": [
+          {
+            "text": "午前",
+            "reading": "ごぜん"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "来",
+            "reading": "き"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1708,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「午前」có nghĩa là gì?",
+      "prompt": "午前",
+      "options": [
+        "đêm khuya",
+        "buổi sáng",
+        "ngày hôm sau",
+        "trở xuống"
+      ],
+      "answer": "buổi sáng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ごぜん",
+      "example": {
+        "jp": "午前中に来てください。",
+        "vi": "Hãy đến trong buổi sáng.",
+        "furigana": [
+          {
+            "text": "午前",
+            "reading": "ごぜん"
+          },
+          {
+            "text": "中",
+            "reading": "ちゅう"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "来",
+            "reading": "き"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1709,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「午後」đọc là gì?",
+      "prompt": "午後",
+      "options": [
+        "ごご",
+        "そうだん",
+        "きもち",
+        "しょくよく"
+      ],
+      "answer": "ごご",
+      "answer_index": 0,
+      "explanation": "Nghĩa: buổi chiều",
+      "example": {
+        "jp": "午後三時に会いましょう。",
+        "vi": "Hẹn gặp lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1710,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「午後」có nghĩa là gì?",
+      "prompt": "午後",
+      "options": [
+        "buổi chiều",
+        "hôm nay",
+        "hàng tháng",
+        "năm nay"
+      ],
+      "answer": "buổi chiều",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ごご",
+      "example": {
+        "jp": "午後三時に会いましょう。",
+        "vi": "Hẹn gặp lúc 3 giờ chiều.",
+        "furigana": [
+          {
+            "text": "午後",
+            "reading": "ごご"
+          },
+          {
+            "text": "三",
+            "reading": "さん"
+          },
+          {
+            "text": "時",
+            "reading": "じ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "会い",
+            "reading": "あい"
+          },
+          {
+            "text": "ましょう",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1711,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「昨夜」đọc là gì?",
+      "prompt": "昨夜",
+      "options": [
+        "ゆうべ",
+        "ちゅうしゃ",
+        "さらいねん",
+        "かんさつ"
+      ],
+      "answer": "ゆうべ",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đêm qua",
+      "example": {
+        "jp": "昨夜よく眠れませんでした。",
+        "vi": "Đêm qua tôi không ngủ ngon.",
+        "furigana": [
+          {
+            "text": "昨夜",
+            "reading": "さくや"
+          },
+          {
+            "text": "よく",
+            "reading": ""
+          },
+          {
+            "text": "眠れ",
+            "reading": "ねむれ"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1712,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「昨夜」có nghĩa là gì?",
+      "prompt": "昨夜",
+      "options": [
+        "tuần trước",
+        "đêm qua",
+        "trở xuống",
+        "giữa đêm"
+      ],
+      "answer": "đêm qua",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ゆうべ",
+      "example": {
+        "jp": "昨夜よく眠れませんでした。",
+        "vi": "Đêm qua tôi không ngủ ngon.",
+        "furigana": [
+          {
+            "text": "昨夜",
+            "reading": "さくや"
+          },
+          {
+            "text": "よく",
+            "reading": ""
+          },
+          {
+            "text": "眠れ",
+            "reading": "ねむれ"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "でし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1713,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「今夜」đọc là gì?",
+      "prompt": "今夜",
+      "options": [
+        "こんや",
+        "せいふ",
+        "さいてい",
+        "こっか"
+      ],
+      "answer": "こんや",
+      "answer_index": 0,
+      "explanation": "Nghĩa: tối nay",
+      "example": {
+        "jp": "今夜は家にいます。",
+        "vi": "Tối nay tôi ở nhà.",
+        "furigana": [
+          {
+            "text": "今夜",
+            "reading": "こんや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1714,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「今夜」có nghĩa là gì?",
+      "prompt": "今夜",
+      "options": [
+        "hôm nay",
+        "hạn chót",
+        "tối nay",
+        "tuần trước"
+      ],
+      "answer": "tối nay",
+      "answer_index": 2,
+      "explanation": "Cách đọc: こんや",
+      "example": {
+        "jp": "今夜は家にいます。",
+        "vi": "Tối nay tôi ở nhà.",
+        "furigana": [
+          {
+            "text": "今夜",
+            "reading": "こんや"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家",
+            "reading": "いえ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "い",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1715,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「明晩」đọc là gì?",
+      "prompt": "明晩",
+      "options": [
+        "ひっし",
+        "みょうばん",
+        "かんご",
+        "かいわ"
+      ],
+      "answer": "みょうばん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: tối mai",
+      "example": {
+        "jp": "明晩お電話します。",
+        "vi": "Tối mai tôi gọi điện.",
+        "furigana": [
+          {
+            "text": "明晩",
+            "reading": "みょうばん"
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1716,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「明晩」có nghĩa là gì?",
+      "prompt": "明晩",
+      "options": [
+        "buổi chiều",
+        "năm sau",
+        "lúc đầu",
+        "tối mai"
+      ],
+      "answer": "tối mai",
+      "answer_index": 3,
+      "explanation": "Cách đọc: みょうばん",
+      "example": {
+        "jp": "明晩お電話します。",
+        "vi": "Tối mai tôi gọi điện.",
+        "furigana": [
+          {
+            "text": "明晩",
+            "reading": "みょうばん"
+          },
+          {
+            "text": "お",
+            "reading": ""
+          },
+          {
+            "text": "電話",
+            "reading": "でんわ"
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1717,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「先週」đọc là gì?",
+      "prompt": "先週",
+      "options": [
+        "あんしん",
+        "とうじ",
+        "こてん",
+        "せんしゅう"
+      ],
+      "answer": "せんしゅう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: tuần trước",
+      "example": {
+        "jp": "先週京都へ行きました。",
+        "vi": "Tuần trước tôi đến Kyoto.",
+        "furigana": [
+          {
+            "text": "先週",
+            "reading": "せんしゅう"
+          },
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1718,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「先週」có nghĩa là gì?",
+      "prompt": "先週",
+      "options": [
+        "tuần trước",
+        "gần đây",
+        "trở lên",
+        "tháng trước"
+      ],
+      "answer": "tuần trước",
+      "answer_index": 0,
+      "explanation": "Cách đọc: せんしゅう",
+      "example": {
+        "jp": "先週京都へ行きました。",
+        "vi": "Tuần trước tôi đến Kyoto.",
+        "furigana": [
+          {
+            "text": "先週",
+            "reading": "せんしゅう"
+          },
+          {
+            "text": "京都",
+            "reading": "きょうと"
+          },
+          {
+            "text": "へ",
+            "reading": ""
+          },
+          {
+            "text": "行き",
+            "reading": "いき"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1719,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「先月」đọc là gì?",
+      "prompt": "先月",
+      "options": [
+        "いない",
+        "にゅうがく",
+        "せんげつ",
+        "しっぱい"
+      ],
+      "answer": "せんげつ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: tháng trước",
+      "example": {
+        "jp": "先月引っ越しました。",
+        "vi": "Tháng trước tôi đã chuyển nhà.",
+        "furigana": [
+          {
+            "text": "先月",
+            "reading": "せんげつ"
+          },
+          {
+            "text": "引っ越し",
+            "reading": "ひっこし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1720,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「先月」có nghĩa là gì?",
+      "prompt": "先月",
+      "options": [
+        "lúc đó",
+        "sau đó",
+        "năm ngoái",
+        "tháng trước"
+      ],
+      "answer": "tháng trước",
+      "answer_index": 3,
+      "explanation": "Cách đọc: せんげつ",
+      "example": {
+        "jp": "先月引っ越しました。",
+        "vi": "Tháng trước tôi đã chuyển nhà.",
+        "furigana": [
+          {
+            "text": "先月",
+            "reading": "せんげつ"
+          },
+          {
+            "text": "引っ越し",
+            "reading": "ひっこし"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1721,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "time",
+      "question": "「再来年」đọc là gì?",
+      "prompt": "再来年",
+      "options": [
+        "ははおや",
+        "さらいねん",
+        "いがい",
+        "かんきゃく"
+      ],
+      "answer": "さらいねん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: hai năm sau",
+      "example": {
+        "jp": "再来年結婚するつもりです。",
+        "vi": "Hai năm nữa tôi định kết hôn.",
+        "furigana": [
+          {
+            "text": "再来",
+            "reading": "さらい"
+          },
+          {
+            "text": "年",
+            "reading": "ねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "する",
+            "reading": ""
+          },
+          {
+            "text": "つもり",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1722,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "time",
+      "question": "「再来年」có nghĩa là gì?",
+      "prompt": "再来年",
+      "options": [
+        "sau đó",
+        "hai năm sau",
+        "đêm khuya",
+        "tuần trước"
+      ],
+      "answer": "hai năm sau",
+      "answer_index": 1,
+      "explanation": "Cách đọc: さらいねん",
+      "example": {
+        "jp": "再来年結婚するつもりです。",
+        "vi": "Hai năm nữa tôi định kết hôn.",
+        "furigana": [
+          {
+            "text": "再来",
+            "reading": "さらい"
+          },
+          {
+            "text": "年",
+            "reading": "ねん"
+          },
+          {
+            "text": "結婚",
+            "reading": "けっこん"
+          },
+          {
+            "text": "する",
+            "reading": ""
+          },
+          {
+            "text": "つもり",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}

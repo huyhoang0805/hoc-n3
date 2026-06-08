@@ -1,0 +1,3439 @@
+{
+  "source": "mikanihongo.com/ngu-phap-n3-test-N.htm",
+  "scrapedAt": "2026-05-31T13:41:44.730Z",
+  "totalTests": 10,
+  "totalQuestions": 267,
+  "tests": [
+    {
+      "id": "mimikara-n3-test-1",
+      "title": "Ngữ pháp N3 - Test 1",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 15,
+      "questions": [
+        {
+          "sentence": "彼女にプロポーズした。。。だったが、彼女には伝わらなかったようだ",
+          "options": [
+            "つもり",
+            "くる",
+            "ような",
+            "ように"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-015",
+          "grammar_explanation": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước.",
+          "grammar_title": "〜つもり"
+        },
+        {
+          "sentence": "長く日本に住んでいたら、少しずつ日本語が話せるようになって。。。",
+          "options": [
+            "つもり",
+            "くる",
+            "ような",
+            "ように"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "あ、メールの送信に失敗してた。送った。。。だったのにどうりで返信がこないわけだ",
+          "options": [
+            "ようになている",
+            "つもり",
+            "くる",
+            "みたい"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-015",
+          "grammar_explanation": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước.",
+          "grammar_title": "〜つもり"
+        },
+        {
+          "sentence": "ダイエットしているので、甘い物を食べない。。。",
+          "options": [
+            "ことになっている",
+            "ように",
+            "ことにしている",
+            "ような"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "オーストラリアへ行ったら、コアラやカンガルーの。。。動物を見に行きたい",
+          "options": [
+            "ことになっている",
+            "ような",
+            "ことにしている",
+            "ようになっている"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "名前を書いた。。。だったが、書いていなかったようだ",
+          "options": [
+            "くる",
+            "みたい",
+            "らしい",
+            "つもり"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-015",
+          "grammar_explanation": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước.",
+          "grammar_title": "〜つもり"
+        },
+        {
+          "sentence": "彼女は今、怒っていてと鬼。。。顔をしている",
+          "options": [
+            "みたいな",
+            "みたいに",
+            "ような",
+            "ように"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n5-021",
+          "grammar_explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+          "grammar_title": "〜たい"
+        },
+        {
+          "sentence": "テスト範囲の単語を全て覚えた。。。だったが、知らない単語がいくつかあった",
+          "options": [
+            "ことになっている",
+            "ように",
+            "ことにしている",
+            "つもり"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-015",
+          "grammar_explanation": "Mẫu「〜つもり」diễn tả ý định, kế hoạch của người nói ('dự định ...'). Mang tính chủ quan, đã suy nghĩ trước.",
+          "grammar_title": "〜つもり"
+        },
+        {
+          "sentence": "日曜日の昼、公園から子どもたちの声が聞こえて。。。",
+          "options": [
+            "くる",
+            "みたいに",
+            "らしい",
+            "ようになっている"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "マイケルさんの首は、キリン。。。長い",
+          "options": [
+            "みたいに",
+            "みたいな",
+            "くる",
+            "ように"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n5-021",
+          "grammar_explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+          "grammar_title": "〜たい"
+        },
+        {
+          "sentence": "前の会社は１年で辞めました。自分。。。働けなかったんです。",
+          "options": [
+            "ように",
+            "らしく",
+            "らしい",
+            "みたい"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "僕も彼の。。。イケメンだったらよかったのに&hellip;",
+          "options": [
+            "みたいに",
+            "ように",
+            "くる",
+            "らしく"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-031",
+          "grammar_explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+          "grammar_title": "〜ように / 〜ようにする"
+        },
+        {
+          "sentence": "息子はもう中学生なのに、一人で何もできないし、まるで赤ちゃん。。。",
+          "options": [
+            "みたいだ",
+            "つもり",
+            "ような",
+            "ことにしている"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n5-021",
+          "grammar_explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+          "grammar_title": "〜たい"
+        },
+        {
+          "sentence": "いつもは元気なのに、今日は妹。。。ない。とても静かだ。",
+          "options": [
+            "らしい",
+            "らしく",
+            "みたいな",
+            "みたいに"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "アルバイトの給料をもらったら、毎月３万円貯金する。。。",
+          "options": [
+            "ようになっている",
+            "ことにしている",
+            "ように",
+            "ような"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "ATMはパスワードを押さないと、お金を下ろせない。。。",
+          "options": [
+            "ことにしている",
+            "ように",
+            "ようになっている",
+            "みたいに"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n4-031",
+          "grammar_explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+          "grammar_title": "〜ように / 〜ようにする"
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-2",
+      "title": "Ngữ pháp N3 - Test 2",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 15,
+      "questions": [
+        {
+          "sentence": "今後はSDGsを意識していくべき。。。",
+          "options": [
+            "なのではないだろうか",
+            "のではないだろうか",
+            "てほしい",
+            "ちゃいけない"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "もし生まれ変わることができるの。。。、次は男に生まれたい",
+          "options": [
+            "なら",
+            "もらう",
+            "ちゃいけない",
+            "ほしい"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-011",
+          "grammar_explanation": "Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ.",
+          "grammar_title": "〜なければならない"
+        },
+        {
+          "sentence": "リーさん、悪いけどさ、宿題忘れたからコピーさせて。。。",
+          "options": [
+            "もらいたい",
+            "み",
+            "なくちゃいけない",
+            "とく"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n5-021",
+          "grammar_explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+          "grammar_title": "〜たい"
+        },
+        {
+          "sentence": "最近、日本語ができる外国人も増えてきている。。。と思います",
+          "options": [
+            "てほしい",
+            "とく",
+            "のではないだろうか",
+            "じゃないか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "両親にはいつまでも元気でい。。。",
+          "options": [
+            "なくちゃいけない",
+            "てほしい",
+            "ちゃう",
+            "のではないだろうか"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "私わたしは車に乗るとすぐに酔っ。。。",
+          "options": [
+            "ちゃう",
+            "み",
+            "なくちゃいけない",
+            "てほしい"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "このコーヒーは苦。。。が普通のコーヒーの2倍はある",
+          "options": [
+            "なら",
+            "ちゃった",
+            "と",
+            "み"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-025",
+          "grammar_explanation": "Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...').",
+          "grammar_title": "〜ようだ / 〜みたい"
+        },
+        {
+          "sentence": "すみません、説明が苦手だ。もっとうまく説明できる。。。いんですが",
+          "options": [
+            "なきゃいけない",
+            "とく",
+            "と",
+            "ちゃう"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n5-007",
+          "grammar_explanation": "Trợ từ「と」dùng để (1) liệt kê đầy đủ các danh từ (A và B); (2) chỉ người cùng thực hiện hành động (làm cùng với ai).",
+          "grammar_title": "と (to) - và / với"
+        },
+        {
+          "sentence": "彼らはもう出発してしまった。。。",
+          "options": [
+            "ちゃいけない",
+            "ちゃう",
+            "なくちゃいけない",
+            "のではないだろうか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "彼を失った悲し。。。が大きくて、何も考えられない",
+          "options": [
+            "み",
+            "のではないだろうか",
+            "ちゃいけない",
+            "ほしい"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-025",
+          "grammar_explanation": "Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...').",
+          "grammar_title": "〜ようだ / 〜みたい"
+        },
+        {
+          "sentence": "一人じゃできないので誰かに助け。。。",
+          "options": [
+            "のではないだろうか",
+            "もらいたい",
+            "のではないかと",
+            "てほしい"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "もっと将来のことを考え。。。",
+          "options": [
+            "なくちゃいけない",
+            "ちゃいけない",
+            "てく",
+            "ときゃ"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "風邪をひいてしまった。誰かにご飯を食べさせて。。。",
+          "options": [
+            "ちゃう",
+            "もらいたい",
+            "ちゃいけない",
+            "ほしい"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n5-021",
+          "grammar_explanation": "Mẫu「〜たい」diễn tả mong muốn của người nói (ngôi thứ nhất) muốn làm gì đó. Chia như tính từ đuôi い.",
+          "grammar_title": "〜たい"
+        },
+        {
+          "sentence": "資料はそこのテーブルに置おい。。。",
+          "options": [
+            "のではないだろうか",
+            "じゃないか",
+            "とく",
+            "てほしい"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "先生の話にはいつも重。。。があって、ためになる",
+          "options": [
+            "もらう",
+            "とく",
+            "み",
+            "もらいたい"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n4-025",
+          "grammar_explanation": "Mẫu「〜ようだ」(trang trọng) và「〜みたい」(thân mật) diễn tả sự suy đoán dựa trên những gì người nói quan sát/cảm nhận ('có vẻ như ...', 'hình như ...').",
+          "grammar_title": "〜ようだ / 〜みたい"
+        },
+        {
+          "sentence": "明日はディズニーランドへ行くから、雨が降らないで。。。",
+          "options": [
+            "ちゃう",
+            "ほしい",
+            "なくちゃいけない",
+            "ば"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "将来はお年寄りの数が若者より多くなる。。。",
+          "options": [
+            "なきゃいけない",
+            "なら",
+            "ちゃう",
+            "のではないだろうか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "あの時もう少し勇気があっ。。。、彼を助けてあげられたかもしれない",
+          "options": [
+            "なくちゃいけない",
+            "とく",
+            "たら",
+            "もらいたい"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n4-017",
+          "grammar_explanation": "Mẫu「〜たら」diễn tả điều kiện hoặc thời điểm ('nếu ... thì', 'khi ... thì'). Vế sau xảy ra sau khi vế trước hoàn thành. Đây là cách diễn đạt điều kiện linh hoạt nhất.",
+          "grammar_title": "〜たら"
+        },
+        {
+          "sentence": "もしかしたら、和子は本当に良雄が好き。。。",
+          "options": [
+            "と",
+            "のではないだろうか",
+            "み",
+            "なのではないだろうか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今日は仕事がたくさんある。誰かに手伝って。。。",
+          "options": [
+            "てほしい",
+            "のではないだろうか",
+            "ほしい",
+            "ちゃいけない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-3",
+      "title": "Ngữ pháp N3 - Test 3",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 15,
+      "questions": [
+        {
+          "sentence": "時差の。。。、アメリカに住んでいる彼女に毎日電話するのは難しい",
+          "options": [
+            "について",
+            "に対して",
+            "だらけ",
+            "せいで"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "父は外国に行く。。。、たくさんおみやげを買ってきてくれる",
+          "options": [
+            "について",
+            "たびに",
+            "せいで",
+            "だらけ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-003",
+          "grammar_explanation": "Mẫu「〜たびに」diễn tả mỗi khi một việc xảy ra thì việc khác cũng xảy ra theo ('mỗi lần ... là ...', 'cứ mỗi khi ...').",
+          "grammar_title": "〜たびに"
+        },
+        {
+          "sentence": "お年寄りの方。。。、もっと親切にしなければなりません",
+          "options": [
+            "とおりに",
+            "せいで",
+            "に対して",
+            "たびに"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-012",
+          "grammar_explanation": "Mẫu「〜に対して」diễn tả (1) đối tượng hướng tới của thái độ/hành động ('đối với ...'); (2) sự tương phản, đối lập ('ngược lại ...').",
+          "grammar_title": "〜に対して"
+        },
+        {
+          "sentence": "このレシピの。。。作ったら、誰でも美味しいハンバーグが作れます",
+          "options": [
+            "に比べて",
+            "おかげで",
+            "とおり",
+            "とおりに"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-007",
+          "grammar_explanation": "Mẫu「〜とおりに」diễn tả làm gì đúng theo, y như một cái gì đó ('đúng như ...', 'theo như ...'). Khi nối trực tiếp với danh từ thì đọc là どおり.",
+          "grammar_title": "〜とおりに / 〜どおりに"
+        },
+        {
+          "sentence": "あと２年で大学を卒業するし、将来。。。もっと真剣に考えよう",
+          "options": [
+            "おかげで",
+            "について",
+            "に対して",
+            "たびに"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-010",
+          "grammar_explanation": "Mẫu「〜について」diễn tả chủ đề, đối tượng được nói/nghĩ/viết đến ('về ...', 'liên quan đến ...').",
+          "grammar_title": "〜について"
+        },
+        {
+          "sentence": "私が翻訳した英語は間違い。。。だったので、友達に直してもらった",
+          "options": [
+            "関して",
+            "せいで",
+            "だらけ",
+            "たびに"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-048",
+          "grammar_explanation": "Mẫu「〜だらけ」diễn tả phủ đầy, đầy rẫy một thứ gì đó, thường mang nghĩa tiêu cực, bẩn thỉu ('đầy ...', 'toàn là ...').",
+          "grammar_title": "〜だらけ"
+        },
+        {
+          "sentence": "昨日、日本語の勉強の仕方。。。先生と話し合いました",
+          "options": [
+            "に対して",
+            "について",
+            "とおりに",
+            "たびに"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-010",
+          "grammar_explanation": "Mẫu「〜について」diễn tả chủ đề, đối tượng được nói/nghĩ/viết đến ('về ...', 'liên quan đến ...').",
+          "grammar_title": "〜について"
+        },
+        {
+          "sentence": "毎日、日本人の友達と話した。。。、日本語が上手になりました",
+          "options": [
+            "たびに",
+            "だらけ",
+            "に対して",
+            "おかげで"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "男性。。。、女性の方が一般的に寿命が長いそうです",
+          "options": [
+            "について",
+            "たびに",
+            "に比べて",
+            "せいで"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "昨日、飲みすぎた。。。、頭が痛くて気持ち悪い",
+          "options": [
+            "関して",
+            "せいで",
+            "とおりに",
+            "について"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "社会人になると自分の発言。。。責任を持たなくてはいけない",
+          "options": [
+            "だらけ",
+            "せいで",
+            "について",
+            "に対して"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-012",
+          "grammar_explanation": "Mẫu「〜に対して」diễn tả (1) đối tượng hướng tới của thái độ/hành động ('đối với ...'); (2) sự tương phản, đối lập ('ngược lại ...').",
+          "grammar_title": "〜に対して"
+        },
+        {
+          "sentence": "毎日、日本のニュースを見たり新聞を読んだ。。。、ビジネスの言葉がわかるようになった",
+          "options": [
+            "おかげで",
+            "に対して",
+            "たびに",
+            "関して"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "私。。。、弟は真面目でスポーツもよくできます",
+          "options": [
+            "に比べて",
+            "おかげで",
+            "たびに",
+            "とおりに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "借金。。。の生活から、いつになったら、抜け出せるんだろうか",
+          "options": [
+            "だらけ",
+            "関して",
+            "について",
+            "とおりに"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-048",
+          "grammar_explanation": "Mẫu「〜だらけ」diễn tả phủ đầy, đầy rẫy một thứ gì đó, thường mang nghĩa tiêu cực, bẩn thỉu ('đầy ...', 'toàn là ...').",
+          "grammar_title": "〜だらけ"
+        },
+        {
+          "sentence": "私の思った。。。、田中さんは朝寝坊して遅刻した",
+          "options": [
+            "たびに",
+            "とおり",
+            "関して",
+            "に対して"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-007",
+          "grammar_explanation": "Mẫu「〜とおりに」diễn tả làm gì đúng theo, y như một cái gì đó ('đúng như ...', 'theo như ...'). Khi nối trực tiếp với danh từ thì đọc là どおり.",
+          "grammar_title": "〜とおりに / 〜どおりに"
+        },
+        {
+          "sentence": "自信があったのに、先週のテストは間違え。。。だった",
+          "options": [
+            "たびに",
+            "に比べて",
+            "について",
+            "だらけ"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-048",
+          "grammar_explanation": "Mẫu「〜だらけ」diễn tả phủ đầy, đầy rẫy một thứ gì đó, thường mang nghĩa tiêu cực, bẩn thỉu ('đầy ...', 'toàn là ...').",
+          "grammar_title": "〜だらけ"
+        },
+        {
+          "sentence": "日本の少子化。。。、政府はもっと真剣に対策を考える必要があると思う",
+          "options": [
+            "おかげで",
+            "に対して",
+            "とおりに",
+            "に関して"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-025",
+          "grammar_explanation": "Mẫu「〜に関して」diễn tả chủ đề, phạm vi liên quan ('liên quan đến ...', 'về ...'). Trang trọng hơn について.",
+          "grammar_title": "〜について / 〜に関して"
+        },
+        {
+          "sentence": "一生懸命勉強した。。。、いい会社に就職することができました",
+          "options": [
+            "だらけ",
+            "について",
+            "おかげで",
+            "に対して"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "田中さんの意見。。。、反論のある方はいらっしゃいますか",
+          "options": [
+            "せいで",
+            "について",
+            "とおりに",
+            "に比べて"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-010",
+          "grammar_explanation": "Mẫu「〜について」diễn tả chủ đề, đối tượng được nói/nghĩ/viết đến ('về ...', 'liên quan đến ...').",
+          "grammar_title": "〜について"
+        },
+        {
+          "sentence": "１２時。。。１時。。。レストランは混みます",
+          "options": [
+            "とおりに",
+            "から。。。にかけて",
+            "おかげで",
+            "に対して"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "。。。余命１年だと言われ。。。、僕は最後まで諦めず、病気と戦うつもりだ",
+          "options": [
+            "に比べて",
+            "とおりに",
+            "について",
+            "たとえ。。。ても"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-029",
+          "grammar_explanation": "Mẫu「〜ても」diễn tả điều kiện nghịch ('dù ... cũng', 'cho dù ... vẫn'). Kết quả vế sau không thay đổi bất kể điều kiện vế trước.",
+          "grammar_title": "〜ても"
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-4",
+      "title": "Ngữ pháp N3 - Test 4",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "もう大人なんだし、これから一人暮らしするんだから、料理。。。作れないと大変だよ",
+          "options": [
+            "を中心に",
+            "ぐらい",
+            "をはじめ",
+            "に対して"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-038",
+          "grammar_explanation": "Mẫu「〜くらい」diễn tả (1) mức độ xấp xỉ ('khoảng ...'); (2) mức độ của điều gì đó ('đến mức ...'); (3) so sánh mức tối thiểu ('ít ra ...').",
+          "grammar_title": "〜くらい / 〜ぐらい"
+        },
+        {
+          "sentence": "社会人になると自分の発言。。。責任を持たなくてはいけない",
+          "options": [
+            "に対して",
+            "を中心に",
+            "にとって",
+            "にわったて"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-012",
+          "grammar_explanation": "Mẫu「〜に対して」diễn tả (1) đối tượng hướng tới của thái độ/hành động ('đối với ...'); (2) sự tương phản, đối lập ('ngược lại ...').",
+          "grammar_title": "〜に対して"
+        },
+        {
+          "sentence": "若い。。。、色々なことにチャレンジしておいたほうがいいよ",
+          "options": [
+            "くらいなら",
+            "うちに",
+            "をはじめ",
+            "に対して"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-001",
+          "grammar_explanation": "「〜うちに」diễn tả tranh thủ làm gì trong khoảng thời gian một trạng thái còn duy trì ('trong khi còn ...'). 「〜ないうちに」nghĩa là làm gì trước khi một trạng thái thay đổi ('trước khi ... chưa ...').",
+          "grammar_title": "〜うちに / 〜ないうちに"
+        },
+        {
+          "sentence": "私。。。、漢字の勉強はとても楽しい",
+          "options": [
+            "をはじめ",
+            "うち",
+            "にとって",
+            "最中"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-026",
+          "grammar_explanation": "Mẫu「〜にとって」diễn tả lập trường, quan điểm đánh giá của ai đó ('đối với ...', 'theo ...'). Thường theo sau là đánh giá quan trọng/khó/cần thiết.",
+          "grammar_title": "〜にとって"
+        },
+        {
+          "sentence": "外国に住むなら、英語。。。話せないと苦労するよ",
+          "options": [
+            "に対して",
+            "にとって",
+            "くらいなら",
+            "ぐらい"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-038",
+          "grammar_explanation": "Mẫu「〜くらい」diễn tả (1) mức độ xấp xỉ ('khoảng ...'); (2) mức độ của điều gì đó ('đến mức ...'); (3) so sánh mức tối thiểu ('ít ra ...').",
+          "grammar_title": "〜くらい / 〜ぐらい"
+        },
+        {
+          "sentence": "日本で働きたいと思っている外国人。。。、こちらのサイトが役に立つと思います",
+          "options": [
+            "にわったて",
+            "を中心に",
+            "にとって",
+            "ぐらいなら"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-026",
+          "grammar_explanation": "Mẫu「〜にとって」diễn tả lập trường, quan điểm đánh giá của ai đó ('đối với ...', 'theo ...'). Thường theo sau là đánh giá quan trọng/khó/cần thiết.",
+          "grammar_title": "〜にとって"
+        },
+        {
+          "sentence": "明日は関東地方。。。、天気が崩れるでしょう",
+          "options": [
+            "を中心に",
+            "にとって",
+            "における",
+            "に対して"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "田中さんはピアノ。。。、ギター、ドラム、バイオリンなど多くの楽器を演奏できる",
+          "options": [
+            "にとって",
+            "に対して",
+            "をはじめ",
+            "くらいなら"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "火事。。。、伝統的なお寺が全て燃えてしまった",
+          "options": [
+            "にわったて",
+            "によって",
+            "ぐらいなら",
+            "をはじめ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-011",
+          "grammar_explanation": "Mẫu「〜によって」có nhiều nghĩa: (1) phương tiện ('bằng'); (2) nguyên nhân ('do'); (3) tùy theo ('tùy vào'); (4) tác nhân trong câu bị động ('bởi').",
+          "grammar_title": "〜によって / 〜による"
+        },
+        {
+          "sentence": "母が出かけている。。。、こっそり冷蔵庫のケーキを食べてしまった",
+          "options": [
+            "うちに",
+            "ぐらいなら",
+            "にとって",
+            "によって"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-001",
+          "grammar_explanation": "「〜うちに」diễn tả tranh thủ làm gì trong khoảng thời gian một trạng thái còn duy trì ('trong khi còn ...'). 「〜ないうちに」nghĩa là làm gì trước khi một trạng thái thay đổi ('trước khi ... chưa ...').",
+          "grammar_title": "〜うちに / 〜ないうちに"
+        },
+        {
+          "sentence": "あの先生の授業を受ける。。。、自分で勉強したほうが効率がいい",
+          "options": [
+            "をはじめ",
+            "を中心に",
+            "くらいなら",
+            "にとって"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n4-020",
+          "grammar_explanation": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất.",
+          "grammar_title": "〜なら"
+        },
+        {
+          "sentence": "日本には英語。。。、フランス語、ドイツ語などから来た外来語がたくさんある",
+          "options": [
+            "に対して",
+            "くらいなら",
+            "にわったて",
+            "をはじめ"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "海外。。。日本食を扱うレストランが増えてきている",
+          "options": [
+            "くらいなら",
+            "における",
+            "によって",
+            "において"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-034",
+          "grammar_explanation": "Mẫu「〜において」diễn tả nơi chốn, thời gian, lĩnh vực diễn ra sự việc ('tại ...', 'trong ...'). Trang trọng, dùng văn viết. Thay cho で.",
+          "grammar_title": "〜place + において / における"
+        },
+        {
+          "sentence": "日本の伝統芸能としては、歌舞伎。。。、生け花、能などが挙げられる",
+          "options": [
+            "をはじめ",
+            "にとって",
+            "に対して",
+            "ぐらいなら"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "若い世代。。。携帯電話で漫画や小説を読む人が増えています",
+          "options": [
+            "における",
+            "をはじめ",
+            "によって",
+            "を中心に"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "車内。。。携帯電話のご利用はご遠慮ください",
+          "options": [
+            "を中心に",
+            "にわったて",
+            "における",
+            "によって"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-034",
+          "grammar_explanation": "Mẫu「〜において」diễn tả nơi chốn, thời gian, lĩnh vực diễn ra sự việc ('tại ...', 'trong ...'). Trang trọng, dùng văn viết. Thay cho で.",
+          "grammar_title": "〜place + において / における"
+        },
+        {
+          "sentence": "彼は日本の政治。。。不信感を持っている",
+          "options": [
+            "によって",
+            "に対して",
+            "ぐらいなら",
+            "における"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-012",
+          "grammar_explanation": "Mẫu「〜に対して」diễn tả (1) đối tượng hướng tới của thái độ/hành động ('đối với ...'); (2) sự tương phản, đối lập ('ngược lại ...').",
+          "grammar_title": "〜に対して"
+        },
+        {
+          "sentence": "私は１０年。。。この会社で癌の治療法の研究を続けてきた",
+          "options": [
+            "に対して",
+            "にとって",
+            "くらいなら",
+            "にわたって"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "祖父母が元気な。。。、たくさん思い出を作りたいね",
+          "options": [
+            "うちに",
+            "にとって",
+            "を中心に",
+            "における"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-001",
+          "grammar_explanation": "「〜うちに」diễn tả tranh thủ làm gì trong khoảng thời gian một trạng thái còn duy trì ('trong khi còn ...'). 「〜ないうちに」nghĩa là làm gì trước khi một trạng thái thay đổi ('trước khi ... chưa ...').",
+          "grammar_title": "〜うちに / 〜ないうちに"
+        },
+        {
+          "sentence": "人生。。。一番大切なことは、後悔しないように自分がしたいことをすることだと思う",
+          "options": [
+            "くらいなら",
+            "をはじめ",
+            "において",
+            "によって"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-034",
+          "grammar_explanation": "Mẫu「〜において」diễn tả nơi chốn, thời gian, lĩnh vực diễn ra sự việc ('tại ...', 'trong ...'). Trang trọng, dùng văn viết. Thay cho で.",
+          "grammar_title": "〜place + において / における"
+        },
+        {
+          "sentence": "彼の意見。。。、反対の者は手をあげてください",
+          "options": [
+            "に対して",
+            "における",
+            "を中心に",
+            "くらいなら"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-012",
+          "grammar_explanation": "Mẫu「〜に対して」diễn tả (1) đối tượng hướng tới của thái độ/hành động ('đối với ...'); (2) sự tương phản, đối lập ('ngược lại ...').",
+          "grammar_title": "〜に対して"
+        },
+        {
+          "sentence": "明日は関西から関東。。。広い地域で、天気が崩れる予定です",
+          "options": [
+            "に対して",
+            "にわったて",
+            "にわたる",
+            "によって"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今回の会議は来年度の予算。。。話し合いたいと思います",
+          "options": [
+            "を中心に",
+            "にとって",
+            "における",
+            "によって"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "何もしないで後悔する。。。、行動して後悔したほうがいい",
+          "options": [
+            "くらいなら",
+            "をはじめ",
+            "にとって",
+            "を中心に"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-020",
+          "grammar_explanation": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất.",
+          "grammar_title": "〜なら"
+        },
+        {
+          "sentence": "外国人。。。、日本人の名前はかなり覚えにくいようだ",
+          "options": [
+            "をはじめ",
+            "に対して",
+            "にとって",
+            "ぐらいなら"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-026",
+          "grammar_explanation": "Mẫu「〜にとって」diễn tả lập trường, quan điểm đánh giá của ai đó ('đối với ...', 'theo ...'). Thường theo sau là đánh giá quan trọng/khó/cần thiết.",
+          "grammar_title": "〜にとって"
+        },
+        {
+          "sentence": "仕事のストレスで体を壊す。。。、会社を辞めて転職したほうがいいと思う",
+          "options": [
+            "にわったて",
+            "くらいなら",
+            "によって",
+            "における"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-020",
+          "grammar_explanation": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất.",
+          "grammar_title": "〜なら"
+        },
+        {
+          "sentence": "私のTwitterの書き込み。。。、多くの人を傷つけてしまった",
+          "options": [
+            "によって",
+            "にわったて",
+            "を中心に",
+            "をはじめ"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-011",
+          "grammar_explanation": "Mẫu「〜によって」có nhiều nghĩa: (1) phương tiện ('bằng'); (2) nguyên nhân ('do'); (3) tùy theo ('tùy vào'); (4) tác nhân trong câu bị động ('bởi').",
+          "grammar_title": "〜によって / 〜による"
+        },
+        {
+          "sentence": "台風の影響。。。、搭乗予定の飛行機が欠航になった",
+          "options": [
+            "にわったて",
+            "くらいなら",
+            "によって",
+            "における"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-011",
+          "grammar_explanation": "Mẫu「〜によって」có nhiều nghĩa: (1) phương tiện ('bằng'); (2) nguyên nhân ('do'); (3) tùy theo ('tùy vào'); (4) tác nhân trong câu bị động ('bởi').",
+          "grammar_title": "〜によって / 〜による"
+        },
+        {
+          "sentence": "ちょっと階段を上がった。。。で疲れるなんて、もっと運動したほうがいいよ",
+          "options": [
+            "をはじめ",
+            "くらい",
+            "ぐらいなら",
+            "によって"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-038",
+          "grammar_explanation": "Mẫu「〜くらい」diễn tả (1) mức độ xấp xỉ ('khoảng ...'); (2) mức độ của điều gì đó ('đến mức ...'); (3) so sánh mức tối thiểu ('ít ra ...').",
+          "grammar_title": "〜くらい / 〜ぐらい"
+        },
+        {
+          "sentence": "大地震の後の津波。。。、多くの人が亡くなった",
+          "options": [
+            "における",
+            "にわったて",
+            "によって",
+            "に対して"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-011",
+          "grammar_explanation": "Mẫu「〜によって」có nhiều nghĩa: (1) phương tiện ('bằng'); (2) nguyên nhân ('do'); (3) tùy theo ('tùy vào'); (4) tác nhân trong câu bị động ('bởi').",
+          "grammar_title": "〜によって / 〜による"
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-5",
+      "title": "Ngữ pháp N3 - Test 5",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "父は年をとる。。。、物忘れが多くなってきました",
+          "options": [
+            "はもちろん",
+            "とたん",
+            "にしたがって",
+            "ということ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-035",
+          "grammar_explanation": "Mẫu「〜にしたがって」diễn tả (1) cùng với sự thay đổi của một việc thì việc khác cũng thay đổi ('theo sự ...'); (2) tuân theo, làm theo ('theo như ...').",
+          "grammar_title": "〜にしたがって / にしたがい"
+        },
+        {
+          "sentence": "その事件については現在、調べている。。。でして、状況がわかりしだいお知らせいたします",
+          "options": [
+            "はもちろん",
+            "最中",
+            "とたん",
+            "ほかない"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "何度電話しても出ないから、ジョンさんはきっと買い物にでも行っている。。。",
+          "options": [
+            "につれて",
+            "とたん",
+            "ついでに",
+            "に違いない"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-058",
+          "grammar_explanation": "Mẫu「〜に違いない」diễn tả sự suy đoán chắc chắn cao của người nói ('chắc chắn là ...', 'nhất định là ...').",
+          "grammar_title": "〜に違いない"
+        },
+        {
+          "sentence": "いらなくなった物でも、捨てられない性格なので、家にゴミがたまる。。。",
+          "options": [
+            "ほかない",
+            "からでないと",
+            "一方だ",
+            "一方で"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-036",
+          "grammar_explanation": "「〜一方で」diễn tả hai mặt đối lập của một sự việc ('một mặt ... mặt khác ...'). 「〜一方だ」diễn tả xu hướng tiếp tục thay đổi một chiều ('ngày càng ...').",
+          "grammar_title": "〜一方で / 〜一方だ"
+        },
+        {
+          "sentence": "この資料を完成させて。。。、今日は帰ることができません",
+          "options": [
+            "とたん",
+            "はもちろん",
+            "につれて",
+            "からでないと"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "卒業の日が近く。。。、もうすぐ友達とお別れなので、寂しくなってきた",
+          "options": [
+            "ついでに",
+            "につれて",
+            "ということ",
+            "一方だ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-014",
+          "grammar_explanation": "Mẫu「〜につれて」diễn tả khi một việc thay đổi dần thì việc khác cũng thay đổi theo ('theo sự ... thì ...', 'càng ... thì càng ...').",
+          "grammar_title": "〜につれて"
+        },
+        {
+          "sentence": "診断の結果、ガンが見つかりました。治すには手術。。。そうです",
+          "options": [
+            "はもちろん",
+            "からでないと",
+            "ついでに",
+            "しかない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "メールに添付されていたファイルをクリックした。。。、パソコンが動かなくなった",
+          "options": [
+            "ということ",
+            "とたん",
+            "につれて",
+            "はもちろん"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-033",
+          "grammar_explanation": "Mẫu「〜たとたん」diễn tả ngay khoảnh khắc một việc xảy ra thì việc khác xảy ra ngay lập tức, thường bất ngờ ('ngay khi ... thì lập tức ...').",
+          "grammar_title": "〜とおり / 〜たとたん"
+        },
+        {
+          "sentence": "年々自殺者数が増える。。。、何かしらの対策が求められる",
+          "options": [
+            "とたん",
+            "ついでに",
+            "一方で",
+            "ということ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-036",
+          "grammar_explanation": "「〜一方で」diễn tả hai mặt đối lập của một sự việc ('một mặt ... mặt khác ...'). 「〜一方だ」diễn tả xu hướng tiếp tục thay đổi một chiều ('ngày càng ...').",
+          "grammar_title": "〜一方で / 〜一方だ"
+        },
+        {
+          "sentence": "契約内容をきちんと確認して。。。、サインすることはできません",
+          "options": [
+            "につれて",
+            "はもちろん",
+            "でないと",
+            "からでないと"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "終電に乗り遅れたし、バスも無いし、タクシーで帰る。。。",
+          "options": [
+            "ほかない",
+            "はもちろん",
+            "とたん",
+            "しかない"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "ジェシカさんは日本に１０年も住んでいたから、日本語が上手に話せる。。。",
+          "options": [
+            "からでないと",
+            "に違いない",
+            "ほかない",
+            "にしたがって"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-058",
+          "grammar_explanation": "Mẫu「〜に違いない」diễn tả sự suy đoán chắc chắn cao của người nói ('chắc chắn là ...', 'nhất định là ...').",
+          "grammar_title": "〜に違いない"
+        },
+        {
+          "sentence": "この商品は、発売。。。、多くのお客様に愛されてきました",
+          "options": [
+            "ということ",
+            "以来",
+            "ついでに",
+            "はもちろん"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "犬の散歩の。。。、郵便ポストに手紙を出してきた",
+          "options": [
+            "とたん",
+            "しかない",
+            "ついでに",
+            "ということ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-032",
+          "grammar_explanation": "Mẫu「〜ついでに」diễn tả nhân lúc làm việc chính thì tiện thể làm thêm việc phụ ('tiện thể ...', 'nhân tiện ...').",
+          "grammar_title": "〜ついでに"
+        },
+        {
+          "sentence": "実際に実物を見て。。。、購入するかどうか決められません",
+          "options": [
+            "ということ",
+            "からでないと",
+            "につれて",
+            "とたん"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "部屋を掃除する。。。、お風呂も洗っておきました",
+          "options": [
+            "はもちろん",
+            "とたん",
+            "ついでに",
+            "ということ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-032",
+          "grammar_explanation": "Mẫu「〜ついでに」diễn tả nhân lúc làm việc chính thì tiện thể làm thêm việc phụ ('tiện thể ...', 'nhân tiện ...').",
+          "grammar_title": "〜ついでに"
+        },
+        {
+          "sentence": "インターネットの普及によって、オンラインで物を買う人が増え、店舗の売り上げは減る。。。",
+          "options": [
+            "につれて",
+            "ということ",
+            "からでないと",
+            "一方だ"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-036",
+          "grammar_explanation": "「〜一方で」diễn tả hai mặt đối lập của một sự việc ('một mặt ... mặt khác ...'). 「〜一方だ」diễn tả xu hướng tiếp tục thay đổi một chiều ('ngày càng ...').",
+          "grammar_title": "〜一方で / 〜一方だ"
+        },
+        {
+          "sentence": "昨日のシステムトラブルについて、課長が知らないということは誰も報告しなかった。。。",
+          "options": [
+            "に違いない",
+            "とたん",
+            "はもちろん",
+            "につれて"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-058",
+          "grammar_explanation": "Mẫu「〜に違いない」diễn tả sự suy đoán chắc chắn cao của người nói ('chắc chắn là ...', 'nhất định là ...').",
+          "grammar_title": "〜に違いない"
+        },
+        {
+          "sentence": "この「絶対に失敗しないプレゼンテーション」という本を読んで。。。、プレゼンテーションが怖くなくなった",
+          "options": [
+            "とたん",
+            "ついでに",
+            "からでないと",
+            "以来"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "ここは「立入禁止」というこ。。。、つまり、「入ってはいけない」ということだ",
+          "options": [
+            "はもちろん",
+            "につれて",
+            "とは",
+            "最中"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "この学校では、毎日復習。。。、予習もしなければ怒られる",
+          "options": [
+            "ついでに",
+            "はもちろん",
+            "からでないと",
+            "とたん"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "開店は１０時の予定だから、あと１時間待たなければいけない。。。",
+          "options": [
+            "ということだ",
+            "ついでに",
+            "はもちろん",
+            "最中"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-023",
+          "grammar_explanation": "Mẫu「〜ことだ」đưa ra lời khuyên trực tiếp về việc nên/không nên làm gì ('nên ...', 'tốt nhất là ...').",
+          "grammar_title": "〜ことだ"
+        },
+        {
+          "sentence": "私は旅行が嫌いなので、海外。。。、他の県にも行ったことがない",
+          "options": [
+            "はもちろん",
+            "につれて",
+            "からでないと",
+            "とたん"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "辞書で単語の意味を調べる。。。、例文も調べておいた",
+          "options": [
+            "はもちろん",
+            "とたん",
+            "につれて",
+            "ついでに"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-032",
+          "grammar_explanation": "Mẫu「〜ついでに」diễn tả nhân lúc làm việc chính thì tiện thể làm thêm việc phụ ('tiện thể ...', 'nhân tiện ...').",
+          "grammar_title": "〜ついでに"
+        },
+        {
+          "sentence": "仕事が忙しくなる。。。、彼女と電話する時間も減ってきた",
+          "options": [
+            "ということ",
+            "はもちろん",
+            "につれて",
+            "ほかない"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-014",
+          "grammar_explanation": "Mẫu「〜につれて」diễn tả khi một việc thay đổi dần thì việc khác cũng thay đổi theo ('theo sự ... thì ...', 'càng ... thì càng ...').",
+          "grammar_title": "〜につれて"
+        },
+        {
+          "sentence": "寒くなる。。。、体調を崩して欠席する人が増えてくる",
+          "options": [
+            "にしたがって",
+            "ということ",
+            "ほかない",
+            "しかない"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-035",
+          "grammar_explanation": "Mẫu「〜にしたがって」diễn tả (1) cùng với sự thay đổi của một việc thì việc khác cũng thay đổi ('theo sự ...'); (2) tuân theo, làm theo ('theo như ...').",
+          "grammar_title": "〜にしたがって / にしたがい"
+        },
+        {
+          "sentence": "本を読んでいて、急に立ち上がった。。。、気分が悪くなった",
+          "options": [
+            "につれて",
+            "とたん",
+            "ということ",
+            "ついでに"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-033",
+          "grammar_explanation": "Mẫu「〜たとたん」diễn tả ngay khoảnh khắc một việc xảy ra thì việc khác xảy ra ngay lập tức, thường bất ngờ ('ngay khi ... thì lập tức ...').",
+          "grammar_title": "〜とおり / 〜たとたん"
+        },
+        {
+          "sentence": "学校を卒業して。。。、田中さんとは一度も会っていません",
+          "options": [
+            "とたん",
+            "からでないと",
+            "ほかない",
+            "以来"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今考えごとをしている。。。だから、あまり話しかけないでください",
+          "options": [
+            "ほかない",
+            "最中",
+            "はもちろん",
+            "しかない"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "試合が終わりに近づく。。。、観客の興奮も高まっていった",
+          "options": [
+            "とたん",
+            "ほかない",
+            "ということ",
+            "につれて"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-014",
+          "grammar_explanation": "Mẫu「〜につれて」diễn tả khi một việc thay đổi dần thì việc khác cũng thay đổi theo ('theo sự ... thì ...', 'càng ... thì càng ...').",
+          "grammar_title": "〜につれて"
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-6",
+      "title": "Ngữ pháp N3 - Test 6",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "日本の料理を習いたいんだけど、どこか知らない。お金があまりないので、安ければ安い。。。嬉しいんだけど",
+          "options": [
+            "ほど",
+            "もの",
+            "こともない",
+            "ということだ"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "今日の試験、できなかった。勉強しなかったん。。。、仕方がない",
+          "options": [
+            "だもん",
+            "ということだ",
+            "もの",
+            "ところを"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "私は料理を作った。。。友達が遊びに行きました",
+          "options": [
+            "もの",
+            "ものだ",
+            "ところで",
+            "ほど"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "休 むときは、必 ず事前 に学校に連絡 する。。。",
+          "options": [
+            "ということだ",
+            "こと",
+            "もんか",
+            "こともない"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n5-028",
+          "grammar_explanation": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5.",
+          "grammar_title": "〜ことができる"
+        },
+        {
+          "sentence": "すみません、風邪を引いてしまった。。。、調子がよくないんです",
+          "options": [
+            "ほど",
+            "もの",
+            "ものですから",
+            "ところで"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "たくさん頑張ったんだから、できなくてもがっかりする。。。",
+          "options": [
+            "こともない",
+            "ところ",
+            "ということだ",
+            "ことはない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "お疲れの。。。、わざわざおいでくださり恐 縮しております",
+          "options": [
+            "こともない",
+            "ところを",
+            "もの",
+            "ところ"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "通えない。。。けど、この辺の道は車が多いし、ちょっと危険だと思うよ",
+          "options": [
+            "ということだ",
+            "こともない",
+            "ほど",
+            "ところで"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "美味しくない。。。ですけど、家の近くのラーメン店の方が安くて美味しいです",
+          "options": [
+            "ところで",
+            "もの",
+            "ところ",
+            "こともない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "店員の態度は悪いし、料理は美味しくないし、こんな店二度と来る。。。",
+          "options": [
+            "ものか",
+            "ほど",
+            "こともない",
+            "ということだ"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "留学したいと父に相談してみた。。。、快く受け入れてくれた",
+          "options": [
+            "もの",
+            "ところ",
+            "ほど",
+            "ところを"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-004",
+          "grammar_explanation": "Mẫu「〜ところだ」diễn tả giai đoạn của hành động: 「V-るところ」= sắp/vừa định làm; 「V-ているところ」= đang làm; 「V-たところ」= vừa mới làm xong.",
+          "grammar_title": "〜ところだ"
+        },
+        {
+          "sentence": "目覚まし時計が壊れた。。。から、遅刻してしまいました",
+          "options": [
+            "もの",
+            "ところ",
+            "ものだ",
+            "ところへ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-022",
+          "grammar_explanation": "Mẫu「〜ものだ」có nhiều nghĩa: (1) chân lý, lẽ thường ('vốn dĩ ...'); (2) cảm thán ('thật là ...'); (3) hồi tưởng quá khứ ('từng hay ...').",
+          "grammar_title": "〜ものだ"
+        },
+        {
+          "sentence": "定の場所以外に自転車を止めない。。。",
+          "options": [
+            "ということだ",
+            "もの",
+            "こと",
+            "ほど"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n5-028",
+          "grammar_explanation": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5.",
+          "grammar_title": "〜ことができる"
+        },
+        {
+          "sentence": "今、家の近くで工事をしていて、集中できない。。。うるさいです",
+          "options": [
+            "ほど",
+            "もの",
+            "もんか",
+            "ものだ"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "できない。。。ですけど、少し時間をいただきたいです",
+          "options": [
+            "ほど",
+            "もの",
+            "こともない",
+            "ということだ"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "申し訳ありません。ちょっと明日は国から両親が来ることになっている。。。",
+          "options": [
+            "ところを",
+            "こと",
+            "ところ",
+            "ものですから"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "募金を呼びかけたところ、信じられない。。。のお金が集まった",
+          "options": [
+            "ということだ",
+            "ほど",
+            "もの",
+            "ということだ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "ノートパソコンの代わりにタブレットを買ってみた。。。、思ったよりも使いやすかった",
+          "options": [
+            "ところを",
+            "ということだ",
+            "ところ",
+            "ほど"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-004",
+          "grammar_explanation": "Mẫu「〜ところだ」diễn tả giai đoạn của hành động: 「V-るところ」= sắp/vừa định làm; 「V-ているところ」= đang làm; 「V-たところ」= vừa mới làm xong.",
+          "grammar_title": "〜ところだ"
+        },
+        {
+          "sentence": "好きな子に告白すること。。。、緊張するものはない",
+          "options": [
+            "もの",
+            "ほど",
+            "こともない",
+            "ところを"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "頑張れば頑張る。。。給料がもらえる会社で働きたいです",
+          "options": [
+            "もんだ",
+            "ものか",
+            "ほど",
+            "ということだ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "ええ、締め切りが早くて。私、そんなに速く描けない。。。",
+          "options": [
+            "ということだ",
+            "もの",
+            "ものか",
+            "ところを"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-022",
+          "grammar_explanation": "Mẫu「〜ものだ」có nhiều nghĩa: (1) chân lý, lẽ thường ('vốn dĩ ...'); (2) cảm thán ('thật là ...'); (3) hồi tưởng quá khứ ('từng hay ...').",
+          "grammar_title": "〜ものだ"
+        },
+        {
+          "sentence": "私。。。スマートな人はこの学校にはいないでしょう",
+          "options": [
+            "ほど",
+            "もの",
+            "こともない",
+            "もんか"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-015",
+          "grammar_explanation": "Mẫu「〜ば〜ほど」diễn tả mức độ tăng dần song song: vế đầu tăng thì vế sau cũng tăng ('càng ... thì càng ...').",
+          "grammar_title": "〜ば〜ほど"
+        },
+        {
+          "sentence": "ニュースによると、明日は雨が降る。。。",
+          "options": [
+            "ほど",
+            "ということだ",
+            "ところ",
+            "こともない"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-023",
+          "grammar_explanation": "Mẫu「〜ことだ」đưa ra lời khuyên trực tiếp về việc nên/không nên làm gì ('nên ...', 'tốt nhất là ...').",
+          "grammar_title": "〜ことだ"
+        },
+        {
+          "sentence": "夏休みの遊園地は人が多いし、アトラクションには１時間待たなければならないこともあるし、絶対に行く。。。",
+          "options": [
+            "ほど",
+            "こともない",
+            "ということだ",
+            "ものか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "やーだよ。のび太になんか見せてやる。。。",
+          "options": [
+            "もの",
+            "ほど",
+            "こともない",
+            "もんか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "食べられない。。。けど、賞味期限が切れているのでやめておいた方がいいと思うよ",
+          "options": [
+            "ことはない",
+            "ほど",
+            "ものだ",
+            "ということだ"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "好きな。。。。僕はもっと、無口で清楚な女性が好きなんだよ",
+          "options": [
+            "もん",
+            "もんか",
+            "もの",
+            "ところで"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "来週、また帰って来るんだから、わざわざ空港まで見送りに来る。。。",
+          "options": [
+            "ことはない",
+            "ところ",
+            "ということだ",
+            "ほど"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "友人のオススメの映画を見てみた。。。、とても面白かったので、絶対見たほうがいいです",
+          "options": [
+            "もの",
+            "ということだ",
+            "ところ",
+            "ほど"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-004",
+          "grammar_explanation": "Mẫu「〜ところだ」diễn tả giai đoạn của hành động: 「V-るところ」= sắp/vừa định làm; 「V-ているところ」= đang làm; 「V-たところ」= vừa mới làm xong.",
+          "grammar_title": "〜ところだ"
+        },
+        {
+          "sentence": "ここは「立入禁止」ということは、つまり、「入ってはいけない」。。。",
+          "options": [
+            "ほど",
+            "こともない",
+            "ところで",
+            "ということだ"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-023",
+          "grammar_explanation": "Mẫu「〜ことだ」đưa ra lời khuyên trực tiếp về việc nên/không nên làm gì ('nên ...', 'tốt nhất là ...').",
+          "grammar_title": "〜ことだ"
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-7",
+      "title": "Ngữ pháp N3 - Test 7",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "中国語やインドネシア語。。。。、仕事で役に立ちそうな外国語を勉強したいです",
+          "options": [
+            "向け",
+            "など",
+            "を通じて",
+            "からには"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "黒田さんは「明日までに絶対に完成させます」と言い。。。のに、今朝確認すると全体の50%しか終わっていなかった",
+          "options": [
+            "きった",
+            "を通じて",
+            "向き",
+            "からには"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "バリアフリーに対応した高齢者。。。の賃貸住宅があるのを知っていますか",
+          "options": [
+            "にともなって",
+            "っぽい",
+            "向け",
+            "きる"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-050",
+          "grammar_explanation": "「〜向き」diễn tả sự phù hợp tự nhiên ('hợp với ...'). 「〜向け」diễn tả được làm ra có chủ đích dành cho đối tượng nào ('dành cho ...').",
+          "grammar_title": "〜向き / 〜向け"
+        },
+        {
+          "sentence": "１度引き受けた。。。、最後まできちんとやってもらわないと困りますよ",
+          "options": [
+            "からには",
+            "なんて",
+            "きる",
+            "を通じて"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "ビザの緩和。。。日本を訪れる、外国人の数が増加している",
+          "options": [
+            "向き",
+            "にともなって",
+            "向け",
+            "っぽい"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "社会人になってから、全然運動しなくなったので、最近太り。。。",
+          "options": [
+            "向け",
+            "を通じて",
+            "気味",
+            "きる"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-053",
+          "grammar_explanation": "Mẫu「〜気味」diễn tả cảm giác hơi có một chút khuynh hướng/trạng thái nào đó ('hơi ...', 'có chút ...').",
+          "grammar_title": "〜気味"
+        },
+        {
+          "sentence": "新人研修ではビジネスマナーの基本を身につける。。。、同期同士の交流を深めてもらうことが狙いだ",
+          "options": [
+            "とともに",
+            "っぽい",
+            "向け",
+            "からには"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-013",
+          "grammar_explanation": "Mẫu「〜とともに」diễn tả (1) cùng với ai/cái gì; (2) đồng thời khi một việc xảy ra thì việc khác cũng xảy ra ('cùng với ...', 'đồng thời ...').",
+          "grammar_title": "〜とともに"
+        },
+        {
+          "sentence": "このカメラはプロ。。。に作られているので、機能がたくさんあって使うのが難しい",
+          "options": [
+            "なんて",
+            "向き",
+            "を通じて",
+            "向け"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-050",
+          "grammar_explanation": "「〜向き」diễn tả sự phù hợp tự nhiên ('hợp với ...'). 「〜向け」diễn tả được làm ra có chủ đích dành cho đối tượng nào ('dành cho ...').",
+          "grammar_title": "〜向き / 〜向け"
+        },
+        {
+          "sentence": "息子は大学を卒業しても働かず、毎日家でYouTubeばかりみていて、私は困り。。。",
+          "options": [
+            "っぽい",
+            "を通じて",
+            "きる",
+            "向け"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n5-028",
+          "grammar_explanation": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5.",
+          "grammar_title": "〜ことができる"
+        },
+        {
+          "sentence": "う〜ん、デザインはカッコいいけど、仕事。。。の服じゃないよなぁ",
+          "options": [
+            "向き",
+            "なんか",
+            "きる",
+            "なんて"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-050",
+          "grammar_explanation": "「〜向き」diễn tả sự phù hợp tự nhiên ('hợp với ...'). 「〜向け」diễn tả được làm ra có chủ đích dành cho đối tượng nào ('dành cho ...').",
+          "grammar_title": "〜向き / 〜向け"
+        },
+        {
+          "sentence": "進学塾に通わせてもらった。。。、必ず第一志望の大学に合格してみせる",
+          "options": [
+            "っぽい",
+            "からには",
+            "なんて",
+            "を通じて"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "この会社で働く。。。、きちんと会社のルールに従ってもらわないと",
+          "options": [
+            "きる",
+            "っぽい",
+            "からには",
+            "向け"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "遠距離恋愛になってしまったので、彼女。。。過ごす時間が少なくなってしまった",
+          "options": [
+            "きる",
+            "向け",
+            "とともに",
+            "なんか"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-013",
+          "grammar_explanation": "Mẫu「〜とともに」diễn tả (1) cùng với ai/cái gì; (2) đồng thời khi một việc xảy ra thì việc khác cũng xảy ra ('cùng với ...', 'đồng thời ...').",
+          "grammar_title": "〜とともに"
+        },
+        {
+          "sentence": "大使館。。。得た情報だと、今回のデモですでに１００人以上の人が命を落としたとのことです",
+          "options": [
+            "向け",
+            "っぽい",
+            "きる",
+            "を通して"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "最近、仕事でミスばかりしていたせいで何事にも慎重になり。。。",
+          "options": [
+            "なんて",
+            "がちだ",
+            "なんか",
+            "向き"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-052",
+          "grammar_explanation": "Mẫu「〜がち」diễn tả xu hướng dễ rơi vào trạng thái nào đó, thường tiêu cực ('hay bị ...', 'dễ ...').",
+          "grammar_title": "〜がち"
+        },
+        {
+          "sentence": "まだまだ仕事が終わらないので、飲み会に参加するのは無理。。。",
+          "options": [
+            "を通じて",
+            "からには",
+            "っぽい",
+            "向け"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-049",
+          "grammar_explanation": "Mẫu「〜っぽい」diễn tả tính chất, xu hướng giống/mang đặc điểm của cái gì ('có vẻ ...', 'hay ...', 'dễ ...').",
+          "grammar_title": "〜っぽい"
+        },
+        {
+          "sentence": "飲み会やカラオケ。。。の大人数が参加するような集まりは好きじゃない",
+          "options": [
+            "を通して",
+            "向き",
+            "なんて",
+            "なんか"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "海外に住み始めて１年が経ったが、この国の料理は油。。。ものが多く、ちょっと健康が心配だ",
+          "options": [
+            "っぽい",
+            "向け",
+            "きる",
+            "を通じて"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-049",
+          "grammar_explanation": "Mẫu「〜っぽい」diễn tả tính chất, xu hướng giống/mang đặc điểm của cái gì ('có vẻ ...', 'hay ...', 'dễ ...').",
+          "grammar_title": "〜っぽい"
+        },
+        {
+          "sentence": "この辺りは１年。。。、多くの人で賑わっている",
+          "options": [
+            "なんて",
+            "を通して",
+            "なんか",
+            "からには"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "一人暮らしの男性の食事は栄養がかたより。。。なので、しっかりバランスの良い食事をするようにしましょう",
+          "options": [
+            "を通じて",
+            "がち",
+            "っぽい",
+            "向け"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-052",
+          "grammar_explanation": "Mẫu「〜がち」diễn tả xu hướng dễ rơi vào trạng thái nào đó, thường tiêu cực ('hay bị ...', 'dễ ...').",
+          "grammar_title": "〜がち"
+        },
+        {
+          "sentence": "彼女の両親へ挨拶に行く。。。、きちんとした格好で行かないと",
+          "options": [
+            "向き",
+            "なんて",
+            "気味",
+            "からには"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今回のプロジェクト。。。、仕事の進め方やマネジメントの仕方など多くのことを学んだ",
+          "options": [
+            "っぽい",
+            "向け",
+            "を通して",
+            "向き"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "最近の若い人の中にはインターネット。。。、彼氏、彼女を見つける人もいます",
+          "options": [
+            "からには",
+            "向き",
+            "を通じて",
+            "なんて"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "まさか、親に頼めば借金を払ってもらえる。。。思ってるんじゃないでしょうね",
+          "options": [
+            "なんて",
+            "きる",
+            "っぽい",
+            "向け"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "息子さんのそのような態度は思春には見られ。。。なので、あまり気にすることはないですよ",
+          "options": [
+            "がち",
+            "向け",
+            "っぽい",
+            "きる"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-052",
+          "grammar_explanation": "Mẫu「〜がち」diễn tả xu hướng dễ rơi vào trạng thái nào đó, thường tiêu cực ('hay bị ...', 'dễ ...').",
+          "grammar_title": "〜がち"
+        },
+        {
+          "sentence": "キムさん。。。に今の僕の気持ちがわかるわけないだろう",
+          "options": [
+            "向き",
+            "からには",
+            "なんか",
+            "を通じて"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "このコースは初心者。。。で、滑りやすいようになっている",
+          "options": [
+            "向け",
+            "っぽい",
+            "向き",
+            "なんて"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-050",
+          "grammar_explanation": "「〜向き」diễn tả sự phù hợp tự nhiên ('hợp với ...'). 「〜向け」diễn tả được làm ra có chủ đích dành cho đối tượng nào ('dành cho ...').",
+          "grammar_title": "〜向き / 〜向け"
+        },
+        {
+          "sentence": "先生、最近下痢。。。なんですが、どうしたらいいですか",
+          "options": [
+            "きる",
+            "気味",
+            "からには",
+            "向け"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-053",
+          "grammar_explanation": "Mẫu「〜気味」diễn tả cảm giác hơi có một chút khuynh hướng/trạng thái nào đó ('hơi ...', 'có chút ...').",
+          "grammar_title": "〜気味"
+        },
+        {
+          "sentence": "フィリピンの人はよく給料をもらうと数日のうちに使い。。。人が多いと聞きました",
+          "options": [
+            "っぽい",
+            "きる",
+            "なんて",
+            "を通じて"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n5-028",
+          "grammar_explanation": "Mẫu「〜ことができる」diễn tả khả năng hoặc sự cho phép làm gì đó ('có thể ...'). Là cách diễn đạt khả năng cơ bản ở N5.",
+          "grammar_title": "〜ことができる"
+        },
+        {
+          "sentence": "地球温暖化。。。、いろいろな問題が起きている",
+          "options": [
+            "からには",
+            "向け",
+            "っぽい",
+            "にともなって"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-8",
+      "title": "Ngữ pháp N3 - Test 8",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "みんなに聞こえる。。。、もっと大きな声で話してください",
+          "options": [
+            "はずだ",
+            "に決まっている",
+            "わけにはいかない",
+            "ように"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-031",
+          "grammar_explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+          "grammar_title": "〜ように / 〜ようにする"
+        },
+        {
+          "sentence": "彼女は高級ブランド物のアイテムをたくさん持っている。。。",
+          "options": [
+            "に決まっている",
+            "わけにはいかない",
+            "っけ",
+            "わけだ"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-016",
+          "grammar_explanation": "Mẫu「〜わけだ」diễn tả một kết luận hợp lý, tất yếu rút ra từ tình huống ('hóa ra là ...', 'thảo nào ...', 'như vậy nghĩa là ...').",
+          "grammar_title": "〜わけだ"
+        },
+        {
+          "sentence": "ちょっと熱があるけど、今日は大事な会議があるから休む。。。",
+          "options": [
+            "に決まっている",
+            "はずだ",
+            "わけにはいかない",
+            "ようがない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "毎日、ファストフードばかり食べたら病気になる。。。",
+          "options": [
+            "ように",
+            "に決まっている",
+            "わけにはいかない",
+            "っけ"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "「今日、近くで花火大会があるそうだよ。」「あ～、それでこんなに人が多い。。。」",
+          "options": [
+            "わけだ",
+            "っけ",
+            "わけにはいかない",
+            "に決まっている"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-016",
+          "grammar_explanation": "Mẫu「〜わけだ」diễn tả một kết luận hợp lý, tất yếu rút ra từ tình huống ('hóa ra là ...', 'thảo nào ...', 'như vậy nghĩa là ...').",
+          "grammar_title": "〜わけだ"
+        },
+        {
+          "sentence": "黒いスーツが就活の標準のスタイル。。。",
+          "options": [
+            "ようがない",
+            "ように",
+            "というわけだ",
+            "はずだ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-016",
+          "grammar_explanation": "Mẫu「〜わけだ」diễn tả một kết luận hợp lý, tất yếu rút ra từ tình huống ('hóa ra là ...', 'thảo nào ...', 'như vậy nghĩa là ...').",
+          "grammar_title": "〜わけだ"
+        },
+        {
+          "sentence": "なぜこのようなトラブルが起こったのかと聞かれても、システムに不具合があったとしか説明の。。。",
+          "options": [
+            "しようがない",
+            "に決まっている",
+            "わけにはいかない",
+            "ように"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "海外での勤務経験があるが、英語が流暢に話せるという。。。",
+          "options": [
+            "ように",
+            "はずだ",
+            "わけではない",
+            "ようがない"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-017",
+          "grammar_explanation": "Mẫu「〜わけではない」phủ định một phần, diễn tả 'không phải là hoàn toàn ...', 'không hẳn là ...'. Dùng để đính chính một suy nghĩ có thể bị hiểu lầm.",
+          "grammar_title": "〜わけではない"
+        },
+        {
+          "sentence": "佐藤さんはお酒が嫌いだといっていましたから 、ビールを飲まない。。。",
+          "options": [
+            "に決まっている",
+            "わけにはいかない",
+            "はずだ",
+            "っけ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-019",
+          "grammar_explanation": "「〜はずだ」diễn tả suy đoán có cơ sở logic ('chắc hẳn là ...', 'lẽ ra phải ...'). 「〜はずがない」là phủ định ('không thể nào ...').",
+          "grammar_title": "〜はずだ / 〜はずがない"
+        },
+        {
+          "sentence": "この問題の答えって、これであってた。。。",
+          "options": [
+            "わけにはいかない",
+            "っけ",
+            "に決まっている",
+            "ように"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "あんなまずい料理が食べられる。。。",
+          "options": [
+            "はずだ",
+            "ようがない",
+            "っけ",
+            "わけがない"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-018",
+          "grammar_explanation": "Mẫu「〜わけがない」diễn tả sự phủ định mạnh mẽ, khẳng định điều gì đó không thể xảy ra ('không thể nào ...', 'đời nào lại ...').",
+          "grammar_title": "〜わけがない / わけはない"
+        },
+        {
+          "sentence": "このレストランはいつも込んでいるが、値段が安い。。。",
+          "options": [
+            "わけにはいかない",
+            "っけ",
+            "わけではない",
+            "はずだ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-017",
+          "grammar_explanation": "Mẫu「〜わけではない」phủ định một phần, diễn tả 'không phải là hoàn toàn ...', 'không hẳn là ...'. Dùng để đính chính một suy nghĩ có thể bị hiểu lầm.",
+          "grammar_title": "〜わけではない"
+        },
+        {
+          "sentence": "たとえ１分でも遅刻は遅刻ですから、試験を受けさせる。。。",
+          "options": [
+            "っけ",
+            "わけにはいかない",
+            "ように",
+            "に決まっている"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "週中に単語を全部覚えるなんて無理に。。。",
+          "options": [
+            "決まってる",
+            "ように",
+            "わけにはいかない",
+            "ようがない"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "高いし、人が多いし、このレストランの料理は美味しい。。。",
+          "options": [
+            "に決まっている",
+            "はずだ",
+            "っけ",
+            "ように"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-019",
+          "grammar_explanation": "「〜はずだ」diễn tả suy đoán có cơ sở logic ('chắc hẳn là ...', 'lẽ ra phải ...'). 「〜はずがない」là phủ định ('không thể nào ...').",
+          "grammar_title": "〜はずだ / 〜はずがない"
+        },
+        {
+          "sentence": "彼は今どこにいるかわからないし、どんな状況かもわからないし助け。。。",
+          "options": [
+            "はずだ",
+            "わけにはいかない",
+            "ようがない",
+            "に決まっている"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "お金持ちで、イケメンで、しかも優しいトムさんのことだから、彼女がいない。。。",
+          "options": [
+            "わけにはいかない",
+            "わけがない",
+            "ように",
+            "はずだ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-018",
+          "grammar_explanation": "Mẫu「〜わけがない」diễn tả sự phủ định mạnh mẽ, khẳng định điều gì đó không thể xảy ra ('không thể nào ...', 'đời nào lại ...').",
+          "grammar_title": "〜わけがない / わけはない"
+        },
+        {
+          "sentence": "毎年、１１月ってこんなに寒かった。。。",
+          "options": [
+            "はずだ",
+            "に決まっている",
+            "ようがない",
+            "っけ"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "意見を求められたが、会議の内容が全然わからないので、答え。。。",
+          "options": [
+            "に決まっている",
+            "ように",
+            "ようがない",
+            "わけがない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "他の人の迷惑にならない。。。、静かに話してください",
+          "options": [
+            "に決まっている",
+            "ように",
+            "はずだ",
+            "わけにはいかない"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-031",
+          "grammar_explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+          "grammar_title": "〜ように / 〜ようにする"
+        },
+        {
+          "sentence": "トムさんとは、時々話しますが、親しい関係。。。。学校以外では特に交流もないですし",
+          "options": [
+            "に決まっている",
+            "わけにはいかない",
+            "というわけではありません",
+            "ように"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n5-012",
+          "grammar_explanation": "Thể phủ định lịch sự của です. 「じゃありません」là cách nói thân mật hơn của「ではありません」(dùng nhiều trong hội thoại).",
+          "grammar_title": "ではありません / じゃありません"
+        },
+        {
+          "sentence": "こんな僕でも結婚できたのに、彼は彼女もいないのだから、相当うらやましがっている。。。",
+          "options": [
+            "わけにはいかない",
+            "っけ",
+            "ようがない",
+            "に決まっている"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "山田さんは毎日買い物していますから、お金がたくさんある。。。",
+          "options": [
+            "に決まっている",
+            "はずだ",
+            "ようがない",
+            "ように"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-019",
+          "grammar_explanation": "「〜はずだ」diễn tả suy đoán có cơ sở logic ('chắc hẳn là ...', 'lẽ ra phải ...'). 「〜はずがない」là phủ định ('không thể nào ...').",
+          "grammar_title": "〜はずだ / 〜はずがない"
+        },
+        {
+          "sentence": "今日は彼女の誕生日だけど、システムトラブルでみんな頑張っているし、私だけ帰る。。。",
+          "options": [
+            "わけにはいかない",
+            "っけ",
+            "はずだ",
+            "に決まっている"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "お世話になった上司の送別会なので、どんな理由があっても、参加し。。。",
+          "options": [
+            "っけ",
+            "ように",
+            "はずだ",
+            "ないわけにはいかない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "久しぶりですね。最後に会ったのはいつでした。。。",
+          "options": [
+            "ようがない",
+            "わけにはいかない",
+            "っけ",
+            "に決まっている"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "全然勉強してないのに、君がJLPT N3に合格する。。。",
+          "options": [
+            "はずだ",
+            "わけがない",
+            "っけ",
+            "わけにはいかない"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-018",
+          "grammar_explanation": "Mẫu「〜わけがない」diễn tả sự phủ định mạnh mẽ, khẳng định điều gì đó không thể xảy ra ('không thể nào ...', 'đời nào lại ...').",
+          "grammar_title": "〜わけがない / わけはない"
+        },
+        {
+          "sentence": "せっかく東京へ来たのだから、秋葉原に行かない。。。",
+          "options": [
+            "に決まっている",
+            "っけ",
+            "わけにはいかない",
+            "ようがない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "風邪をひかない。。。、コートを着た",
+          "options": [
+            "ように",
+            "わけにはいかない",
+            "ようがない",
+            "に決まっている"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-031",
+          "grammar_explanation": "Mẫu「〜ように」diễn tả mục đích ('để mà ...'). 「〜ようにする」diễn tả nỗ lực, cố gắng duy trì làm gì đó ('cố gắng để ...').",
+          "grammar_title": "〜ように / 〜ようにする"
+        },
+        {
+          "sentence": "先輩に飲めと言われたので、飲まない。。。",
+          "options": [
+            "ようがない",
+            "はずだ",
+            "ように",
+            "わけにはいかない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-9",
+      "title": "Ngữ pháp N3 - Test 9",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "暑い。。。、毎日クーラーが効きすぎた部屋の中にいると健康によくないよ",
+          "options": [
+            "かわりに",
+            "からといって",
+            "こそ",
+            "として"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今、彼と遠距離恋愛だから、なかなか会えないんだ。本当に会いたく。。。",
+          "options": [
+            "かわりに",
+            "として",
+            "こそ",
+            "てたまらない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "１年も一緒に働いているのに、彼女は私の名前。。。覚えてくれない",
+          "options": [
+            "として",
+            "さえ",
+            "かわりに",
+            "に基づいて"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-045",
+          "grammar_explanation": "「〜さえ」diễn tả 'ngay cả ...' (ví dụ cực đoan). 「〜さえ〜ば」diễn tả điều kiện duy nhất cần thiết ('chỉ cần ... là đủ').",
+          "grammar_title": "〜さえ / 〜さえ〜ば"
+        },
+        {
+          "sentence": "毎日続けてジョギングをすること。。。、ダイエットの秘訣だ",
+          "options": [
+            "こそ",
+            "かわりに",
+            "さえ",
+            "として"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "田舎暮らしは不便な。。。、自然が多く車が少ないので、快適に過ごせるというよさもあります",
+          "options": [
+            "反面",
+            "てたまらない",
+            "に基づいて",
+            "かわりに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "オリンピック選手。。。選ばれたからには恥ずかしくないような結果を残したい",
+          "options": [
+            "さえ",
+            "として",
+            "でならない",
+            "こそ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-027",
+          "grammar_explanation": "Mẫu「〜として」diễn tả tư cách, vai trò, danh nghĩa ('với tư cách là ...', 'coi như ...').",
+          "grammar_title": "〜として"
+        },
+        {
+          "sentence": "両親の期待。。。、彼は大学へ行かずアルバイトとして働いている",
+          "options": [
+            "に基づいて",
+            "かわりに",
+            "に反して",
+            "として"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "スマホやインターネットの普及によりいつでもどこでも友達と連絡を取りやすくなったが、その。。。に会って話す機会も減った",
+          "options": [
+            "かわり",
+            "こそ",
+            "に基づいて",
+            "として"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "間違えるのが怖い。。。、授業中に何も話さないのはよくないよ",
+          "options": [
+            "こそ",
+            "からといって",
+            "でならない",
+            "てたまらない"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "健康。。。が、私の一番の財産だ",
+          "options": [
+            "かわりに",
+            "に基づいて",
+            "こそ",
+            "てたまらない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "一人暮らしは楽しい。。。、一緒に話す相手がいないので寂しいこともあります",
+          "options": [
+            "反面",
+            "てたまらない",
+            "として",
+            "さえ"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "自分は悪いことをしてないのに、謝らなければいけないなんて、不思議で。。。",
+          "options": [
+            "に基づいて",
+            "さえ",
+            "かわりに",
+            "ならない"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-011",
+          "grammar_explanation": "Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ.",
+          "grammar_title": "〜なければならない"
+        },
+        {
+          "sentence": "最近はお店で服を買う。。。、インターネットで買う人が増えてきている",
+          "options": [
+            "でさえ",
+            "かわりに",
+            "に基づいて",
+            "でならない"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "アンケート結果。。。、新商品の方向性を決めるつもりだ",
+          "options": [
+            "に基づいて",
+            "こそ",
+            "さえ",
+            "でならない"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "着れなくなった服は、掃除の時に、雑巾の代わり。。。使ってます",
+          "options": [
+            "かわりに",
+            "てたまらない",
+            "に基づいて",
+            "として"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-027",
+          "grammar_explanation": "Mẫu「〜として」diễn tả tư cách, vai trò, danh nghĩa ('với tư cách là ...', 'coi như ...').",
+          "grammar_title": "〜として"
+        },
+        {
+          "sentence": "今日は田中先生がインフルエンザで学校に来れないので、私が田中先生。。。授業をします",
+          "options": [
+            "こそ",
+            "かわりに",
+            "でならない",
+            "に代わって"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "留学生は日本の法律。。。、長時間アルバイトをすると退学となり、国へ帰らなければいけません",
+          "options": [
+            "として",
+            "に基づいて",
+            "に反して",
+            "でならない"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "こんな私。。。９０点が取れたので、今回のテストは簡単だったのだろう",
+          "options": [
+            "さえ",
+            "でさえ",
+            "こそ",
+            "てたまらない"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-045",
+          "grammar_explanation": "「〜さえ」diễn tả 'ngay cả ...' (ví dụ cực đoan). 「〜さえ〜ば」diễn tả điều kiện duy nhất cần thiết ('chỉ cần ... là đủ').",
+          "grammar_title": "〜さえ / 〜さえ〜ば"
+        },
+        {
+          "sentence": "その男は永遠の命を手に入れる。。。、醜い姿にされてしまった",
+          "options": [
+            "として",
+            "てたまらない",
+            "に基づいて",
+            "かわりに"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "彼が犯してしまった行為は法律。。。正しく処分されるだろう",
+          "options": [
+            "に基づいて",
+            "として",
+            "さえ",
+            "かわりに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "君の考えはアイデア。。。はいいが、コストや開発期間を考えると難しいと思う",
+          "options": [
+            "かわりに",
+            "こそ",
+            "として",
+            "に基づいて"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-027",
+          "grammar_explanation": "Mẫu「〜として」diễn tả tư cách, vai trò, danh nghĩa ('với tư cách là ...', 'coi như ...').",
+          "grammar_title": "〜として"
+        },
+        {
+          "sentence": "暗記ではなく、考える力を身につけること。。。学校や塾で学ぶ価値がある",
+          "options": [
+            "さえ",
+            "こそ",
+            "かわりに",
+            "として"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "この部屋は他の部屋よりも家賃が安い。。。、お化けが出るという噂がある",
+          "options": [
+            "こそ",
+            "かわりに",
+            "として",
+            "に基づいて"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "もうすぐ子供が生まれそうなので、私の。。。、同僚の田中さんが海外へ転勤することになった",
+          "options": [
+            "に基づいて",
+            "かわりに",
+            "さえ",
+            "こそ"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "この会社を辞めたく。。。が、転職先が見つからないので辞められない",
+          "options": [
+            "に基づいて",
+            "さえ",
+            "かわりに",
+            "てたまらない"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今年の新入社員は挨拶。。。、きちんとできなくて困っている",
+          "options": [
+            "として",
+            "さえ",
+            "に基づいて",
+            "こそ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-045",
+          "grammar_explanation": "「〜さえ」diễn tả 'ngay cả ...' (ví dụ cực đoan). 「〜さえ〜ば」diễn tả điều kiện duy nhất cần thiết ('chỉ cần ... là đủ').",
+          "grammar_title": "〜さえ / 〜さえ〜ば"
+        },
+        {
+          "sentence": "若い世代が将来ちゃんと年金をもらえるのか、気になって。。。",
+          "options": [
+            "ならない",
+            "かわりに",
+            "こそ",
+            "として"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-011",
+          "grammar_explanation": "Mẫu「〜なければならない」diễn tả nghĩa vụ, sự bắt buộc phải làm gì đó ('phải ...'). Trong khẩu ngữ hay rút gọn thành なきゃ.",
+          "grammar_title": "〜なければならない"
+        },
+        {
+          "sentence": "N1に１回で合格できなかった。。。、そんなに落ち込む必要はないよ。私なんて３回目でやっと受かったんだから",
+          "options": [
+            "てたまらない",
+            "に基づいて",
+            "からといって",
+            "さえ"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "息子は大したスキルもないのに、フリーランスとして生きていくと言っているので、私は心配。。。",
+          "options": [
+            "でならない",
+            "かわりに",
+            "こそ",
+            "として"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n4-020",
+          "grammar_explanation": "Mẫu「〜なら」đưa ra điều kiện dựa trên thông tin/chủ đề mà người kia vừa nêu ('nếu là ... thì', 'nếu ... thì'). Thường dùng để khuyên bảo, đề xuất.",
+          "grammar_title": "〜なら"
+        },
+        {
+          "sentence": "近い将来テクノロジーの発展により、人。。。ロボットが仕事をするという時代が来るかもしれない",
+          "options": [
+            "に基づいて",
+            "に代わって",
+            "てたまらない",
+            "さえ"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        }
+      ]
+    },
+    {
+      "id": "mimikara-n3-test-10",
+      "title": "Ngữ pháp N3 - Test 10",
+      "level": "N3",
+      "source": "mikanihongo.com",
+      "durationMinutes": 21,
+      "questions": [
+        {
+          "sentence": "田中さん来年会社を辞める。。。。もし本当だったら残念だね。",
+          "options": [
+            "とか",
+            "ばかりでなく",
+            "かけ",
+            "わりに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "もし俳優になっていなかった。。。、今頃医者になっていただろう",
+          "options": [
+            "かけ",
+            "としたら",
+            "わりに",
+            "際に"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-017",
+          "grammar_explanation": "Mẫu「〜たら」diễn tả điều kiện hoặc thời điểm ('nếu ... thì', 'khi ... thì'). Vế sau xảy ra sau khi vế trước hoàn thành. Đây là cách diễn đạt điều kiện linh hoạt nhất.",
+          "grammar_title": "〜たら"
+        },
+        {
+          "sentence": "このレストランは子ども用メニューが豊富で、家族連れでの利用も多い。。。",
+          "options": [
+            "くせに",
+            "ばかりでなく",
+            "とか",
+            "くせに"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "母は歌が下手な。。。、マイクを持つと放さない。",
+          "options": [
+            "わりに",
+            "くせに",
+            "際に",
+            "恐れがある"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-054",
+          "grammar_explanation": "Mẫu「〜くせに」diễn tả sự đối lập kèm chê bai, bất mãn về người/việc khác ('mặc dù ... vậy mà ...', 'rõ là ... thế mà ...'). Mạnh hơn のに, mang cảm xúc tiêu cực.",
+          "grammar_title": "〜くせに"
+        },
+        {
+          "sentence": "女の子は「もう泣いていないよ」と言って、笑って。。。",
+          "options": [
+            "みせた",
+            "ばかりでなく",
+            "かけ",
+            "わりに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "ちょっと照れ臭かったですが、感謝の気持ち。。。、母に手紙を書きました",
+          "options": [
+            "際に",
+            "を込めて",
+            "みせて",
+            "恐れがある"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "このまま民族の対立が続けば、戦争になる。。。",
+          "options": [
+            "かけ",
+            "ばかりでなく",
+            "恐れがある",
+            "際には"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "赤ちゃんを育てるために、女性。。。男性も長い休みをとるようになりました",
+          "options": [
+            "わりに",
+            "ばかりでなく",
+            "際に",
+            "かけ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-018",
+          "grammar_explanation": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định.",
+          "grammar_title": "〜ば"
+        },
+        {
+          "sentence": "イタリアに旅行したこと。。。、イタリア料理を勉強し始めました",
+          "options": [
+            "をきっかけに",
+            "みせて",
+            "ばかりでなく",
+            "際に"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-031",
+          "grammar_explanation": "Mẫu「〜をきっかけに」diễn tả lấy một sự kiện làm cơ hội/bước ngoặt để bắt đầu điều gì mới ('nhân dịp ...', 'từ khi ...').",
+          "grammar_title": "〜きっかけに / 〜をきっかけに"
+        },
+        {
+          "sentence": "家にある本を持ってこられる。。。持ってきてください",
+          "options": [
+            "かけ",
+            "だけ",
+            "わりに",
+            "みせて"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-057",
+          "grammar_explanation": "Mẫu này diễn tả 'không chỉ A mà còn B', bổ sung thêm thông tin vượt ngoài mong đợi.",
+          "grammar_title": "〜ばかりでなく / 〜だけでなく"
+        },
+        {
+          "sentence": "プログラマーの仕事は大変な。。。、給料が低いのでフリーランスになる人も増えている",
+          "options": [
+            "際に",
+            "ばかりでなく",
+            "わりに",
+            "恐れがある"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "東京の良さを挙げる。。。、便利で仕事がたくさんあるところだと思います",
+          "options": [
+            "ばかりでなく",
+            "とすれば",
+            "くせに",
+            "際に"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n4-018",
+          "grammar_explanation": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định.",
+          "grammar_title": "〜ば"
+        },
+        {
+          "sentence": "マイケルジャクソンのムーンウォークって難しいね。踊って。。。くれない",
+          "options": [
+            "わりに",
+            "みせて",
+            "かけ",
+            "ばかりでなく"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "彼は私にが何か言い。。。たが、電車が来たので聞くことができなかった",
+          "options": [
+            "かけ",
+            "際に",
+            "わりに",
+            "恐れがある"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-031",
+          "grammar_explanation": "Mẫu「〜をきっかけに」diễn tả lấy một sự kiện làm cơ hội/bước ngoặt để bắt đầu điều gì mới ('nhân dịp ...', 'từ khi ...').",
+          "grammar_title": "〜きっかけに / 〜をきっかけに"
+        },
+        {
+          "sentence": "好きな。。。、嫌いだと言い張っている",
+          "options": [
+            "ばかりでなく",
+            "くせして",
+            "かけ",
+            "みせて"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "日本人は親しみの気持ち。。。「本屋さん」や「お寿司屋さん」のようにお店に「さん」を付けて言うことがある",
+          "options": [
+            "ばかりでなく",
+            "わりに",
+            "際に",
+            "を込めて"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "兄は留学先でフランス語を学んだ。。。、結婚相手まで見つけてきた",
+          "options": [
+            "くせに",
+            "かけ",
+            "恐れがある",
+            "ばかりでなく"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n4-018",
+          "grammar_explanation": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định.",
+          "grammar_title": "〜ば"
+        },
+        {
+          "sentence": "結婚式に行く。。。、服装に気をつけましょう",
+          "options": [
+            "みせて",
+            "際には",
+            "ばかりでなく",
+            "くせに"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "「薔薇」の漢字がわからなかったので、先生に書い。。。もらった",
+          "options": [
+            "かけ",
+            "わりに",
+            "てみせて",
+            "くせに"
+          ],
+          "answer_index": 2,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "もう若い人はテレビを全く見ない。。。時代は変わりましたね",
+          "options": [
+            "ばかりでなく",
+            "とか",
+            "くせに",
+            "わりに"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "今日は何も予定がないので、読み。。。の本でもゆっくり楽しもうと思います",
+          "options": [
+            "わりに",
+            "際に",
+            "みせて",
+            "かけ"
+          ],
+          "answer_index": 3,
+          "grammar_id": "n3-031",
+          "grammar_explanation": "Mẫu「〜をきっかけに」diễn tả lấy một sự kiện làm cơ hội/bước ngoặt để bắt đầu điều gì mới ('nhân dịp ...', 'từ khi ...').",
+          "grammar_title": "〜きっかけに / 〜をきっかけに"
+        },
+        {
+          "sentence": "日本語教師の仕事は忙しい。。。、給料は安く辞める人も多い",
+          "options": [
+            "くせに",
+            "わりに",
+            "ばかりでなく",
+            "みせて"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "健康的なダイエットをするなら、野菜。。。肉や魚もしっかり食べなければなりません",
+          "options": [
+            "わりに",
+            "くせに",
+            "ばかりでなく",
+            "かけ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n4-018",
+          "grammar_explanation": "Mẫu「〜ば」diễn tả điều kiện mang tính tổng quát, quy luật ('nếu ... thì'). Thường dùng cho điều kiện tự nhiên, giả định.",
+          "grammar_title": "〜ば"
+        },
+        {
+          "sentence": "ここにある漢字を読める。。。読んでください",
+          "options": [
+            "だけ",
+            "際に",
+            "くせに",
+            "かけ"
+          ],
+          "answer_index": 0,
+          "grammar_id": "n3-057",
+          "grammar_explanation": "Mẫu này diễn tả 'không chỉ A mà còn B', bổ sung thêm thông tin vượt ngoài mong đợi.",
+          "grammar_title": "〜ばかりでなく / 〜だけでなく"
+        },
+        {
+          "sentence": "子どもが生まれたことが。。。、幼児教育に興味を持ち始めました",
+          "options": [
+            "ばかりでなく",
+            "きっかけで",
+            "際に",
+            "くせ"
+          ],
+          "answer_index": 1,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "この店は食べ放題だから、食べられる。。。食べたい",
+          "options": [
+            "恐れがある",
+            "だけ",
+            "わりに",
+            "かけ"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-057",
+          "grammar_explanation": "Mẫu này diễn tả 'không chỉ A mà còn B', bổ sung thêm thông tin vượt ngoài mong đợi.",
+          "grammar_title": "〜ばかりでなく / 〜だけでなく"
+        },
+        {
+          "sentence": "同僚はいつも忙しいと言っている。。。、仕事中によくスマホでFacebookを見ている",
+          "options": [
+            "際に",
+            "みせて",
+            "ばかりでなく",
+            "わりに"
+          ],
+          "answer_index": 3,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "父の日には、いつも頑張っているお父さんに感謝の気持ち。。。プレゼントを贈りましょう",
+          "options": [
+            "を込めて",
+            "ばかりでなく",
+            "わりに",
+            "くせに"
+          ],
+          "answer_index": 0,
+          "grammar_explanation": null,
+          "grammar_title": null
+        },
+        {
+          "sentence": "オープンキャンパスへの参加。。。、その大学を志望しました",
+          "options": [
+            "わりに",
+            "際に",
+            "をきっかけに",
+            "かけ"
+          ],
+          "answer_index": 2,
+          "grammar_id": "n3-031",
+          "grammar_explanation": "Mẫu「〜をきっかけに」diễn tả lấy một sự kiện làm cơ hội/bước ngoặt để bắt đầu điều gì mới ('nhân dịp ...', 'từ khi ...').",
+          "grammar_title": "〜きっかけに / 〜をきっかけに"
+        },
+        {
+          "sentence": "弟は祖父にもらった壊れ。。。の時計を大切そうに使っている",
+          "options": [
+            "くせに",
+            "かけ",
+            "みせて",
+            "ばかりでなく"
+          ],
+          "answer_index": 1,
+          "grammar_id": "n3-031",
+          "grammar_explanation": "Mẫu「〜をきっかけに」diễn tả lấy một sự kiện làm cơ hội/bước ngoặt để bắt đầu điều gì mới ('nhân dịp ...', 'từ khi ...').",
+          "grammar_title": "〜きっかけに / 〜をきっかけに"
+        }
+      ]
+    }
+  ]
+}

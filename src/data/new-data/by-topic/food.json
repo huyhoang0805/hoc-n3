@@ -1,0 +1,2534 @@
+{
+  "level": "N3",
+  "topic": "food",
+  "topic_name_vi": "Ẩm thực & ăn uống",
+  "total_vocab": 17,
+  "total_questions": 34,
+  "vocab_list": [
+    {
+      "word": "食品",
+      "topic": "food",
+      "reading": "しょくひん",
+      "all_readings": [
+        "しょくひん"
+      ],
+      "meaning_vi": "thực phẩm",
+      "meaning_en": "food, food products, foodstuffs",
+      "example": {
+        "jp": "食品を冷蔵庫に入れてください。",
+        "vi": "Hãy cho thực phẩm vào tủ lạnh.",
+        "furigana": [
+          {
+            "text": "食品",
+            "reading": "しょくひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "冷蔵",
+            "reading": "れいぞう"
+          },
+          {
+            "text": "庫",
+            "reading": "こ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入れ",
+            "reading": "いれ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "食事",
+      "topic": "food",
+      "reading": "しょくじ",
+      "all_readings": [
+        "しょくじ"
+      ],
+      "meaning_vi": "bữa ăn",
+      "meaning_en": "meal, dinner",
+      "example": {
+        "jp": "食事の準備をします。",
+        "vi": "Tôi sẽ chuẩn bị bữa ăn.",
+        "furigana": [
+          {
+            "text": "食事",
+            "reading": "しょくじ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "朝食",
+      "topic": "food",
+      "reading": "ちょうしょく",
+      "all_readings": [
+        "ちょうしょく",
+        "あさげ",
+        "あさけ"
+      ],
+      "meaning_vi": "bữa sáng",
+      "meaning_en": "breakfast",
+      "example": {
+        "jp": "朝食はパンとコーヒーです。",
+        "vi": "Bữa sáng là bánh mì và cà phê.",
+        "furigana": [
+          {
+            "text": "朝食",
+            "reading": "ちょうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "パン",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "コーヒー",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "昼食",
+      "topic": "food",
+      "reading": "ちゅうしょく",
+      "all_readings": [
+        "ちゅうしょく",
+        "ちゅうじき",
+        "ひるげ"
+      ],
+      "meaning_vi": "bữa trưa",
+      "meaning_en": "lunch, midday meal",
+      "example": {
+        "jp": "昼食は会社の食堂で食べます。",
+        "vi": "Tôi ăn trưa ở căng tin công ty.",
+        "furigana": [
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "夕食",
+      "topic": "food",
+      "reading": "ゆうしょく",
+      "all_readings": [
+        "ゆうしょく"
+      ],
+      "meaning_vi": "bữa tối",
+      "meaning_en": "evening meal, dinner",
+      "example": {
+        "jp": "夕食は家族と食べます。",
+        "vi": "Tôi ăn tối cùng gia đình.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "食堂",
+      "topic": "food",
+      "reading": "しょくどう",
+      "all_readings": [
+        "しょくどう"
+      ],
+      "meaning_vi": "nhà ăn",
+      "meaning_en": "dining room, dining hall, cafeteria",
+      "example": {
+        "jp": "学校の食堂で昼食を食べます。",
+        "vi": "Tôi ăn trưa ở căng tin trường.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "食卓",
+      "topic": "food",
+      "reading": "しょくたく",
+      "all_readings": [
+        "しょくたく"
+      ],
+      "meaning_vi": "bàn ăn",
+      "meaning_en": "dining table",
+      "example": {
+        "jp": "食卓に料理を並べました。",
+        "vi": "Tôi đã bày món ăn lên bàn.",
+        "furigana": [
+          {
+            "text": "食卓",
+            "reading": "しょくたく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "並べ",
+            "reading": "ならべ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "料理",
+      "topic": "food",
+      "reading": "りょうり",
+      "all_readings": [
+        "りょうり"
+      ],
+      "meaning_vi": "món ăn, nấu ăn",
+      "meaning_en": "cooking, cookery, cuisine",
+      "example": {
+        "jp": "母の料理が一番おいしい。",
+        "vi": "Món mẹ nấu ngon nhất.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "おいしい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "和食",
+      "topic": "food",
+      "reading": "わしょく",
+      "all_readings": [
+        "わしょく"
+      ],
+      "meaning_vi": "món Nhật",
+      "meaning_en": "Japanese food, Japanese-style meal, Japanese cuisine",
+      "example": {
+        "jp": "和食が大好きです。",
+        "vi": "Tôi rất thích món Nhật.",
+        "furigana": [
+          {
+            "text": "和食",
+            "reading": "わしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大好き",
+            "reading": "だいすき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "洋食",
+      "topic": "food",
+      "reading": "ようしょく",
+      "all_readings": [
+        "ようしょく"
+      ],
+      "meaning_vi": "món Tây",
+      "meaning_en": "Western cooking, Western-style meal, Western-style food",
+      "example": {
+        "jp": "今日は洋食が食べたい。",
+        "vi": "Hôm nay tôi muốn ăn món Tây.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "洋食",
+            "reading": "ようしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "定食",
+      "topic": "food",
+      "reading": "ていしょく",
+      "all_readings": [
+        "ていしょく"
+      ],
+      "meaning_vi": "cơm phần",
+      "meaning_en": "set meal, special (of the day)",
+      "example": {
+        "jp": "魚定食をください。",
+        "vi": "Cho tôi cơm phần cá.",
+        "furigana": [
+          {
+            "text": "魚",
+            "reading": "さかな"
+          },
+          {
+            "text": "定食",
+            "reading": "ていしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "飲料",
+      "topic": "food",
+      "reading": "いんりょう",
+      "all_readings": [
+        "いんりょう"
+      ],
+      "meaning_vi": "đồ uống",
+      "meaning_en": "beverage, drink",
+      "example": {
+        "jp": "飲料はあちらにあります。",
+        "vi": "Đồ uống ở đằng kia.",
+        "furigana": [
+          {
+            "text": "飲料",
+            "reading": "いんりょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "あちら",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "飲食",
+      "topic": "food",
+      "reading": "いんしょく",
+      "all_readings": [
+        "いんしょく",
+        "おんじき"
+      ],
+      "meaning_vi": "ăn uống",
+      "meaning_en": "food and drink, eating and drinking",
+      "example": {
+        "jp": "車内での飲食はご遠慮ください。",
+        "vi": "Vui lòng không ăn uống trong xe.",
+        "furigana": [
+          {
+            "text": "車内",
+            "reading": "しゃない"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "飲食",
+            "reading": "いんしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "満腹",
+      "topic": "food",
+      "reading": "まんぷく",
+      "all_readings": [
+        "まんぷく"
+      ],
+      "meaning_vi": "no bụng",
+      "meaning_en": "full stomach, filling one's stomach, eating one's fill",
+      "example": {
+        "jp": "お腹いっぱい、満腹です。",
+        "vi": "Tôi no rồi, no căng bụng.",
+        "furigana": [
+          {
+            "text": "お腹",
+            "reading": "おなか"
+          },
+          {
+            "text": "いっぱい",
+            "reading": ""
+          },
+          {
+            "text": "、",
+            "reading": ""
+          },
+          {
+            "text": "満腹",
+            "reading": "まんぷく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "空腹",
+      "topic": "food",
+      "reading": "くうふく",
+      "all_readings": [
+        "くうふく"
+      ],
+      "meaning_vi": "đói bụng",
+      "meaning_en": "empty stomach, hunger",
+      "example": {
+        "jp": "空腹で力が出ません。",
+        "vi": "Đói quá tôi không còn sức.",
+        "furigana": [
+          {
+            "text": "空腹",
+            "reading": "くうふく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "力",
+            "reading": "ちから"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "材料",
+      "topic": "food",
+      "reading": "ざいりょう",
+      "all_readings": [
+        "ざいりょう"
+      ],
+      "meaning_vi": "nguyên liệu",
+      "meaning_en": "ingredients, material",
+      "example": {
+        "jp": "料理の材料を買います。",
+        "vi": "Tôi mua nguyên liệu nấu ăn.",
+        "furigana": [
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "材料",
+            "reading": "ざいりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "word": "美味",
+      "topic": "food",
+      "reading": "びみ",
+      "all_readings": [
+        "びみ"
+      ],
+      "meaning_vi": "ngon",
+      "meaning_en": "good flavor, good flavour, delicacy",
+      "example": {
+        "jp": "とても美味しい料理です。",
+        "vi": "Món ăn rất ngon.",
+        "furigana": [
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "美味しい",
+            "reading": "おいしい"
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1075,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「食品」đọc là gì?",
+      "prompt": "食品",
+      "options": [
+        "ごぜん",
+        "しょくひん",
+        "べんきょう",
+        "せいひん"
+      ],
+      "answer": "しょくひん",
+      "answer_index": 1,
+      "explanation": "Nghĩa: thực phẩm",
+      "example": {
+        "jp": "食品を冷蔵庫に入れてください。",
+        "vi": "Hãy cho thực phẩm vào tủ lạnh.",
+        "furigana": [
+          {
+            "text": "食品",
+            "reading": "しょくひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "冷蔵",
+            "reading": "れいぞう"
+          },
+          {
+            "text": "庫",
+            "reading": "こ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入れ",
+            "reading": "いれ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1076,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「食品」có nghĩa là gì?",
+      "prompt": "食品",
+      "options": [
+        "món Nhật",
+        "thực phẩm",
+        "bàn ăn",
+        "ăn uống"
+      ],
+      "answer": "thực phẩm",
+      "answer_index": 1,
+      "explanation": "Cách đọc: しょくひん",
+      "example": {
+        "jp": "食品を冷蔵庫に入れてください。",
+        "vi": "Hãy cho thực phẩm vào tủ lạnh.",
+        "furigana": [
+          {
+            "text": "食品",
+            "reading": "しょくひん"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "冷蔵",
+            "reading": "れいぞう"
+          },
+          {
+            "text": "庫",
+            "reading": "こ"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "入れ",
+            "reading": "いれ"
+          },
+          {
+            "text": "て",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1091,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「食事」đọc là gì?",
+      "prompt": "食事",
+      "options": [
+        "いどう",
+        "しんや",
+        "しょくじ",
+        "がっこう"
+      ],
+      "answer": "しょくじ",
+      "answer_index": 2,
+      "explanation": "Nghĩa: bữa ăn",
+      "example": {
+        "jp": "食事の準備をします。",
+        "vi": "Tôi sẽ chuẩn bị bữa ăn.",
+        "furigana": [
+          {
+            "text": "食事",
+            "reading": "しょくじ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1092,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「食事」có nghĩa là gì?",
+      "prompt": "食事",
+      "options": [
+        "bữa ăn",
+        "thực phẩm",
+        "bữa tối",
+        "cơm phần"
+      ],
+      "answer": "bữa ăn",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しょくじ",
+      "example": {
+        "jp": "食事の準備をします。",
+        "vi": "Tôi sẽ chuẩn bị bữa ăn.",
+        "furigana": [
+          {
+            "text": "食事",
+            "reading": "しょくじ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "準備",
+            "reading": "じゅんび"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "し",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1093,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「朝食」đọc là gì?",
+      "prompt": "朝食",
+      "options": [
+        "ちょうしょく",
+        "つゆ",
+        "かいけつ",
+        "じてんしゃ"
+      ],
+      "answer": "ちょうしょく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: bữa sáng",
+      "example": {
+        "jp": "朝食はパンとコーヒーです。",
+        "vi": "Bữa sáng là bánh mì và cà phê.",
+        "furigana": [
+          {
+            "text": "朝食",
+            "reading": "ちょうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "パン",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "コーヒー",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1094,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「朝食」có nghĩa là gì?",
+      "prompt": "朝食",
+      "options": [
+        "bữa sáng",
+        "cơm phần",
+        "bữa trưa",
+        "no bụng"
+      ],
+      "answer": "bữa sáng",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ちょうしょく",
+      "example": {
+        "jp": "朝食はパンとコーヒーです。",
+        "vi": "Bữa sáng là bánh mì và cà phê.",
+        "furigana": [
+          {
+            "text": "朝食",
+            "reading": "ちょうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "パン",
+            "reading": ""
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "コーヒー",
+            "reading": ""
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1095,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「昼食」đọc là gì?",
+      "prompt": "昼食",
+      "options": [
+        "しんや",
+        "ちゅうしょく",
+        "いしき",
+        "じどうしゃ"
+      ],
+      "answer": "ちゅうしょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bữa trưa",
+      "example": {
+        "jp": "昼食は会社の食堂で食べます。",
+        "vi": "Tôi ăn trưa ở căng tin công ty.",
+        "furigana": [
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1096,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「昼食」có nghĩa là gì?",
+      "prompt": "昼食",
+      "options": [
+        "bữa trưa",
+        "món Nhật",
+        "ăn uống",
+        "đói bụng"
+      ],
+      "answer": "bữa trưa",
+      "answer_index": 0,
+      "explanation": "Cách đọc: ちゅうしょく",
+      "example": {
+        "jp": "昼食は会社の食堂で食べます。",
+        "vi": "Tôi ăn trưa ở căng tin công ty.",
+        "furigana": [
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "会社",
+            "reading": "かいしゃ"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1097,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「夕食」đọc là gì?",
+      "prompt": "夕食",
+      "options": [
+        "ちゅうこ",
+        "びみ",
+        "ゆうしょく",
+        "ゆうき"
+      ],
+      "answer": "ゆうしょく",
+      "answer_index": 2,
+      "explanation": "Nghĩa: bữa tối",
+      "example": {
+        "jp": "夕食は家族と食べます。",
+        "vi": "Tôi ăn tối cùng gia đình.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1098,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「夕食」có nghĩa là gì?",
+      "prompt": "夕食",
+      "options": [
+        "món Tây",
+        "nguyên liệu",
+        "thực phẩm",
+        "bữa tối"
+      ],
+      "answer": "bữa tối",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ゆうしょく",
+      "example": {
+        "jp": "夕食は家族と食べます。",
+        "vi": "Tôi ăn tối cùng gia đình.",
+        "furigana": [
+          {
+            "text": "夕食",
+            "reading": "ゆうしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "家族",
+            "reading": "かぞく"
+          },
+          {
+            "text": "と",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1099,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「食堂」đọc là gì?",
+      "prompt": "食堂",
+      "options": [
+        "しょくどう",
+        "かんりょう",
+        "せつび",
+        "ほうほう"
+      ],
+      "answer": "しょくどう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: nhà ăn",
+      "example": {
+        "jp": "学校の食堂で昼食を食べます。",
+        "vi": "Tôi ăn trưa ở căng tin trường.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1100,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「食堂」có nghĩa là gì?",
+      "prompt": "食堂",
+      "options": [
+        "nhà ăn",
+        "món Tây",
+        "bữa trưa",
+        "đói bụng"
+      ],
+      "answer": "nhà ăn",
+      "answer_index": 0,
+      "explanation": "Cách đọc: しょくどう",
+      "example": {
+        "jp": "学校の食堂で昼食を食べます。",
+        "vi": "Tôi ăn trưa ở căng tin trường.",
+        "furigana": [
+          {
+            "text": "学校",
+            "reading": "がっこう"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "食堂",
+            "reading": "しょくどう"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "昼食",
+            "reading": "ちゅうしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1101,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「食卓」đọc là gì?",
+      "prompt": "食卓",
+      "options": [
+        "ゆうりょう",
+        "しょくたく",
+        "にせもの",
+        "ひじょうぐち"
+      ],
+      "answer": "しょくたく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: bàn ăn",
+      "example": {
+        "jp": "食卓に料理を並べました。",
+        "vi": "Tôi đã bày món ăn lên bàn.",
+        "furigana": [
+          {
+            "text": "食卓",
+            "reading": "しょくたく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "並べ",
+            "reading": "ならべ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1102,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「食卓」có nghĩa là gì?",
+      "prompt": "食卓",
+      "options": [
+        "món Nhật",
+        "nhà ăn",
+        "bàn ăn",
+        "bữa sáng"
+      ],
+      "answer": "bàn ăn",
+      "answer_index": 2,
+      "explanation": "Cách đọc: しょくたく",
+      "example": {
+        "jp": "食卓に料理を並べました。",
+        "vi": "Tôi đã bày món ăn lên bàn.",
+        "furigana": [
+          {
+            "text": "食卓",
+            "reading": "しょくたく"
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "並べ",
+            "reading": "ならべ"
+          },
+          {
+            "text": "まし",
+            "reading": ""
+          },
+          {
+            "text": "た",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1103,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「料理」đọc là gì?",
+      "prompt": "料理",
+      "options": [
+        "せいふ",
+        "りょうり",
+        "まいにち",
+        "へんしん"
+      ],
+      "answer": "りょうり",
+      "answer_index": 1,
+      "explanation": "Nghĩa: món ăn, nấu ăn",
+      "example": {
+        "jp": "母の料理が一番おいしい。",
+        "vi": "Món mẹ nấu ngon nhất.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "おいしい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1104,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「料理」có nghĩa là gì?",
+      "prompt": "料理",
+      "options": [
+        "món ăn, nấu ăn",
+        "cơm phần",
+        "bữa tối",
+        "món Tây"
+      ],
+      "answer": "món ăn, nấu ăn",
+      "answer_index": 0,
+      "explanation": "Cách đọc: りょうり",
+      "example": {
+        "jp": "母の料理が一番おいしい。",
+        "vi": "Món mẹ nấu ngon nhất.",
+        "furigana": [
+          {
+            "text": "母",
+            "reading": "はは"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "一番",
+            "reading": "いちばん"
+          },
+          {
+            "text": "おいしい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1105,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「和食」đọc là gì?",
+      "prompt": "和食",
+      "options": [
+        "つゆ",
+        "わしょく",
+        "いし",
+        "かせん"
+      ],
+      "answer": "わしょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: món Nhật",
+      "example": {
+        "jp": "和食が大好きです。",
+        "vi": "Tôi rất thích món Nhật.",
+        "furigana": [
+          {
+            "text": "和食",
+            "reading": "わしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大好き",
+            "reading": "だいすき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1106,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「和食」có nghĩa là gì?",
+      "prompt": "和食",
+      "options": [
+        "bữa trưa",
+        "ngon",
+        "món Nhật",
+        "món Tây"
+      ],
+      "answer": "món Nhật",
+      "answer_index": 2,
+      "explanation": "Cách đọc: わしょく",
+      "example": {
+        "jp": "和食が大好きです。",
+        "vi": "Tôi rất thích món Nhật.",
+        "furigana": [
+          {
+            "text": "和食",
+            "reading": "わしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "大好き",
+            "reading": "だいすき"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1107,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「洋食」đọc là gì?",
+      "prompt": "洋食",
+      "options": [
+        "ようしょく",
+        "せいかい",
+        "いけん",
+        "けんさ"
+      ],
+      "answer": "ようしょく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: món Tây",
+      "example": {
+        "jp": "今日は洋食が食べたい。",
+        "vi": "Hôm nay tôi muốn ăn món Tây.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "洋食",
+            "reading": "ようしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1108,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「洋食」có nghĩa là gì?",
+      "prompt": "洋食",
+      "options": [
+        "ngon",
+        "nhà ăn",
+        "cơm phần",
+        "món Tây"
+      ],
+      "answer": "món Tây",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ようしょく",
+      "example": {
+        "jp": "今日は洋食が食べたい。",
+        "vi": "Hôm nay tôi muốn ăn món Tây.",
+        "furigana": [
+          {
+            "text": "今日",
+            "reading": "きょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "洋食",
+            "reading": "ようしょく"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "食べ",
+            "reading": "たべ"
+          },
+          {
+            "text": "たい",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1109,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「定食」đọc là gì?",
+      "prompt": "定食",
+      "options": [
+        "しけん",
+        "ていしょく",
+        "めんきょ",
+        "きょねん"
+      ],
+      "answer": "ていしょく",
+      "answer_index": 1,
+      "explanation": "Nghĩa: cơm phần",
+      "example": {
+        "jp": "魚定食をください。",
+        "vi": "Cho tôi cơm phần cá.",
+        "furigana": [
+          {
+            "text": "魚",
+            "reading": "さかな"
+          },
+          {
+            "text": "定食",
+            "reading": "ていしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1110,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「定食」có nghĩa là gì?",
+      "prompt": "定食",
+      "options": [
+        "bữa sáng",
+        "cơm phần",
+        "nguyên liệu",
+        "bàn ăn"
+      ],
+      "answer": "cơm phần",
+      "answer_index": 1,
+      "explanation": "Cách đọc: ていしょく",
+      "example": {
+        "jp": "魚定食をください。",
+        "vi": "Cho tôi cơm phần cá.",
+        "furigana": [
+          {
+            "text": "魚",
+            "reading": "さかな"
+          },
+          {
+            "text": "定食",
+            "reading": "ていしょく"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1111,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「飲料」đọc là gì?",
+      "prompt": "飲料",
+      "options": [
+        "いんりょう",
+        "かいがい",
+        "せきゆ",
+        "せいふ"
+      ],
+      "answer": "いんりょう",
+      "answer_index": 0,
+      "explanation": "Nghĩa: đồ uống",
+      "example": {
+        "jp": "飲料はあちらにあります。",
+        "vi": "Đồ uống ở đằng kia.",
+        "furigana": [
+          {
+            "text": "飲料",
+            "reading": "いんりょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "あちら",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1112,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「飲料」có nghĩa là gì?",
+      "prompt": "飲料",
+      "options": [
+        "đồ uống",
+        "món Tây",
+        "bữa sáng",
+        "nguyên liệu"
+      ],
+      "answer": "đồ uống",
+      "answer_index": 0,
+      "explanation": "Cách đọc: いんりょう",
+      "example": {
+        "jp": "飲料はあちらにあります。",
+        "vi": "Đồ uống ở đằng kia.",
+        "furigana": [
+          {
+            "text": "飲料",
+            "reading": "いんりょう"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "あちら",
+            "reading": ""
+          },
+          {
+            "text": "に",
+            "reading": ""
+          },
+          {
+            "text": "あり",
+            "reading": ""
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1113,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「飲食」đọc là gì?",
+      "prompt": "飲食",
+      "options": [
+        "せんそう",
+        "よきん",
+        "かいわりょく",
+        "いんしょく"
+      ],
+      "answer": "いんしょく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ăn uống",
+      "example": {
+        "jp": "車内での飲食はご遠慮ください。",
+        "vi": "Vui lòng không ăn uống trong xe.",
+        "furigana": [
+          {
+            "text": "車内",
+            "reading": "しゃない"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "飲食",
+            "reading": "いんしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1114,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「飲食」có nghĩa là gì?",
+      "prompt": "飲食",
+      "options": [
+        "món ăn, nấu ăn",
+        "ăn uống",
+        "bữa sáng",
+        "đói bụng"
+      ],
+      "answer": "ăn uống",
+      "answer_index": 1,
+      "explanation": "Cách đọc: いんしょく",
+      "example": {
+        "jp": "車内での飲食はご遠慮ください。",
+        "vi": "Vui lòng không ăn uống trong xe.",
+        "furigana": [
+          {
+            "text": "車内",
+            "reading": "しゃない"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "飲食",
+            "reading": "いんしょく"
+          },
+          {
+            "text": "は",
+            "reading": ""
+          },
+          {
+            "text": "ご",
+            "reading": ""
+          },
+          {
+            "text": "遠慮",
+            "reading": "えんりょ"
+          },
+          {
+            "text": "ください",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1117,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「満腹」đọc là gì?",
+      "prompt": "満腹",
+      "options": [
+        "まんぷく",
+        "しんめんもく",
+        "ぶひん",
+        "とうあん"
+      ],
+      "answer": "まんぷく",
+      "answer_index": 0,
+      "explanation": "Nghĩa: no bụng",
+      "example": {
+        "jp": "お腹いっぱい、満腹です。",
+        "vi": "Tôi no rồi, no căng bụng.",
+        "furigana": [
+          {
+            "text": "お腹",
+            "reading": "おなか"
+          },
+          {
+            "text": "いっぱい",
+            "reading": ""
+          },
+          {
+            "text": "、",
+            "reading": ""
+          },
+          {
+            "text": "満腹",
+            "reading": "まんぷく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1118,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「満腹」có nghĩa là gì?",
+      "prompt": "満腹",
+      "options": [
+        "đồ uống",
+        "no bụng",
+        "đói bụng",
+        "ăn uống"
+      ],
+      "answer": "no bụng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: まんぷく",
+      "example": {
+        "jp": "お腹いっぱい、満腹です。",
+        "vi": "Tôi no rồi, no căng bụng.",
+        "furigana": [
+          {
+            "text": "お腹",
+            "reading": "おなか"
+          },
+          {
+            "text": "いっぱい",
+            "reading": ""
+          },
+          {
+            "text": "、",
+            "reading": ""
+          },
+          {
+            "text": "満腹",
+            "reading": "まんぷく"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1119,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「空腹」đọc là gì?",
+      "prompt": "空腹",
+      "options": [
+        "けいろ",
+        "げいのうじん",
+        "だいじ",
+        "くうふく"
+      ],
+      "answer": "くうふく",
+      "answer_index": 3,
+      "explanation": "Nghĩa: đói bụng",
+      "example": {
+        "jp": "空腹で力が出ません。",
+        "vi": "Đói quá tôi không còn sức.",
+        "furigana": [
+          {
+            "text": "空腹",
+            "reading": "くうふく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "力",
+            "reading": "ちから"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1120,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「空腹」có nghĩa là gì?",
+      "prompt": "空腹",
+      "options": [
+        "bàn ăn",
+        "đói bụng",
+        "món ăn, nấu ăn",
+        "nhà ăn"
+      ],
+      "answer": "đói bụng",
+      "answer_index": 1,
+      "explanation": "Cách đọc: くうふく",
+      "example": {
+        "jp": "空腹で力が出ません。",
+        "vi": "Đói quá tôi không còn sức.",
+        "furigana": [
+          {
+            "text": "空腹",
+            "reading": "くうふく"
+          },
+          {
+            "text": "で",
+            "reading": ""
+          },
+          {
+            "text": "力",
+            "reading": "ちから"
+          },
+          {
+            "text": "が",
+            "reading": ""
+          },
+          {
+            "text": "出",
+            "reading": "で"
+          },
+          {
+            "text": "ませ",
+            "reading": ""
+          },
+          {
+            "text": "ん",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1563,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「材料」đọc là gì?",
+      "prompt": "材料",
+      "options": [
+        "きょうどう",
+        "しょうかい",
+        "ほうこく",
+        "ざいりょう"
+      ],
+      "answer": "ざいりょう",
+      "answer_index": 3,
+      "explanation": "Nghĩa: nguyên liệu",
+      "example": {
+        "jp": "料理の材料を買います。",
+        "vi": "Tôi mua nguyên liệu nấu ăn.",
+        "furigana": [
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "材料",
+            "reading": "ざいりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1564,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「材料」có nghĩa là gì?",
+      "prompt": "材料",
+      "options": [
+        "bữa tối",
+        "bàn ăn",
+        "ngon",
+        "nguyên liệu"
+      ],
+      "answer": "nguyên liệu",
+      "answer_index": 3,
+      "explanation": "Cách đọc: ざいりょう",
+      "example": {
+        "jp": "料理の材料を買います。",
+        "vi": "Tôi mua nguyên liệu nấu ăn.",
+        "furigana": [
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "の",
+            "reading": ""
+          },
+          {
+            "text": "材料",
+            "reading": "ざいりょう"
+          },
+          {
+            "text": "を",
+            "reading": ""
+          },
+          {
+            "text": "買い",
+            "reading": "かい"
+          },
+          {
+            "text": "ます",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1621,
+      "category": "vocab",
+      "type": "reading",
+      "topic": "food",
+      "question": "「美味」đọc là gì?",
+      "prompt": "美味",
+      "options": [
+        "あんぜん",
+        "しんぶん",
+        "ようしょく",
+        "びみ"
+      ],
+      "answer": "びみ",
+      "answer_index": 3,
+      "explanation": "Nghĩa: ngon",
+      "example": {
+        "jp": "とても美味しい料理です。",
+        "vi": "Món ăn rất ngon.",
+        "furigana": [
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "美味しい",
+            "reading": "おいしい"
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 1622,
+      "category": "vocab",
+      "type": "meaning",
+      "topic": "food",
+      "question": "「美味」có nghĩa là gì?",
+      "prompt": "美味",
+      "options": [
+        "nhà ăn",
+        "bữa ăn",
+        "bữa sáng",
+        "ngon"
+      ],
+      "answer": "ngon",
+      "answer_index": 3,
+      "explanation": "Cách đọc: びみ",
+      "example": {
+        "jp": "とても美味しい料理です。",
+        "vi": "Món ăn rất ngon.",
+        "furigana": [
+          {
+            "text": "とても",
+            "reading": ""
+          },
+          {
+            "text": "美味しい",
+            "reading": "おいしい"
+          },
+          {
+            "text": "料理",
+            "reading": "りょうり"
+          },
+          {
+            "text": "です",
+            "reading": ""
+          },
+          {
+            "text": "。",
+            "reading": ""
+          }
+        ]
+      }
+    }
+  ]
+}
