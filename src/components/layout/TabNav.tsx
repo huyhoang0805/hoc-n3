@@ -4,6 +4,8 @@ import { cn } from '@/lib/utils';
 import { getItemsByLevel, getLevelMeta } from '@/data/grammar';
 import { urlToLevel } from '@/types';
 import { KANJI_LIST } from '@/data/kanji';
+import { COMPOUND_WORDS, compoundKey } from '@/data/compounds';
+import { FOCUS_GRAMMAR, FOCUS_PARTICLES, focusKey } from '@/data/n3focus';
 import { useAppStore } from '@/store/useAppStore';
 
 const levelColors: Record<string, string> = {
@@ -23,8 +25,15 @@ export function TabNav() {
   const isReading = pathname.startsWith('/reading');
   const isTest = pathname.startsWith('/test');
   const isMinna = pathname.startsWith('/minna');
+  const isVocab = pathname.startsWith('/vocab');
+  const isN3Focus = pathname.startsWith('/n3');
 
   const kanjiLearned = KANJI_LIST.filter(k => learnedItems.includes(k.id)).length;
+  const compoundLearned = COMPOUND_WORDS.filter(w => learnedItems.includes(compoundKey(w.id))).length;
+  const focusTotal = FOCUS_GRAMMAR.length + FOCUS_PARTICLES.length;
+  const focusLearned =
+    FOCUS_GRAMMAR.filter(g => learnedItems.includes(focusKey(g.id))).length +
+    FOCUS_PARTICLES.filter(p => learnedItems.includes(focusKey(p.id))).length;
 
   return (
     <div className="sticky top-16 z-40 border-b border-slate-700 bg-slate-900/95 backdrop-blur">
@@ -97,6 +106,88 @@ export function TabNav() {
                 )}
               >
                 ⚡ Quiz Kanji
+              </Link>
+            </>
+          )}
+
+          {/* Từ ghép (熟語) tab */}
+          <Link
+            to={'/vocab/' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isVocab
+                ? 'text-amber-400 border-amber-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>🈴</span>
+            <span>Từ ghép</span>
+            <span className="text-xs text-slate-500">{compoundLearned}/{COMPOUND_WORDS.length}</span>
+          </Link>
+
+          {isVocab && (
+            <Link
+              to={'/vocab/quiz' as any}
+              className={cn(
+                'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                pathname === '/vocab/quiz'
+                  ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                  : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+              )}
+            >
+              ⚡ Quiz
+            </Link>
+          )}
+
+          {/* Trọng tâm N3 tab */}
+          <Link
+            to={'/n3/grammar' as any}
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isN3Focus
+                ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>🎯</span>
+            <span>Trọng tâm N3</span>
+            <span className="text-xs text-slate-500">{focusLearned}/{focusTotal}</span>
+          </Link>
+
+          {isN3Focus && (
+            <>
+              <Link
+                to={'/n3/grammar' as any}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                  pathname === '/n3/grammar'
+                    ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
+                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                )}
+              >
+                📘 Ngữ pháp
+              </Link>
+              <Link
+                to={'/n3/particles' as any}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                  pathname === '/n3/particles'
+                    ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
+                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                )}
+              >
+                🧩 Trợ từ
+              </Link>
+              <Link
+                to={'/n3/quiz' as any}
+                className={cn(
+                  'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                  pathname === '/n3/quiz'
+                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                )}
+              >
+                ⚡ Quiz
               </Link>
             </>
           )}

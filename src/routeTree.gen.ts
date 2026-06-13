@@ -12,13 +12,19 @@
 
 import { Route as rootRoute } from './routes/__root'
 import { Route as IndexImport } from './routes/index'
+import { Route as VocabIndexImport } from './routes/vocab/index'
 import { Route as TestIndexImport } from './routes/test/index'
 import { Route as ReadingIndexImport } from './routes/reading/index'
 import { Route as QuizIndexImport } from './routes/quiz/index'
+import { Route as N3IndexImport } from './routes/n3/index'
 import { Route as MinnaIndexImport } from './routes/minna/index'
 import { Route as KanjiIndexImport } from './routes/kanji/index'
 import { Route as GrammarIndexImport } from './routes/grammar/index'
+import { Route as VocabQuizImport } from './routes/vocab/quiz'
 import { Route as TestTestIdImport } from './routes/test/$testId'
+import { Route as N3QuizImport } from './routes/n3/quiz'
+import { Route as N3ParticlesImport } from './routes/n3/particles'
+import { Route as N3GrammarImport } from './routes/n3/grammar'
 import { Route as MinnaKanjiImport } from './routes/minna/kanji'
 import { Route as MinnaLessonIdImport } from './routes/minna/$lessonId'
 import { Route as KanjiQuizImport } from './routes/kanji/quiz'
@@ -30,6 +36,11 @@ import { Route as GrammarLevelImport } from './routes/grammar/$level'
 
 const IndexRoute = IndexImport.update({
   path: '/',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const VocabIndexRoute = VocabIndexImport.update({
+  path: '/vocab/',
   getParentRoute: () => rootRoute,
 } as any)
 
@@ -48,6 +59,11 @@ const QuizIndexRoute = QuizIndexImport.update({
   getParentRoute: () => rootRoute,
 } as any)
 
+const N3IndexRoute = N3IndexImport.update({
+  path: '/n3/',
+  getParentRoute: () => rootRoute,
+} as any)
+
 const MinnaIndexRoute = MinnaIndexImport.update({
   path: '/minna/',
   getParentRoute: () => rootRoute,
@@ -63,8 +79,28 @@ const GrammarIndexRoute = GrammarIndexImport.update({
   getParentRoute: () => rootRoute,
 } as any)
 
+const VocabQuizRoute = VocabQuizImport.update({
+  path: '/vocab/quiz',
+  getParentRoute: () => rootRoute,
+} as any)
+
 const TestTestIdRoute = TestTestIdImport.update({
   path: '/test/$testId',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const N3QuizRoute = N3QuizImport.update({
+  path: '/n3/quiz',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const N3ParticlesRoute = N3ParticlesImport.update({
+  path: '/n3/particles',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const N3GrammarRoute = N3GrammarImport.update({
+  path: '/n3/grammar',
   getParentRoute: () => rootRoute,
 } as any)
 
@@ -130,8 +166,24 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MinnaKanjiImport
       parentRoute: typeof rootRoute
     }
+    '/n3/grammar': {
+      preLoaderRoute: typeof N3GrammarImport
+      parentRoute: typeof rootRoute
+    }
+    '/n3/particles': {
+      preLoaderRoute: typeof N3ParticlesImport
+      parentRoute: typeof rootRoute
+    }
+    '/n3/quiz': {
+      preLoaderRoute: typeof N3QuizImport
+      parentRoute: typeof rootRoute
+    }
     '/test/$testId': {
       preLoaderRoute: typeof TestTestIdImport
+      parentRoute: typeof rootRoute
+    }
+    '/vocab/quiz': {
+      preLoaderRoute: typeof VocabQuizImport
       parentRoute: typeof rootRoute
     }
     '/grammar/': {
@@ -146,6 +198,10 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MinnaIndexImport
       parentRoute: typeof rootRoute
     }
+    '/n3/': {
+      preLoaderRoute: typeof N3IndexImport
+      parentRoute: typeof rootRoute
+    }
     '/quiz/': {
       preLoaderRoute: typeof QuizIndexImport
       parentRoute: typeof rootRoute
@@ -156,6 +212,10 @@ declare module '@tanstack/react-router' {
     }
     '/test/': {
       preLoaderRoute: typeof TestIndexImport
+      parentRoute: typeof rootRoute
+    }
+    '/vocab/': {
+      preLoaderRoute: typeof VocabIndexImport
       parentRoute: typeof rootRoute
     }
   }
@@ -171,13 +231,19 @@ export const routeTree = rootRoute.addChildren([
   KanjiQuizRoute,
   MinnaLessonIdRoute,
   MinnaKanjiRoute,
+  N3GrammarRoute,
+  N3ParticlesRoute,
+  N3QuizRoute,
   TestTestIdRoute,
+  VocabQuizRoute,
   GrammarIndexRoute,
   KanjiIndexRoute,
   MinnaIndexRoute,
+  N3IndexRoute,
   QuizIndexRoute,
   ReadingIndexRoute,
   TestIndexRoute,
+  VocabIndexRoute,
 ])
 
 /* prettier-ignore-end */
