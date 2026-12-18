@@ -13,6 +13,32 @@ client-side, dữ liệu tĩnh, chạy ngay trên trình duyệt.
 - **Reading** — luyện đọc hiểu với đoạn văn + câu hỏi
 - **Test** — đề thi thử dạng JLPT, chấm điểm và xem kết quả
 
+## Khoá N3 theo bài + ôn tập lặp lại ngắt quãng
+
+Trang `/course` (mặc định khi mở app) học theo **Chương 1–9 × Bài 1–3**, mỗi bài gồm
+**Chữ Hán · Từ vựng · Ngữ pháp**:
+
+- **Flashcard có lịch ôn** (biến thể SM-2 giống Anki, xem `src/lib/srs.ts`): lật thẻ rồi
+  chấm Quên / Khó / Nhớ / Dễ, app tự hẹn ngày ôn tiếp theo dựa trên đường cong lãng quên.
+- **Luyện bài tập kiểu Duolingo**: trắc nghiệm, sắp xếp câu, nối từ. Câu sai được hỏi lại
+  ngay trong lượt, rồi đưa vào mục **Ôn câu sai** và quay lại theo lịch.
+- Tiến độ lưu trong `localStorage` (khoá `hoc-n3-srs`).
+
+### Nạp nội dung khoá học Dungmori (chỉ dùng cá nhân)
+
+Chưa nạp thì app chạy với 1 bài **dữ liệu mẫu tự soạn**. Để dùng nội dung khoá bạn đã mua:
+
+1. Mở https://dungmori.com/khoa-hoc/jlpt-n3 (đã đăng nhập) → DevTools → Console, dán toàn bộ
+   `scripts/dungmori-scraper.js`, Enter. Script tải chậm từng trang (~18 phút cho 9 chương)
+   và tải về `dungmori-n3-ch1.json` … `ch9.json` vào Downloads. Không lấy video, PDF.
+2. `npm run import:dungmori` → chuẩn hoá vào `src/data/dungmori/` (bản thô giữ ở
+   `data-private/`). Đổi định dạng sau này: `npm run import:dungmori -- --rebuild`.
+3. Khởi động lại `npm run dev`.
+
+> ⚠️ Nội dung khoá học thuộc bản quyền Dungmori. Hai thư mục trên đã nằm trong `.gitignore`;
+> **đừng commit và đừng deploy công khai** bản build có chứa dữ liệu này (bản deploy từ git
+> sẽ tự dùng dữ liệu mẫu). Việc tải hàng loạt có thể vi phạm điều khoản sử dụng của Dungmori.
+
 ## Tech stack
 
 | Layer | Công nghệ |
@@ -44,6 +70,8 @@ npm run build      # build production -> dist/
 npm run preview    # preview bản build
 npm run typecheck  # tsc -b, không emit
 npm run lint       # eslint
+npm test           # vitest (thuật toán SRS, chuẩn hoá dữ liệu)
+npm run import:dungmori  # nạp dữ liệu khoá học đã tải về
 ```
 
 ## Deploy

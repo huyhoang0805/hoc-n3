@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { Link, useRouterState } from '@tanstack/react-router';
+import { useSrsStore } from '@/store/useSrsStore';
+import { isDue } from '@/lib/srs';
 import { cn } from '@/lib/utils';
 import { getItemsByLevel, getLevelMeta } from '@/data/grammar';
 import { urlToLevel } from '@/types';
@@ -27,6 +29,15 @@ export function TabNav() {
   const isMinna = pathname.startsWith('/minna');
   const isVocab = pathname.startsWith('/vocab');
   const isN3Focus = pathname.startsWith('/n3');
+  const isCourse = pathname.startsWith('/course');
+
+  const srsItems = useSrsStore(s => s.items);
+  const courseDue = useMemo(() => {
+    const now = Date.now();
+    let n = 0;
+    for (const [key, state] of Object.entries(srsItems)) if (isDue(state, now) && key.startsWith('c:')) n++;
+    return n;
+  }, [srsItems]);
 
   const kanjiLearned = KANJI_LIST.filter(k => learnedItems.includes(k.id)).length;
   const compoundLearned = COMPOUND_WORDS.filter(w => learnedItems.includes(compoundKey(w.id))).length;
@@ -39,6 +50,39 @@ export function TabNav() {
     <div className="sticky top-16 z-40 border-b border-slate-700 bg-slate-900/95 backdrop-blur">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav className="flex gap-0.5 overflow-x-auto" style={{ scrollbarWidth: 'none' }}>
+          {/* Khoá N3 theo bài + ôn tập lặp lại ngắt quãng */}
+          <Link
+            to="/course"
+            className={cn(
+              'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
+              isCourse
+                ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+            )}
+          >
+            <span>📘</span>
+            <span>Khoá N3</span>
+            {courseDue > 0 && (
+              <span className="rounded-full bg-emerald-500/20 px-1.5 text-xs text-emerald-300">{courseDue}</span>
+            )}
+          </Link>
+          {isCourse && (
+            <Link
+              to="/course/review"
+              search={{ mode: 'cards' }}
+              className={cn(
+                'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                pathname === '/course/review'
+                  ? 'text-purple-400 border-purple-500 bg-slate-800/50'
+                  : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+              )}
+            >
+              🔁 Ôn tập
+            </Link>
+          )}
+
+          <div className="w-px bg-slate-700 my-2 mx-1" />
+
           {/* Grammar tabs */}
           {(['n5', 'n4', 'n3'] as const).map(level => {
             const isActive = pathname === `/grammar/${level}`;
