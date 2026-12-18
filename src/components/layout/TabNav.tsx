@@ -47,7 +47,7 @@ export function TabNav() {
     FOCUS_PARTICLES.filter(p => learnedItems.includes(focusKey(p.id))).length;
 
   return (
-    <div className="sticky top-16 z-40 border-b border-slate-700 bg-slate-900/95 backdrop-blur">
+    <div className="sticky top-16 z-40 border-b border-line bg-canvas/95 backdrop-blur">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav className="flex gap-0.5 overflow-x-auto" style={{ scrollbarWidth: 'none' }}>
           {/* Khoá N3 theo bài + ôn tập lặp lại ngắt quãng */}
@@ -56,14 +56,14 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isCourse
-                ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-primary border-primary bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>📘</span>
             <span>Khoá N3</span>
             {courseDue > 0 && (
-              <span className="rounded-full bg-emerald-500/20 px-1.5 text-xs text-emerald-300">{courseDue}</span>
+              <span className="rounded-full bg-good/15 px-1.5 text-xs font-semibold text-good">{courseDue}</span>
             )}
           </Link>
           {isCourse && (
@@ -73,15 +73,28 @@ export function TabNav() {
               className={cn(
                 'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                 pathname === '/course/review'
-                  ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                  : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                  ? 'text-primary border-primary bg-surface/60'
+                  : 'text-faint border-transparent hover:text-ink hover:border-faint'
               )}
             >
               🔁 Ôn tập
             </Link>
           )}
+          {isCourse && (
+            <Link
+              to="/course/study"
+              className={cn(
+                'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
+                pathname === '/course/study'
+                  ? 'text-primary border-primary bg-surface/60'
+                  : 'text-faint border-transparent hover:text-ink hover:border-faint'
+              )}
+            >
+              🧩 Tự chọn bài
+            </Link>
+          )}
 
-          <div className="w-px bg-slate-700 my-2 mx-1" />
+          <div className="w-px bg-line my-2 mx-1" />
 
           {/* Grammar tabs */}
           {(['n5', 'n4', 'n3'] as const).map(level => {
@@ -98,19 +111,19 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
                   isActive
-                    ? `${levelColors[level]} bg-slate-800/50`
-                    : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                    ? `${levelColors[level]} bg-surface/60`
+                    : 'text-muted border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 <span>{meta.badge}</span>
                 <span>{meta.label}</span>
-                <span className="text-xs text-slate-500">{learned}/{items.length}</span>
+                <span className="text-xs text-faint">{learned}/{items.length}</span>
               </Link>
             );
           })}
 
           {/* Divider */}
-          <div className="w-px bg-slate-700 my-2 mx-1" />
+          <div className="w-px bg-line my-2 mx-1" />
 
           {/* Kanji tab */}
           <Link
@@ -118,13 +131,13 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isKanji
-                ? 'text-yellow-400 border-yellow-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-yellow-400 border-yellow-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>🈳</span>
             <span>Kanji</span>
-            <span className="text-xs text-slate-500">{kanjiLearned}/{KANJI_LIST.length}</span>
+            <span className="text-xs text-faint">{kanjiLearned}/{KANJI_LIST.length}</span>
           </Link>
 
           {isKanji && (
@@ -134,8 +147,8 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                   pathname === '/kanji/flashcard'
-                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                    ? 'text-purple-400 border-purple-500 bg-surface/60'
+                    : 'text-faint border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 🃏 Flashcard
@@ -145,8 +158,8 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                   pathname === '/kanji/quiz'
-                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                    ? 'text-purple-400 border-purple-500 bg-surface/60'
+                    : 'text-faint border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 ⚡ Quiz Kanji
@@ -160,13 +173,13 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isVocab
-                ? 'text-amber-400 border-amber-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-amber-400 border-amber-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>🈴</span>
             <span>Từ ghép</span>
-            <span className="text-xs text-slate-500">{compoundLearned}/{COMPOUND_WORDS.length}</span>
+            <span className="text-xs text-faint">{compoundLearned}/{COMPOUND_WORDS.length}</span>
           </Link>
 
           {isVocab && (
@@ -175,8 +188,8 @@ export function TabNav() {
               className={cn(
                 'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                 pathname === '/vocab/quiz'
-                  ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                  : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                  ? 'text-purple-400 border-purple-500 bg-surface/60'
+                  : 'text-faint border-transparent hover:text-ink hover:border-faint'
               )}
             >
               ⚡ Quiz
@@ -189,13 +202,13 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isN3Focus
-                ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-emerald-400 border-emerald-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>🎯</span>
             <span>Trọng tâm N3</span>
-            <span className="text-xs text-slate-500">{focusLearned}/{focusTotal}</span>
+            <span className="text-xs text-faint">{focusLearned}/{focusTotal}</span>
           </Link>
 
           {isN3Focus && (
@@ -205,8 +218,8 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                   pathname === '/n3/grammar'
-                    ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
-                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                    ? 'text-emerald-400 border-emerald-500 bg-surface/60'
+                    : 'text-faint border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 📘 Ngữ pháp
@@ -216,8 +229,8 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                   pathname === '/n3/particles'
-                    ? 'text-emerald-400 border-emerald-500 bg-slate-800/50'
-                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                    ? 'text-emerald-400 border-emerald-500 bg-surface/60'
+                    : 'text-faint border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 🧩 Trợ từ
@@ -227,8 +240,8 @@ export function TabNav() {
                 className={cn(
                   'flex items-center gap-1.5 px-3 py-3 text-xs font-medium border-b-2 whitespace-nowrap transition-all',
                   pathname === '/n3/quiz'
-                    ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                    : 'text-slate-500 border-transparent hover:text-slate-300 hover:border-slate-600'
+                    ? 'text-purple-400 border-purple-500 bg-surface/60'
+                    : 'text-faint border-transparent hover:text-ink hover:border-faint'
                 )}
               >
                 ⚡ Quiz
@@ -242,8 +255,8 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all ml-auto',
               isMinna
-                ? 'text-orange-400 border-orange-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-orange-400 border-orange-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>📚</span>
@@ -256,8 +269,8 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isTest
-                ? 'text-rose-400 border-rose-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-rose-400 border-rose-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>📝</span>
@@ -270,8 +283,8 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isReading
-                ? 'text-cyan-400 border-cyan-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-cyan-400 border-cyan-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>📖</span>
@@ -284,8 +297,8 @@ export function TabNav() {
             className={cn(
               'flex items-center gap-1.5 px-3 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all',
               isQuiz
-                ? 'text-purple-400 border-purple-500 bg-slate-800/50'
-                : 'text-slate-400 border-transparent hover:text-slate-200 hover:border-slate-600'
+                ? 'text-purple-400 border-purple-500 bg-surface/60'
+                : 'text-muted border-transparent hover:text-ink hover:border-faint'
             )}
           >
             <span>⚡</span>

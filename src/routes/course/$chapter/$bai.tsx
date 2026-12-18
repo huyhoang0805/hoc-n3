@@ -5,37 +5,55 @@ import {
   findLesson,
   PART_ICON,
   PART_LABEL,
-  partQuestions,
   useChapter,
   type CourseCard,
+  type CourseLesson,
   type CoursePart,
-  type CoursePartData,
   type CourseQuestion,
 } from '@/data/course';
-import { FlashcardSession } from '@/components/course/FlashcardSession';
-import type { FlashcardMode } from '@/lib/course-queue';
+import { ModePicker } from '@/components/course/ModePicker';
 import { QuestionSession } from '@/components/course/QuestionSession';
 import { RichText } from '@/components/course/RichText';
+import { StudySession } from '@/components/course/StudySession';
 import { formatDuration, isDue, phaseLabel, retrievability, type SrsState } from '@/lib/srs';
+import type { StudyMode, StudyOptions } from '@/lib/study-modes';
 import { cardKey, questionKey, useSrsStore } from '@/store/useSrsStore';
 import { cn } from '@/lib/utils';
 
+type Tab = CoursePart | 'all';
 const PARTS: CoursePart[] = ['kanji', 'vocab', 'grammar'];
+const TABS: Tab[] = [...PARTS, 'all'];
+const TAB_LABEL: Record<Tab, string> = { ...PART_LABEL, all: 'Cả bài' };
+const TAB_ICON: Record<Tab, string> = { ...PART_ICON, all: '全' };
 
 export const Route = createFileRoute('/course/$chapter/$bai')({
-  validateSearch: (search: Record<string, unknown>): { part: CoursePart } => ({
-    part: search.part === 'vocab' || search.part === 'grammar' ? search.part : 'kanji',
+  validateSearch: (search: Record<string, unknown>): { part: Tab } => ({
+    part: TABS.includes(search.part as Tab) ? (search.part as Tab) : 'kanji',
   }),
   component: LessonPage,
 });
 
 type Session =
-  | { kind: 'cards'; title: string; cards: CourseCard[]; mode: FlashcardMode }
+  | { kind: 'mode'; mode: StudyMode; options: StudyOptions; title: string }
   | { kind: 'questions'; title: string; questions: CourseQuestion[] };
+
+function partsOf(tab: Tab): CoursePart[] {
+  return tab === 'all' ? PARTS : [tab];
+}
+
+function collect(lesson: CourseLesson, tab: Tab) {
+  const parts = partsOf(tab).map(p => lesson[p]);
+  return {
+    cards: parts.flatMap(p => p.cards),
+    unitQuestions: parts.flatMap(p => p.units.flatMap(u => u.questions)),
+    units: parts.flatMap(p => p.units),
+    tests: parts.flatMap(p => p.tests),
+  };
+}
 
 function LessonPage() {
   const { chapter: chapterParam, bai: baiParam } = Route.useParams();
-  const { part } = Route.useSearch();
+  const { part: tab } = Route.useSearch();
   const navigate = useNavigate({ from: Route.fullPath });
   const chapterNo = Number(chapterParam);
   const baiNo = Number(baiParam);
@@ -51,14 +69,16 @@ function LessonPage() {
     return { prev: i > 0 ? flat[i - 1] : undefined, next: i >= 0 ? flat[i + 1] : undefined };
   }, [chapterNo, baiNo]);
 
-  if (loading) return <main className="mx-auto max-w-5xl px-4 py-12 text-center text-slate-400">Đang tải bài học…</main>;
-  if (!lesson) {
+  const data = useMemo(() => (lesson ? collect(lesson, tab) : null), [lesson, tab]);
+
+  if (loading) return <main className="mx-auto max-w-5xl px-4 py-12 text-center text-muted">Đang tải bài học…</main>;
+  if (!lesson || !data) {
     return (
       <main className="mx-auto max-w-5xl px-4 py-12 text-center">
-        <p className="text-slate-400">
+        <p className="text-muted">
           Chưa có dữ liệu cho Chương {chapterNo} · Bài {baiNo}.
         </p>
-        <Link to="/course" className="mt-4 inline-block text-emerald-400 underline">
+        <Link to="/course" className="mt-4 inline-block font-semibold text-primary underline">
           ← Về Khoá N3
         </Link>
       </main>
@@ -66,15 +86,18 @@ function LessonPage() {
   }
 
   const title = `Chương ${chapterNo} · Bài ${baiNo}`;
+  const tabTitle = `${title} · ${TAB_LABEL[tab]}`;
 
   if (session) {
     return (
       <main className="mx-auto max-w-5xl px-4 py-6 sm:px-6">
-        {session.kind === 'cards' ? (
-          <FlashcardSession
-            cards={session.cards}
-            title={session.title}
+        {session.kind === 'mode' ? (
+          <StudySession
             mode={session.mode}
+            options={session.options}
+            cards={data.cards}
+            questions={data.unitQuestions}
+            title={session.title}
             newLimit={newPerSession}
             onExit={() => setSession(null)}
           />
@@ -85,23 +108,26 @@ function LessonPage() {
     );
   }
 
-  const data = lesson[part];
+  const now = Date.now();
+  const stateOf = (c: CourseCard) => items[cardKey(c.id)];
+  const due = data.cards.filter(c => isDue(stateOf(c), now)).length;
+  const fresh = data.cards.filter(c => !stateOf(c)).length;
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-6 sm:px-6">
       <div className="mb-4 flex flex-wrap items-center gap-2 text-sm">
-        <Link to="/course" className="text-slate-400 hover:text-white">
+        <Link to="/course" className="font-semibold text-muted hover:text-ink">
           ← Khoá N3
         </Link>
-        <span className="text-slate-600">/</span>
-        <span className="font-semibold text-white">{title}</span>
+        <span className="text-faint">/</span>
+        <span className="font-bold text-ink">{title}</span>
         <div className="ml-auto flex gap-2">
           {neighbours.prev && (
             <Link
               to="/course/$chapter/$bai"
               params={{ chapter: String(neighbours.prev.chapter), bai: String(neighbours.prev.bai) }}
-              search={{ part }}
-              className="rounded-lg border border-slate-700 px-3 py-1 text-slate-300 hover:border-slate-500"
+              search={{ part: tab }}
+              className="rounded-xl border-2 border-line px-3 py-1 font-semibold text-muted hover:text-ink"
             >
               ‹ Bài trước
             </Link>
@@ -110,8 +136,8 @@ function LessonPage() {
             <Link
               to="/course/$chapter/$bai"
               params={{ chapter: String(neighbours.next.chapter), bai: String(neighbours.next.bai) }}
-              search={{ part }}
-              className="rounded-lg border border-slate-700 px-3 py-1 text-slate-300 hover:border-slate-500"
+              search={{ part: tab }}
+              className="rounded-xl border-2 border-line px-3 py-1 font-semibold text-muted hover:text-ink"
             >
               Bài sau ›
             </Link>
@@ -119,123 +145,61 @@ function LessonPage() {
         </div>
       </div>
 
-      <div className="mb-5 flex gap-1 rounded-2xl bg-slate-800/60 p-1">
-        {PARTS.map(p => {
-          const cards = lesson[p].cards;
-          const due = cards.filter(c => isDue(items[cardKey(c.id)], Date.now())).length;
+      <div className="mb-5 grid grid-cols-4 gap-1 rounded-2xl bg-raised p-1">
+        {TABS.map(t => {
+          const cards = partsOf(t).flatMap(p => lesson[p].cards);
+          const dueHere = cards.filter(c => isDue(items[cardKey(c.id)], now)).length;
           return (
             <button
-              key={p}
-              onClick={() => navigate({ search: { part: p } })}
+              key={t}
+              onClick={() => navigate({ search: { part: t } })}
               className={cn(
-                'flex flex-1 items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-sm font-semibold transition-colors',
-                part === p ? 'bg-slate-700 text-white' : 'text-slate-400 hover:text-slate-200',
+                'flex items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-sm font-bold transition-colors',
+                tab === t ? 'bg-surface text-ink shadow-sm' : 'text-muted hover:text-ink',
               )}
             >
-              <span className="text-base">{PART_ICON[p]}</span>
-              {PART_LABEL[p]}
-              <span className="text-xs font-normal text-slate-400">{cards.length}</span>
-              {due > 0 && <span className="rounded-full bg-emerald-500/20 px-1.5 text-xs text-emerald-300">{due}</span>}
+              <span className="text-base">{TAB_ICON[t]}</span>
+              <span className="hidden sm:inline">{TAB_LABEL[t]}</span>
+              <span className="text-xs font-normal text-faint">{cards.length}</span>
+              {dueHere > 0 && <span className="rounded-full bg-good/15 px-1.5 text-xs text-good">{dueHere}</span>}
             </button>
           );
         })}
       </div>
 
-      <PartPanel
-        part={part}
-        data={data}
-        items={items}
+      <ModePicker
+        key={tab}
+        cardCount={data.cards.length}
+        questionCount={data.unitQuestions.length}
+        dueCount={due}
+        newCount={fresh}
         newPerSession={newPerSession}
-        title={`${title} · ${PART_LABEL[part]}`}
-        onStart={setSession}
+        onStart={(mode, options) => setSession({ kind: 'mode', mode, options, title: tabTitle })}
       />
-    </main>
-  );
-}
 
-function PartPanel({
-  part,
-  data,
-  items,
-  newPerSession,
-  title,
-  onStart,
-}: {
-  part: CoursePart;
-  data: CoursePartData;
-  items: Record<string, SrsState>;
-  newPerSession: number;
-  title: string;
-  onStart: (s: Session) => void;
-}) {
-  const now = Date.now();
-  const stateOf = (c: CourseCard) => items[cardKey(c.id)];
-  const fresh = data.cards.filter(c => !stateOf(c)).length;
-  const due = data.cards.filter(c => isDue(stateOf(c), now)).length;
-  const learned = data.cards.length - fresh;
-  const questions = partQuestions(data);
-  const wrongCount = questions.filter(q => {
-    const s = items[questionKey(q.id)];
-    return s && s.phase !== 'review';
-  }).length;
-
-  const startCards = () => {
-    const canStudy = due > 0 || fresh > 0;
-    onStart({ kind: 'cards', title, cards: data.cards, mode: canStudy ? 'study' : 'cram' });
-  };
-
-  return (
-    <div className="space-y-5">
-      <div className="grid gap-3 sm:grid-cols-2">
-        <div className="rounded-2xl border border-slate-700 bg-slate-800/60 p-4">
-          <div className="text-sm font-semibold text-white">🃏 Flashcard</div>
-          <div className="mt-1 text-xs text-slate-400">
-            Đã học {learned}/{data.cards.length} · {due} thẻ đến hạn · {fresh} thẻ mới
-          </div>
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        {data.tests.map(t => (
           <button
-            onClick={startCards}
-            disabled={data.cards.length === 0}
-            className="mt-3 w-full rounded-xl bg-emerald-600 py-2.5 font-semibold text-white hover:bg-emerald-500 disabled:bg-slate-700 disabled:text-slate-500"
+            key={t.id}
+            onClick={() => setSession({ kind: 'questions', title: `${title} · ${t.title}`, questions: t.questions })}
+            className="btn-ghost py-2 text-sm"
           >
-            {due > 0 || fresh > 0
-              ? `Học thẻ (${due} ôn + ${Math.min(fresh, newPerSession)} mới)`
-              : learned > 0
-                ? 'Ôn sớm các thẻ sắp quên'
-                : 'Chưa có thẻ'}
+            📝 {t.title} ({t.questions.length})
           </button>
-        </div>
-        <div className="rounded-2xl border border-slate-700 bg-slate-800/60 p-4">
-          <div className="text-sm font-semibold text-white">✍️ Bài tập</div>
-          <div className="mt-1 text-xs text-slate-400">
-            {questions.length} câu{wrongCount > 0 && <span className="text-orange-300"> · {wrongCount} câu đang ôn lại</span>}
-          </div>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <button
-              onClick={() => onStart({ kind: 'questions', title, questions: data.units.flatMap(u => u.questions) })}
-              disabled={data.units.every(u => u.questions.length === 0)}
-              className="flex-1 rounded-xl bg-sky-600 px-3 py-2.5 text-sm font-semibold text-white hover:bg-sky-500 disabled:bg-slate-700 disabled:text-slate-500"
-            >
-              Luyện tất cả ({data.units.reduce((n, u) => n + u.questions.length, 0)})
-            </button>
-            {data.tests.map(t => (
-              <button
-                key={t.id}
-                onClick={() => onStart({ kind: 'questions', title: `${title} · ${t.title}`, questions: t.questions })}
-                className="flex-1 rounded-xl border border-slate-600 px-3 py-2.5 text-sm font-semibold text-slate-200 hover:border-slate-400"
-              >
-                📝 {t.title} ({t.questions.length})
-              </button>
-            ))}
-          </div>
-        </div>
+        ))}
+        <Link
+          to="/course/study"
+          search={{ lessons: lesson.key, parts: partsOf(tab).join(',') }}
+          className="ml-auto text-sm font-semibold text-primary hover:underline"
+        >
+          🧩 Ghép với bài khác →
+        </Link>
       </div>
 
       {data.units.length > 0 && (
-        <section>
-          <h3 className="mb-2 text-sm font-semibold text-slate-300">
-            {part === 'grammar' ? 'Mẫu ngữ pháp' : 'Bài giảng'} · bài tập theo từng video
-          </h3>
-          <div className="divide-y divide-slate-800 overflow-hidden rounded-2xl border border-slate-700">
+        <section className="mt-6">
+          <h3 className="mb-2 text-sm font-bold text-muted">Bài tập theo từng video bài giảng</h3>
+          <div className="panel divide-y divide-line overflow-hidden">
             {data.units.map(u => {
               const done = u.questions.filter(q => items[questionKey(q.id)]).length;
               const wrong = u.questions.filter(q => {
@@ -243,18 +207,19 @@ function PartPanel({
                 return s && s.phase !== 'review';
               }).length;
               return (
-                <div key={u.id} className="flex items-center gap-3 bg-slate-800/40 px-4 py-2.5">
+                <div key={u.id} className="flex items-center gap-3 px-4 py-2.5">
                   <div className="min-w-0 flex-1">
-                    <div className="truncate font-medium text-white">{u.title}</div>
-                    <div className="text-xs text-slate-500">
+                    <div className="truncate font-semibold text-ink">{u.title}</div>
+                    <div className="text-xs text-faint">
                       {u.questions.length} câu · đã làm {done}
-                      {wrong > 0 && <span className="text-orange-300"> · {wrong} câu sai cần ôn</span>}
+                      {wrong > 0 && <span className="font-semibold text-warn"> · {wrong} câu sai cần ôn</span>}
                     </div>
                   </div>
+                  {u.questions.length > 0 && done === u.questions.length && wrong === 0 && <span className="text-good">✓</span>}
                   <button
-                    onClick={() => onStart({ kind: 'questions', title: `${title} · ${u.title}`, questions: u.questions })}
+                    onClick={() => setSession({ kind: 'questions', title: `${title} · ${u.title}`, questions: u.questions })}
                     disabled={u.questions.length === 0}
-                    className="rounded-lg border border-slate-600 px-3 py-1.5 text-sm text-slate-200 hover:border-sky-500 disabled:opacity-40"
+                    className="rounded-xl border-2 border-line px-3 py-1.5 text-sm font-semibold text-ink hover:border-primary hover:text-primary disabled:opacity-40"
                   >
                     Luyện
                   </button>
@@ -266,16 +231,23 @@ function PartPanel({
       )}
 
       {data.cards.length > 0 && (
-        <section>
-          <h3 className="mb-2 text-sm font-semibold text-slate-300">Danh sách thẻ</h3>
-          <div className={cn('grid gap-2', part === 'grammar' ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3')}>
-            {data.cards.map(c => (
-              <CardTile key={c.id} card={c} state={stateOf(c)} now={now} />
-            ))}
-          </div>
+        <section className="mt-6">
+          <h3 className="mb-2 text-sm font-bold text-muted">Danh sách thẻ ({data.cards.length})</h3>
+          {partsOf(tab).map(p =>
+            lesson[p].cards.length === 0 ? null : (
+              <div key={p} className="mb-4">
+                {tab === 'all' && <h4 className="mb-2 text-xs font-bold uppercase tracking-wide text-faint">{PART_LABEL[p]}</h4>}
+                <div className={cn('grid gap-2', p === 'grammar' ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3')}>
+                  {lesson[p].cards.map(c => (
+                    <CardTile key={c.id} card={c} state={stateOf(c)} now={now} />
+                  ))}
+                </div>
+              </div>
+            ),
+          )}
         </section>
       )}
-    </div>
+    </main>
   );
 }
 
@@ -283,41 +255,38 @@ function CardTile({ card, state, now }: { card: CourseCard; state: SrsState | un
   const [open, setOpen] = useState(false);
   const due = isDue(state, now);
   const status = !state
-    ? { text: 'Mới', cls: 'bg-slate-700 text-slate-300' }
+    ? { text: 'Mới', cls: 'bg-raised text-muted' }
     : due
-      ? { text: 'Đến hạn', cls: 'bg-emerald-500/20 text-emerald-300' }
+      ? { text: 'Đến hạn', cls: 'bg-good/15 text-good' }
       : state.phase === 'review'
-        ? { text: `ôn sau ${formatDuration(state.due - now)} · nhớ ~${Math.round(retrievability(state, now) * 100)}%`, cls: 'bg-sky-500/10 text-sky-300' }
-        : { text: phaseLabel(state), cls: 'bg-orange-500/15 text-orange-300' };
+        ? { text: `ôn sau ${formatDuration(state.due - now)} · nhớ ~${Math.round(retrievability(state, now) * 100)}%`, cls: 'bg-info/10 text-info' }
+        : { text: phaseLabel(state), cls: 'bg-warn/15 text-warn' };
 
   return (
-    <button
-      onClick={() => setOpen(o => !o)}
-      className="rounded-xl border border-slate-700 bg-slate-800/50 p-3 text-left transition-colors hover:border-slate-500"
-    >
+    <button onClick={() => setOpen(o => !o)} className="panel p-3 text-left transition-colors hover:border-primary/50">
       <div className="flex items-start gap-3">
         <RichText
           html={card.frontHtml}
           furigana={false}
-          className={cn('shrink-0 font-bold text-white', card.part === 'kanji' ? 'text-4xl' : card.part === 'vocab' ? 'text-xl' : 'text-lg')}
+          className={cn('shrink-0 font-bold text-ink', card.part === 'kanji' ? 'text-4xl' : card.part === 'vocab' ? 'text-xl' : 'text-lg')}
         />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
-            {card.reading && <span className="text-emerald-300">{card.reading}</span>}
-            {card.hanViet && <span className="font-semibold text-amber-300">{card.hanViet}</span>}
+            {card.reading && <span className="font-medium text-primary">{card.reading}</span>}
+            {card.hanViet && <span className="font-bold text-warn">{card.hanViet}</span>}
           </div>
-          <RichText html={card.meaning} className="mt-0.5 text-sm text-slate-200" />
+          <RichText html={card.meaning} className="mt-0.5 text-sm text-ink" />
         </div>
       </div>
       <div className="mt-2">
-        <span className={cn('rounded-full px-2 py-0.5 text-[11px]', status.cls)}>{status.text}</span>
+        <span className={cn('rounded-full px-2 py-0.5 text-[11px] font-semibold', status.cls)}>{status.text}</span>
       </div>
       {open && card.examples.length > 0 && (
-        <ul className="mt-2 space-y-1.5 border-t border-slate-700 pt-2">
+        <ul className="mt-2 space-y-1.5 border-t border-line pt-2">
           {card.examples.map((ex, i) => (
             <li key={i}>
-              <RichText html={ex.jp} className="text-sm text-slate-100" />
-              {ex.vi && <RichText html={ex.vi} className="text-xs text-slate-400" />}
+              <RichText html={ex.jp} className="text-sm text-ink" />
+              {ex.vi && <RichText html={ex.vi} className="text-xs text-muted" />}
             </li>
           ))}
         </ul>

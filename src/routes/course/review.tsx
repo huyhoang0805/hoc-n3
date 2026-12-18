@@ -39,7 +39,7 @@ function useBack() {
 
 function DueReview({ mode }: { mode: 'cards' | 'questions' }) {
   const { data, loading } = useAllChapters();
-  if (loading || !data) return <p className="py-12 text-center text-slate-400">Đang tải dữ liệu các chương…</p>;
+  if (loading || !data) return <p className="py-12 text-center text-muted">Đang tải dữ liệu các chương…</p>;
   return mode === 'cards' ? <CardReview chapters={data} /> : <QuestionReview chapters={data} />;
 }
 
@@ -100,7 +100,7 @@ function QuestionReview({ chapters }: { chapters: CourseChapter[] }) {
 function ChapterTest({ chapterNo }: { chapterNo: number }) {
   const back = useBack();
   const { data, loading } = useChapter(chapterNo);
-  if (loading) return <p className="py-12 text-center text-slate-400">Đang tải…</p>;
+  if (loading) return <p className="py-12 text-center text-muted">Đang tải…</p>;
   const questions = data?.tests.flatMap(t => t.questions) ?? [];
   if (questions.length === 0) return <EmptyState title={`Chương ${chapterNo} chưa có bài test`} text="" />;
   return <QuestionSession questions={questions} title={`Test tổng hợp Chương ${chapterNo}`} onExit={back} />;
@@ -108,16 +108,16 @@ function ChapterTest({ chapterNo }: { chapterNo: number }) {
 
 function EmptyState({ title, text, action }: { title: string; text: string; action?: { label: string; onClick: () => void } }) {
   return (
-    <div className="mx-auto max-w-md rounded-3xl border border-slate-700 bg-slate-800/60 p-8 text-center">
+    <div className="panel mx-auto max-w-md p-8 text-center">
       <div className="text-5xl">🌱</div>
-      <h2 className="mt-3 text-xl font-bold text-white">{title}</h2>
-      {text && <p className="mt-2 text-sm text-slate-400">{text}</p>}
+      <h2 className="mt-3 text-xl font-bold text-ink">{title}</h2>
+      {text && <p className="mt-2 text-sm text-muted">{text}</p>}
       {action && (
-        <button onClick={action.onClick} className="mt-5 w-full rounded-xl bg-slate-700 py-3 text-sm font-semibold text-white hover:bg-slate-600">
+        <button onClick={action.onClick} className="btn-ghost mt-5 w-full text-sm">
           {action.label}
         </button>
       )}
-      <Link to="/course" className="mt-3 block text-sm text-emerald-400 underline">
+      <Link to="/course" className="mt-3 block text-sm font-semibold text-primary underline">
         ← Về Khoá N3
       </Link>
     </div>

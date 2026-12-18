@@ -14,14 +14,18 @@ interface ViewProps<Q> {
   onAnswerChange: AnswerChange;
 }
 
+/** Ô lựa chọn dạng khối nổi (kiểu Duolingo). */
+const tileBase =
+  'rounded-2xl border-2 border-b-4 bg-surface text-ink transition-colors disabled:cursor-default';
+
 export function ChoiceView({ q, locked, onAnswerChange, selected, onSelect }: ViewProps<ChoiceQuestion> & {
   selected: number | null;
   onSelect: (i: number) => void;
 }) {
   return (
     <div>
-      <RichText html={q.prompt} className="text-xl leading-relaxed text-white" />
-      <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
+      <RichText html={q.prompt} className="text-2xl leading-relaxed text-ink" />
+      <div className="mt-6 grid gap-3 sm:grid-cols-2">
         {q.options.map((opt, i) => {
           const isAnswer = i === q.answer;
           const isPicked = i === selected;
@@ -34,18 +38,24 @@ export function ChoiceView({ q, locked, onAnswerChange, selected, onSelect }: Vi
                 onAnswerChange(i === q.answer);
               }}
               className={cn(
-                'flex items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-lg transition-colors',
-                !locked && isPicked && 'border-sky-500 bg-sky-500/10',
-                !locked && !isPicked && 'border-slate-700 bg-slate-800 hover:border-slate-500',
-                locked && isAnswer && 'border-green-500 bg-green-500/15',
-                locked && isPicked && !isAnswer && 'border-red-500 bg-red-500/15',
-                locked && !isAnswer && !isPicked && 'border-slate-800 bg-slate-800/50 opacity-60',
+                tileBase,
+                'flex items-center gap-3 px-4 py-3.5 text-left text-lg',
+                !locked && isPicked && 'border-primary bg-primary/10',
+                !locked && !isPicked && 'border-line hover:bg-raised',
+                locked && isAnswer && 'border-good bg-good/10',
+                locked && isPicked && !isAnswer && 'border-bad bg-bad/10',
+                locked && !isAnswer && !isPicked && 'border-line opacity-50',
               )}
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-slate-600 text-xs text-slate-400">
+              <span
+                className={cn(
+                  'flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 text-xs font-bold',
+                  isPicked ? 'border-primary text-primary' : 'border-line text-faint',
+                )}
+              >
                 {i + 1}
               </span>
-              <RichText html={opt} className="text-slate-100" />
+              <RichText html={opt} />
             </button>
           );
         })}
@@ -70,27 +80,22 @@ export function OrderView({ q, locked, onAnswerChange }: ViewProps<OrderQuestion
 
   return (
     <div>
-      <p className="text-sm text-slate-400">Sắp xếp thành câu đúng:</p>
-      {q.prompt && <RichText html={q.prompt} className="mt-1 text-lg text-white" />}
-      <div
-        className={cn(
-          'mt-4 flex min-h-[64px] flex-wrap gap-2 rounded-2xl border-2 border-dashed p-3',
-          locked ? 'border-slate-700' : 'border-slate-600',
-        )}
-      >
-        {picked.length === 0 && <span className="self-center text-sm text-slate-500">Chạm vào các mảnh bên dưới…</span>}
+      <p className="text-sm font-semibold text-muted">Sắp xếp thành câu đúng</p>
+      {q.prompt && <RichText html={q.prompt} className="mt-1 text-xl text-ink" />}
+      <div className="mt-5 flex min-h-[72px] flex-wrap items-start gap-2 border-b-2 border-line pb-3">
+        {picked.length === 0 && <span className="self-center text-sm text-faint">Chạm vào các mảnh bên dưới…</span>}
         {picked.map(idx => (
           <button
             key={idx}
             disabled={locked}
             onClick={() => update(picked.filter(p => p !== idx))}
-            className="rounded-xl border border-slate-500 bg-slate-700 px-3 py-2 text-lg text-white hover:bg-slate-600"
+            className={cn(tileBase, 'border-line px-3 py-2 text-lg hover:bg-raised')}
           >
             <RichText html={bank.find(b => b.i === idx)!.html} />
           </button>
         ))}
       </div>
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-5 flex flex-wrap gap-2">
         {bank.map(({ html, i }) => {
           const used = picked.includes(i);
           return (
@@ -99,8 +104,9 @@ export function OrderView({ q, locked, onAnswerChange }: ViewProps<OrderQuestion
               disabled={locked || used}
               onClick={() => update([...picked, i])}
               className={cn(
-                'rounded-xl border px-3 py-2 text-lg transition-colors',
-                used ? 'border-slate-800 bg-slate-800 text-transparent' : 'border-slate-600 bg-slate-800 text-white hover:border-slate-400',
+                tileBase,
+                'px-3 py-2 text-lg',
+                used ? 'border-raised bg-raised text-transparent' : 'border-line hover:bg-raised',
               )}
             >
               <RichText html={html} className={used ? 'invisible' : undefined} />
@@ -154,26 +160,27 @@ export function MatchView({ q, locked, onAnswerChange }: ViewProps<MatchQuestion
         disabled={locked || done}
         onClick={() => choose(side, item.i)}
         className={cn(
-          'w-full rounded-xl border-2 px-3 py-2.5 text-center text-lg transition-colors',
-          done && 'border-green-600/50 bg-green-600/10 text-green-300 opacity-60',
-          !done && active && 'border-sky-500 bg-sky-500/10',
-          !done && wrong && 'border-red-500 bg-red-500/15',
-          !done && !active && !wrong && 'border-slate-700 bg-slate-800 hover:border-slate-500',
+          tileBase,
+          'w-full px-3 py-3 text-center text-lg',
+          done && 'border-good/40 bg-good/10 text-good opacity-60',
+          !done && active && 'border-primary bg-primary/10',
+          !done && wrong && 'border-bad bg-bad/10',
+          !done && !active && !wrong && 'border-line hover:bg-raised',
         )}
       >
-        <RichText html={item.html} className="text-slate-100" />
+        <RichText html={item.html} />
       </button>
     );
   };
 
   return (
     <div>
-      <RichText html={q.prompt} className="text-lg text-white" />
-      <div className="mt-4 grid grid-cols-2 gap-3">
-        <div className="space-y-2">{left.map(item => tile('L', item))}</div>
-        <div className="space-y-2">{right.map(item => tile('R', item))}</div>
+      <RichText html={q.prompt} className="text-xl text-ink" />
+      <div className="mt-5 grid grid-cols-2 gap-3">
+        <div className="space-y-2.5">{left.map(item => tile('L', item))}</div>
+        <div className="space-y-2.5">{right.map(item => tile('R', item))}</div>
       </div>
-      {mistakes > 0 && <p className="mt-3 text-sm text-red-300">Nối sai {mistakes} lần</p>}
+      {mistakes > 0 && <p className="mt-3 text-sm font-semibold text-bad">Nối sai {mistakes} lần</p>}
     </div>
   );
 }
