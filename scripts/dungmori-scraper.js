@@ -6,14 +6,19 @@
  *   2. Mở DevTools (Cmd+Option+J trên Mac, F12 trên Windows) → tab Console.
  *   3. Dán toàn bộ nội dung file này vào Console rồi nhấn Enter.
  *      (Lần đầu Chrome có thể bắt gõ "allow pasting" trước khi cho dán.)
- *   4. Mỗi chương xong, trình duyệt tải về 1 file `dungmori-n3-chN.json` vào thư mục Downloads.
- *      Chrome sẽ hỏi "Cho phép tải nhiều tệp?" ở chương thứ 2 → bấm Cho phép.
- *   5. Chạy `npm run import:dungmori` trong repo để đưa dữ liệu vào app.
+ *   4. Chạy xong (~2 phút/chương), script vừa tải về file `dungmori-n3-all.json` vừa copy toàn bộ
+ *      dữ liệu vào clipboard (phòng khi Chrome chặn tải file). Đừng đóng tab trước khi import xong.
+ *   5. Chạy `npm run import:dungmori -- --clipboard` trong repo để đưa dữ liệu vào app
+ *      (hoặc `npm run import:dungmori` nếu file đã có trong Downloads).
  *
- * TUỲ CHỈNH (đặt trước khi dán script, ví dụ chỉ lấy lại chương 4):
- *   window.__DM_CONFIG = { START_CHAPTER: 4, END_CHAPTER: 4 };
+ * TUỲ CHỈNH (đặt trước khi dán script, ví dụ chỉ lấy chương 2 → 9):
+ *   window.__DM_CONFIG = { START_CHAPTER: 2 };
  * DỪNG GIỮA CHỪNG:
- *   window.__dmStop = true;   // dừng sau bài đang tải; chương đang dở vẫn được lưu
+ *   window.__dmStop = true;   // dừng sau bài đang tải, rồi tự lưu những gì đã lấy được
+ * LƯU LẠI DỮ LIỆU ĐÃ LẤY (khi file chưa tải về được, tab vẫn còn mở):
+ *   __dmSaveAll();                       // tải lại file gộp
+ *   __dmCopyAll();                       // hoặc copy vào clipboard, rồi:
+ *   npm run import:dungmori -- --clipboard
  *
  * Script chỉ đọc những trang bài học mà tài khoản của bạn vốn đã xem được, tải chậm từng trang
  * (mặc định 1,5–2,2 giây/trang) và không lấy video hay PDF. Dữ liệu chỉ để học cá nhân:
@@ -37,6 +42,8 @@
     SKIP_COMPONENT_TYPES: [2, 8],
     LIMIT_LESSONS: Infinity, // để thử nhanh: ví dụ 3
     DRY_RUN: false, // true = không tải file, chỉ trả về tóm tắt
+    // false (mặc định): 1 file gộp ở cuối. true: thêm 1 file/chương (Chrome sẽ hỏi cho phép tải nhiều tệp)
+    DOWNLOAD_EACH_CHAPTER: false,
     ...(window.__DM_CONFIG || {}),
   };
 
@@ -182,11 +189,48 @@
     }, 2000);
   }
 
+  /** Tải mọi chương đã lấy được thành MỘT file (tránh Chrome chặn tải nhiều tệp). */
+  function saveAll() {
+    const chapters = Object.values(state.results);
+    if (chapters.length === 0) {
+      log('Chưa có chương nào để lưu.');
+      return 0;
+    }
+    download('dungmori-n3-all.json', {
+      format: 'dungmori-raw-bundle-v1',
+      course: CONFIG.COURSE,
+      savedAt: new Date().toISOString(),
+      chapters,
+    });
+    log(`Đã lưu ${chapters.length} chương vào dungmori-n3-all.json (thư mục Downloads).`);
+    return chapters.length;
+  }
+  window.__dmSaveAll = saveAll;
+
+  /**
+   * Phương án dự phòng khi Chrome chặn tải file: copy toàn bộ dữ liệu vào clipboard bằng hàm
+   * copy() của DevTools, rồi chạy `npm run import:dungmori -- --clipboard` trong repo.
+   */
+  const devtoolsCopy = typeof copy === 'function' ? copy : null;
+  window.__dmCopyAll = () => {
+    const chapters = Object.values(state.results);
+    const text = JSON.stringify({ format: 'dungmori-raw-bundle-v1', course: CONFIG.COURSE, chapters });
+    if (!devtoolsCopy) {
+      log('Hãy dán script trực tiếp vào DevTools Console để dùng được copy().');
+      return 0;
+    }
+    devtoolsCopy(text);
+    log(`Đã copy ${chapters.length} chương (${Math.round(text.length / 1024)} KB) vào clipboard.`);
+    log('Giờ chạy trong repo: npm run import:dungmori -- --clipboard');
+    return chapters.length;
+  };
+
   log('Đang đọc danh sách chương…');
   const groupsByChapter = await findChapterGroups();
   await politeDelay();
 
   const summary = [];
+  try {
   for (let chapter = CONFIG.START_CHAPTER; chapter <= CONFIG.END_CHAPTER; chapter++) {
     if (window.__dmStop) break;
     const groupIds = groupsByChapter[chapter];
@@ -196,7 +240,18 @@
     }
     state.chapter = chapter;
     log(`=== Chương ${chapter} ===`);
-    const { allLesson, menuData } = await findChapterIndex(chapter, groupIds);
+    let index;
+    try {
+      index = await findChapterIndex(chapter, groupIds);
+    } catch (err) {
+      const msg = String(err && err.message ? err.message : err);
+      state.errors.push({ chapter, error: msg });
+      summary.push({ chapter, lessons: 0, cards: 0, questions: 0, errors: 1 });
+      log(`Bỏ qua Chương ${chapter}:`, msg);
+      if (/đăng nhập/.test(msg)) break;
+      continue;
+    }
+    const { allLesson, menuData } = index;
 
     const targets = allLesson
       .filter(l => CONFIG.LESSON_TYPES.includes(l.type))
@@ -259,11 +314,20 @@
     const cards = out.lessons.reduce((n, x) => n + x.components.filter(c => c.type === 17).length, 0);
     const questions = out.lessons.reduce((n, x) => n + x.components.filter(c => c.type !== 17 && c.type !== 1).length, 0);
     summary.push({ chapter, lessons: out.lessons.length, cards, questions, errors: out.errors.length });
-    if (!CONFIG.DRY_RUN) download(`dungmori-n3-ch${chapter}.json`, out);
+    if (!CONFIG.DRY_RUN && CONFIG.DOWNLOAD_EACH_CHAPTER) download(`dungmori-n3-ch${chapter}.json`, out);
     log(`Xong Chương ${chapter}: ${out.lessons.length} bài, ${cards} thẻ, ${questions} câu hỏi, ${out.errors.length} lỗi`);
   }
-
-  console.table(summary);
-  log('Hoàn tất. Chạy `npm run import:dungmori` trong repo hoc-n3 để nạp dữ liệu.');
+  } finally {
+    // Luôn lưu những gì đã lấy được, kể cả khi bị dừng hoặc gặp lỗi giữa chừng.
+    console.table(summary);
+    if (!CONFIG.DRY_RUN) {
+      saveAll();
+      // Chrome có thể chặn tải file mà không báo gì, nên copy luôn vào clipboard để chắc chắn.
+      if (devtoolsCopy) window.__dmCopyAll();
+    }
+    log('Hoàn tất. Trong repo hoc-n3 chạy: npm run import:dungmori -- --clipboard');
+    log('(hoặc npm run import:dungmori nếu file dungmori-n3-all.json đã có trong Downloads).');
+    log('Đừng đóng tab này trước khi import xong: gõ __dmCopyAll() để copy lại nếu cần.');
+  }
   return summary;
 })();
