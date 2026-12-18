@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-// @ts-expect-error — module .mjs thuần JS, không có file khai báo kiểu
 import { buildIndex, normalizeChapter, textOf } from './dungmori-normalize.mjs';
 
 // Dữ liệu giả lập theo đúng cấu trúc thô (nội dung tự viết, không lấy từ khoá học).

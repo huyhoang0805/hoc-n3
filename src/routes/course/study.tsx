@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import {
-  COURSE_INDEX,
   PART_ICON,
   PART_LABEL,
   useAllChapters,
+  useCourseIndex,
   type CourseCard,
   type CourseChapter,
   type CoursePart,
@@ -46,6 +46,7 @@ function gather(chapters: CourseChapter[], lessonKeys: Set<string>, parts: Set<C
 function StudyBuilderPage() {
   const search = Route.useSearch();
   const { data: chapters, loading } = useAllChapters();
+  const courseIndex = useCourseIndex();
   const items = useSrsStore(s => s.items);
   const newPerSession = useSrsStore(s => s.settings.newPerSession);
 
@@ -69,7 +70,7 @@ function StudyBuilderPage() {
     else next.add(value);
     return next;
   };
-  const allKeys = COURSE_INDEX.chapters.flatMap(c => c.lessons.map(l => l.key));
+  const allKeys = courseIndex.chapters.flatMap(c => c.lessons.map(l => l.key));
   const label = selected.size === 1 ? `Chương ${[...selected][0].replace(/^c(\d+)b(\d+)$/, '$1 · Bài $2')}` : `${selected.size} bài`;
 
   if (session) {
@@ -110,7 +111,7 @@ function StudyBuilderPage() {
           </button>
         </div>
         <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {COURSE_INDEX.chapters.map(ch => {
+          {courseIndex.chapters.map(ch => {
             const keys = ch.lessons.map(l => l.key);
             const all = keys.every(k => selected.has(k));
             const some = keys.some(k => selected.has(k));

@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router';
 import {
-  COURSE_INDEX,
   findLesson,
   PART_ICON,
   PART_LABEL,
   useChapter,
+  useCourseIndex,
   type CourseCard,
   type CourseLesson,
   type CoursePart,
@@ -62,12 +62,13 @@ function LessonPage() {
   const items = useSrsStore(s => s.items);
   const newPerSession = useSrsStore(s => s.settings.newPerSession);
   const [session, setSession] = useState<Session | null>(null);
+  const courseIndex = useCourseIndex();
 
   const neighbours = useMemo(() => {
-    const flat = COURSE_INDEX.chapters.flatMap(c => c.lessons.map(l => ({ chapter: c.chapter, bai: l.bai })));
+    const flat = courseIndex.chapters.flatMap(c => c.lessons.map(l => ({ chapter: c.chapter, bai: l.bai })));
     const i = flat.findIndex(x => x.chapter === chapterNo && x.bai === baiNo);
     return { prev: i > 0 ? flat[i - 1] : undefined, next: i >= 0 ? flat[i + 1] : undefined };
-  }, [chapterNo, baiNo]);
+  }, [courseIndex, chapterNo, baiNo]);
 
   const data = useMemo(() => (lesson ? collect(lesson, tab) : null), [lesson, tab]);
 
