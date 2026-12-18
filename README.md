@@ -44,6 +44,16 @@ Chưa nạp thì app chạy với 1 bài **dữ liệu mẫu tự soạn**. Đ�
    giữ lại). Đổi định dạng sau này: `npm run import:dungmori -- --rebuild`.
 3. Khởi động lại `npm run dev`.
 
+### Học trên điện thoại / máy khác (bản deploy không có dữ liệu)
+
+1. `npm run export:dungmori` → **một** file `data-private/hoc-n3-khoa-n3.json` (~5 MB, cả 9 chương).
+   Hoặc bấm **📤 Xuất 1 file** ở trang Khoá N3 khi chạy trên máy.
+2. Chuyển file sang thiết bị khác (AirDrop, iCloud Drive…), mở app (kể cả bản trên Vercel) →
+   **📥 Chọn file để nạp**. Nạp một lần là dùng ngay; dữ liệu lưu trong IndexedDB của trình duyệt
+   trên thiết bị đó, không gửi lên server. Cũng nạp thẳng được file thô `dungmori-n3-all.json`.
+3. Trên iPhone nên “Thêm vào Màn hình chính” để Safari không tự xoá dữ liệu khi lâu không mở.
+   Tiến độ học lưu riêng trên từng thiết bị.
+
 > ⚠️ Nội dung khoá học thuộc bản quyền Dungmori. Hai thư mục trên đã nằm trong `.gitignore`;
 > **đừng commit và đừng deploy công khai** bản build có chứa dữ liệu này (bản deploy từ git
 > sẽ tự dùng dữ liệu mẫu). Việc tải hàng loạt có thể vi phạm điều khoản sử dụng của Dungmori.

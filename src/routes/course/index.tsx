@@ -2,11 +2,12 @@ import { useMemo, type ReactNode } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import {
   COURSE_CHAPTER_NUMBERS,
-  COURSE_INDEX,
-  IS_SAMPLE_DATA,
+  useCourseData,
+  useCourseIndex,
   type CourseIndexChapter,
   type CourseIndexLesson,
 } from '@/data/course';
+import { DataPanel } from '@/components/course/DataPanel';
 import { ForgettingCurve } from '@/components/course/ForgettingCurve';
 import { ThemeSwitcher } from '@/components/course/ThemeSwitcher';
 import { isDue, retrievability, type SrsState } from '@/lib/srs';
@@ -33,10 +34,12 @@ function CourseHome() {
   const days = useSrsStore(s => s.days);
   const settings = useSrsStore(s => s.settings);
   const updateSettings = useSrsStore(s => s.updateSettings);
+  const courseIndex = useCourseIndex();
+  const isSample = useCourseData(s => s.source) === 'sample';
 
   const summary = useMemo(() => {
     const now = Date.now();
-    const cardIds = COURSE_INDEX.chapters.flatMap(c => c.lessons.flatMap(l => l.cardIds));
+    const cardIds = courseIndex.chapters.flatMap(c => c.lessons.flatMap(l => l.cardIds));
     let dueCards = 0;
     let learned = 0;
     let recallSum = 0;
@@ -63,11 +66,11 @@ function CourseHome() {
       wrongQuestions,
       recall: learned ? Math.round((recallSum / learned) * 100) : null,
     };
-  }, [items]);
+  }, [items, courseIndex]);
 
   const today = days[studyDayKey()] ?? { reviews: 0, newCards: 0, correct: 0, wrong: 0 };
   const streak = studyStreak(days);
-  const chapterByNo = new Map(COURSE_INDEX.chapters.map(c => [c.chapter, c]));
+  const chapterByNo = new Map(courseIndex.chapters.map(c => [c.chapter, c]));
   const goalPct = Math.min(100, (today.newCards / settings.newPerDay) * 100);
 
   return (
@@ -82,7 +85,7 @@ function CourseHome() {
         <ThemeSwitcher />
       </div>
 
-      {IS_SAMPLE_DATA && <SampleDataNotice />}
+      {isSample && <DataPanel />}
 
       <section className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <StatTile icon="🃏" label="Thẻ đến hạn ôn" value={summary.dueCards} accent="text-good" />
@@ -127,6 +130,7 @@ function CourseHome() {
         </section>
 
         <aside className="space-y-4">
+          {!isSample && <DataPanel />}
           <ForgettingCurve />
           <div className="panel p-4 text-sm">
             <h3 className="font-bold text-ink">Cài đặt</h3>
@@ -292,25 +296,6 @@ function ChapterCard({
           );
         })}
       </div>
-    </div>
-  );
-}
-
-function SampleDataNotice() {
-  return (
-    <div className="mb-6 rounded-2xl border-2 border-warn/40 bg-warn/10 p-4 text-sm text-ink">
-      <p className="font-bold">Đang dùng dữ liệu mẫu (1 bài tự soạn).</p>
-      <ol className="mt-2 list-decimal space-y-1 pl-5 text-muted">
-        <li>
-          Mở <code>dungmori.com/khoa-hoc/jlpt-n3</code> (đã đăng nhập), mở DevTools → Console, dán nội dung file{' '}
-          <code>scripts/dungmori-scraper.js</code> rồi Enter.
-        </li>
-        <li>
-          Khi chạy xong, chạy <code>npm run import:dungmori -- --clipboard</code> trong repo (hoặc bỏ{' '}
-          <code>--clipboard</code> nếu file <code>dungmori-n3-all.json</code> đã có trong Downloads).
-        </li>
-        <li>Khởi động lại <code>npm run dev</code>.</li>
-      </ol>
     </div>
   );
 }

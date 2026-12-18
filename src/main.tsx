@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createRouter, RouterProvider } from '@tanstack/react-router';
 import './index.css';
+import { initCourseData } from './data/course';
 
 // Import the generated route tree
 import { routeTree } from './routeTree.gen';
@@ -14,8 +15,11 @@ declare module '@tanstack/react-router' {
   }
 }
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <RouterProvider router={router} />
-  </StrictMode>
-);
+// Đọc bộ dữ liệu đã nạp trên thiết bị (IndexedDB, rất nhanh) trước khi vẽ để không bị nháy dữ liệu mẫu.
+initCourseData().finally(() => {
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <RouterProvider router={router} />
+    </StrictMode>
+  );
+});
