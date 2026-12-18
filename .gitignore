@@ -29,3 +29,7 @@ dist-ssr
 # Deploy platform local caches
 .vercel
 .netlify
+
+# Nội dung khoá học Dungmori (bản quyền, chỉ dùng cá nhân) — KHÔNG commit, KHÔNG deploy
+src/data/dungmori/*.json
+data-private/

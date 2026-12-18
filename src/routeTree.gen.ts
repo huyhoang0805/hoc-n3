@@ -20,6 +20,7 @@ import { Route as N3IndexImport } from './routes/n3/index'
 import { Route as MinnaIndexImport } from './routes/minna/index'
 import { Route as KanjiIndexImport } from './routes/kanji/index'
 import { Route as GrammarIndexImport } from './routes/grammar/index'
+import { Route as CourseIndexImport } from './routes/course/index'
 import { Route as VocabQuizImport } from './routes/vocab/quiz'
 import { Route as TestTestIdImport } from './routes/test/$testId'
 import { Route as N3QuizImport } from './routes/n3/quiz'
@@ -31,6 +32,8 @@ import { Route as KanjiQuizImport } from './routes/kanji/quiz'
 import { Route as KanjiFlashcardV2Import } from './routes/kanji/flashcard-v2'
 import { Route as KanjiFlashcardImport } from './routes/kanji/flashcard'
 import { Route as GrammarLevelImport } from './routes/grammar/$level'
+import { Route as CourseReviewImport } from './routes/course/review'
+import { Route as CourseChapterBaiImport } from './routes/course/$chapter/$bai'
 
 // Create/Update Routes
 
@@ -76,6 +79,11 @@ const KanjiIndexRoute = KanjiIndexImport.update({
 
 const GrammarIndexRoute = GrammarIndexImport.update({
   path: '/grammar/',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const CourseIndexRoute = CourseIndexImport.update({
+  path: '/course/',
   getParentRoute: () => rootRoute,
 } as any)
 
@@ -134,12 +142,26 @@ const GrammarLevelRoute = GrammarLevelImport.update({
   getParentRoute: () => rootRoute,
 } as any)
 
+const CourseReviewRoute = CourseReviewImport.update({
+  path: '/course/review',
+  getParentRoute: () => rootRoute,
+} as any)
+
+const CourseChapterBaiRoute = CourseChapterBaiImport.update({
+  path: '/course/$chapter/$bai',
+  getParentRoute: () => rootRoute,
+} as any)
+
 // Populate the FileRoutesByPath interface
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
     '/': {
       preLoaderRoute: typeof IndexImport
+      parentRoute: typeof rootRoute
+    }
+    '/course/review': {
+      preLoaderRoute: typeof CourseReviewImport
       parentRoute: typeof rootRoute
     }
     '/grammar/$level': {
@@ -186,6 +208,10 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VocabQuizImport
       parentRoute: typeof rootRoute
     }
+    '/course/': {
+      preLoaderRoute: typeof CourseIndexImport
+      parentRoute: typeof rootRoute
+    }
     '/grammar/': {
       preLoaderRoute: typeof GrammarIndexImport
       parentRoute: typeof rootRoute
@@ -218,6 +244,10 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VocabIndexImport
       parentRoute: typeof rootRoute
     }
+    '/course/$chapter/$bai': {
+      preLoaderRoute: typeof CourseChapterBaiImport
+      parentRoute: typeof rootRoute
+    }
   }
 }
 
@@ -225,6 +255,7 @@ declare module '@tanstack/react-router' {
 
 export const routeTree = rootRoute.addChildren([
   IndexRoute,
+  CourseReviewRoute,
   GrammarLevelRoute,
   KanjiFlashcardRoute,
   KanjiFlashcardV2Route,
@@ -236,6 +267,7 @@ export const routeTree = rootRoute.addChildren([
   N3QuizRoute,
   TestTestIdRoute,
   VocabQuizRoute,
+  CourseIndexRoute,
   GrammarIndexRoute,
   KanjiIndexRoute,
   MinnaIndexRoute,
@@ -244,6 +276,7 @@ export const routeTree = rootRoute.addChildren([
   ReadingIndexRoute,
   TestIndexRoute,
   VocabIndexRoute,
+  CourseChapterBaiRoute,
 ])
 
 /* prettier-ignore-end */
