@@ -1,5 +1,6 @@
 // Lọc HTML lấy từ dữ liệu khoá học trước khi render: chỉ giữ thẻ định dạng chữ và furigana,
-// bỏ mọi thuộc tính trừ màu chữ, bỏ màu quá tối (không đọc được trên nền tối của app).
+// bỏ mọi thuộc tính. Chữ được tô màu (thường là phần cần nhấn mạnh) đổi thành class "hl" để
+// dùng một màu nhấn hợp với giao diện đang chọn; màu đen/xám đậm (không phải nhấn mạnh) bị bỏ.
 
 const ALLOWED = new Set([
   'P', 'BR', 'SPAN', 'RUBY', 'RT', 'RP', 'RB', 'STRONG', 'B', 'EM', 'I', 'U', 'S', 'SUB', 'SUP',
@@ -19,11 +20,15 @@ function parseColor(value: string): [number, number, number] | null {
   return null;
 }
 
-function readableColor(value: string): boolean {
+/** Màu nhấn thật sự (cam, đỏ, xanh…), không phải đen/xám/trắng mặc định của trình soạn thảo. */
+function isAccentColor(value: string): boolean {
   const rgb = parseColor(value);
   if (!rgb) return false;
   const [r, g, b] = rgb.map(c => c / 255);
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.35;
+  const max = Math.max(r, g, b);
+  const min = Math.min(r, g, b);
+  const saturation = max === 0 ? 0 : (max - min) / max;
+  return saturation > 0.35 && max > 0.3;
 }
 
 function clean(node: Element) {
@@ -39,7 +44,7 @@ function clean(node: Element) {
     }
     const color = (child as HTMLElement).style?.color || child.getAttribute('color') || '';
     for (const attr of Array.from(child.attributes)) child.removeAttribute(attr.name);
-    if (color && readableColor(color)) (child as HTMLElement).style.color = color;
+    if (color && isAccentColor(color)) child.setAttribute('class', 'hl');
   }
 }
 

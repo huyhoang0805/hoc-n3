@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { RichText } from './RichText';
 import { ChoiceView, MatchView, OrderView } from './QuestionViews';
-import { SessionDone } from './FlashcardSession';
+import { SessionDone } from './SessionDone';
+import { SessionHeader } from './SessionHeader';
 import type { CourseQuestion } from '@/data/course';
 import { useSrsStore } from '@/store/useSrsStore';
 import { cn } from '@/lib/utils';
@@ -10,6 +11,11 @@ interface QuestionSessionProps {
   questions: CourseQuestion[];
   title: string;
   onExit: () => void;
+  /**
+   * true (mặc định): lần trả lời đầu được ghi vào lịch ôn ("Ôn câu sai").
+   * false: luyện tự do, ví dụ câu trắc nghiệm sinh từ flashcard.
+   */
+  trackSrs?: boolean;
 }
 
 interface QueueItem {
@@ -22,6 +28,8 @@ type Status = 'answering' | 'correct' | 'wrong';
 
 /** Câu sai được hỏi lại sau ngần này câu trong cùng lượt (giống Duolingo). */
 const RETRY_GAP = 3;
+
+const PRAISE = ['Chính xác!', 'Tuyệt vời!', 'Giỏi lắm!', 'Đúng rồi!'];
 
 /**
  * Lượt luyện câu hỏi kiểu Duolingo:
@@ -41,7 +49,7 @@ export function QuestionSession(props: QuestionSessionProps) {
   );
 }
 
-function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessionProps & {
+function QuestionRound({ questions, title, onExit, onRetryWrong, trackSrs = true }: QuestionSessionProps & {
   onRetryWrong: (wrong: CourseQuestion[]) => void;
 }) {
   const answerQuestion = useSrsStore(s => s.answerQuestion);
@@ -52,6 +60,7 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
   const [firstTry, setFirstTry] = useState<Record<string, boolean>>({});
   const [cleared, setCleared] = useState<Set<string>>(() => new Set());
   const [showExplain, setShowExplain] = useState(false);
+  const [streak, setStreak] = useState(0);
 
   const item = queue[0];
 
@@ -59,13 +68,14 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
     if (!item || status !== 'answering' || pending === null) return;
     const correct = pending;
     if (!(item.q.id in firstTry)) {
-      answerQuestion(item.q.id, correct);
+      if (trackSrs) answerQuestion(item.q.id, correct);
       setFirstTry(f => ({ ...f, [item.q.id]: correct }));
     }
     if (correct) setCleared(c => new Set(c).add(item.q.id));
+    setStreak(s => (correct ? s + 1 : 0));
     setStatus(correct ? 'correct' : 'wrong');
     setShowExplain(!correct);
-  }, [answerQuestion, firstTry, item, pending, status]);
+  }, [answerQuestion, firstTry, item, pending, status, trackSrs]);
 
   const next = useCallback(() => {
     if (!item || status === 'answering') return;
@@ -99,7 +109,7 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
   }, [check, item, next, status]);
 
   if (questions.length === 0) {
-    return <SessionDone title="Chưa có câu hỏi nào" lines={['Phần này không có bài tập.']} onExit={onExit} />;
+    return <SessionDone icon="🌱" title="Chưa có câu hỏi nào" lines={['Phần đã chọn không có bài tập.']} onExit={onExit} />;
   }
 
   if (!item) {
@@ -107,11 +117,14 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
     const right = questions.length - wrong.length;
     return (
       <SessionDone
+        icon={wrong.length === 0 ? '🏆' : '🎉'}
         title="Hoàn thành!"
         lines={[
           `Đúng ngay lần đầu ${right}/${questions.length} câu (${Math.round((right / questions.length) * 100)}%).`,
           wrong.length
-            ? `${wrong.length} câu sai đã được đưa vào mục "Ôn câu sai" và sẽ quay lại theo lịch.`
+            ? trackSrs
+              ? `${wrong.length} câu sai đã được đưa vào mục "Ôn câu sai" và sẽ quay lại theo lịch.`
+              : `${wrong.length} câu sai — bấm bên dưới để luyện lại ngay.`
             : 'Không sai câu nào!',
         ]}
         onExit={onExit}
@@ -120,15 +133,12 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
           <>
             <ul className="mt-4 max-h-48 space-y-1 overflow-y-auto text-left text-sm">
               {wrong.map(q => (
-                <li key={q.id} className="rounded-lg bg-slate-900/60 px-3 py-1.5 text-slate-300">
-                  <span className="text-red-300">✗</span> {q.source}
+                <li key={q.id} className="rounded-lg bg-raised px-3 py-1.5 text-muted">
+                  <span className="font-bold text-bad">✗</span> {q.source}
                 </li>
               ))}
             </ul>
-            <button
-              onClick={() => onRetryWrong(wrong)}
-              className="mt-4 w-full rounded-xl border border-orange-500/60 bg-orange-500/10 py-3 font-semibold text-orange-200 hover:bg-orange-500/20"
-            >
+            <button onClick={() => onRetryWrong(wrong)} className="btn-ghost mt-4 w-full">
               Làm lại {wrong.length} câu sai
             </button>
           </>
@@ -138,30 +148,25 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
   }
 
   const q = item.q;
-  const progress = Math.round((cleared.size / questions.length) * 100);
+  const progress = (cleared.size / questions.length) * 100;
   const viewKey = `${q.id}-${item.attempt}`;
   const locked = status !== 'answering';
 
   return (
-    <div className="mx-auto max-w-2xl pb-48">
-      <div className="mb-5 flex items-center gap-3">
-        <button onClick={onExit} className="text-sm text-slate-400 hover:text-white" aria-label="Thoát">
-          ✕ Thoát
-        </button>
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-800">
-          <div className="h-full rounded-full bg-green-500 transition-all duration-500" style={{ width: `${progress}%` }} />
-        </div>
-        <span className="text-xs tabular-nums text-slate-400">
-          {cleared.size}/{questions.length}
-        </span>
-      </div>
+    <div className="mx-auto max-w-2xl pb-52">
+      <SessionHeader
+        progress={progress}
+        label={`${cleared.size}/${questions.length}`}
+        onExit={onExit}
+        extra={streak >= 3 ? <span className="text-sm font-bold text-warn">🔥 {streak}</span> : undefined}
+      />
 
-      <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+      <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-faint">
         <span>{title}</span>
         <span>·</span>
         <span>{q.source}</span>
-        {q.section && <span className="rounded bg-slate-800 px-1.5 py-0.5">{q.section}</span>}
-        {item.retry && <span className="rounded bg-orange-500/15 px-1.5 py-0.5 text-orange-300">↻ Làm lại câu sai</span>}
+        {q.section && <span className="rounded-md bg-raised px-1.5 py-0.5 font-semibold text-muted">{q.section}</span>}
+        {item.retry && <span className="rounded-md bg-warn/15 px-1.5 py-0.5 font-semibold text-warn">↻ Làm lại câu sai</span>}
       </div>
 
       {q.kind === 'choice' && (
@@ -172,26 +177,32 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
 
       <div
         className={cn(
-          'fixed inset-x-0 bottom-0 z-40 border-t-2 px-4 py-4 transition-colors',
-          status === 'answering' && 'border-slate-800 bg-slate-900',
-          status === 'correct' && 'border-green-700 bg-green-950',
-          status === 'wrong' && 'border-red-700 bg-red-950',
+          'fixed inset-x-0 bottom-0 z-40 border-t-2 bg-surface px-4 py-4 transition-colors',
+          status === 'answering' && 'border-line',
+          status === 'correct' && 'border-good/40',
+          status === 'wrong' && 'border-bad/40',
         )}
       >
-        <div className="mx-auto flex max-w-2xl flex-col gap-3">
+        <div
+          className={cn(
+            'mx-auto flex max-w-2xl flex-col gap-3 rounded-2xl',
+            status === 'correct' && 'bg-good/10 p-3',
+            status === 'wrong' && 'bg-bad/10 p-3',
+          )}
+        >
           {status !== 'answering' && (
             <div>
-              <div className={cn('text-lg font-bold', status === 'correct' ? 'text-green-300' : 'text-red-300')}>
-                {status === 'correct' ? '✓ Chính xác!' : '✗ Chưa đúng'}
+              <div className={cn('text-lg font-extrabold', status === 'correct' ? 'text-good' : 'text-bad')}>
+                {status === 'correct' ? `✓ ${PRAISE[cleared.size % PRAISE.length]}` : '✗ Chưa đúng'}
               </div>
               {status === 'wrong' && <CorrectAnswer q={q} />}
               {q.explain && (
-                <button onClick={() => setShowExplain(s => !s)} className="mt-1 text-sm text-slate-300 underline">
+                <button onClick={() => setShowExplain(s => !s)} className="mt-1 text-sm font-semibold text-muted underline">
                   {showExplain ? 'Ẩn giải thích' : 'Xem giải thích'}
                 </button>
               )}
               {showExplain && q.explain && (
-                <RichText html={q.explain} className="mt-2 max-h-40 overflow-y-auto rounded-lg bg-black/20 p-3 text-sm text-slate-200" />
+                <RichText html={q.explain} className="mt-2 max-h-40 overflow-y-auto rounded-xl bg-surface p-3 text-sm text-ink" />
               )}
             </div>
           )}
@@ -199,10 +210,10 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
             onClick={status === 'answering' ? check : next}
             disabled={status === 'answering' && pending === null}
             className={cn(
-              'w-full rounded-2xl py-3.5 text-base font-bold uppercase tracking-wide transition-colors disabled:cursor-not-allowed',
-              status === 'answering' && 'bg-green-600 text-white hover:bg-green-500 disabled:bg-slate-700 disabled:text-slate-500',
-              status === 'correct' && 'bg-green-500 text-green-950 hover:bg-green-400',
-              status === 'wrong' && 'bg-red-500 text-red-950 hover:bg-red-400',
+              'w-full uppercase tracking-wide',
+              status === 'answering' && 'btn-good',
+              status === 'correct' && 'btn-good',
+              status === 'wrong' && 'btn-bad',
             )}
           >
             {status === 'answering' ? 'Kiểm tra' : 'Tiếp tục'}
@@ -216,17 +227,17 @@ function QuestionRound({ questions, title, onExit, onRetryWrong }: QuestionSessi
 function CorrectAnswer({ q }: { q: CourseQuestion }) {
   if (q.kind === 'choice') {
     return (
-      <div className="mt-1 flex flex-wrap items-baseline gap-2 text-sm text-red-100">
-        Đáp án đúng: <RichText html={q.options[q.answer]} className="rich-inline text-base font-semibold" />
+      <div className="mt-1 flex flex-wrap items-baseline gap-2 text-sm text-ink">
+        Đáp án đúng: <RichText html={q.options[q.answer]} className="rich-inline text-base font-bold" />
       </div>
     );
   }
   if (q.kind === 'order') {
     return (
-      <div className="mt-1 text-sm text-red-100">
-        Câu đúng: <RichText html={q.tokens.join('')} className="rich-inline text-base font-semibold" />
+      <div className="mt-1 text-sm text-ink">
+        Câu đúng: <RichText html={q.tokens.join('')} className="rich-inline text-base font-bold" />
       </div>
     );
   }
-  return <div className="mt-1 text-sm text-red-100">Bạn đã nối sai ít nhất một cặp.</div>;
+  return <div className="mt-1 text-sm text-ink">Bạn đã nối sai ít nhất một cặp.</div>;
 }

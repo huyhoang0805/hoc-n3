@@ -22,17 +22,26 @@ Trang `/course` (mặc định khi mở app) học theo **Chương 1–9 × Bài
   chấm Quên / Khó / Nhớ / Dễ, app tự hẹn ngày ôn tiếp theo dựa trên đường cong lãng quên.
 - **Luyện bài tập kiểu Duolingo**: trắc nghiệm, sắp xếp câu, nối từ. Câu sai được hỏi lại
   ngay trong lượt, rồi đưa vào mục **Ôn câu sai** và quay lại theo lịch.
-- Tiến độ lưu trong `localStorage` (khoá `hoc-n3-srs`).
+- **5 chế độ học** cho từng phần, cả bài (tab "Cả bài") hoặc nhiều bài ghép lại (`/course/study`):
+  Học thẻ (có lịch ôn) · Lật thẻ (Đã thuộc / Chưa thuộc) · Trắc nghiệm (nghĩa, từ, cách đọc sinh từ
+  thẻ) · Ghép thẻ (đua thời gian) · Bài tập. Có tuỳ chọn **Trộn** và số lượng.
+- **3 giao diện** cho khu học: Sáng (mặc định, dễ đọc chữ nhỏ/furigana nhất), Giấy (nền kem),
+  Tối (xanh navy). Màu khai báo bằng biến CSS trong `src/index.css`.
+- Tiến độ lưu trong `localStorage` (khoá `hoc-n3-srs`, giao diện ở `hoc-n3-theme`).
 
 ### Nạp nội dung khoá học Dungmori (chỉ dùng cá nhân)
 
 Chưa nạp thì app chạy với 1 bài **dữ liệu mẫu tự soạn**. Để dùng nội dung khoá bạn đã mua:
 
 1. Mở https://dungmori.com/khoa-hoc/jlpt-n3 (đã đăng nhập) → DevTools → Console, dán toàn bộ
-   `scripts/dungmori-scraper.js`, Enter. Script tải chậm từng trang (~18 phút cho 9 chương)
-   và tải về `dungmori-n3-ch1.json` … `ch9.json` vào Downloads. Không lấy video, PDF.
-2. `npm run import:dungmori` → chuẩn hoá vào `src/data/dungmori/` (bản thô giữ ở
-   `data-private/`). Đổi định dạng sau này: `npm run import:dungmori -- --rebuild`.
+   `scripts/dungmori-scraper.js`, Enter. Script tải chậm từng trang (~18 phút cho 9 chương),
+   xong thì tải về **một** file `dungmori-n3-all.json` vào Downloads **và** copy toàn bộ dữ liệu
+   vào clipboard (Chrome có thể chặn tải file mà không báo). Không lấy video, PDF.
+   Chỉ lấy một số chương: đặt `window.__DM_CONFIG = { START_CHAPTER: 2 }` trước khi dán.
+   Đừng đóng tab trước khi import xong; gõ `__dmCopyAll()` để copy lại.
+2. `npm run import:dungmori -- --clipboard` (hoặc bỏ `--clipboard` để đọc file từ Downloads)
+   → chuẩn hoá vào `src/data/dungmori/` (bản thô giữ ở `data-private/`, chương đã nạp được
+   giữ lại). Đổi định dạng sau này: `npm run import:dungmori -- --rebuild`.
 3. Khởi động lại `npm run dev`.
 
 > ⚠️ Nội dung khoá học thuộc bản quyền Dungmori. Hai thư mục trên đã nằm trong `.gitignore`;

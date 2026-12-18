@@ -13,3 +13,8 @@ export function speakJa(text: string) {
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);
 }
+
+/** Đọc một thẻ: ưu tiên cách đọc kana (đọc chuẩn hơn chữ Hán). */
+export function speakCard(card: { reading?: string; front: string }) {
+  speakJa(card.reading || card.front);
+}
